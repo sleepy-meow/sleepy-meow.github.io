@@ -47,15 +47,9 @@ The key question is how much participants can influence the outcome. A planned w
     
 - [**SessionLab – Library**](https://www.sessionlab.com/library?utm_source=chatgpt.com) is more of a practical activity library. It's useful for finding _specific exercises to run in workshops or meetings_, often with instructions, timing, and group sizes.
 
+- http://www.allancohen.com/ *"For senior leadership teams in seemingly impossible circumstances or with seemingly impossible ambitions who want to break with the strategies of the past and create an unprecedented future"*
 
 %%
-
-
-http://www.allancohen.com/
-*"For senior leadership teams in seemingly impossible circumstances or with seemingly impossible ambitions who want to break with the strategies of the past and create an unprecedented future"*
-
-
-
 
 # other links
 https://participedia.net/method/dynamic-facilitation

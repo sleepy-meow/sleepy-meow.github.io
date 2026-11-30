@@ -13,16 +13,17 @@ This makes the way we work together part of the creative process. Who gets to co
 
 *One person can come with a good, even a great idea. But for the best ideas, you need a team.* That said, having different kinds of expertise is not the same as being able to use them together.
 
-An unexpected connection might begin with hearing someone describe a random frustration in the hallway, finding out why a decision was made, or simply watching someone work. They may have become used to a workaround, have no reason to suspect that something difficult for them would be easy to improve.
+An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or simply watching someone work. They may have become used to a workaround, have no reason to suspect that something difficult for them would be easy to improve.
 
+%%
 > "i know this thing i'm building must already exist somewhere in the company, i just don't know who to ask."
 
-This is why [[free flow of information]] matters. Sharing only what someone needs to complete an assigned task can hide the context that would let them suggest a better approach. People need enough context of the broader work to know where they could help. 
+%%
+
+This is why [[free flow of information]] matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
 
 ## ideas need room to be unfinished
 *Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower.*
-
-“This might be a stupid question, but…” can either be followed by something useful, or be the point where someone decides to stay quiet.
 
 If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense. A group can spend so much effort making its thinking look competent that it leaves too little room to question their thinking.
 

@@ -20,18 +20,25 @@ Several other kinds of messages may appear in a feedback conversation, but they 
 
 **An observation** describes what you noticed:
 *“You spoke three times during the meeting.”*
+
 **An interpretation** assigns meaning or motive:
 *“You wanted to dominate the discussion.”*
+
 **An impact** describes what happened as a result: 
 *“We didn’t hear from two people who had relevant information.”*
+
 **A preference** expresses what you personally favour:
 *“I prefer shorter updates.”*
+
 **An expectation** describes a standard someone is being asked to meet:
 *“Project updates should identify the current blocker.”*
+
 **A request or instruction** asks for an action:
 *“Send the revised draft by Friday.”*
+
 **Venting** expresses frustration:
 *“I’m so tired of having this conversation.”*
+
 **A personal judgment** labels someone:
 *“You’re difficult.”*
 
@@ -54,7 +61,7 @@ Feedback starts to become bullshit when it makes a consequential claim about som
 
 When the person giving the feedback can't make the claim more concrete, the language performs the appearance of feedback without doing the work of feedback.
 
-# Separate observation from interpretation
+# Separating observation from interpretation
 Good feedback separates what happened from the story we tell ourselves about why it happened.
 
 _“You missed the last three project meetings”_ is an observation.
@@ -65,22 +72,19 @@ Interpretations are not forbidden. They simply need to be presented as interpret
 
 > “When you missed those meetings without letting us know, I started to wonder whether this project was still a priority for you. Can you help me understand what happened?”
 
-This makes the interpretation visible while leaving room for it to be corrected.
-
-The further feedback moves from observable behaviour toward inferred motives, personality, or character, the easier it becomes to mistake an explanation for a fact.
+This makes the interpretation visible while leaving room for it to be corrected. The further feedback moves from observable behaviour toward inferred motives, personality, or character, the easier it becomes to mistake an explanation for a fact.
 
 Someone missing meetings might be disengaged. They might also be overloaded, unclear about which priority takes precedence, dealing with conflicting responsibilities, or operating under constraints you do not know about. The behaviour may still need to change, but understanding why it happened helps identify what change or support is actually needed.
 
-**Understanding context is not the same as excusing impact.** It makes accountability more accurate.
-
 Difficulty can reflect a gap in skill or commitment. It can also reflect unclear expectations, competing priorities, missing information, inadequate support, or adversity outside the observer’s view. Good feedback therefore anchors itself in what can be observed, explains the impact, and stays curious about the explanation.
+
+> [!EXAMPLE] [local rationality](https://psychsafety.com/local-rationality/)
+
 
 # Vague feedback and shame
 Feedback needs enough concrete detail for the person to understand what is being assessed, check whether the account is accurate, and discuss what needs to change.
 
-**Specific feedback localises the problem. Vague feedback can turn a problem in the work into a judgment about the person.**
-
-Without specifics, you may find yourself filling in the blanks. Instead of asking _“What should I do differently?”_, you may start asking _“What is wrong with me?”_ That can lead to hiding, defensiveness, and rumination rather than curiosity, repair, and learning.
+Without specifics, you may find yourself filling in the blanks. Instead of asking _“What should I do differently?”_, you may start asking _“What is wrong with me?”_ This can lead to hiding, defensiveness, and rumination rather than curiosity, repair, and learning.
 
 Compare these two examples:
 
@@ -95,8 +99,6 @@ By comparison:
 This makes a broad judgment about someone’s ability without explaining what happened, what standard was not met, or what they should do differently.
 
 Clear feedback gives the recipient something to understand, question, repair, and practise. It also makes it possible to examine whether the expectations themselves are clear and reasonable.
-
-The next question is who takes responsibility for making that conversation possible.
 
 
 part 2: [[feedback without ownership]]

@@ -10,15 +10,9 @@ Looking for creative people is only part of the picture. We also need to look at
 This makes the way we work together part of the creative process. Who gets to contribute, what information reaches them, and what happens when they question something all affect which ideas get a chance to develop.
 %%
 ## the best ideas come from networks, not individuals
-
-*One person can come with a good, even a great idea. But for the best ideas, you need a team.* That said, having different kinds of expertise is not the same as being able to use them together.
+That said, having different kinds of expertise is not the same as being able to use them together.
 
 An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or simply watching someone work. They may have become used to a workaround, have no reason to suspect that something difficult for them would be easy to improve.
-
-%%
-> "i know this thing i'm building must already exist somewhere in the company, i just don't know who to ask."
-
-%%
 
 This is why [[free flow of information]] matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
 
@@ -53,7 +47,7 @@ Even disagreement can be a valuable creative ingredient. Rather than having to c
 
 Creating those conditions is part of the work: making knowledge accessible, inviting questions, and giving people time and support to explore useful possibilities. Encouragement alone does not make room in someone’s workload.
 
-All the ingredients for a useful idea may already be there, just distributed between different people. We cannot guarantee that the next conversation will lead to a breakthrough, but we can make it easier for those pieces to meet.
+All the ingredients for a useful idea may already be there, just distributed between different people. We cannot guarantee that the next conversation will lead to a breakthrough, but we can make it easier for the pieces to meet.
 
 > [!EXAMPLE] **[Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)**
 

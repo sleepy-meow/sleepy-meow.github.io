@@ -15,7 +15,7 @@
 [[how to fail]] !!
 [[how to question your own thinking]] !! ?
 [[group flow]] !! ?
-[[diversity of thought]] !!
+[[diversity of thought]] !! ?
 # ways of working
 [[a decison making process]] !!
 [[logging decisions]] !!

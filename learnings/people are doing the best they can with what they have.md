@@ -12,13 +12,13 @@ Someone may be working with less information, less support, conflicting expectat
 
 > In the absence of data we will always make up stories.
 
-We tend to explain other people's behaviour in terms of who they are, while explaining our own behaviour in terms of the circumstances we're in. (the reason it's called 'fundamental' is that we all do this)
+We tend to explain other people's behaviour in terms of who they are, while underestimating the influence of their circumstances.
 
-When we're struggling, we have access to all the context surrounding our struggle. When someone else is struggling, we often only see the outcome.
+When we're struggling, we have much more visibility into the circumstances surrounding our struggle. When someone else is struggling, we often only see the outcome.
 
 Someone who seems disengaged may be exhausted. Someone who seems indecisive may be navigating conflicting expectations. Someone who doesn't take initiative may have learned from experience that doing so comes with consequences.
 
-The same behaviour can have very different explanations, and those explanations call for very different responses.
+The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. The same behaviour can have very different explanations, and those explanations call for very different responses.
 
 # local rationality
 
@@ -28,14 +28,27 @@ The principle of local rationality asks us to understand people's actions from t
 
 For example, staying silent about a problem may seem irresponsible to someone who feels safe speaking up. To someone who has experienced negative consequences for raising concerns, silence may be an entirely rational response.
 
+A developer who bypasses an established process may appear careless to someone looking at the incident afterwards. But from their perspective, the process may have been impractical, the deadline may have been approaching, and the workaround may have been the same one that had worked a hundred times before.
+
+If we simply tell them to follow the process next time, we may leave intact all the conditions that made bypassing it a reasonable choice.
+
 > The way to keep yourself from making assumptions is to ask questions.
 
-Rather than asking _"why would anyone do that?"_, we can ask _"what made this a reasonable thing to do from where they were standing?"_
-
-Understanding why something made sense to someone doesn't mean agreeing with their decision or excusing harmful behaviour. It gives us a better starting point for understanding what happened and what needs to change.
+Rather than asking _"why would anyone do that?"_, we can ask _"what made this a reasonable thing to do from where they were standing?"_. Understanding why someone did something doesn't require us to agree with what they did.
 
 > [!EXAMPLE] [The local rationality principle](https://psychsafety.com/local-rationality/)
 
+# **we work in the ways we know**
+
+> Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.
+
+People often work in the ways they have previously worked, simply because that's what they know. Much of what we consider normal at work is shaped by the environments we've been part of, without us necessarily being conscious of it.
+
+Someone who has spent years in a hierarchical organization may instinctively seek permission before making decisions. Someone who has only experienced feedback as criticism may naturally become defensive when receiving it. A leader may rely on control because that's what leadership has always looked like to them.
+
+It's difficult to question a way of working if we've never experienced an alternative.
+
+Rather than expecting people to simply behave differently, we may need to give them opportunities to experience, understand, and practise different ways of working.
 # what would make this behaviour make sense?
 
 Rather than starting with what's wrong with someone, it can be useful to ask:
@@ -45,8 +58,10 @@ Rather than starting with what's wrong with someone, it can be useful to ask:
 - What has their environment taught them?
 - What makes doing the right thing difficult?
 - What would I need if I were in their position?
+- How might I or the organization have contributed to these circumstances?
+- What have their previous environments taught them to expect?
 
-Understanding someone's circumstances doesn't mean excusing harmful behaviour or lowering expectations. It helps us understand what actually needs to change.
+Understanding the circumstances helps us distinguish between what needs to change in someone's behaviour and what needs to change in the environment around them. Sometimes it's both.
 
 If we misdiagnose a problem of circumstances as a problem of character, we may end up putting pressure on someone to overcome the very obstacles we could be helping to remove.
 
@@ -55,3 +70,5 @@ If we misdiagnose a problem of circumstances as a problem of character, we may e
 How someone performs under their current circumstances tells us something about how they perform under those circumstances. It doesn't necessarily tell us what they are capable of in a different environment.
 
 Rather than asking only how well someone is performing, we can also ask how far they've come, what they've had to overcome, and what they might be capable of with the right conditions.
+
+Sometimes developing someone's potential is less about adding something to the person and more about removing something that stands in their way.

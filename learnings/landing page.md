@@ -7,6 +7,9 @@ Many of these ideas and practical tools are useful for anyone who wants to make 
 Pick one from the sidebar to start reading!
 
 
+No time to read? paste the entire collection (.md) to an AI assistant and ask questions about the content.
+
+
 
 %%
 > [!WARNING] This page is still wip

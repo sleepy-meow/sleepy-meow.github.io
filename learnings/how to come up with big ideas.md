@@ -53,9 +53,9 @@ Creating those conditions is part of the work: making knowledge accessible, invi
 
 All the ingredients for a useful idea may already be there, just distributed between different people. We cannot guarantee that the next conversation will lead to a breakthrough, but we can make it easier for the pieces to meet.
 
-> [!EXAMPLE] **[Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)**
+> [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
-> [!EXAMPLE] **[Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)**
+> [!EXAMPLE] [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
 
 > [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
     

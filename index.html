@@ -247,7 +247,10 @@
   /* The "No time to read?" aside — picked out by its link to combined.txt so
      the note itself stays plain markdown. */
   .welcome p:has(a[href$="combined.txt"]),
-  .welcome p:has(a[href$="combined.txt"]) :is(em, strong, a) { color: var(--faint); }
+  .welcome p:has(a[href$="combined.txt"]) :is(em, strong, a) {
+    color: color-mix(in srgb, var(--faint) 75%, var(--bg));
+  }
+  .welcome p:has(a[href$="combined.txt"]) { font-size: .85em; margin-top: 3em; }
   .welcome p:has(a[href$="combined.txt"]) a:hover { color: var(--muted); }
 
   /* ---------- Rendered markdown ---------- */

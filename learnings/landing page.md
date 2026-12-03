@@ -7,8 +7,6 @@ Many of these ideas and practical tools are useful for anyone who wants to make 
 Pick one from the sidebar to start reading!
 
 
----
-
 *No time to read? paste the [entire collection (.txt)](https://learnings.team/combined.txt) to some AI assistant and ask questions about the content.*
 
 

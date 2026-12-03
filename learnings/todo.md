@@ -1,0 +1,2 @@
+- [ ] finish local rationality page
+- [ ] 

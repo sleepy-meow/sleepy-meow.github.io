@@ -8,8 +8,10 @@ Before deciding how to respond to a failure, we need to understand what kind it 
 2. **Complex:**  a novel confluence of factors in a familiar system, but not preventable in the conventional sense. Respond by analyzing the system, not the person.
 3. **Intelligent:**  Useful when it tests a worthwhile idea and gives us information we can act on
 
+# framing work as experiments
 
-# Make it safer to experiment
+
+# Making it safer to experiment
 Reducing avoidable failures can give us more room to try new things. When a small mistake is less likely to cause serious harm, we can spend less energy worrying about what might go wrong and more on exploring what might work.
 
 One approach is to layer safeguards. The Swiss cheese model illustrates this: every layer has gaps, but another layer can catch what slips through. The layers reduce the chance that a mistake turns into a larger failure.

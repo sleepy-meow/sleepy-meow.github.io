@@ -3,9 +3,9 @@
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
 
 # Why it matters
+It's hard for anyone to do their best work when they're afraid.
 > No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple. (brene brown, the call to courage)
 
-It's hard for anyone to do their best work when they're afraid.
 ![[Pasted image 20260908202819.png|426]]
 
 
@@ -66,11 +66,24 @@ The danger here is to mix up the comfort zone and anxiety zone, interpreting the
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
 
+That said..
+# the stakes for speaking up are not the same
+What feels like a casual disagreement to one person may feel like risking their livelihood to another.
 
+Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.
+
+The aim isn't to make people braver, but to make speaking up require less courage.
+
+![[Pasted image 20261203211720.png]]
+
+
+%%
 # psychological safety on a larger scale
 A "team climate" is not an isolated bubble, but affected by the organization around it (and by the broader environment, etc.) 
 
 > [!EXAMPLE]  [the organisational fabric of psychological safety](https://psychsafety.com/the-organisational-fabric-of-psychological-safety/)
+
+%%
 
 # Links
 > [!EXAMPLE] [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0) (the basics explained in 3 minutes)

@@ -28,14 +28,14 @@ Creativity requires space to think. Being busy all the time can often 'feel' pro
 # missing structural guardrails / leaving agreements implicit
 The trick is to put them in place *before* they are actually needed. It may feel comfortable in the moment to avoid an awkward discussion, but it can be 100x more uncomfortable later down the road. 
 
-It's easy to conclude that it's too early to worry about these things, until one day it's too late. Things like commitment level, IP ownership, exit expectations etc are cheap to talk about while everyone is aligned and nothing is at stake. Once it is needed, someone has something to lose, and you are negotiating instead of designing.
+Things like commitment level, IP ownership, exit expectations etc are cheap to talk about while everyone is aligned and nothing is at stake. Once it is needed, someone has something to lose, and you are negotiating instead of designing.
 
 > [!TIP] Kim Nordström - Up Down Up (many useful tips for awkward conversation topics, including before founding a company)
 
 > [!TIP] Eric Ries - Incorruptible (practical things aimed more at established companies, good thoughts on why the timing matters)
 
 
-# "this ship can never sink"
+# "This ship can never sink."
 > The state of mind one possesses when one becomes so successful, he/she disregards the inefficiencies and lost opportunities.
 
 > [!EXAMPLE] podcast episode: [worklife with adam grant: the creative power of misfits](https://www.ted.com/talks/worklife_with_adam_grant_the_creative_power_of_misfits)
@@ -44,7 +44,8 @@ It's easy to conclude that it's too early to worry about these things, until one
 
 # processes != bureaucracy
 A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose. To tell them apart, keep asking what problem each step solves, and delete any step where no one has an answer.
-![[Pasted image 20261121091346.png|374]]
+![[Pasted image 20261203185119.png|445]]
+
 Processes also differ in what they do to autonomy. Some support it, set the goal and the boundaries, then get out of the way. Others dictate the steps and the approvals, moving judgment from the person doing the work to the person signing off. The first kind makes it safe to decide, and the second makes it unnecessary to think.
 
 # plan continuation bias

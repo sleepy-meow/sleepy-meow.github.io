@@ -45,5 +45,5 @@
 [[motivation]] !!
 [[some pitfalls]] !!
 
-[[bad advice books]] !! ?
+%%[[bad advice books]] !! ? %%
 [[links & resource]] !!

@@ -1,0 +1,1677 @@
+# learnings.team
+
+<!-- learnings/landing page.md -->
+
+> *"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."*
+
+A small collection of learnings about *culture, collaboration, and about what creative environments need to thrive*. 
+
+Many of these ideas and practical tools are useful for anyone who wants to make their environment a little clearer, safer, and easier to work in. 
+
+Pick one from the sidebar to start reading!
+
+
+No time to read? paste the entire collection (.md) to an AI assistant and ask questions about the content.
+
+---
+
+## contents
+
+- **start here**
+  - [introduction](#introduction)
+  - [how to come up with big ideas](#how-to-come-up-with-big-ideas)
+- **psychological safety**
+  - [feeling safe and trusted](#feeling-safe-and-trusted)
+  - [how to psychological safety](#how-to-psychological-safety)
+  - [how to lower the bar for participation](#how-to-lower-the-bar-for-participation)
+  - [why not to shoot the messenger](#why-not-to-shoot-the-messenger)
+- **learning & thinking**
+  - [a learning mindset](#a-learning-mindset)
+  - [how to fail](#how-to-fail)
+- **ways of working**
+  - [a decison making process](#a-decison-making-process)
+  - [logging decisions](#logging-decisions)
+  - [developer user experience](#developer-user-experience)
+- **feedback**
+  - [feedback checklists](#feedback-checklists)
+  - [clear is kind](#clear-is-kind)
+  - [feedback without ownership](#feedback-without-ownership)
+- **other conversations**
+  - [how to ask the right questions](#how-to-ask-the-right-questions)
+  - [emergent facilitation](#emergent-facilitation)
+  - [conflict avoidance](#conflict-avoidance)
+- **breaking down silos**
+  - [free flow of information](#free-flow-of-information)
+  - [rigid teams vs teaming](#rigid-teams-vs-teaming)
+- **other things**
+  - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
+  - [motivation](#motivation)
+  - [some pitfalls](#some-pitfalls)
+  - [links & resource](#links-resource)
+
+---
+
+## start here
+
+<!-- learnings/introduction.md -->
+
+### introduction
+
+*"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable, practiceable skills.
+
+It's not always obvious where to find the information to learn these skills. The goal of this page is to show what concrete tools there are and where they live, and to lower the effort it takes to pick them up.
+
+> There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, leaders eat last)
+
+Most of these skills aren’t exclusive to any job title, or even limited to the workplace. They’re about how we listen, understand each other, and work through things together. We aren’t born knowing how to do all of this, and we can get better with practice.
+
+---
+
+<!-- learnings/how to come up with big ideas.md -->
+
+### how to come up with big ideas
+
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. *But how would we know?* The people already there may be walking around with knowledge nobody knows to ask, or holding back ideas because they don’t feel it’s their place to contribute.
+
+#### the best ideas come from networks, not individuals
+That said, having different kinds of expertise is not the same as being able to use them together.
+
+An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or simply watching someone work. They may have become used to a workaround, have no reason to suspect that something difficult for them would be easy to improve.
+
+This is why [free flow of information](#free-flow-of-information) matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
+
+#### diversity of thought
+Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+
+Using the swiss cheese analogy, if everyone has similar experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
+
+A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking.
+
+Diversity of thought alone isn't enough, though. We also need an environment where those differences can actually be expressed, explored, and built upon.
+
+#### ideas need room to be unfinished
+*Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower.*
+
+If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense. A group can spend so much effort making its thinking look competent that it leaves too little room to question their thinking.
+
+[feeling safe and trusted](#feeling-safe-and-trusted) to speak and making it easy to contribute give people a chance to build on each other’s thinking while it is still taking shape. It does not mean lowering standards, but not requiring every contribution to be finished work.
+
+
+#### problems need room to be explored
+
+> "Don't bring me problems, bring me solutions."
+
+Often the most difficult part is understanding the problem. It's easy to forget to ask "what are we trying to solve here?" and go on making a solution and only afterwards going to look for the problem.
+
+#### when ideas become collective
+> We know true collaboration happened when the idea can no longer be traced to one person.
+
+Someone's seemingly insignificant observation may trigger an idea in someone else, which in turn challenges an assumption a third person had been making. What emerges from the conversation may be something none of them would have thought of independently.
+
+> _individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately_
+
+This requires a willingness to treat our own ideas as starting points rather than finished proposals. Instead of becoming attached to a particular solution, we can get curious about what happens when other people get their hands on it.
+
+Even disagreement can be a valuable creative ingredient. Rather than having to choose between two opposing ideas, exploring the reasoning behind them may uncover a third possibility that neither person had considered.
+
+#### creating the conditions
+
+> The gardener cannot actually “grow” tomatoes, squash, or beans—she can only foster an environment in which the plants do so.
+
+Creating those conditions is part of the work: making knowledge accessible, inviting questions, and giving people time and support to explore useful possibilities. Encouragement alone does not make room in someone’s workload.
+
+All the ingredients for a useful idea may already be there, just distributed between different people. We cannot guarantee that the next conversation will lead to a breakthrough, but we can make it easier for the pieces to meet.
+
+> [!EXAMPLE] **[Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)**
+
+> [!EXAMPLE] **[Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)**
+
+> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+    
+> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+
+---
+
+## psychological safety
+
+<!-- learnings/feeling safe and trusted.md -->
+
+### feeling safe and trusted
+
+> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
+
+ Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
+
+#### Why it matters
+It's hard for anyone to do their best work when they're afraid.
+> No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple. (brene brown, the call to courage)
+
+<img src="pasted%20images/Pasted%20image%2020260908202819.png" alt="Pasted image 20260908202819.png" width="426">
+
+
+> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. 
+
+In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
+
+##### What a safe environment looks like
+Speaking up is received with appreciation and curiosity, and engaging in meaningful dialogue doesn't require profound courage or encouragement. There's plenty of debate, questions, admitting mistakes early, half-formed ideas and suggestions, challenging each others thinking, and disagreeing openly. Bad news travels up fast, leaders listen and the speaker feels genuinely heard. Feedback is about the work, not the person.
+
+##### Red flags of an unsafe environment
+Everyone is just very "nice", spicy topics are avoided or met with silence, the same few people talk all the time in meetings, reaching fast consensus with no dissent. Concerns come up in the hallway instead of meetings. Bad news gets watered down upwards, and people seem to be walking around on eggshells.
+
+#### What causes the fear
+Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
+
+> Hierarchy — or, more specifically, the fear it can create when not handled well — reduces psychological safety.
+
+The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become. This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
+
+Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
+
+Power can also make its own effects less visible: the more fear a leader creates, the less likely people are to tell them about it.
+
+##### Ambiguity
+Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
+
+**The usual gap: feeling less safe than you actually are.** The default bias, most people systematically underweight how safe it really is. A leader can't just be safe: they have to actively, repeatedly demonstrate it, because people walk in assuming risk.
+
+**The dangerous gap: feeling safer than you actually are.** You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two betrayals to teach a whole group the real lesson.
+
+> Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs.
+
+> [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
+
+
+#### Why it's bad for business
+> _When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside._
+
+<img src="pasted%20images/Pasted%20image%2020260908202757.png" alt="Pasted image 20260908202757.png" width="356">
+
+##### The things we can control
+Every organization faces two sets of dangers:
+- **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
+- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
+
+Fear doesn't vanish when there's nothing to fear inside. It just gets pointed somewhere more useful.
+
+#### Laziness vs. anxiety
+> _“Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.”_ (amy edmondson, the fearless organization)
+
+Edmondson talks about four different zones:
+
+|                           | low standards | high standards                   |
+| ------------------------- | ------------- | -------------------------------- |
+| high psychological safety | *Comfort Zone*  | *Learning & High Performance Zone* |
+| low psychological safety  | *Apathy Zone*   | *Anxiety Zone*                     |
+
+The danger here is to mix up the comfort zone and anxiety zone, interpreting the lack of progress as complacency.
+
+#### Leaders want to feel safe too
+
+>  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
+
+That said..
+#### the stakes for speaking up are not the same
+What feels like a casual disagreement to one person may feel like risking their livelihood to another.
+
+Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.
+
+The aim isn't to make people braver, but to make speaking up require less courage.
+
+![Pasted image 20261203211720.png](pasted%20images/Pasted%20image%2020261203211720.png)
+
+
+
+
+#### Links
+> [!EXAMPLE] [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0) (the basics explained in 3 minutes)
+
+
+
+> [!EXAMPLE] [explore.psychsafety.com](https://explore.psychsafety.com/) (a cool network diagram to demonstrate the actual complexity of the topic) 
+
+> [!EXAMPLE] article: [the circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
+
+> [!TIP] amy edmondson - the fearless organization (the #1 book to cause frustration about no one else having read it)
+
+---
+
+<!-- learnings/how to psychological safety.md -->
+
+### how to psychological safety
+
+Psychological safety isn't something we can declare into existence. People learn whether it's safe to speak up from what happens when someone actually does.
+
+#### Useful practical resources
+> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
+
+> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
+
+> [!TIP] Daniel Coyle - the culture playbook (a long list of practical advice)
+#### simple things anyone can do
+Acknowledging that you are a fallible human being gives others permission to do the same, for example:
+_"I don't know"_
+_"I need help"_
+_"I made a mistake"_
+_"I'm sorry"_
+
+ You can also signal interest and availability with questions like:
+ _"What can I do to help?"_
+ _"What are you up against?"_
+ _"What are your concerns?"_
+
+Small acts like these make openness easier for everyone else.
+
+
+#### Useful things for leads
+> **The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.**
+
+1. **Respond well when someone speaks up.**  
+    Thank the person, stay curious, and understand what they are seeing before evaluating whether they are right.
+    
+2. **Protect the messenger.**
+    Make sure speaking up does not lead to bad things later on.
+    
+3. **Follow up.**  
+    Even when no action is taken, a clear and respectful explanation shows that speaking was worth it.
+    
+4. **Admit mistakes and repair the consequences.**  
+    Say when you were wrong, handled something badly, or lacked important information, and fix what can be fixed.
+    
+5. **Invite disagreement before decisions are final.**  
+    Ask specific questions such as, “What are we overlooking?” or “What would make this fail?” Make space for less senior and less outspoken people before the most powerful voices shape the discussion.
+    
+6. **Clarify expectations, priorities, constraints, and decision rights.**  
+    People should know what outcome matters, what “good enough” looks like, what is open for discussion, and who will make the final call. When priorities change, say so explicitly.
+    
+7. **Treat mistakes and bad news as information first.**  
+    Begin by understanding what happened, what the person knew at the time, and what conditions contributed to it. Recognize well-designed experiments that produce useful learning, even when they don’t achieve the intended result.
+    
+8. **Apply standards consistently.**  
+    Address bullying, interruption, contempt, and retaliation even when the person responsible is senior or highly valued. Distinguish good-faith mistakes from clear violations of agreed standards. People judge the real culture by what influential people are allowed to do. 
+    
+9. **Lower the bar for participation.**  
+    Welcome rough ideas, incomplete questions, early drafts, and concerns without ready-made solutions. ([more tips here](#how-to-lower-the-bar-for-participation))
+
+10. **Explain the nature and purpose of the work.**
+	What’s uncertain, why learning will involve small failures, who benefits, and what’s at stake.
+	
+11. **Build regular opportunities for input.**
+	Recurring discussions, written input before meetings, or another dependable way to surface concerns without waiting for someone to volunteer.
+
+12. **Make safety predictable through consistency.**  
+    One good response cannot outweigh a long pattern of defensiveness or punishment. Repeatedly responding with curiosity, fairness, clarity, and follow-through is what turns isolated moments into a trustworthy team norm.
+
+#### Useful things if you're not a lead
+1. **Speak up when you safely can.**  
+    Being the 'village idiot' also gives others permission to do the same.
+
+2. **Be the second voice.**  
+    When someone raises a concern, back them up: “I noticed that too.” A small show of support can break the impression that they are alone.
+    
+3. **Don't leave the messenger alone afterwards.**  
+    Check in with them, support them publicly where you can, and reinforce that raising the issue was worthwhile.
+    
+4. **Practice openness with peers.**  
+    Share unfinished thoughts, ask unpolished questions, and admit uncertainty. It lowers the pressure to perform certainty.
+    
+5. **Ask instead of assert.**  
+    Questions often create more room for discussion than claims: “What am I missing?”, “What would make this fail?”, or “What are we actually trying to solve?”
+    
+6. **Move things into the light.**  
+    Bring important discussions back to public channels and document decisions where affected people can see them.
+    
+7. **Build lateral connections.**  
+    Maintain relationships across teams so information has more than one route to travel.
+
+
+
+#### reframing the boss
+The more creativity and innovation are required to achieve a goal, the more this reframe is needed:
+
+| dimension                | default frame                                                        | reframe                                                                                                      |
+| ------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| the boss has…            | the answers                                                          | direction to set — but not all the answers (the work is uncertain)                                           |
+| the boss's job           | to give orders / direct                                              | to set direction, then invite input to clarify and improve it, and create conditions for continuous learning |
+| stance toward the work   | to assess whether orders were executed well (judge)                  | to enable excellence through learning                                                                        |
+| others (non-bosses) are… | subordinates, expected to do as they're told                         | valued contributors — people with crucial knowledge and insight                                              |
+| why people speak up      | they don't — fear is sensible; think carefully about what you reveal | because it improves decision-making and execution                                                            |
+| result                   | interpersonal fear is rational → silence                             | psychological safety becomes necessary → voice                                                               |
+(source: amy edmondson - the fearless organization)
+
+---
+
+**armored vs daring leadership**
+
+| Armored                                                          | Daring                                                                    |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Driving Perfectionism and Fostering Fear of Failure              | Modeling and Encouraging Healthy Striving, Empathy, and Self-Compassion   |
+| Working from Scarcity (withholding recognition)                  | Practicing Gratitude and Celebrating Milestones and Victories             |
+| Being a Knower and Being Right                                   | Being a Learner and Getting It Right                                      |
+| Hiding Behind Cynicism (sarcasm)                                 | Modeling Clarity, Kindness, and Hope                                      |
+| Using Criticism as Self-Protection ("invisible army," nostalgia) | Making Contributions and Taking Risks                                     |
+| Using Power Over                                                 | Using Power With, Power To, and Power Within                              |
+| Leading for Compliance and Control                               | Cultivating Commitment and Shared Purpose                                 |
+| Weaponizing Fear and Uncertainty                                 | Acknowledging, Naming, and Normalizing Collective Fear and Uncertainty    |
+| Tolerating Discrimination and a "Fitting-In" Culture             | Cultivating a Culture of Belonging, Inclusivity, and Diverse Perspectives |
+| Zigzagging and Avoiding                                          | Talking Straight and Taking Action                                        |
+| Leading from Hurt                                                | Leading from Heart                                                        |
+(source: brene brown - dare to lead)
+
+---
+
+<!-- learnings/how to lower the bar for participation.md -->
+
+### how to lower the bar for participation
+
+People's sense of how polished, certain, senior, or important a contribution has to be before it's worth the interpersonal risk of saying it out loud, is almost always set too high.
+
+Lowering the bar to participation is not lowering the bar on standards. The bar you want to keep high is the standard of the work. The bar you want to keep low is what it costs someone to speak.
+
+
+#### things that help
+###### *Lower the bar on polish*
+- Explicitly ask for rough material: "I want half-formed ideas, not polished proposals."
+- "What's your gut reaction, even if you can't fully justify it yet?"
+- Model it yourself with a tentative idea, so people see unfinished is welcome.
+- Leave your own presentations a little bit scrappy and rough around the edges, at least, match the level of polish of the content itself. A visually flawless presentation can discourage feedback, and raises the bar for others to present things.
+- Use your own words instead of sterilizing your voice with AI. A message that comes across as authentic and human builds trust and encourages dialogue where a corporate speech- post often does not.
+
+###### *Lower the bar on certainty*
+- "You don't need data for this - what's your hunch?"
+- "What are you noticing, even if you're not sure it matters?"
+- This directly counters the implicit rule "don't speak unless you have solid data."
+
+###### *Lower the bar on standing*
+- Name whose voice you want: "I'd especially like to hear from the people closest to the customers."
+- A direct, personal invitation tells someone it is their place.
+
+###### *Lower the bar on bravery / don't make people fight for airtime*
+- Go-arounds / round-robin: "let's hear one thing from each person" removes needing to interrupt or be bold. (give people the permission to pass)
+- Think-pair-share / small breakouts first: it's far easier to say something to two people than to thirty, then the pair reports out. (Edmondson: "When you join a focus group, your input is explicitly requested. It feels more awkward to remain silent than to offer your thoughts.")
+- Write before speaking: silent sticky-note brainstorming or a shared doc first. this takes away the on-the-spot performance pressure, and reduces the anchoring bias (whoever speaks first)
+
+###### *Lower the bar on exposure*
+- Anonymous channels: blameless reporting systems, anonymous surveys, anonymous live Q&A
+- Async / any-channel input: accept concerns by chat, DM, or doc comment, not only live in the meeting.
+
+###### *Lower the bar on the question itself*
+- Narrow and concrete beats broad: "What's one thing that didn't work this sprint?" is far easier to answer than "Any feedback?"
+- "What would have to be true for this to fail?" makes raising a risk feel like the assigned task, not disloyalty.
+
+###### *Lower the bar on understanding*
+- Avoid jargon or unnecessarily complicated language. If someone first has to decode the vocabulary before they can contribute, you've raised the cost to enter the conersation.
+- Prefer concrete examples over abstractions.
+- Explain unfamiliar terms rather than using them as status markers.
+- Don't make people demonstrate that they understand the language before they're allowed to question the idea.
+
+###### *Lower the bar on getting shot down*
+- In idea-generation, no evaluation allowed. removes the "looking negative / being criticized" risk during the vulnerable part.
+- A facilitator whose explicit job is to draw out and protect quieter voices.
+
+###### *Make participation routine, not exceptional*
+- Recurring forums (retros, standups, all-hands Q&A) so speaking up is expected rather than a brave one-off. Edmondson's whole "designing structures for input" point: don't rely on courage, build the structure that makes voice the path of least resistance.
+
+#### things to avoid
+Silence already wins unless you actively counter it. So the first way to keep the bar high is simply to do nothing and assume "no news is good news."
+
+###### *Acting like you already have the answers*
+- Running a "culture of telling" - broadcasting your view, asking few real questions.
+- Being the knower: being quick with answers, never saying "I don't know." People won't impose ideas "when the boss appears to think he or she knows everything."
+- Projecting certainty and control ramps up people's fear.
+
+###### *Asking fake questions*
+- Rhetorical ones ("Don't we all agree this is right?") announces a conclusion.
+- Leading ones ("You're on board, right?") signals the "correct" answer.
+- Gotcha / interrogation ("Why didn't you catch this?") triggers self-protection and blame.
+- Yes/No closers ("Any questions?" "Are we good?") the easiest answer is silence.
+
+###### *Responding badly when someone does speak (the biggest one)*
+- Anger, disdain, or impatience "if a boss responds with anger or disdain… the safety will quickly evaporate."
+- Shooting the messenger / making bad news unpleasant to deliver "the primary result of responding to failures in a negative way is that you don't hear about them."
+- Blaming the person, not the system (fundamental attribution error) teaches everyone to hide problems.
+- Arguing with or picking apart the first concern offered kills the next ten.
+- Treating all failure as blameworthy (managers treat 70–90% as blameworthy when only ~1–4% are).
+> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up.
+
+###### *Making hierarchy and status loud*
+- Letting only senior/tenured voices count ("not your place," "not senior enough").
+- Reinforcing the implicit theories of voice: don't go over your boss's head, don't speak when the boss's boss is present, don't criticize something the boss built.
+- Making your own status salient when you ask.
+
+###### *Setting the entry requirements too high*
+- Demanding proof/data before anyone may speak ("you'd better have evidence").
+- Demanding polish: only finished, defensible proposals welcome (so rough, early ideas - essential for creative work - never surface).
+- Requiring people to be brave: free-for-all meetings where you must fight for airtime, interrupt, or be the lone dissenter.
+
+###### *Inviting input, then ignoring it*
+- The Cassandra culture: people speak up and warnings go ignored. Asking for concerns and then doing nothing is worse than not asking. it proves voice is pointless and breeds the "why bother?" futility.
+- "My door is always open" with no structure behind it. a vague, passive invitation that puts all the effort on the employee.
+
+###### *Letting the structures themselves raise the bar*
+- Clunky, surveilling, or distrusted reporting tools/surveys signal invitation while collecting silence.
+- No recurring forums, so speaking up is always an exceptional, high-stakes one-off rather than routine.
+
+###### *Small behaviors that quietly raise it*
+- Multitasking, checking your phone, or finishing people's sentences while they talk.
+- Public criticism that makes someone lose face.
+- Rushing to fast consensus; rewarding only the people with answers, never the people with good questions.
+
+---
+
+<!-- learnings/why not to shoot the messenger.md -->
+
+### why not to shoot the messenger
+
+> the primary result of responding to failures in a negative way is that you don't hear about them.
+
+When a teammate raises a concern but finds themselves in a situation like this..
+![Pasted image 20260813060053.png](pasted%20images/Pasted%20image%2020260813060053.png)
+
+..it mainly teaches everyone who witnesses it that it's not safe to disagree with the boss, causing self-censoring and making presentations paint a pretty picture of things while below deck the engine room is flooding.
+
+> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
+
+#### what to do instead
+When someone comes to you with a concern, thank them for bringing it up, it doesn't matter whether they are right or wrong (you can figure this out later) - followed by understanding, action where appropriate, and follow-up.
+
+> this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
+<img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="398">
+The more difficult of a topic, the more thank yous may be needed.
+
+---
+
+## learning & thinking
+
+<!-- learnings/a learning mindset.md -->
+
+### a learning mindset
+
+A learning mindset reframes *"did you do it right?"* to *"what did we learn?"*.
+
+Learning is essential in any complex work, simply because we are generally pretty bad at predicting things.
+
+> ..we are not easily able to conceive of future inventions. If we were, they would have already been invented. (The black Swan, nassim taleb)
+
+In complex work, we rarely know every step in advance, and even the goal can change along the way. Learning and adapting are part of making progress. (Creativity and innovation are, by definition, messy and unpredictable, and so is the world around us)
+
+#### The curiosity gap
+
+> *"In the absence of data we will always make up stories - it’s how our brains function."*
+
+Curiosity starts when we notice a gap between what we know and what we want to understand. A good question is what creates the gap that pulls people into learning.
+
+We have to have some level of knowledge or awareness before we can get curious. *We aren't curious about something we are unaware of or know nothing about.*
+
+Deep curiosity requires courage and humility for the simple reason that choosing to be curious is choosing to be vulnerable. It's accepting the uncertainty. We have to ask questions, admit to not knowing, risk being told that we shouldn't be asking, and, sometimes, make discoveries that lead to discomfort.
+
+Questions cry out for answers; they create a vacuum that serves as a voice opportunity for someone.
+
+> [!EXAMPLE] article: [george leowenstein - the psychology of curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
+
+
+
+
+
+
+#### organizing to execute vs organizing to learn
+(from amy edmondson: teaming)
+
+| Management Approach         | Organizing to Execute                                                             | Organizing to Learn                  |
+| --------------------------- | --------------------------------------------------------------------------------- | ------------------------------------ |
+| Hiring                      | Conformers, rule followers.                                                       | Problem solvers, experimenters.      |
+| Training                    | Learning before doing.                                                            | Learning from doing.                 |
+| Measuring performance       | Did YOU do it right?                                                              | Did WE learn?                        |
+| Structuring work            | Separate expertise.                                                               | Integrate expertise.                 |
+| Employee discretion allowed | Choose among options.                                                             | Experiment through trial and error.  |
+| Empowerment means           | Employees can deviate from the script if special circumstances make it necessary. | There is no script. Improvise!       |
+| Process goal                | Drive out variance.                                                               | Use variance to analyze and improve. |
+| Watercooler conversation    | About the weather                                                                 | About the work                       |
+| Business goal               | Make money now.                                                                   | Make money later.                    |
+| Works when                  | Path forward is clear.                                                            | Path forward is not clear.           |
+
+---
+
+<!-- learnings/how to fail.md -->
+
+### how to fail
+
+Finding a good idea often means trying things that don’t work. Sometimes those attempts help us refine an idea; sometimes they reveal something we weren’t looking for.
+
+We might not even entirely know what we are looking for in advance, but stumble upon an invention through failing at something else.
+
+Before deciding how to respond to a failure, we need to understand what kind it was. In the book *The Right Kind of Wrong*, amy edmondson defines three categories of failures:
+
+1. **Preventable:** deviation from a known good procedure in routine work. Never good news. Fix with training and system design.
+2. **Complex:**  a novel confluence of factors in a familiar system, but not preventable in the conventional sense. Respond by analyzing the system, not the person.
+3. **Intelligent:**  Useful when it tests a worthwhile idea and gives us information we can act on
+
+#### framing work as experiments
+
+
+#### Making it safer to experiment
+Reducing avoidable failures can give us more room to try new things. When a small mistake is less likely to cause serious harm, we can spend less energy worrying about what might go wrong and more on exploring what might work.
+
+One approach is to layer safeguards. The Swiss cheese model illustrates this: every layer has gaps, but another layer can catch what slips through. The layers reduce the chance that a mistake turns into a larger failure.
+
+<img src="pasted%20images/Pasted%20image%2020260820092041.png" alt="Pasted image 20260820092041.png" width="384">
+
+We can also make mistakes easier to recover from. An undo button, for example, lets us experiment without losing our work.
+
+The aim is to provide enough protection for people to explore, without making experimentation unnecessarily difficult.
+
+Failing well means being thoughtful about what we try, limiting the potential downside, and using what we learn to decide what to do next.
+
+#### resources
+
+> [!TIP] amy edmondson - the right kind of wrong: the science of failing well
+
+> [!EXAMPLE] video: [It doesn’t matter if you fail. It matters *how* you fail](https://www.youtube.com/watch?v=Gb9tjnJWu5g)
+
+> [!EXAMPLE] podcast: [how to succeed at failing ](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
+
+> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+
+---
+
+## ways of working
+
+<!-- learnings/a decison making process.md -->
+
+### a decison making process
+
+*A simple process for distributed decision making*
+
+There are many ways to make decisions, and different situations call for different approaches. During an emergency, for example, you may need to make a quick call with limited consultation (and explain their reasoning to those affected once the emergency has passed). The advice process is useful when there is time to seek input and people close to the work have the authority to act on it.
+#### the advice process
+People closest to a problem often have useful knowledge about how to solve it. But they may not see every consequence, constraint, or connection to someone else’s work.
+
+The advice process lets them act while drawing on what others know. It avoids sending every decision up a hierarchy, while keeping responsibility for the choice clear.
+
+#### how it works
+
+any person (when the organization has actually delegated that authority) can make any decision after seeking advice from
+
+1) everyone who will be meaningfully affected, and
+2) people with expertise in the matter.
+
+Sometimes it's useful to include in the first group people who have different perspectives as well as people who have expertise from a single specialist perspective.
+
+Advice must be taken seriously, but it's only advice. Advice does not give someone a veto simply because they are more senior.
+
+*Ownership of the issue stays clearly with one person: the decision maker.* Convinced of having made the best possible decision, they can see things through and accept responsibility for mistakes.
+
+> *If someone tells you what to decide, they are making that decision, not you. You may be responsible for carrying it out, but ownership of the choice belongs to them. That should be explicit, so people know whose reasoning shaped the decision and who can answer for it.*
+
+#### how to do it
+
+1. **Define the decision.**  
+   Explain the problem, what you’re considering, and the constraints. Be clear about what is within your authority.
+
+2. **Seek advice while it can still change your thinking.**  
+   Ask affected people and people with relevant expertise. Include perspectives that could reveal something you’ve missed.
+
+3. **Weigh the advice and decide.**  
+   When advice conflicts, understand the different concerns and trade-offs. You don’t need everyone to agree, but you should be able to explain why you chose one option over another.
+
+4. **Communicate the decision and its reasoning.**  
+   Tell affected people what will happen and why. Explain how significant concerns were considered, especially when you chose against the advice given. Preserve useful context in a [decision log](#logging-decisions).
+
+5. **Follow through and revisit when needed.**  
+   Check the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
+
+###### further reading
+> [!EXAMPLE] [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
+
+> [!EXAMPLE] [https://reinventingorganizationswiki.com/en/theory/decision-making/](https://reinventingorganizationswiki.com/en/theory/decision-making/#:~:text=In%20Practice)
+
+---
+
+<!-- learnings/logging decisions.md -->
+
+### logging decisions
+
+> Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence—much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
+
+#### why to keep a log
+- Constraints that shaped a decision get lost over time. A good log captures what was decided, who decided, when, and why.
+- Improves problem solving, learning from mistakes, and future decisions
+- To avoid re-deciding what was already decided, or drifting to "we've always done it that way" with no one able to say why.
+- Accountability for decision-making. Similarly to the [invisible army in feedback](#feedback-without-ownership), saying "it has been decided" can be a way to obscure responsibility
+> [!EXAMPLE] [monkeys, bananas and ladder experiment: obeying absurd rules](https://psychologyfor.com/the-monkeys-bananas-and-ladder-experiment-obeying-absurd-rules/)
+##### decisions without ownership
+Decisions can also arrive without anyone taking responsibility for them. It's easy to say 'we've been asked to…' when relaying something we didn't decide.
+
+This can leave the authority behind a decision unquestionable and its reasoning inaccessible. Who decided? What problem were they trying to solve? What constraints shaped the choice? Who can answer questions or consider information they may have missed?
+
+A person communicating a decision may not have made it, and shouldn’t have to pretend otherwise. But there should still be a clear path to whoever is responsible. Collective decisions can have ownership too: a group can explain its reasoning and identify someone who will answer for it.
+
+Owning a decision doesn’t mean everyone must agree with it. It means making clear who made it, why, and how affected people can raise questions. A decision log helps preserve that context.
+
+#### what to document
+> Transparency doesn't mean sharing every detail. Transparency means providing the context for the decisions we make.
+
+Document decisions that someone may later need to understand, question, or revisit—and whose reasoning won’t be obvious from the outcome alone.
+
+A short record is especially useful when a decision:
+
+- **Affects others:** changes how people work, crosses team boundaries, or creates expectations others need to follow.
+- **Involves a meaningful choice:** several reasonable options existed, and understanding the trade-off matters.
+- **Depends on conditions that may change:** limited time, resources, missing information, or an assumption that needs checking.
+- **Will shape future work:** introduces a lasting constraint, sets a precedent, or is difficult to reverse.
+- **Changes an earlier decision:** replaces previous guidance or introduces a temporary exception.
+
+Temporary workarounds deserve particular attention. Record why they were needed and what would let you retire them, so they don’t quietly become permanent rules.
+
+Routine, easily reversible choices usually don’t need their own entry. Keep the detail proportional to what someone will need later: sometimes one sentence explaining the reason is enough.
+
+#### how to do it
+
+Keep the log somewhere the people affected can easily find it. Whoever owns the decision should make sure it is recorded while the reasoning is still fresh.
+
+Start with four things: **what was decided, who decided, when, and why**. A few sentences are often enough. Add constraints, alternatives, trade-offs, and people consulted when those details help explain the choice.
+
+For temporary decisions, say when—or under what conditions—they should be revisited. When a decision changes, preserve the earlier reasoning and link to the decision that replaces it. People should be able to see both what applies now and how we got here.
+
+Make it easy to contribute missing context or ask questions. Keep changes to the decision itself explicit, so editing the record doesn’t silently change what people have agreed to do.
+
+```
+**Decision:** [short, descriptive title]
+
+**What:** What are we doing—or choosing not to do?
+**Who decided:** Person or group responsible; who can answer questions.
+**When:** Date of the decision.
+**Why:** The problem this addresses and why this option was chosen.
+
+### Add where useful
+
+**Context and constraints:** What circumstances shaped the choice?
+**Alternatives and trade-offs:** What else did we consider? What are we accepting or giving up?
+**People consulted:** Whose input informed the decision?
+**People affected:** Who needs to know, and who will tell them?
+**Status:** Proposed / decided / superseded.
+**Revisit when:** A date, changed assumption, or other trigger.
+**Related records:** Supporting information, earlier decisions, or the decision replacing this one.
+```
+
+---
+
+<!-- learnings/developer user experience.md -->
+
+### developer user experience
+
+> “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
+
+Most of us understand the value of ux in the products we build. But an often overlooked aspect is how those same principles can be applied to finding optimal ways of working and internal tooling.
+
+#### why does it matter?
+When a project evolves, things get more complex, more people join and iteration time slowly creeps up. It's easy to miss when you're just focused on making stuff, and to think *"we ain't got no time to look at all the time we're wasting"*.
+
+But these things add up, a lot. One person wasting 10 minutes each day does not sound like much, but when multiplied by everyone affected, over the course of a year, they can add up to somewhat unnerving numbers. 
+
+The typical response to slow progress is to add more and more people to the teams (or more bureaucracy), which in turn creates additional overhead. *Optimizing workflows makes it easier for teams to stay smaller.* 
+#### ways of working have a user experience
+
+A tool, a meeting, a handoff, or a process can either make that work easier, or require people to remember unwritten rules, search for information, repeat themselves, and work around obstacles.
+
+The same questions we ask about a user interface apply here: Is it clear what to do next? Can people find what they need? Do they know what happened after taking action? Can they recover from a mistake?
+
+[Usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) give useful prompts for noticing this friction. A request that disappears without acknowledgment is a visibility problem. A workflow that depends on remembering instructions from a meeting places a burden on memory. A temporary process with no way to revisit it leaves people stuck.
+
+Some useful questions
+- *How does this impact the cognitive load of individuals and the team overall, in the long run?*
+- *How does this scale? (and does it need to)*
+- *What are we actually trying to solve here?*
+
+#### the cost of interrupted work
+*Spending 50% on one project and 50% on another does not add up to 100%.*
+
+We often vastly underestimate the scale of recurring interruptions that affect many people. 
+
+On average, 9-23 minutes is lost each time context switching. Our brains cannot actually focus on two things at the same time, but rapidly switch between the two.
+
+<img src="pasted%20images/Pasted%20image%2020260831150953.png" alt="Pasted image 20260831150953.png" width="425">
+
+> [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
+
+*"some people are just better at multitasking"*
+Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
+
+The distance between contexts matters as well. An artist solving a technical issue will expend more energy than a programmer who is already in a technical problem solving mindset.
+
+#### understanding UX helps us make better decisions
+
+Understanding UX gives us a better basis for choosing tools and ways of working. It can help us ask better questions before committing to a solution, and can really be applied to almost any kind of work. 
+
+This is where [UX maturity](https://www.nngroup.com/articles/ux-maturity-model/) becomes relevant. An organization can have people who understand these issues, yet make decisions without using their knowledge. Greater maturity means giving that understanding (and evidence from the people doing the work) a consistent role in priorities, design choices, and evaluation.
+
+The principles don’t tell us which option is always best. They help us notice the trade-offs, test our assumptions, and make more informed decisions.
+
+#### processes != bureaucracy
+A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose. To tell them apart, keep asking what problem each step solves, and delete any step where no one has an answer.
+<img src="pasted%20images/Pasted%20image%2020261203185119.png" alt="Pasted image 20261203185119.png" width="445">
+
+Processes also differ in what they do to autonomy. Some support it, set the goal and the boundaries, then get out of the way. Others dictate the steps and the approvals, moving judgment from the person doing the work to the person signing off. The first kind makes it safe to decide, and the second makes it unnecessary to think.
+
+Put simply, bureaucracy is simply bad UX applied to processes.
+
+#### user task flows
+High-level task flows reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.
+
+This is particularly useful when a workflow crosses multiple tools, disciplines, or teams. Each individual step may seem reasonable in isolation, while the overall experience is unnecessarily complicated.
+
+It's worth looking at where people spend their time and mental energy: searching for information, waiting for others, switching contexts, repeating work, or figuring out what to do next.
+
+The goal isn't necessarily to optimize individual steps, but to reduce the effort required by the group as a whole. An improvement that makes one person's work easier may simply move the friction somewhere else.
+
+Rather than mapping how a workflow is supposed to work, start by observing how people actually work.
+
+##### user centered design
+The same iterative approach we use to design products can be used to improve our ways of working.
+
+Rather than designing processes around assumptions about how people work, involve the people doing the work throughout the design process.
+
+It's basically _a continuous learning cycle_:
+1. Understand people's goals, context, and difficulties.
+2. Design a small improvement based on that understanding.
+3. Try it out with the people affected and observe what happens.
+4. Refine it based on what you learned.
+5. Repeat as needs and circumstances change.
+
+The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
+
+#### links & resources
+
+> [!TIP] [Designing the User Experience of Game Development Tools](https://uxofgametools.com/) (the best book ever on this topic, very condensed and practical advice)
+
+> [!TIP] Reid Hoffman - Masters of Scale (the book, not the podcast)
+
+> [!EXAMPLE] article: [the process police](https://52weeksofux.com/post/531355908/the-process-police)
+
+> [!EXAMPLE] [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
+
+> [!EXAMPLE] [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
+
+---
+
+## feedback
+
+<!-- learnings/feedback checklists.md -->
+
+### feedback checklists
+
+*These checklists help you prepare to give feedback aimed at helping someone learn or improve*
+
+> [!EXAMPLE] how-to guide: [giving feedback with psychological safety ](https://psychsafety.com/giving-feedback-with-psychological-safety/)
+
+#### Before the meeting
+Ask if they want to have the conversation now or some other time
+
+#### engaged feedback checklist
+```
+**I know that I’m ready to give feedback when …**
+1. I’m ready to sit next to you rather than across from you.
+2. I’m willing to put the problem in front of us rather than between us (or sliding it toward you).
+3. I’m ready to listen, ask questions, and accept that I may not fully understand the issue.
+4. I’m ready to acknowledge what you do well instead of picking apart your mistakes.
+5. I recognize your strengths and how you can use them to address your challenges.
+6. I can hold you accountable without shaming or blaming.
+7. I am open to owning my part.
+8. I can genuinely thank someone for their efforts rather than criticize them for their failings.
+9. I can talk about how resolving these challenges will lead to growth and opportunity.
+10. I can model the vulnerability and openness that I expect to see from you.
+11. I am aware of power dynamics, implicit bias, and stereotypes.
+```
+[source](https://brenebrown.com/resources/the-engaged-feedback-checklist/)
+
+#### the effective feedback model
+
+> [!tip] John Amaechi - the promises of giants (chapter 9)
+
+```
+**What is the feedback's intent?**  
+If you can't clearly articulate what behavior you're addressing, that's a sign the feedback is suspect and needs more thought.
+
+**Is the feedback contextual?**  
+Have you identified the mitigating factors that may be driving the behavior? This is why it matters to know your people. Without a basic understanding of the personal or professional challenges they're facing, you can't know how those challenges are shaping their performance.
+
+**Who is benefiting from the feedback?**  
+There should be an obvious answer here. Feedback should benefit the organization, yes—but in the moment of delivery, it must benefit the recipient. Character assassinations aren't feedback. Frustrated outbursts aren't feedback, because the beneficiary isn't the recipient. Before delivering feedback, be sure you can say—with a sound mind—that the recipient is the primary beneficiary, and that none of this is driven by your own needs.
+
+**Is the feedback useful now?**  
+When you observe a notable behavior, follow up promptly—but that doesn't always mean delivering feedback on the spot. Some tense moments need to cool first. Still, don't let the moment pass entirely. Feedback loses impact with time and the association between act and consequence weakens.
+
+**Is the feedback real?**  
+Do you have an accurate, comprehensive understanding of the behavior you're targeting? Or have you made an assumption, inferred intent, skipped the benefit of the doubt? You may not have the full picture in advance, but feedback should avoid supposition and conjecture as much as possible.
+
+**Is the feedback cruel?**  
+You're not obligated to make feedback feel good—critical feedback often doesn't. It can dent the ego and wound. But it should never be cruel, never delivered with harm as the intent. There's a difference between tough feedback that hurts but develops, and feedback meant to leave a permanent scar.
+
+**Is the feedback shared?**  
+Would your assessment come as no surprise to others familiar with the situation? Or are you alone in it? An outside opinion is a valuable sanity check—and if others are directly affected, it may be worth consulting them too.
+```
+
+#### other relevant topics
+
+> [!EXAMPLE] [all feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)
+
+---
+
+<!-- learnings/clear is kind.md -->
+
+### clear is kind
+
+*Good feedback is specific, actionable, contextual, and open to dialogue.*
+
+> Clear is kind. Unclear is unkind. 
+> 
+> Most of us avoid clarity because we tell ourselves that we're being kind, when what we're actually doing is being unkind and unfair. Feeding people half-truths or bullshit to make them feel better - which is almost always about making ourselves feel more comfortable - is unkind. 
+> 
+> Not getting clear with a colleague about your expectations because it feels too hard, yet holding them accountable or blaming them for not delivering is unkind. (Brene Brown - Dare to Lead)
+
+An observation, a concern, or a sense that something isn’t working can open a conversation. The person raising it doesn’t need all the details or a ready-made solution.
+
+The test isn’t whether the conversation starts out vague, but whether the person giving it is willing to examine it and help make it clear. What isn’t fair is requiring someone to improve while leaving them to guess what improvement means.
+
+
+> [!INFO] BS Disclaimers, Invisible Armies, and the Importance of the Words We Choose (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/11pvNbFqM2T5woIbFtFn7h?si=P3z90f1xQ8m272KRr5Kbpg&utm_source=copy-link)
+
+#### What is feedback?
+The word *feedback* is often used for almost any reaction to someone’s work or behaviour. Developmental feedback means information offered to help someone understand their work or behaviour, its effects, and what they might continue or change.
+
+Several other kinds of messages may appear in a feedback conversation, but they are not the same:
+
+**An observation** describes what you noticed:
+*“You spoke three times during the meeting.”*
+
+**An interpretation** assigns meaning or motive:
+*“You wanted to dominate the discussion.”*
+
+**An impact** describes what happened as a result: 
+*“We didn’t hear from two people who had relevant information.”*
+
+**A preference** expresses what you personally favour:
+*“I prefer shorter updates.”*
+
+**An expectation** describes a standard someone is being asked to meet:
+*“Project updates should identify the current blocker.”*
+
+**A request or instruction** asks for an action:
+*“Send the revised draft by Friday.”*
+
+**Venting** expresses frustration:
+*“I’m so tired of having this conversation.”*
+
+**A personal judgment** labels someone:
+*“You’re difficult.”*
+
+Any of these might have a valid place in a conversation, but calling something feedback does not turn an assumption into evidence, a preference into a requirement, or an insult into guidance.
+
+Feedback aimed at improvement needs to give the recipient something they can understand and work with, while leaving room for their context and response. **Usable feedback does not have to prescribe the solution.** It gives the recipient enough information to understand the concern, examine the interpretation, and take a meaningful next step.
+
+Other conversations have legitimate purposes of their own. Someone raising a concern, describing harm, or setting a boundary does not have to turn their experience into a development opportunity for the person they are addressing.
+
+#### What is bullshit?
+Bullshit is not necessarily a deliberate lie. In this context, it is language that sounds meaningful or authoritative without being anchored in enough truth, clarity, or substance to examine.
+
+Feedback starts to become bullshit when it makes a consequential claim about someone but cannot answer basic questions:
+
+- What happened?
+- What led you to that conclusion?
+- What effect did it have?
+- What expectation or standard is being applied?
+- What would improvement look like?
+
+When the person giving the feedback can't make the claim more concrete, the language performs the appearance of feedback without doing the work of feedback.
+
+#### Separating observation from interpretation
+Good feedback separates what happened from the story we tell ourselves about why it happened.
+
+_“You missed the last three project meetings”_ is an observation.
+
+_“You don’t care about the team”_ is an interpretation.
+
+Interpretations are not forbidden. They simply need to be presented as interpretations rather than established facts. For example:
+
+> “When you missed those meetings without letting us know, I started to wonder whether this project was still a priority for you. Can you help me understand what happened?”
+
+This makes the interpretation visible while leaving room for it to be corrected. The further feedback moves from observable behaviour toward inferred motives, personality, or character, the easier it becomes to mistake an explanation for a fact.
+
+Someone missing meetings might be disengaged. They might also be overloaded, unclear about which priority takes precedence, dealing with conflicting responsibilities, or operating under constraints you do not know about. The behaviour may still need to change, but understanding why it happened helps identify what change or support is actually needed.
+
+Difficulty can reflect a gap in skill or commitment. It can also reflect unclear expectations, competing priorities, missing information, inadequate support, or adversity outside the observer’s view. Good feedback therefore anchors itself in what can be observed, explains the impact, and stays curious about the explanation.
+
+> [!EXAMPLE] [local rationality](https://psychsafety.com/local-rationality/)
+
+
+#### Vague feedback and shame
+Feedback needs enough concrete detail for the person to understand what is being assessed, check whether the account is accurate, and discuss what needs to change.
+
+Without specifics, you may find yourself filling in the blanks. Instead of asking _“What should I do differently?”_, you may start asking _“What is wrong with me?”_ This can lead to hiding, defensiveness, and rumination rather than curiosity, repair, and learning.
+
+Compare these two examples:
+
+> “After Tuesday’s meeting, two people understood the deadline as Friday and another understood it as next week. Can we look at how the deadline was communicated?”
+
+This identifies a particular misunderstanding without assuming what caused it. It gives both people something they can examine.
+
+By comparison:
+
+> “You need to get better at communicating.”
+
+This makes a broad judgment about someone’s ability without explaining what happened, what standard was not met, or what they should do differently.
+
+Clear feedback gives the recipient something to understand, question, repair, and practise. It also makes it possible to examine whether the expectations themselves are clear and reasonable.
+
+
+part 2: [feedback without ownership](#feedback-without-ownership)
+
+---
+
+<!-- learnings/feedback without ownership.md -->
+
+### feedback without ownership
+
+part 1: [clear is kind](#clear-is-kind)
+##### Anonymous feedback
+Anonymous feedback comes with structural limitations: you can't have a direct conversation with the person whose experience the feedback describes. It's also hard to resolve conflict if you don't know who to talk with.
+
+Anonymous information can be useful as a signal, but shouldn't automatically become conclusions.
+
+When feedback is left to someone else to deliver, you can’t assume it reached the recipient or that it conveyed what you intended.
+
+
+##### The invisible army
+> "We don't want to change course," or "We don't like the direction you're taking the project." Voicing and owning our concern is brave. Pretending that we represent a lot of folks when we don't is cheap-seat behavior. (brene brown, dare to lead)
+
+*Feedback needs to support a conversation.* The person responsible for the assessment must be available to explain and discuss it.
+
+##### Feedback and accountability
+Accountability means: *owning your mistakes, apologizing, and making amends*. 
+Anonymity can limit direct repair: you may be unable to ask the person what the experience cost them, apologize privately, or check with them whether things have improved. 
+
+##### the direction of feedback matters
+*The case for anonymity depends partly on who needs protection from whom.*
+
+Anonymous upwards feedback can be useful as a signal that would otherwise never arrive at all. Someone reporting concerns about a person who controls their review, opportunities, or employment has a clear reason to fear consequences. 
+
+When the person giving feedback holds more power than the recipient, the case for anonymity is much weaker. They have little to fear, and the recipient loses the chance to ask questions.
+
+> "good leaders should aspire to have their fingerprints all over hard decisions" (mike monteiro, ruined by design)
+
+The same problem applies to [decisions without ownership](#logging-decisions): when something 'has been decided' without anyone owning the reasoning or answering questions. 
+
+
+Giving downward feedback comes with a greater duty to be specific, evidence-based, actionable, and fair. People giving upward feedback may need protection from retaliation and room to describe an experience without presenting a polished case. Having more to lose in a situation [can get in the way of communicating clearly](#feeling-safe-and-trusted).
+
+##### Responsibility of the messenger
+Just passing anonymous feedback on may feel neutral, but choosing to repeat a judgment gives it an audience and, depending on your role, authority.
+
+Before passing feedback on, ask what the recipient can reasonably do with it. See how many boxes it checks in [the effective feedback model](#feedback-checklists). If it doesn't, consider whether it needs to be said at all.
+
+##### Diffusion of responsibility / the bystander effect
+When several people share a concern, each [tends to assume someone else will raise it](https://en.wikipedia.org/wiki/Diffusion_of_responsibility), or already has. Anonymity makes this more likely: feedback without a name has no owner, so nobody explains it, follows up, or checks whether anything changed.  
+Responsibility also thins out as feedback travels. One person writes it, another collects it, a third passes it on. Each step feels neutral, but at the end nobody owns the judgment, and the feedback received is the result of a telephone game.
+
+#### Links
+
+> [!EXAMPLE] [anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
+
+> [!EXAMPLE] article: [Ditch Annual Performance Reviews. Here's How Netflix Did It.](https://www.corporate-rebels.com/blog/annual-performance-reviews)
+
+> [!TIP] Peter Block, Peter Koestenbaum - Confronting Our Freedom (A good take on 360 reviews, anonymous surveys, and accountability)
+
+---
+
+## other conversations
+
+<!-- learnings/how to ask the right questions.md -->
+
+### how to ask the right questions
+
+> They thought they needed to provide answers, when instead they needed to ask the right questions.
+
+
+#### rules for a good question
+1. Ask with the intention to understand, and be willing to revise what you think.
+2. When exploring someone’s perspective, invite more than agreement or disagreement. Closed questions can still help clarify facts or ask permission.
+3. Make the question specific enough to give them a starting point, while leaving room for an unexpected answer.
+
+#### questions that create psychological safety
+A genuine question can signal that someone’s perspective is wanted. Whether they feel safe answering also depends on how you have responded before, and what you do with their answer now.
+
+*“What are we actually trying to solve here?”*
+Shifts the conversation away from personal preferences and toward a shared goal. Once the purpose is clear, decisions become easier to evaluate together
+
+*"What am I missing?"*
+*"Where might I be wrong about this?"*
+*"I may have missed something here — what are you seeing?"*
+These lower the risk of looking ignorant/incompetent by going first.
+
+*"What might we be missing?"*
+*"What other ideas could we generate?"*
+*"Who has a different perspective?"*
+*"What does this look like from where you sit?"*
+Questions that broaden and explicitly make room for more perspectives.
+
+*"What leads you to think so?"*
+*"Can you give me an example?"*
+*"Help me understand…"*
+Questions that deepen show you're genuinely interested, which conveys respect.
+
+*"What concerns you about this?"*
+*"What are we not talking about that we should be?"*
+*"What would have to be true for this to go wrong?" / "If this fails, where will it have failed?"*
+These directly invite concerns and dissent (make bad news safe)
+
+*"What can I do to help?"*
+*"What are you up against?"*
+*"What are your concerns?"*
+*"What does support from me look like?"*
+Questions of interest and availability
+
+*"What did we learn from this?"*
+*"What would we do differently next time?"*
+These reframe a mistake as material to learn
+
+#### things to avoid
+**Rhetorical questions (a statement in disguise)**
+*"Don't you think we should just ship it?"*
+*"Isn't it obvious this is the right call?"*
+You're not seeking an answer, you're announcing your view. People hear the expected reply and stop thinking. → Better: "What are the risks of shipping now vs. waiting?"
+
+**Leading questions**
+*"You're on board with this, right?"*
+*"Wouldn't you agree this is the best option?"*
+it assumes the answer and signals the "correct" one, so you learn what people think you want, not what they actually think. → Better: "How are you feeling about this?" / "Help me understand your reaction."
+
+**Closed / Yes-No questions**
+*"Does everyone agree?"*
+*"Any questions?" / "Are we good?"*
+A nod or silence may be the easiest response, especially when disagreeing feels risky. If you want to surface concerns, ask about them directly. → Better: "What concerns do people still have?" / "What might we be missing?"
+
+**The "gotcha" / interrogation**
+*"Why didn't you catch this?"*
+*"Who's responsible for this mess?"*
+Triggers self-protection and blame (the fundamental attribution error in action) — the fastest way to teach people to hide problems. → Better: "What did we learn from how this unfolded?" / "What in the system let this through?"
+
+**Quizzing people without making the purpose clear**
+*"Can anyone tell me what our Q3 target was?"* (when you're quizzing, not asking)
+When a question feels like an exam, people may focus on avoiding a wrong answer. If you’re checking shared understanding, explain that purpose and make uncertainty welcome.→ Genuine inquiry means being willing to learn something new.
+
+**The vague throwaway (no foothold)**
+*"Thoughts?" / "Any feedback?"*
+too broad to engage — a "powerful question" (World Café) channels attention and focuses inquiry; this does the opposite, so people default to "looks good." → Better: "What's the weakest part of this proposal?"
+
+**The double-barrelled / loaded question**
+*"Why are we still using this broken process, and who approved it?"*
+stacks multiple questions plus a buried accusation, so people answer the safest part or freeze.
+
+---
+
+<!-- learnings/emergent facilitation.md -->
+
+### emergent facilitation
+
+*change begins in a shift in narrative*
+
+Emergent facilitation sets up conditions for a group's direction to arise from participants rather than from a pre-built agenda, and let solutions emerge organically.
+#### what is it?
+You don't change a group by handing it answers — you change it by **shifting the conversation**. The idea is to turn passive attendees into owners, surface the intelligence already in the room, and work precisely where top-down planning fails: large groups, ambiguous problems, no single right answer.
+
+- **Participant-led, not agenda-led** — the group sets the direction, so what emerges is theirs to carry.
+- **Generate ownership and commitment, not just ideas** — engagement is a *result* of being trusted to shape the outcome, not something you can demand.
+- **Scale to large, diverse groups** and to adaptive challenges where the answer can't be pre-scripted.
+
+#### examples
+**6 conversations** (Peter Block): a sequence of six questions (invitation, possibility, ownership, dissent, commitment, gifts) that deliberately shifts a group out of blame and problem-solving and into accountability and belonging. Useful when you want the *quality* of the conversation to change, not just its topic. 
+
+**open space**: a self-organising format where participants build the agenda around what they most care about and move freely between sessions. Useful when the issue is complex and urgent, energy and ownership matter, and you genuinely don't know the answer in advance. 
+
+**Future Search**: a structured large-group planning method that brings diverse stakeholders together to explore their shared past, present, and desired future, then identify common ground and agree on practical next steps. Its agenda is predefined, while the ideas and actions come from participants.
+
+#### emergent vs. controlling the outcome
+The key question is how much participants can influence the outcome. A planned workshop can leave the answer open; an open discussion can still be steered toward a predetermined conclusion. Be explicit about what participants can shape, what is already decided, and who makes the final call. Destination-known methods ask _"do you agree?"_; emergent methods ask _"what should we even be asking?"_
+
+|                    | **emergent**                                                       | **outcome-controlling**                                                          |
+| ------------------ | ------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
+| the answer         | lives in the room; surfaces through the process                    | already decided; the session delivers/ratifies it                                |
+| fixed in advance   | only the *question*                                                | the *conclusion*                                                                 |
+| facilitator's role | host — holds space                                                 | director — steers to the destination                                             |
+| what it produces   | ownership and commitment                                           | compliance and alignment                                                         |
+| best when          | the problem is *adaptive* — no known answer, needs buy-in to stick | the problem is *technical* — known answer, clear constraints, speed matters      |
+| main risk          | messy, unpredictable; no guaranteed output                         | manufactured consensus; people comply but don't commit; dissent goes underground |
+
+
+
+
+
+##### links
+> [!EXAMPLE] [peter block - the six conversations](https://www.peterblock.com/the-six-conversations/)
+
+> [!EXAMPLE] [open space method](https://www.mind.org.uk/media/4924/open-space-method.pdf)
+
+> [!EXAMPLE] [lean coffee](https://psychsafety.com/psychological-safety-93-lean-coffee/)
+
+> [!EXAMPLE] [liberating structures](https://www.liberatingstructures.com/)
+
+> [!EXAMPLE] [future search](https://participedia.net/method/future-search)
+
+
+- [**Facilitator School – Glossary**](https://www.facilitator.school/glossary?utm_source=chatgpt.com) is more of a reference guide to facilitation concepts, frameworks, and techniques. It's useful for learning _what a method is, why it works, and when to use it_.
+    
+- [**SessionLab – Library**](https://www.sessionlab.com/library?utm_source=chatgpt.com) is more of a practical activity library. It's useful for finding _specific exercises to run in workshops or meetings_, often with instructions, timing, and group sizes.
+
+- http://www.allancohen.com/ *"For senior leadership teams in seemingly impossible circumstances or with seemingly impossible ambitions who want to break with the strategies of the past and create an unprecedented future"*
+
+---
+
+<!-- learnings/conflict avoidance.md -->
+
+### conflict avoidance
+
+*Most of us aren't taught how to disagree well.*
+
+Avoiding conflict can feel comfortable in the moment. Sometimes we call this being kind. Sometimes we're afraid of damaging the relationship, looking difficult, or making things worse.
+
+The concern doesn't go away, though; it just changes form. Other people may read our silence as agreement, while frustration builds around something they haven't had a chance to understand or address. 
+
+> Most of us avoid clarity because we tell ourselves that we're being kind, when what we're actually doing is being unkind and unfair. Feeding people half-truths or bullshit to make them feel better - which is almost always about making ourselves feel more comfortable - is unkind. (Brene Brown - Dare to Lead)
+
+This also depends on how people respond. Making conflict easier requires both practice and repeated evidence that honesty will be treated with care. 
+
+#### normalising conflict
+
+Low-stakes disagreements gives an easier way to practise: making a case, hearing objections, changing our minds, and continuing to get along afterwards.
+
+They can also give us evidence that it's safe to disagree. _I challenged an idea, someone listened, and our relationship was still okay afterwards._ Repeated experiences like this can make disagreement feel less threatening. People watching the exchange get information too: they see what happens when someone offers a different view.
+
+This connects to [predictability and psychological safety](#feeling-safe-and-trusted). Each disagreement is an opportunity to demonstrate that honesty is welcome. How people respond shapes what others will feel able to say next.
+
+
+The evidence has limits, though. Being able to argue about pineapple on pizza tells you something about the group, but it doesn't establish that questioning a leader's decision is safe. Small, real disagreements about everyday work provide opportunities to build that confidence: suggesting a different approach, questioning an estimate, or pointing out a concern.
+
+Over time, constructive responses can support a useful cycle: feeling safer makes it easier to disagree, and handling disagreement well gives people more reason to feel safe.
+#### cultural / personal differences
+
+People can have different ideas about what respectful disagreement looks like. For one person, openly challenging an idea signals interest and engagement. For another, the same exchange can feel embarrassing or damaging to the relationship. Erin Meyer explores this in the culture map.
+
+A few differences are worth paying attention to:
+
+- **How directly disagreement is expressed.** “I'm not sure that will be easy” may carry a much stronger objection than the listener realises. Equally, “I disagree” may be intended as an ordinary contribution to the discussion.
+    
+- **Where and with whom disagreement happens.** Someone may be comfortable challenging a peer privately but reluctant to question a senior person in front of the team.
+    
+- **How emotion is expressed.** An animated exchange can feel energising to one person and confrontational to another. Volume and expressiveness are imperfect guides to someone's intentions. 
+
+
+It helps to make the team's expectations explicit: how we raise objections, how we invite quieter perspectives, and how we respond when someone challenges a decision. Give people several ways to contribute, including time to think, written input, and smaller conversations.
+
+The level of directness also depends on individual preferences, and on the existing relationship. 
+
+#### screwing up and trying again
+Sometimes a conversation just ends up being a train wreck. Even when we know what a good conversation looks like, we get defensive, interrupt, make assumptions, or say something sharper than we intended. This is totally normal. What people remember is usually the repair, not the mistake.
+
+
+> I agree to practice empathy, screw it up, circle back, clean it up, and try again. (Brene Brown, Dare to Lead)
+
+Circling back is a specific move rather than a vague intention: name what you did, resist explaining why it was justified, and ask for another attempt. *“You raised something hard and I got defensive instead of listening. Could we try that again?”* Treating an apology as a skill to practise, backed by different behaviour next time, is more useful than treating it as something you concede once you've run out of arguments.
+
+Be specific about what you did, make room for how it affected the other person, and follow through. You can apologise for how you handled a disagreement while still having a different view on the issue itself.
+
+Owning a mistake and repairing it can give people evidence that a difficult moment doesn't have to end the conversation. That evidence becomes stronger when your behaviour changes. 
+#### some useful resources
+
+> [!INFO] Can conflict actually make our relationships stronger? (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/0iBQFU9NuiYOYa5s3ByZXR?si=6e54f47b478f4cc6)
+
+> [!TIP] Priya Parker - The Art of Fighting: The Transformative Power of Conflict
+
+
+> [!TIP] Patterson, Grenny, McMillan & Switzler - [Crucial Conversations: Tools for Talking When Stakes Are High](https://cruciallearning.com/books/crucial-conversations-book/)
+
+> [!TIP] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book) (mindful nonviolent communication, active listening, and common humanity)
+
+> [!TIP] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) (many useful things about tough conversations at work)
+
+---
+
+## breaking down silos
+
+<!-- learnings/free flow of information.md -->
+
+### free flow of information
+
+> Free flow of information is a fundamental prerequisite for self-managing organizations.
+
+
+Freely sharing information helps to build and maintain trust. It signals that people are treated as capable, trusted adults, which increases psychological safety. This boosts engagement, ownership, and intrinsic motivation, reduces single points of failure and reinventing the wheel.
+
+Some other benefits include:
+- **decision quality** - pooling information across members leads to more optimal decisions
+- **decision speed** - raw data is useful, curated data is slow and loses context
+- **innovation through unexpected connections** - Ideas often emerge when information from one domain meets a person working in another. 
+- **accountability** - Transparency makes it easier for people to hold themselves and each other accountable, because actions and reasoning are visible.
+
+#### A team of teams
+In the book Team of Teams, stanley mcchrystal argues how one of the limiting factors of hierarchical communication and decision making structures is individual brain capacity.
+
+> Complex environments are, by definition, too complicated for any one person to grasp fully.
+
+Past a certain size no single team can hold the whole problem, so you split into many, and now individually excellent teams can still add up to a dysfunctional whole. ***Great teams that don't talk to each other aren't a great organization***; they're silos with good morale.
+
+> The most effective teams are those that can rapidly adapt to the ever-changing environment. 
+
+The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors.
+
+> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
+
+#### the solution: shared consciousness
+so instead of pushing decisions up, you push *understanding* down and out.
+
+- **Shared consciousness**: everyone holds a holistic picture of what the whole organization is doing and why, built through radically transparent communication
+- **Empowered execution**: once people share that picture, they can act without asking permission, because they can predict what the org would want. Distributed decision-making requires shared consciousness: empower people without context and they just fumble in the dark.
+- **Connectivity, not full connection**: you don't need everyone to know everyone, but you need enough cross-team relationships that *"if everyone knows a couple of people, there's likely a connection to every other team."
+
+> **To contend with complexity, everyone in the organization must see how everything works together.** They have to understand the interdependencies and how the organization operates as a whole. When people understand these things, they make good decisions, quicker.
+
+![Pasted image 20260627140901.png](pasted%20images/Pasted%20image%2020260627140901.png)
+
+> [!EXAMPLE] article: [book summary](https://readingraphics.com/book-summary-team-of-teams/) /  [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
+#### why this leads to more innovation
+Creativity generally involves crossing the boundaries of domains. 
+
+It happens through connecting ideas, memories, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
+
+> [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
+
+> *individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately*
+
+
+
+
+
+> [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
+
+
+
+##### shared information bias
+Whether all the participants have the same information available or not has a dramatic effect on decision making quality:
+> Teams systematically over-discuss information that everyone already knows and underweight information that is unique, privately held, or uncomfortable. Decades of research show that this effect is so strong that it routinely defeats the very purpose of teamwork: combining diverse knowledge into better decisions. ([source](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f))
+
+<img src="pasted%20images/Pasted%20image%2020260910163235.png" alt="Pasted image 20260910163235.png" width="421">
+
+---
+
+<!-- learnings/rigid teams vs teaming.md -->
+
+### rigid teams vs teaming
+
+We often organize work by assembling a team with the skills we expect to need, then assigning it a problem. But in complex work, understanding the problem is part of the work itself. What we learn may change whose knowledge we need.
+
+> Teaming in today's and tomorrow's world will be about learning. Old formulas for what a group should be, how it should be organized and run, will not work. One of these old formulas emphasizes group composition-find out what everyone's personal style and competence is and fit the parts together. The most obvious limitation to this formula is that the changing nature of complex tasks makes it difficult to decide ahead of time what personal style and competency set to measure. (amy edmondson, teaming)
+
+Amy Edmondson uses _teaming_ to shift attention from the structure of a team to the activity of working together: coordinating, sharing knowledge, and learning with the people needed for the task, even when they don’t normally work together. 
+
+> [!EXAMPLE] video: [amy edmondson on building high performing teams](https://www.youtube.com/watch?v=21iTX70R0V0)
+
+For example, an artist reports that publishing an asset takes too long. It initially looks like a tooling problem. A technical artist investigates and discovers that much of the delay comes from unclear review expectations. A programmer can improve part of the tool, but resolving the whole problem also requires the people reviewing and receiving the asset.
+
+The useful group emerges as the problem becomes clearer. If collaboration stops at the original team boundary, we may solve only the part that fits our existing responsibilities.
+
+Stable teams can provide continuity and established relationships. Teaming lets those teams reach beyond their boundaries when the work requires it. The aim is to make collaboration possible without reorganizing everyone each time a problem crosses the org chart.
+
+> [!tip] amy edmondson - teaming (a practical guide for collaboration and learning)
+
+> [!EXAMPLE] article: [how teams grow organically](https://frederickvanbrabant.com/blog/2025-08-22-how-teams-grow-organically/)
+
+---
+
+## other things
+
+<!-- learnings/people are doing the best they can with what they have.md -->
+
+### people are doing the best they can with what they have
+
+> Struggles don’t necessarily reflect the absence of ability — often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
+
+#### what we see and what we don't
+
+It's easy to compare people's outcomes without considering the circumstances under which they were achieved. We see what someone produced, but rarely everything they had to navigate to produce it.
+
+Two people achieving the same result may have expended vastly different amounts of effort. Similarly, a difference in performance doesn't necessarily reflect a difference in ability or motivation.
+
+Someone may be working with less information, less support, conflicting expectations, difficult personal circumstances, or an unsafe environment that is taking up 99% of their brain capacity.
+
+#### fundamental attribution error
+
+> In the absence of data we will always make up stories.
+
+We tend to explain other people's behaviour in terms of who they are, while underestimating the influence of their circumstances.
+
+When we're struggling, we have much more visibility into the circumstances surrounding our struggle. When someone else is struggling, we often only see the outcome.
+
+Someone who seems disengaged may be exhausted. Someone who seems indecisive may be navigating conflicting expectations. Someone who doesn't take initiative may have learned from experience that doing so comes with consequences.
+
+The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. The same behaviour can have very different explanations, and those explanations call for very different responses.
+
+#### local rationality
+
+> People do reasonable things given their goals, knowledge, understanding of the situation and focus of attention at a particular moment.
+
+The principle of local rationality asks us to understand people's actions from their vantage point rather than our own. We often evaluate someone's decisions with the benefit of hindsight, information they didn't have, and without the pressures they were experiencing at the time.
+
+For example, staying silent about a problem may seem irresponsible to someone who feels safe speaking up. To someone who has experienced negative consequences for raising concerns, silence may be an entirely rational response.
+
+A developer who bypasses an established process may appear careless to someone looking at the incident afterwards. But from their perspective, the process may have been impractical, the deadline may have been approaching, and the workaround may have been the same one that had worked a hundred times before.
+
+If we simply tell them to follow the process next time, we may leave intact all the conditions that made bypassing it a reasonable choice.
+
+> The way to keep yourself from making assumptions is to ask questions.
+
+Rather than asking _"why would anyone do that?"_, we can ask _"what made this a reasonable thing to do from where they were standing?"_. Understanding why someone did something doesn't require us to agree with what they did.
+
+> [!EXAMPLE] [The local rationality principle](https://psychsafety.com/local-rationality/)
+
+#### **we work in the ways we know**
+
+> Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.
+
+People often work in the ways they have previously worked, simply because that's what they know. Much of what we consider normal at work is shaped by the environments we've been part of, without us necessarily being conscious of it.
+
+Someone who has spent years in a hierarchical organization may instinctively seek permission before making decisions. Someone who has only experienced feedback as criticism may naturally become defensive when receiving it. A leader may rely on control because that's what leadership has always looked like to them.
+
+It's difficult to question a way of working if we've never experienced an alternative.
+
+Rather than expecting people to simply behave differently, we may need to give them opportunities to experience, understand, and practise different ways of working.
+#### what would make this behaviour make sense?
+
+Rather than starting with what's wrong with someone, it can be useful to ask:
+
+- What might they be up against that I can't see?
+- What information or resources do they have available?
+- What has their environment taught them?
+- What makes doing the right thing difficult?
+- What would I need if I were in their position?
+- How might I or the organization have contributed to these circumstances?
+- What have their previous environments taught them to expect?
+
+Understanding the circumstances helps us distinguish between what needs to change in someone's behaviour and what needs to change in the environment around them. Sometimes it's both.
+
+If we misdiagnose a problem of circumstances as a problem of character, we may end up putting pressure on someone to overcome the very obstacles we could be helping to remove.
+
+#### seeing potential
+
+How someone performs under their current circumstances tells us something about how they perform under those circumstances. It doesn't necessarily tell us what they are capable of in a different environment.
+
+Rather than asking only how well someone is performing, we can also ask how far they've come, what they've had to overcome, and what they might be capable of with the right conditions.
+
+Sometimes developing someone's potential is less about adding something to the person and more about removing something that stands in their way.
+
+---
+
+<!-- learnings/motivation.md -->
+
+### motivation
+
+> _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ (simon sinek, start with why)
+
+
+"Motivating the team" is often described as something a leader does to people. But much of what influences motivation lies in the everyday experience of doing the work: finding it interesting, having some influence over it, making progress, and seeing that it matters.
+
+When people seem unmotivated, it's worth getting curious about their experience of the work before concluding that they lack motivation.
+
+
+##### intrinsic vs extrinsic motivation
+
+- **Intrinsic motivation:** doing something because the activity itself is interesting, enjoyable, or satisfying.
+    
+- **Extrinsic motivation:** doing something for a separate outcome, such as pay, recognition, or avoiding negative consequences.
+    
+
+Not all extrinsic motivation is about rewards and punishment. We may willingly do something we don't enjoy because we care about what it accomplishes.
+
+People also need to be paid fairly. Finding meaning in one's work doesn't make unfair compensation any less frustrating.
+
+Relying too heavily on external rewards and pressure can undermine people's existing interest in the work.
+
+##### having some control over the work
+
+> It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel. Put simply: less control, more stress.
+
+There is a difference between being given a problem to solve and a series of instructions to follow. In creative work, figuring out how to approach a problem can be one of the most satisfying parts of solving it.
+
+Autonomy doesn't mean being left alone to figure everything out. Clear goals, useful constraints, information, and support can give us more meaningful control over our work.
+
+Sometimes processes introduced to help people get things done end up removing the very parts of the work they found engaging.
+
+##### flow
+
+> _“The flow state is an optimal state of intrinsic motivation, where the person is fully immersed in what they are doing. It amplifies performance, accelerates learning, and heightens creativity.”_
+
+**Conditions of flow:**
+- knowing what to do
+- knowing how to do it
+- knowing how well you are doing
+- knowing where to go
+- room for risk (it’s ok fail & experiment)
+- confidence in skills & challenges
+- freedom from distractions
+
+
+<img src="pasted%20images/Pasted%20image%2020260827141138.png" alt="Pasted image 20260827141138.png" width="315">
+
+Someone may enjoy solving difficult problems but spend much of their day waiting for approvals, switching between tasks, or trying to establish what they're supposed to be solving.
+
+From this perspective, motivation is also a [developer user experience](#developer-user-experience) problem.
+
+##### seeing that our work makes a difference
+
+> Our bosses telling us how important our work is, is nowhere near as powerful as us getting to see it ourselves. (simon sinek, leaders eat last)
+
+Actually seeing the people you help vs just looking at numbers and data can have a dramatic effect on motivation.
+
+> When we are able to physically see the positive impact of the decisions we make, it inspires us.
+
+Connecting people with the effects of their work serves both learning and motivation. This connection can easily get lost as organizations grow and work gets divided between teams.
+
+Meaning doesn't require an ambitious company mission. Making a colleague's work easier, creating something beautiful, or solving an interesting problem can all be meaningful.
+
+##### a sense of purpose
+
+> _"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."_
+
+Understanding *why* we're doing something helps us make decisions when instructions run out or circumstances change.
+
+But communicating a purpose isn't the same as giving people a sense of purpose. People may understand the vision perfectly well without seeing how their work contributes to it.
+
+Being able to connect everyday decisions to a meaningful outcome is more useful than being periodically reminded of a mission statement.
+
+
+##### recognition
+
+Recognition doesn't have to take the form of praise. Taking an interest in someone's thinking, asking about something they've learned, or building on their ideas also communicates that their contribution matters.
+
+This is another reason why [free flow of information](#free-flow-of-information) matters. People may be doing valuable work that others rarely get to see.
+
+Someone whose suggestions repeatedly go unanswered may gradually stop making them, without having stopped caring about the outcome.
+
+##### commitment vs compliance
+
+Someone who understands and cares about the outcome may notice when a plan no longer serves its purpose, look for a better approach, or seek help from others.
+
+Someone focused on fulfilling an instruction has less reason to do these things, particularly if deviating from it involves personal risk.
+
+Compliance is useful when known procedures need to be followed reliably, but less so when the work requires learning, creativity, and independent judgment.
+
+We can't demand commitment, but we can give people opportunities to understand and influence what they're working toward.
+
+##### some useful questions
+
+When someone is struggling to engage with their work:
+
+- Can they see what their work contributes to?
+- Do they have enough influence over how they approach it?
+- Can they use and develop their skills, and see themselves making progress?
+- How much energy goes into dealing with unnecessary obstacles?
+- What happens when they take initiative?
+- Are their contributions noticed and valued?
+- How much time do they actually spend on the parts of the work they find engaging?
+
+We won't always be able to make work interesting or meaningful for everyone. But there's often quite a lot we can do to avoid making otherwise interesting work unnecessarily frustrating.
+
+##### resources
+
+- Daniel Pink — Drive
+    
+- Mihaly Csikszentmihalyi — Flow
+    
+- Simon Sinek — Leaders Eat Last
+    
+- Peter Block & Peter Koestenbaum — Confronting Our Freedom
+    
+- [Accountability](https://psychsafety.com/accountability/)
+
+---
+
+<!-- learnings/some pitfalls.md -->
+
+### some pitfalls
+
+#### the vision getting blurry
+Even the most crystal clear projects can get muddled over time, to the point where nobody remembers the original point anymore. Simply following a vision is also different than actually understanding it. 
+
+When things become unclear, there may be pressure to keep running without knowing whether you’re running in the right direction, but it's worth pausing an figuring out where to go.
+
+#### lines of communication
+Workflows that may be fine for a small team don't necessarily scale for a larger team. Growing a team too fast can slow everything down, and also reduces psychological safety.
+
+> Adding more people to a team increases the communication overhead ~~exponentially~~ quadratically
+
+![Pasted image 20260627135045.png](pasted%20images/Pasted%20image%2020260627135045.png)
+
+
+> [!EXAMPLE] article: [lines of communication and team size - applying brooks law](https://www.liminalarc.co/2018/02/lines-of-communication-team-size-applying-brooks-law/)
+> 
+> 
+
+> [!EXAMPLE] article: [dunbar's number, psychological safety and team size](https://psychsafety.com/psychological-safety-82-dunbars-number-and-team-size/)
+
+
+#### a culture of busyness
+> _‘Psychological safety is definitely important to me, but if I ask people to speak up, I’ve no time to deal with what they say.’_
+
+Creativity requires space to think. Being busy all the time can often 'feel' productive, but in the end it's hard to be truly present when the day is filled with back to back meetings.
+
+> [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
+
+#### missing structural guardrails / leaving agreements implicit
+The trick is to put them in place *before* they are actually needed. It may feel comfortable in the moment to avoid an awkward discussion, but it can be 100x more uncomfortable later down the road. 
+
+Things like commitment level, IP ownership, exit expectations etc are cheap to talk about while everyone is aligned and nothing is at stake. Once it is needed, someone has something to lose, and you are negotiating instead of designing.
+
+> [!TIP] Kim Nordström - Up Down Up (many useful tips for awkward conversation topics, including before founding a company)
+
+> [!TIP] Eric Ries - Incorruptible (practical things aimed more at established companies, good thoughts on why the timing matters)
+
+
+#### "This ship can never sink."
+> The state of mind one possesses when one becomes so successful, he/she disregards the inefficiencies and lost opportunities.
+
+> [!EXAMPLE] podcast episode: [worklife with adam grant: the creative power of misfits](https://www.ted.com/talks/worklife_with_adam_grant_the_creative_power_of_misfits)
+
+> [!EXAMPLE] article: [The fat cat syndrome prevents innovation and opens the door for disruption](https://medium.com/@arnoldbeekes/the-fat-cat-syndrome-prevents-innovation-and-opens-the-door-for-disruption-9a37643d38a4)
+
+
+#### plan continuation bias
+*i.e. sunk cost fallacy*
+The unconscious cognitive bias to continue with the original plan despite of changing conditions.
+
+> [!EXAMPLE] https://psychsafety.com/plan-continuation-bias/
+
+#### throwing people at the problem
+> The typical response to slow progress is to add more and more people to the teams.
+
+> We often think we can hire better and faster than we actually can. You need to create clear principles and Ways of Working around recruitment and hiring, and more importantly, constantly work with the teams so they don’t aim to “solve problems by throwing more people on them”.
+#### Culture transfer rate
+> People will generally just work in the way they have previously done, simply because that's what they know. 
+
+Learning and unlearning ingrained habits takes time.
+
+---
+
+<!-- learnings/links & resource.md -->
+
+### links & resource
+
+*a list of resources, sorted by topic*
+
+my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd), books that seemed most useful are in the <3 category
+
+#### toolkits
+> [!EXAMPLE] [reinventingorganizationswiki.com](https://reinventingorganizationswiki.com/en/) (a reference library for self-managing organizations)
+
+> [!EXAMPLE] https://explore.psychologicalsafety.com (a nice network diagram to explore psychological safety related topics)
+
+> [!EXAMPLE] [Corporate Rebels – The 8 Trends](https://www.corporate-rebels.com/bucketlist/the-8-trends) (trends identified through research into 200+ progressive organizations, with practical examples, practices, and case studies.)
+
+> [!EXAMPLE] [designed learning - checklists and worksheets](https://designedlearning.com/helpful-checklists-and-worksheets/) (A collection of practical checklists and worksheets designed to help plan, facilitate, and evaluate meetings, consulting engagements, and organizational change processes.)
+
+> [!EXAMPLE]  [sessionlab](https://www.sessionlab.com/library) / [facilitator.school](https://www.facilitator.school/templates) (a gazillion facilitation methods)
+
+> [!EXAMPLE] [brene brown guides & resources](https://brenebrown.com/resources/) (Guides, exercises, and other resources exploring vulnerability, courage, empathy, trust, and leadership.)
+
+#### books
+
+**Psychological safety**
+- The Fearless Organization (Amy Edmondson)
+
+
+**Collaboration**
+- Teaming (Amy Edmondson)
+- Team of Teams (Stanley McChrystal)
+
+**Conversations**
+- Dare to Lead (Brené Brown)
+- Say What You Mean (Oren Jay Sofer)
+- Crucial Conversations
+- You're Not Listening (Kate Murphy)
+
+**Conflict**
+- The Art of Fighting (Priya Parker)
+
+**Creativity**
+- Creativity (Mihaly Csikszentmihalyi)
+- The Practice: Shipping Creative Work (Seth Godin)
+- The Creative Act (Rick Rubin)
+- Originals (Adam Grant)
+
+**Organizations & ways of working**
+- Reinventing Organizations (Frederic Laloux)
+- Up Down Up (Kim Nordström) _(running game companies)_
+- Masters of Scale (Reid Hoffman)
+
+**Learning**
+- Right Kind of Wrong: The Science of Failing Well (Amy Edmondson)
+- Think Again (Adam Grant)
+
+**Trust**
+- The Truth About Trust (David DeSteno)
+
+**UX**
+- Designing the User Experience of Game Development Tools (David Lightbown)
+- The Gamer's Brain (Celia Hodent)
+- The Design of Everyday Things (Donald Norman)
+
+**Culture**
+- The Culture Code (Daniel Coyle)
+- The Culture Playbook (Daniel Coyle)
+
+**Motivation**
+- Start with Why (Simon Sinek)
+- Drive (Daniel Pink)
+- Flow (Mihaly Csikszentmihalyi)
+- The Practice (Seth Godin)
+
+**Leadership**
+- Leaders Eat Last (Simon Sinek)
+- Strong Ground (Brené Brown)

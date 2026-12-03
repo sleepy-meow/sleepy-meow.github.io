@@ -13,6 +13,9 @@ site shows before you flip its "very WIP" switch. Entries commented out with
 %%…%% are skipped, and %%…%% inside a note is dropped from its body.
 (For the WIP pages as well, run build-combined-wip.py, which reuses this one.)
 
+A copy goes next to it as plain text (combined.txt), for the landing page's
+"paste the entire collection" link.
+
 Each page is separated from the next by a horizontal rule, its own heading,
 and an HTML comment naming the note it came from.
 
@@ -376,15 +379,19 @@ def main(keep=keep_done, default_output: str = DEFAULT_OUTPUT,
     text, warnings = build(sections, find_assets(), out_dir, args.toc,
                            landing_path)
 
+    # The same text again as .txt, which the landing page links to: a browser
+    # shows it as plain text, ready to copy and paste into an AI assistant.
+    txt_path = os.path.splitext(out_path)[0] + ".txt"
     os.makedirs(out_dir, exist_ok=True)
-    with open(out_path, "w", encoding="utf-8") as fh:
-        fh.write(text)
+    for path in (out_path, txt_path):
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(text)
 
     pages = sum(len(p) for _, p in sections)
     words = len(text.split())
     rel = os.path.relpath(out_path, ROOT)
     lead = " + the landing page" if landing_path else ""
-    print(f"Wrote {rel} — {len(sections)} section(s), "
+    print(f"Wrote {rel} (+ {os.path.relpath(txt_path, ROOT)}) — {len(sections)} section(s), "
           f"{pages} page(s){lead}, {words} words.")
     if skipped:
         print(f"  left out {len(skipped)} unfinished page(s): "

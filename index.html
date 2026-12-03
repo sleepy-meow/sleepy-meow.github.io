@@ -244,6 +244,11 @@
   }
   .welcome { color: var(--muted); }
   .welcome h1 { color: var(--text); }
+  /* The "No time to read?" aside — picked out by its link to combined.txt so
+     the note itself stays plain markdown. */
+  .welcome p:has(a[href$="combined.txt"]),
+  .welcome p:has(a[href$="combined.txt"]) :is(em, strong, a) { color: var(--faint); }
+  .welcome p:has(a[href$="combined.txt"]) a:hover { color: var(--muted); }
 
   /* ---------- Rendered markdown ---------- */
   /* Note headings, the page title and callout titles share the heading face.

@@ -20,11 +20,15 @@ Speaking up is received with appreciation and curiosity, and engaging in meaning
 Everyone is just very "nice", spicy topics are avoided or met with silence, the same few people talk all the time in meetings, reaching fast consensus with no dissent. Concerns come up in the hallway instead of meetings. Bad news gets watered down upwards, and people seem to be walking around on eggshells.
 
 # What causes the fear
-Leaders have a significant influence on psychological safety, but it's also influenced by the structures, systems, incentives, pressures, history, culture, neurodiversities and experiences that people have and observe.
+Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
-> *Hierarchy.. or, more specifically, the fear it creates when not handled well.. reduces psychological safety*. 
+> Hierarchy — or, more specifically, the fear it can create when not handled well — reduces psychological safety.
 
-*Leaders have the biggest impact on psychological safety*, and it is their responsibility to create a climate where voice is welcomed. Power can cause leaders to become overly obsessed with outcomes and control, inadvertently ramping up people's fear.
+The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become. This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
+
+Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
+
+Power can also make its own effects less visible: the more fear a leader creates, the less likely people are to tell them about it.
 
 ## Ambiguity
 Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 

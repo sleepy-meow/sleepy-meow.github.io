@@ -4,19 +4,23 @@ _Between them, they might have everything they need. Whether anything comes of i
 
 It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. *But how would we know?* The people already there may be walking around with knowledge nobody knows to ask, or holding back ideas because they don’t feel it’s their place to contribute.
 
-%%
-Looking for creative people is only part of the picture. We also need to look at what happens to their contributions. This does not always mean proposing the solution. It might mean noticing a problem, showing someone how the work happens, remembering a similar attempt, asking a question that changes the direction, or testing whether an improvement actually helps. 
-
-This makes the way we work together part of the creative process. Who gets to contribute, what information reaches them, and what happens when they question something all affect which ideas get a chance to develop.
-%%
-## the best ideas come from networks, not individuals
+# the best ideas come from networks, not individuals
 That said, having different kinds of expertise is not the same as being able to use them together.
 
 An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or simply watching someone work. They may have become used to a workaround, have no reason to suspect that something difficult for them would be easy to improve.
 
 This is why [[free flow of information]] matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
 
-## ideas need room to be unfinished
+# diversity of thought
+Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+
+Using the swiss cheese analogy, if everyone has similar experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
+
+A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking.
+
+Diversity of thought alone isn't enough, though. We also need an environment where those differences can actually be expressed, explored, and built upon.
+
+# ideas need room to be unfinished
 *Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower.*
 
 If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense. A group can spend so much effort making its thinking look competent that it leaves too little room to question their thinking.
@@ -24,7 +28,7 @@ If every contribution has to arrive polished and defensible, we miss the ideas t
 [[feeling safe and trusted]] to speak and making it easy to contribute give people a chance to build on each other’s thinking while it is still taking shape. It does not mean lowering standards, but not requiring every contribution to be finished work.
 
 
-## ideas need iteration
+# problems need room to be explored
 
 > "Don't bring me problems, bring me solutions."
 
@@ -41,7 +45,7 @@ This requires a willingness to treat our own ideas as starting points rather tha
 
 Even disagreement can be a valuable creative ingredient. Rather than having to choose between two opposing ideas, exploring the reasoning behind them may uncover a third possibility that neither person had considered.
 
-## creating the conditions
+# creating the conditions
 
 > The gardener cannot actually “grow” tomatoes, squash, or beans—she can only foster an environment in which the plants do so.
 
@@ -53,6 +57,9 @@ All the ingredients for a useful idea may already be there, just distributed bet
 
 > [!EXAMPLE] **[Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)**
 
+> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+    
+> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
 
 %%
 ## resources

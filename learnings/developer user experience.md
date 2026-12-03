@@ -1,11 +1,9 @@
-*UX + workflows*
-
 > “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
 
 Most of us understand the value of ux in the products we build. But an often overlooked aspect is how those same principles can be applied to finding optimal ways of working and internal tooling.
 
 # why does it matter?
-When a project evolves, things get more complex, more people join and iteration speed slowly creeps up. It's easy to miss when you're just focused on making stuff, and to think *"we ain't got no time to look at all the time we're wasting"*.
+When a project evolves, things get more complex, more people join and iteration time slowly creeps up. It's easy to miss when you're just focused on making stuff, and to think *"we ain't got no time to look at all the time we're wasting"*.
 
 But these things add up, a lot. One person wasting 10 minutes each day does not sound like much, but when multiplied by everyone affected, over the course of a year, they can add up to somewhat unnerving numbers. 
 
@@ -41,34 +39,51 @@ The distance between contexts matters as well. An artist solving a technical iss
 
 # understanding UX helps us make better decisions
 
-Understanding UX gives us a better basis for choosing tools and ways of working, and helps us ask better questions before committing to a solution. A common misunderstanding is that ux is just relevant for ui design, but it can really be applied to almost any kind of work. 
+Understanding UX gives us a better basis for choosing tools and ways of working. It can help us ask better questions before committing to a solution, and can really be applied to almost any kind of work. 
 
 This is where [UX maturity](https://www.nngroup.com/articles/ux-maturity-model/) becomes relevant. An organization can have people who understand these issues, yet make decisions without using their knowledge. Greater maturity means giving that understanding (and evidence from the people doing the work) a consistent role in priorities, design choices, and evaluation.
 
 The principles don’t tell us which option is always best. They help us notice the trade-offs, test our assumptions, and make more informed decisions.
 
+# processes != bureaucracy
+A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose. To tell them apart, keep asking what problem each step solves, and delete any step where no one has an answer.
+![[Pasted image 20261203185119.png|445]]
+
+Processes also differ in what they do to autonomy. Some support it, set the goal and the boundaries, then get out of the way. Others dictate the steps and the approvals, moving judgment from the person doing the work to the person signing off. The first kind makes it safe to decide, and the second makes it unnecessary to think.
+
+Put simply, bureaucracy is simply bad UX applied to processes.
+
+# user task flows
+High-level task flows reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.
+
+This is particularly useful when a workflow crosses multiple tools, disciplines, or teams. Each individual step may seem reasonable in isolation, while the overall experience is unnecessarily complicated.
+
+It's worth looking at where people spend their time and mental energy: searching for information, waiting for others, switching contexts, repeating work, or figuring out what to do next.
+
+The goal isn't necessarily to optimize individual steps, but to reduce the effort required by the group as a whole. An improvement that makes one person's work easier may simply move the friction somewhere else.
+
+Rather than mapping how a workflow is supposed to work, start by observing how people actually work.
+
 ## user centered design
-An iterative approach that involves users throughout the design process, ensuring a product reflects their real needs, goals, and context—not just the design team’s assumptions.
+The same iterative approach we use to design products can be used to improve our ways of working.
 
-It's basically *a continuous learning cycle*:
+Rather than designing processes around assumptions about how people work, involve the people doing the work throughout the design process.
 
-1. Learn about users—their goals, context, needs, and difficulties.
-2. Design based on that understanding.
-3. Test with users and observe what works.
-4. Refine the design using what you learned.
-5. Repeat as users, needs, and circumstances change.
+It's basically _a continuous learning cycle_:
+1. Understand people's goals, context, and difficulties.
+2. Design a small improvement based on that understanding.
+3. Try it out with the people affected and observe what happens.
+4. Refine it based on what you learned.
+5. Repeat as needs and circumstances change.
 
-The goal isn’t to understand users once—it’s to keep replacing assumptions with evidence throughout the product’s life.
+The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
 
-## user task flows
-High-level task flows reveal dependencies and bottlenecks that may otherwise be too abstract to communicate
-
+# links & resources
 
 > [!TIP] [Designing the User Experience of Game Development Tools](https://uxofgametools.com/) (the best book ever on this topic, very condensed and practical advice)
 
 > [!TIP] Reid Hoffman - Masters of Scale (the book, not the podcast)
 
-## links
 > [!EXAMPLE] article: [the process police](https://52weeksofux.com/post/531355908/the-process-police)
 
 > [!EXAMPLE] [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)

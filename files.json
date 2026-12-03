@@ -80,6 +80,7 @@
           "name": "diversity of thought",
           "path": "learnings/diversity of thought.md",
           "tags": [],
+          "draft": true,
           "done": true
         }
       ]
@@ -211,13 +212,6 @@
           "name": "some pitfalls",
           "path": "learnings/some pitfalls.md",
           "tags": [],
-          "done": true
-        },
-        {
-          "name": "bad advice books",
-          "path": "learnings/bad advice books.md",
-          "tags": [],
-          "draft": true,
           "done": true
         },
         {

@@ -40,6 +40,7 @@
 [[rigid teams vs teaming]] !!
 
 # other things
+[[people are doing the best they can with what they have]] !!
 [[hope is not an emotion]] !! ?
 [[leadership approaches]] !! ?
 [[motivation]] !!

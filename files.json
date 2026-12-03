@@ -189,6 +189,12 @@
       "name": "other things",
       "files": [
         {
+          "name": "people are doing the best they can with what they have",
+          "path": "learnings/people are doing the best they can with what they have.md",
+          "tags": [],
+          "done": true
+        },
+        {
           "name": "hope is not an emotion",
           "path": "learnings/hope is not an emotion.md",
           "tags": [],

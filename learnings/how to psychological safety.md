@@ -1,5 +1,3 @@
-_Some practical things_
-
 Psychological safety isn't something we can declare into existence. People learn whether it's safe to speak up from what happens when someone actually does.
 
 # Useful practical resources

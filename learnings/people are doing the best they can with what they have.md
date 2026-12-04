@@ -36,7 +36,7 @@ Rather than asking _"why would anyone do that?"_, we can ask _"what made this a 
 
 > [!EXAMPLE] [The local rationality principle](https://psychsafety.com/local-rationality/)
 
-# **we work in the ways we know**
+# we work in the ways we know
 
 > Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.
 

@@ -96,7 +96,7 @@ What feels like a casual disagreement to one person may feel like risking their 
 
 Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.
 
-The aim isn't to make people braver, but to make speaking up require less courage.
+Although there's nothing inherently wrong with encouraging people to be braver, the goal should be to make speaking up require less courage in the first place.
 
 ![[Pasted image 20261203211720.png]]
 

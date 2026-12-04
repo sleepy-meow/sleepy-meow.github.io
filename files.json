@@ -161,6 +161,12 @@
           "done": true
         },
         {
+          "name": "universal human needs",
+          "path": "learnings/universal human needs.md",
+          "tags": [],
+          "done": true
+        },
+        {
           "name": "conflict avoidance",
           "path": "learnings/conflict avoidance.md",
           "tags": [],
@@ -211,12 +217,6 @@
         {
           "name": "motivation",
           "path": "learnings/motivation.md",
-          "tags": [],
-          "done": true
-        },
-        {
-          "name": "universal human needs",
-          "path": "learnings/universal human needs.md",
           "tags": [],
           "done": true
         },

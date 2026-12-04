@@ -39,6 +39,7 @@ Pick one from the sidebar to start reading!
 - **other conversations**
   - [how to ask the right questions](#how-to-ask-the-right-questions)
   - [emergent facilitation](#emergent-facilitation)
+  - [universal human needs](#universal-human-needs)
   - [conflict avoidance](#conflict-avoidance)
 - **breaking down silos**
   - [free flow of information](#free-flow-of-information)
@@ -46,7 +47,6 @@ Pick one from the sidebar to start reading!
 - **other things**
   - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
   - [motivation](#motivation)
-  - [universal human needs](#universal-human-needs)
   - [some pitfalls](#some-pitfalls)
   - [links & resource](#links-resource)
 
@@ -1167,6 +1167,38 @@ The key question is how much participants can influence the outcome. A planned w
 
 ---
 
+<!-- learnings/universal human needs.md -->
+
+### universal human needs
+
+_what every single person on the planet needs_
+
+Beneath our actions are universal human needs. While we share these needs, we may have very different ways of trying to meet them.
+
+Seeing behaviour as an attempt to meet a need can help us become more curious about what's driving it, rather than getting stuck judging the behaviour itself.
+
+#### needs vs. strategies
+
+Two people may disagree strongly about what to do while having very similar underlying needs. One person may want more structure, while another wants fewer processes. Both may be looking for a sense of autonomy, clarity, or effectiveness.
+
+Understanding the underlying needs can help us discover alternatives that weren't apparent when we were arguing about the solutions.
+
+#### how to figure out what people need
+- Consider what their environment looks like.
+- Explore what needs might not be met.
+- Ask questions rather than assume.
+- Consider whether there are other ways to meet those needs.
+    
+
+_Not a complete list, but a map of what matters to us as human beings._
+
+![Pasted image 20260629205535.png](pasted%20images/Pasted%20image%2020260629205535.png)
+
+> [!TIP] oren jay sofer - say what you mean (mindul nonviolent communication + some other stuff)
+> a bit different to the original nvc book by rosenberg, it actually explains the context, many good active listening exercises
+
+---
+
 <!-- learnings/conflict avoidance.md -->
 
 ### conflict avoidance
@@ -1543,30 +1575,6 @@ We won't always be able to make work interesting or meaningful for everyone. But
 > [!TIP] simon sinek - leaders eat last
 
 > [!TIP] peter block & peter koestenbaum - confronting our freedom
-
----
-
-<!-- learnings/universal human needs.md -->
-
-### universal human needs
-
-*what every single person on the planet needs*
-
-The deeper values beneath all our actions - universal, shared by everyone, met through countless different strategies. Not a complete list, but a map of what matters most.
-
-Seeing every action, your own and others', as an attempt to meet a need - is a doorway to clarity, choice, and compassion.
-
-how to figure out what people need:
-1. what does their life look like
-2. see what they may be missing from this list
-3. ???
-4. profit
-
-
-![Pasted image 20260629205535.png](pasted%20images/Pasted%20image%2020260629205535.png)
-
-> [!TIP] oren jay sofer - say what you mean (mindul nonviolent communication + some other stuff)
-> a bit different to the original nvc book by rosenberg, it actually explains the context, many good exercises
 
 ---
 

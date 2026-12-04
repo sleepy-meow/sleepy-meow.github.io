@@ -33,6 +33,7 @@
 [[empathy misses]] !! ?
 
 [[emergent facilitation]] !!
+[[universal human needs]] !!
 [[conflict avoidance]] !!
 
 # breaking down silos
@@ -44,7 +45,6 @@
 [[hope is not an emotion]] !! ?
 [[leadership approaches]] !! ?
 [[motivation]] !!
-[[universal human needs]] !!
 [[some pitfalls]] !!
 
 %%[[bad advice books]] !! ? %%

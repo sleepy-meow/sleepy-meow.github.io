@@ -215,6 +215,12 @@
           "done": true
         },
         {
+          "name": "universal human needs",
+          "path": "learnings/universal human needs.md",
+          "tags": [],
+          "done": true
+        },
+        {
           "name": "some pitfalls",
           "path": "learnings/some pitfalls.md",
           "tags": [],

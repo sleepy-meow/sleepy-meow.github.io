@@ -1,4 +1,4 @@
-> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
+> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek)
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
 

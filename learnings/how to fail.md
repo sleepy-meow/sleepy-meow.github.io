@@ -8,9 +8,22 @@ Before deciding how to respond to a failure, we need to understand what kind it 
 2. **Complex:**  a novel confluence of factors in a familiar system, but not preventable in the conventional sense. Respond by analyzing the system, not the person.
 3. **Intelligent:**  Useful when it tests a worthwhile idea and gives us information we can act on
 
-# framing work as experiments
+## Framing the work as learning experiments
 
+Rather than treating every decision as a commitment to a solution, we can often treat it as an experiment. We don't need to know in advance whether something will work, but we should know what we're hoping to learn.
 
+The same iterative, user-centered approach we use to design products can be applied to how we work together.
+
+It's basically _a continuous learning cycle_:
+1. Understand people's goals, context, and difficulties.
+2. Form a hypothesis about what might help.
+3. Try a small, preferably reversible change with the people affected.
+4. Observe what happens, including unintended consequences.
+5. Refine, keep, or discard the change based on what we learned.
+
+Involve the people doing the work throughout the experiment, rather than just asking them to evaluate the result.
+
+The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
 # Making it safer to experiment
 Reducing avoidable failures can give us more room to try new things. When a small mistake is less likely to cause serious harm, we can spend less energy worrying about what might go wrong and more on exploring what might work.
 

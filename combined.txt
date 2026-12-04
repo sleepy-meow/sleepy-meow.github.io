@@ -139,7 +139,7 @@ All the ingredients for a useful idea may already be there, just distributed bet
 
 ### feeling safe and trusted
 
-> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
+> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek)
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
 
@@ -154,11 +154,18 @@ It's hard for anyone to do their best work when they're afraid.
 
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
 
-##### What a safe environment looks like
-Speaking up is received with appreciation and curiosity, and engaging in meaningful dialogue doesn't require profound courage or encouragement. There's plenty of debate, questions, admitting mistakes early, half-formed ideas and suggestions, challenging each others thinking, and disagreeing openly, and bad news travels up fast.
+##### what low psychological safety feels like
 
-##### Red flags 
-Everyone is just very "nice", spicy topics are avoided or met with silence, the same few people talk all the time in meetings, reaching fast consensus with no dissent. Concerns come up in the hallway instead of meetings. Bad news gets watered down upwards, and people seem to be walking around on eggshells.
+> The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common.
+
+From the outside, it's easy to mistake silence for agreement, a lack of ideas, or a lack of interest. What's much harder to see is the internal deliberation that may have preceded it.
+
+Someone may spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the potential consequences.
+
+In a psychologically safe environment, much less energy goes into making these calculations. Questions, disagreements, half-formed ideas, and admissions of mistakes become ordinary parts of working together.
+
+> This kind of fear cannot be directly seen. Silence - when voice was possible - rarely announces itself!
+
 
 #### What causes the fear
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
@@ -178,12 +185,19 @@ Psychological safety depends partly on accumulated evidence about how interperso
 
 **The dangerous gap: feeling safer than you actually are.** You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two betrayals to teach a whole group the real lesson.
 
+It's difficult to feel safe when we can't predict how honesty will be received.
+
 > Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
 
 #### Why it's bad for business
+> "Your greatest fear as a CEO is that people aren't telling you the truth."
+> — Mark Costa
+
+The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
+
 > _When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside._
 
 <img src="pasted%20images/Pasted%20image%2020260908202757.png" alt="Pasted image 20260908202757.png" width="356">
@@ -193,7 +207,7 @@ Every organization faces two sets of dangers:
 - **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 - **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
 
-Fear doesn't vanish when there's nothing to fear inside. It just gets pointed somewhere more useful.
+Fear doesn't vanish when there's nothing to fear inside. It just gets pointed somewhere more useful than office politics.
 
 #### Laziness vs. anxiety
 > _“Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.”_ (amy edmondson, the fearless organization)
@@ -205,19 +219,19 @@ Edmondson talks about four different zones:
 | high psychological safety | *Comfort Zone*  | *Learning & High Performance Zone* |
 | low psychological safety  | *Apathy Zone*   | *Anxiety Zone*                     |
 
-The danger here is to mix up the comfort zone and anxiety zone, interpreting the lack of progress as complacency.
+If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
 
-#### Leaders want to feel safe too
+#### the stakes for speaking up are not equal
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
 
-That said..
-#### the stakes for speaking up are not the same
+But sharing the same needs doesn't mean sharing the same risks.
+
 What feels like a casual disagreement to one person may feel like risking their livelihood to another.
 
 Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.
 
-The aim isn't to make people braver, but to make speaking up require less courage.
+Although there's nothing inherently wrong with encouraging people to be braver, the goal should be to make speaking up require less courage in the first place.
 
 ![Pasted image 20261203211720.png](pasted%20images/Pasted%20image%2020261203211720.png)
 
@@ -529,7 +543,7 @@ Questions cry out for answers; they create a vacuum that serves as a voice oppor
 | Process goal                | Drive out variance.                                                               | Use variance to analyze and improve. |
 | Watercooler conversation    | About the weather                                                                 | About the work                       |
 | Business goal               | Make money now.                                                                   | Make money later.                    |
-| Works when                  | Path forward is clear.                                                            | Path forward is not clear.           |
+| Works when                  | Path forward is clear.                                                            | *Path forward is not clear.*         |
 
 ---
 
@@ -547,9 +561,22 @@ Before deciding how to respond to a failure, we need to understand what kind it 
 2. **Complex:**  a novel confluence of factors in a familiar system, but not preventable in the conventional sense. Respond by analyzing the system, not the person.
 3. **Intelligent:**  Useful when it tests a worthwhile idea and gives us information we can act on
 
-#### framing work as experiments
+##### Framing the work as learning experiments
 
+Rather than treating every decision as a commitment to a solution, we can often treat it as an experiment. We don't need to know in advance whether something will work, but we should know what we're hoping to learn.
 
+The same iterative, user-centered approach we use to design products can be applied to how we work together.
+
+It's basically _a continuous learning cycle_:
+1. Understand people's goals, context, and difficulties.
+2. Form a hypothesis about what might help.
+3. Try a small, preferably reversible change with the people affected.
+4. Observe what happens, including unintended consequences.
+5. Refine, keep, or discard the change based on what we learned.
+
+Involve the people doing the work throughout the experiment, rather than just asking them to evaluate the result.
+
+The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
 #### Making it safer to experiment
 Reducing avoidable failures can give us more room to try new things. When a small mistake is less likely to cause serious harm, we can spend less energy worrying about what might go wrong and more on exploring what might work.
 
@@ -767,19 +794,7 @@ The goal isn't necessarily to optimize individual steps, but to reduce the effor
 
 Rather than mapping how a workflow is supposed to work, start by observing how people actually work.
 
-##### user centered design
-The same iterative approach we use to design products can be used to improve our ways of working.
-
-Rather than designing processes around assumptions about how people work, involve the people doing the work throughout the design process.
-
-It's basically _a continuous learning cycle_:
-1. Understand people's goals, context, and difficulties.
-2. Design a small improvement based on that understanding.
-3. Try it out with the people affected and observe what happens.
-4. Refine it based on what you learned.
-5. Repeat as needs and circumstances change.
-
-The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
+Once we understand the problem, we can explore possible improvements through small learning experiments.
 
 #### links & resources
 

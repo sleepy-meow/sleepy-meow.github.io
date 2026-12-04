@@ -64,19 +64,7 @@ The goal isn't necessarily to optimize individual steps, but to reduce the effor
 
 Rather than mapping how a workflow is supposed to work, start by observing how people actually work.
 
-## user centered design
-The same iterative approach we use to design products can be used to improve our ways of working.
-
-Rather than designing processes around assumptions about how people work, involve the people doing the work throughout the design process.
-
-It's basically _a continuous learning cycle_:
-1. Understand people's goals, context, and difficulties.
-2. Design a small improvement based on that understanding.
-3. Try it out with the people affected and observe what happens.
-4. Refine it based on what you learned.
-5. Repeat as needs and circumstances change.
-
-The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
+Once we understand the problem, we can explore possible improvements through small learning experiments.
 
 # links & resources
 

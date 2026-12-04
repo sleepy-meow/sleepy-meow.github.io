@@ -57,4 +57,4 @@ The question then becomes not just _“what did we learn?”_, but _“what will
 | Process goal                | Drive out variance.                                                               | Use variance to analyze and improve. |
 | Watercooler conversation    | About the weather                                                                 | About the work                       |
 | Business goal               | Make money now.                                                                   | Make money later.                    |
-| Works when                  | Path forward is clear.                                                            | Path forward is not clear.           |
+| Works when                  | Path forward is clear.                                                            | *Path forward is not clear.*         |

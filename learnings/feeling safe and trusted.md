@@ -13,12 +13,25 @@ It's hard for anyone to do their best work when they're afraid.
 
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
 
+## what low psychological safety feels like
+
+> The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common.
+
+From the outside, it's easy to mistake silence for agreement, a lack of ideas, or a lack of interest. What's much harder to see is the internal deliberation that may have preceded it.
+
+Someone may spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the potential consequences.
+
+In a psychologically safe environment, much less energy goes into making these calculations. Questions, disagreements, half-formed ideas, and admissions of mistakes become ordinary parts of working together.
+
+> This kind of fear cannot be directly seen. Silence - when voice was possible - rarely announces itself!
+
+%%
 ## What a safe environment looks like
 Speaking up is received with appreciation and curiosity, and engaging in meaningful dialogue doesn't require profound courage or encouragement. There's plenty of debate, questions, admitting mistakes early, half-formed ideas and suggestions, challenging each others thinking, and disagreeing openly, and bad news travels up fast.
 
 ## Red flags 
 Everyone is just very "nice", spicy topics are avoided or met with silence, the same few people talk all the time in meetings, reaching fast consensus with no dissent. Concerns come up in the hallway instead of meetings. Bad news gets watered down upwards, and people seem to be walking around on eggshells.
-
+%%
 # What causes the fear
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
@@ -37,12 +50,19 @@ Psychological safety depends partly on accumulated evidence about how interperso
 
 **The dangerous gap: feeling safer than you actually are.** You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two betrayals to teach a whole group the real lesson.
 
+It's difficult to feel safe when we can't predict how honesty will be received.
+
 > Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
 
 # Why it's bad for business
+> "Your greatest fear as a CEO is that people aren't telling you the truth."
+> — Mark Costa
+
+The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
+
 > _When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside._
 
 ![[Pasted image 20260908202757.png|356]]
@@ -52,7 +72,7 @@ Every organization faces two sets of dangers:
 - **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 - **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
 
-Fear doesn't vanish when there's nothing to fear inside. It just gets pointed somewhere more useful.
+Fear doesn't vanish when there's nothing to fear inside. It just gets pointed somewhere more useful than office politics.
 
 # Laziness vs. anxiety
 > _“Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.”_ (amy edmondson, the fearless organization)
@@ -64,14 +84,14 @@ Edmondson talks about four different zones:
 | high psychological safety | *Comfort Zone*  | *Learning & High Performance Zone* |
 | low psychological safety  | *Apathy Zone*   | *Anxiety Zone*                     |
 
-The danger here is to mix up the comfort zone and anxiety zone, interpreting the lack of progress as complacency.
+If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
 
-# Leaders want to feel safe too
+# the stakes for speaking up are not equal
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
 
-That said..
-# the stakes for speaking up are not the same
+But sharing the same needs doesn't mean sharing the same risks.
+
 What feels like a casual disagreement to one person may feel like risking their livelihood to another.
 
 Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.

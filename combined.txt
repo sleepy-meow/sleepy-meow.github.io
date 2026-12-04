@@ -154,9 +154,9 @@ It's hard for anyone to do their best work when they're afraid.
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
 
 ##### What a safe environment looks like
-Speaking up is received with appreciation and curiosity, and engaging in meaningful dialogue doesn't require profound courage or encouragement. There's plenty of debate, questions, admitting mistakes early, half-formed ideas and suggestions, challenging each others thinking, and disagreeing openly. Bad news travels up fast, leaders listen and the speaker feels genuinely heard. Feedback is about the work, not the person.
+Speaking up is received with appreciation and curiosity, and engaging in meaningful dialogue doesn't require profound courage or encouragement. There's plenty of debate, questions, admitting mistakes early, half-formed ideas and suggestions, challenging each others thinking, and disagreeing openly, and bad news travels up fast.
 
-##### Red flags of an unsafe environment
+##### Red flags 
 Everyone is just very "nice", spicy topics are avoided or met with silence, the same few people talk all the time in meetings, reaching fast consensus with no dissent. Concerns come up in the hallway instead of meetings. Bad news gets watered down upwards, and people seem to be walking around on eggshells.
 
 #### What causes the fear
@@ -1338,7 +1338,7 @@ Stable teams can provide continuity and established relationships. Teaming lets 
 
 It's easy to compare people's outcomes without considering the circumstances under which they were achieved. We see what someone produced, but rarely everything they had to navigate to produce it.
 
-Two people achieving the same result may have expended vastly different amounts of effort. Similarly, a difference in performance doesn't necessarily reflect a difference in ability or motivation.
+Two people achieving the same result may have expended vastly different amounts of effort. A difference in performance doesn't necessarily reflect a difference in ability or motivation.
 
 Someone may be working with less information, less support, conflicting expectations, difficult personal circumstances, or an unsafe environment that is taking up 99% of their brain capacity.
 
@@ -1521,15 +1521,15 @@ We won't always be able to make work interesting or meaningful for everyone. But
 
 ##### resources
 
-- Daniel Pink - Drive
-    
-- Mihaly Csikszentmihalyi - Flow
-    
-- Simon Sinek - Leaders Eat Last
-    
-- Peter Block & Peter Koestenbaum - Confronting Our Freedom
-    
-- [Accountability](https://psychsafety.com/accountability/)
+> [!TIP] daniel pink - drive
+
+> [!TIP] mihaly csikszentmihalyi - flow
+
+> [!TIP] simon sinek - leaders eat last
+
+> [!TIP] peter block & peter koestenbaum - confronting our freedom
+
+> [!EXAMPLE] [accountability (psychsafety.org)](https://psychsafety.com/accountability/)
 
 ---
 

@@ -1,7 +1,5 @@
 > Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
 
-# what we see and what we don't
-
 It's easy to compare people's outcomes without considering the circumstances under which they were achieved. We see what someone produced, but rarely everything they had to navigate to produce it.
 
 Two people achieving the same result may have expended vastly different amounts of effort. A difference in performance doesn't necessarily reflect a difference in ability or motivation.
@@ -18,23 +16,23 @@ When we're struggling, we have much more visibility into the circumstances surro
 
 Someone who seems disengaged may be exhausted. Someone who seems indecisive may be navigating conflicting expectations. Someone who doesn't take initiative may have learned from experience that doing so comes with consequences.
 
-The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. The same behaviour can have very different explanations, and those explanations call for very different responses.
+The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. The same behaviour can have different explanations, and those explanations call for different responses.
 
 # local rationality
 
 > People do reasonable things given their goals, knowledge, understanding of the situation and focus of attention at a particular moment.
 
-The principle of local rationality asks us to understand people's actions from their vantage point rather than our own. We often evaluate someone's decisions with the benefit of hindsight, information they didn't have, and without the pressures they were experiencing at the time.
+The principle of local rationality asks us to understand people's actions from their vantage point rather than our own. We often evaluate decisions with the benefit of hindsight, information people didn't have, and without the pressures they were experiencing at the time.
 
-For example, staying silent about a problem may seem irresponsible to someone who feels safe speaking up. To someone who has experienced negative consequences for raising concerns, silence may be an entirely rational response.
+Staying silent about a problem may seem irresponsible to someone who has learned that speaking up is safe and valued. Conversely, raising concerns may seem reckless or disruptive to someone who has learned to avoid conflict. Both may be acting rationally based on what their environments have taught them.
 
-A developer who bypasses an established process may appear careless to someone looking at the incident afterwards. But from their perspective, the process may have been impractical, the deadline may have been approaching, and the workaround may have been the same one that had worked a hundred times before.
+A developer who bypasses an established process may appear careless in hindsight. But the process may have been impractical, the deadline approaching, and the workaround one that had worked a hundred times before.
 
-If we simply tell them to follow the process next time, we may leave intact all the conditions that made bypassing it a reasonable choice.
+If we simply tell them to follow the process next time, we may leave intact the very conditions that made bypassing it a reasonable choice.
 
 > The way to keep yourself from making assumptions is to ask questions.
 
-Rather than asking _"why would anyone do that?"_, we can ask _"what made this a reasonable thing to do from where they were standing?"_. Understanding why someone did something doesn't require us to agree with what they did.
+Rather than asking _"why would anyone do that?"_, we can ask _"what made this a reasonable thing to do from where they were standing?"_.
 
 > [!EXAMPLE] [The local rationality principle](https://psychsafety.com/local-rationality/)
 
@@ -49,17 +47,33 @@ Someone who has spent years in a hierarchical organization may instinctively see
 It's difficult to question a way of working if we've never experienced an alternative.
 
 Rather than expecting people to simply behave differently, we may need to give them opportunities to experience, understand, and practise different ways of working.
+
+# accountability without blame
+
+Understanding why someone did something doesn't mean that the behaviour was acceptable or that nothing needs to change.
+
+Rather than holding people accountable for outcomes that may not have been entirely within their control, we can ask them to explain their reasoning, decisions, and actions. This requires both a willingness to give an honest account and a willingness to receive it with an open mind.
+
+If honesty is punished, people learn to construct defensible accounts of what happened rather than truthful ones.
+
+Blame tends to end the inquiry once we've found someone to hold responsible. Accountability should help us understand what happened, repair the harm, and identify what needs to change and who is in a position to change it.
+
+Accountability shouldn't only flow upwards. Those who shape other people's working conditions should also be willing to explain their decisions and examine their own contributions to a problem.
+
+> [!EXAMPLE] [accountability (psychsafety.org)](https://psychsafety.com/accountability/)
+
+> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+
 # what would make this behaviour make sense?
 
 Rather than starting with what's wrong with someone, it can be useful to ask:
 
 - What might they be up against that I can't see?
 - What information or resources do they have available?
-- What has their environment taught them?
+- What have their current and previous environments taught them to expect?
 - What makes doing the right thing difficult?
 - What would I need if I were in their position?
 - How might I or the organization have contributed to these circumstances?
-- What have their previous environments taught them to expect?
 
 Understanding the circumstances helps us distinguish between what needs to change in someone's behaviour and what needs to change in the environment around them. Sometimes it's both.
 

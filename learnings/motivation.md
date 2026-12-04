@@ -114,12 +114,11 @@ We won't always be able to make work interesting or meaningful for everyone. But
 
 ## resources
 
-- Daniel Pink - Drive
-    
-- Mihaly Csikszentmihalyi - Flow
-    
-- Simon Sinek - Leaders Eat Last
-    
-- Peter Block & Peter Koestenbaum - Confronting Our Freedom
-    
-- [Accountability](https://psychsafety.com/accountability/)
+> [!TIP] daniel pink - drive
+
+> [!TIP] mihaly csikszentmihalyi - flow
+
+> [!TIP] simon sinek - leaders eat last
+
+> [!TIP] peter block & peter koestenbaum - confronting our freedom
+

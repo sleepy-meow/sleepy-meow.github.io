@@ -1,4 +1,4 @@
-[]()*the people who make the seams between teams work — and why organizations keep under-valuing them.*
+[]()*the people who make the seams between teams work - and why organizations keep under-valuing them.*
 
 These are often individuals whose knowledge spans across many different domains. This breadth of knowledge can be used to connect the right people with more depth in a single topic.
 
@@ -8,14 +8,14 @@ The benefits also show up with some delay, and the person who "just talks with p
 
 > We know true collaboration happened when the idea can no longer be traced to one person.
 
-In an environment that doesn't support them, they may be seen as unfocused, or as spending too much time on exploratory topics — because the cost of the role is obvious immediately and the payoff isn't.
+In an environment that doesn't support them, they may be seen as unfocused, or as spending too much time on exploratory topics - because the cost of the role is obvious immediately and the payoff isn't.
 
 ## the two halves of shared consciousness
 
 McChrystal's Task Force rebuilt itself on two things, and connectors are the second:
 
-- **transparency** — everyone can see the whole picture (their daily O&I brief, the open floor). See [[free flow of information]].
-- **strong lateral ties** — relationships *between* teams, built deliberately through embedding and liaison programs.
+- **transparency** - everyone can see the whole picture (their daily O&I brief, the open floor). See [[free flow of information]].
+- **strong lateral ties** - relationships *between* teams, built deliberately through embedding and liaison programs.
 
 > What on the surface seemed like an inefficient use of time in fact laid the foundation for our adaptability.
 
@@ -23,7 +23,7 @@ You can't attribute the outcome to the connector, because the whole point is tha
 
 ## what this asks of a lead
 
-- Staff it deliberately, with someone who has standing — not with whoever is between things.
+- Staff it deliberately, with someone who has standing - not with whoever is between things.
 - Protect the slack. A connector with no unstructured time is just a person in two backlogs.
 - Judge the role on the seams, not on individual output. Ask the *other* teams whether it's working.
 - Expect a lag, and say so up front, so the delay doesn't get read as failure.

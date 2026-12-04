@@ -7,7 +7,7 @@
 #
 # The vault's "<section>.<position> " order prefixes are stripped off on the
 # way back, from filenames and from the wikilinks that point at them, so the
-# repo copy keeps plain names — the website takes its order from the page
+# repo copy keeps plain names - the website takes its order from the page
 # index itself. Images are NOT pulled back; push-learnings.sh owns those.
 #
 # This is a mirror, not a merge: files that exist in the repo copy but not
@@ -56,13 +56,13 @@ for f in $FOLDERS; do
   dst="$DST_ROOT/$f"
 
   if [ ! -d "$src" ]; then
-    echo "skipping $f/ — no such folder: $src" >&2
+    echo "skipping $f/ - no such folder: $src" >&2
     continue
   fi
   # A folder that lost its notes would silently empty its counterpart, so
   # it is skipped rather than mirrored. Delete the other side by hand.
   if [ -z "$(find "$src" -maxdepth 1 -name '*.md' -print -quit)" ]; then
-    echo "skipping $f/ — no .md files in $src (would empty $dst)" >&2
+    echo "skipping $f/ - no .md files in $src (would empty $dst)" >&2
     continue
   fi
 
@@ -83,7 +83,7 @@ for f in $FOLDERS; do
 done
 
 if [ -z "$synced" ]; then
-  echo "nothing to sync — no usable source folders" >&2
+  echo "nothing to sync - no usable source folders" >&2
   exit 1
 fi
 if [ -z "$changed" ]; then
@@ -103,10 +103,10 @@ for f in $changed; do
 done
 
 echo
-echo "$total change(s) — $deletions deletion(s) — into $DST_ROOT"
+echo "$total change(s) - $deletions deletion(s) - into $DST_ROOT"
 
 if [ "$dry_run" -eq 1 ]; then
-  echo "(dry run — nothing written, manifest untouched)"
+  echo "(dry run - nothing written, manifest untouched)"
   exit 0
 fi
 

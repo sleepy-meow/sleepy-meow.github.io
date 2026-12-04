@@ -116,7 +116,7 @@ Even disagreement can be a valuable creative ingredient. Rather than having to c
 
 #### creating the conditions
 
-> The gardener cannot actually “grow” tomatoes, squash, or beans—she can only foster an environment in which the plants do so.
+> The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
 
 Creating those conditions is part of the work: making knowledge accessible, inviting questions, and giving people time and support to explore useful possibilities. Encouragement alone does not make room in someone’s workload.
 
@@ -162,7 +162,7 @@ Everyone is just very "nice", spicy topics are avoided or met with silence, the 
 #### What causes the fear
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
-> Hierarchy — or, more specifically, the fear it can create when not handled well — reduces psychological safety.
+> Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety.
 
 The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become. This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
 
@@ -331,11 +331,11 @@ The more creativity and innovation are required to achieve a goal, the more this
 
 | dimension                | default frame                                                        | reframe                                                                                                      |
 | ------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| the boss has…            | the answers                                                          | direction to set — but not all the answers (the work is uncertain)                                           |
+| the boss has…            | the answers                                                          | direction to set - but not all the answers (the work is uncertain)                                           |
 | the boss's job           | to give orders / direct                                              | to set direction, then invite input to clarify and improve it, and create conditions for continuous learning |
 | stance toward the work   | to assess whether orders were executed well (judge)                  | to enable excellence through learning                                                                        |
-| others (non-bosses) are… | subordinates, expected to do as they're told                         | valued contributors — people with crucial knowledge and insight                                              |
-| why people speak up      | they don't — fear is sensible; think carefully about what you reveal | because it improves decision-making and execution                                                            |
+| others (non-bosses) are… | subordinates, expected to do as they're told                         | valued contributors - people with crucial knowledge and insight                                              |
+| why people speak up      | they don't - fear is sensible; think carefully about what you reveal | because it improves decision-making and execution                                                            |
 | result                   | interpersonal fear is rational → silence                             | psychological safety becomes necessary → voice                                                               |
 (source: amy edmondson - the fearless organization)
 
@@ -631,7 +631,7 @@ Advice must be taken seriously, but it's only advice. Advice does not give someo
 
 ### logging decisions
 
-> Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence—much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
+> Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
 
 #### why to keep a log
 - Constraints that shaped a decision get lost over time. A good log captures what was decided, who decided, when, and why.
@@ -651,7 +651,7 @@ Owning a decision doesn’t mean everyone must agree with it. It means making cl
 #### what to document
 > Transparency doesn't mean sharing every detail. Transparency means providing the context for the decisions we make.
 
-Document decisions that someone may later need to understand, question, or revisit—and whose reasoning won’t be obvious from the outcome alone.
+Document decisions that someone may later need to understand, question, or revisit - and whose reasoning won’t be obvious from the outcome alone.
 
 A short record is especially useful when a decision:
 
@@ -671,14 +671,14 @@ Keep the log somewhere the people affected can easily find it. Whoever owns the 
 
 Start with four things: **what was decided, who decided, when, and why**. A few sentences are often enough. Add constraints, alternatives, trade-offs, and people consulted when those details help explain the choice.
 
-For temporary decisions, say when—or under what conditions—they should be revisited. When a decision changes, preserve the earlier reasoning and link to the decision that replaces it. People should be able to see both what applies now and how we got here.
+For temporary decisions, say when - or under what conditions - they should be revisited. When a decision changes, preserve the earlier reasoning and link to the decision that replaces it. People should be able to see both what applies now and how we got here.
 
 Make it easy to contribute missing context or ask questions. Keep changes to the decision itself explicit, so editing the record doesn’t silently change what people have agreed to do.
 
 ```
 **Decision:** [short, descriptive title]
 
-**What:** What are we doing—or choosing not to do?
+**What:** What are we doing - or choosing not to do?
 **Who decided:** Person or group responsible; who can answer questions.
 **When:** Date of the decision.
 **Why:** The problem this addresses and why this option was chosen.
@@ -836,19 +836,19 @@ If you can't clearly articulate what behavior you're addressing, that's a sign t
 Have you identified the mitigating factors that may be driving the behavior? This is why it matters to know your people. Without a basic understanding of the personal or professional challenges they're facing, you can't know how those challenges are shaping their performance.
 
 **Who is benefiting from the feedback?**  
-There should be an obvious answer here. Feedback should benefit the organization, yes—but in the moment of delivery, it must benefit the recipient. Character assassinations aren't feedback. Frustrated outbursts aren't feedback, because the beneficiary isn't the recipient. Before delivering feedback, be sure you can say—with a sound mind—that the recipient is the primary beneficiary, and that none of this is driven by your own needs.
+There should be an obvious answer here. Feedback should benefit the organization, yes - but in the moment of delivery, it must benefit the recipient. Character assassinations aren't feedback. Frustrated outbursts aren't feedback, because the beneficiary isn't the recipient. Before delivering feedback, be sure you can say - with a sound mind - that the recipient is the primary beneficiary, and that none of this is driven by your own needs.
 
 **Is the feedback useful now?**  
-When you observe a notable behavior, follow up promptly—but that doesn't always mean delivering feedback on the spot. Some tense moments need to cool first. Still, don't let the moment pass entirely. Feedback loses impact with time and the association between act and consequence weakens.
+When you observe a notable behavior, follow up promptly - but that doesn't always mean delivering feedback on the spot. Some tense moments need to cool first. Still, don't let the moment pass entirely. Feedback loses impact with time and the association between act and consequence weakens.
 
 **Is the feedback real?**  
 Do you have an accurate, comprehensive understanding of the behavior you're targeting? Or have you made an assumption, inferred intent, skipped the benefit of the doubt? You may not have the full picture in advance, but feedback should avoid supposition and conjecture as much as possible.
 
 **Is the feedback cruel?**  
-You're not obligated to make feedback feel good—critical feedback often doesn't. It can dent the ego and wound. But it should never be cruel, never delivered with harm as the intent. There's a difference between tough feedback that hurts but develops, and feedback meant to leave a permanent scar.
+You're not obligated to make feedback feel good - critical feedback often doesn't. It can dent the ego and wound. But it should never be cruel, never delivered with harm as the intent. There's a difference between tough feedback that hurts but develops, and feedback meant to leave a permanent scar.
 
 **Is the feedback shared?**  
-Would your assessment come as no surprise to others familiar with the situation? Or are you alone in it? An outside opinion is a valuable sanity check—and if others are directly affected, it may be worth consulting them too.
+Would your assessment come as no surprise to others familiar with the situation? Or are you alone in it? An outside opinion is a valuable sanity check - and if others are directly affected, it may be worth consulting them too.
 ```
 
 #### other relevant topics
@@ -1045,7 +1045,7 @@ Shifts the conversation away from personal preferences and toward a shared goal.
 
 *"What am I missing?"*
 *"Where might I be wrong about this?"*
-*"I may have missed something here — what are you seeing?"*
+*"I may have missed something here - what are you seeing?"*
 These lower the risk of looking ignorant/incompetent by going first.
 
 *"What might we be missing?"*
@@ -1093,7 +1093,7 @@ A nod or silence may be the easiest response, especially when disagreeing feels 
 **The "gotcha" / interrogation**
 *"Why didn't you catch this?"*
 *"Who's responsible for this mess?"*
-Triggers self-protection and blame (the fundamental attribution error in action) — the fastest way to teach people to hide problems. → Better: "What did we learn from how this unfolded?" / "What in the system let this through?"
+Triggers self-protection and blame (the fundamental attribution error in action) - the fastest way to teach people to hide problems. → Better: "What did we learn from how this unfolded?" / "What in the system let this through?"
 
 **Quizzing people without making the purpose clear**
 *"Can anyone tell me what our Q3 target was?"* (when you're quizzing, not asking)
@@ -1101,7 +1101,7 @@ When a question feels like an exam, people may focus on avoiding a wrong answer.
 
 **The vague throwaway (no foothold)**
 *"Thoughts?" / "Any feedback?"*
-too broad to engage — a "powerful question" (World Café) channels attention and focuses inquiry; this does the opposite, so people default to "looks good." → Better: "What's the weakest part of this proposal?"
+too broad to engage - a "powerful question" (World Café) channels attention and focuses inquiry; this does the opposite, so people default to "looks good." → Better: "What's the weakest part of this proposal?"
 
 **The double-barrelled / loaded question**
 *"Why are we still using this broken process, and who approved it?"*
@@ -1117,10 +1117,10 @@ stacks multiple questions plus a buried accusation, so people answer the safest 
 
 Emergent facilitation sets up conditions for a group's direction to arise from participants rather than from a pre-built agenda, and let solutions emerge organically.
 #### what is it?
-You don't change a group by handing it answers — you change it by **shifting the conversation**. The idea is to turn passive attendees into owners, surface the intelligence already in the room, and work precisely where top-down planning fails: large groups, ambiguous problems, no single right answer.
+You don't change a group by handing it answers - you change it by **shifting the conversation**. The idea is to turn passive attendees into owners, surface the intelligence already in the room, and work precisely where top-down planning fails: large groups, ambiguous problems, no single right answer.
 
-- **Participant-led, not agenda-led** — the group sets the direction, so what emerges is theirs to carry.
-- **Generate ownership and commitment, not just ideas** — engagement is a *result* of being trusted to shape the outcome, not something you can demand.
+- **Participant-led, not agenda-led** - the group sets the direction, so what emerges is theirs to carry.
+- **Generate ownership and commitment, not just ideas** - engagement is a *result* of being trusted to shape the outcome, not something you can demand.
 - **Scale to large, diverse groups** and to adaptive challenges where the answer can't be pre-scripted.
 
 #### examples
@@ -1137,9 +1137,9 @@ The key question is how much participants can influence the outcome. A planned w
 | ------------------ | ------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
 | the answer         | lives in the room; surfaces through the process                    | already decided; the session delivers/ratifies it                                |
 | fixed in advance   | only the *question*                                                | the *conclusion*                                                                 |
-| facilitator's role | host — holds space                                                 | director — steers to the destination                                             |
+| facilitator's role | host - holds space                                                 | director - steers to the destination                                             |
 | what it produces   | ownership and commitment                                           | compliance and alignment                                                         |
-| best when          | the problem is *adaptive* — no known answer, needs buy-in to stick | the problem is *technical* — known answer, clear constraints, speed matters      |
+| best when          | the problem is *adaptive* - no known answer, needs buy-in to stick | the problem is *technical* - known answer, clear constraints, speed matters      |
 | main risk          | messy, unpredictable; no guaranteed output                         | manufactured consensus; people comply but don't commit; dissent goes underground |
 
 
@@ -1332,7 +1332,7 @@ Stable teams can provide continuity and established relationships. Teaming lets 
 
 ### people are doing the best they can with what they have
 
-> Struggles don’t necessarily reflect the absence of ability — often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
+> Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
 
 #### what we see and what we don't
 
@@ -1521,13 +1521,13 @@ We won't always be able to make work interesting or meaningful for everyone. But
 
 ##### resources
 
-- Daniel Pink — Drive
+- Daniel Pink - Drive
     
-- Mihaly Csikszentmihalyi — Flow
+- Mihaly Csikszentmihalyi - Flow
     
-- Simon Sinek — Leaders Eat Last
+- Simon Sinek - Leaders Eat Last
     
-- Peter Block & Peter Koestenbaum — Confronting Our Freedom
+- Peter Block & Peter Koestenbaum - Confronting Our Freedom
     
 - [Accountability](https://psychsafety.com/accountability/)
 

@@ -26,7 +26,7 @@ If you want people to stop raising concerns, admitting mistakes, disagreeing wit
     Retaliate against someone after they raise a concern, challenge a decision, report a problem, or give uncomfortable feedback. This naturally draws a lot of attention, so people learn what happens to people who speak up.
     
 2. **Invite honesty, then use it against people.**  
-    Ask people to be candid, vulnerable, or transparent—and later bring what they told you into performance conversations, promotion decisions, gossip, or arguments against them. This teaches people that invitations to openness are traps.
+    Ask people to be candid, vulnerable, or transparent - and later bring what they told you into performance conversations, promotion decisions, gossip, or arguments against them. This teaches people that invitations to openness are traps.
     
 3. **Treat disagreement as a character problem.**  
     Instead of engaging with what someone is saying, describe them as negative, difficult, unconstructive, not a team player, or lacking the right attitude. Once disagreement can damage someone's reputation, most people become very good at agreeing. 
@@ -56,7 +56,7 @@ If you want people to stop raising concerns, admitting mistakes, disagreeing wit
     Treat concerns as one person's personal issue even when several people share them. Separate people who compare notes, insist feedback be raised individually, and avoid mechanisms that reveal patterns. A lone dissenter is much easier to dismiss than a shared concern.
     
 12. **Keep important decisions mysterious.**  
-    Announce outcomes without explaining the constraints, reasoning, trade-offs, or who actually made the decision. When people cannot understand why things happen, they fill the gaps themselves—and usually become more cautious about challenging whatever invisible process produced them.
+    Announce outcomes without explaining the constraints, reasoning, trade-offs, or who actually made the decision. When people cannot understand why things happen, they fill the gaps themselves - and usually become more cautious about challenging whatever invisible process produced them.
     
 13. **Never admit that you were wrong.**  
     Defend your original decision, reinterpret what happened, quietly change direction, or blame execution. An apology without repairing the consequences works particularly well: it preserves the appearance of accountability while teaching people that nothing materially changes.
@@ -70,7 +70,7 @@ If you want people to stop raising concerns, admitting mistakes, disagreeing wit
 
 The important thing is that **you don't have to do all of these**.
 
-A few highly visible incidents can outweigh dozens of invitations to "speak freely." People learn psychological safety primarily from what actually happens after someone takes an interpersonal risk—not from what the company says its culture is.
+A few highly visible incidents can outweigh dozens of invitations to "speak freely." People learn psychological safety primarily from what actually happens after someone takes an interpersonal risk - not from what the company says its culture is.
 
 And because power amplifies behavior, a lead does not need to personally punish everyone. If one person gets burned and everyone else sees it, the lesson scales automatically:
 

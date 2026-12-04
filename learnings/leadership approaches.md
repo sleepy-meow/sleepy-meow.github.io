@@ -26,11 +26,11 @@ The more creativity and innovation are required to achieve a goal, the more this
 
 | dimension                | default frame                                                        | reframe                                                                                                      |
 | ------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| the boss has…            | the answers                                                          | direction to set — but not all the answers (the work is uncertain)                                           |
+| the boss has…            | the answers                                                          | direction to set - but not all the answers (the work is uncertain)                                           |
 | the boss's job           | to give orders / direct                                              | to set direction, then invite input to clarify and improve it, and create conditions for continuous learning |
 | stance toward the work   | to assess whether orders were executed well (judge)                  | to enable excellence through learning                                                                        |
-| others (non-bosses) are… | subordinates, expected to do as they're told                         | valued contributors — people with crucial knowledge and insight                                              |
-| why people speak up      | they don't — fear is sensible; think carefully about what you reveal | because it improves decision-making and execution                                                            |
+| others (non-bosses) are… | subordinates, expected to do as they're told                         | valued contributors - people with crucial knowledge and insight                                              |
+| why people speak up      | they don't - fear is sensible; think carefully about what you reveal | because it improves decision-making and execution                                                            |
 | result                   | interpersonal fear is rational → silence                             | psychological safety becomes necessary → voice                                                               |
 
 ---

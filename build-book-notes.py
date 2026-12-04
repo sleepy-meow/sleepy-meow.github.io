@@ -38,11 +38,11 @@ WIKI_RE = re.compile(r"!?\[\[(?:[^\]|#]*/)?([^\]|#/]+)(?:#[^\]|]*)?(?:\|([^\]]*)
 
 def load_combined():
     """Import build-combined.py for its helpers. It can't be imported by
-    name — the hyphen isn't a legal identifier — so it's loaded from its path."""
+    name - the hyphen isn't a legal identifier - so it's loaded from its path."""
     path = os.path.join(ROOT, "build-combined.py")
     spec = importlib.util.spec_from_file_location("build_combined", path)
     if spec is None or spec.loader is None:
-        raise SystemExit(f"can't load {path} — is it still next to this script?")
+        raise SystemExit(f"can't load {path} - is it still next to this script?")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -109,7 +109,7 @@ def main() -> None:
     args = ap.parse_args()
 
     if not os.path.isdir(args.src):
-        raise SystemExit(f"{args.src} not found — nothing to combine.")
+        raise SystemExit(f"{args.src} not found - nothing to combine.")
     notes = find_notes(args.src)
     if not notes:
         raise SystemExit(f"no notes in {args.src}.")
@@ -118,7 +118,7 @@ def main() -> None:
     out_path = os.path.abspath(args.output)
     with open(out_path, "w", encoding="utf-8") as fh:
         fh.write(text)
-    print(f"Wrote {os.path.relpath(out_path, ROOT)} — {len(notes)} note(s), "
+    print(f"Wrote {os.path.relpath(out_path, ROOT)} - {len(notes)} note(s), "
           f"{len(text.split())} words.")
 
 

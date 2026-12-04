@@ -37,10 +37,10 @@ Even when none of the available choices are attractive, saying *“I had no choi
 
 Read together, the books create a useful tension.
 
-_Moral Mazes_ prevents _Confronting Our Freedom_ from becoming naïve or victim-blaming. People make choices, but they do not make them under equal conditions. Refusing, dissenting or leaving may carry serious financial and social consequences—especially after your identity and standard of living have become dependent on the organization.
+_Moral Mazes_ prevents _Confronting Our Freedom_ from becoming naïve or victim-blaming. People make choices, but they do not make them under equal conditions. Refusing, dissenting or leaving may carry serious financial and social consequences - especially after your identity and standard of living have become dependent on the organization.
 
 _Confronting Our Freedom_ prevents _Moral Mazes_ from becoming fatalistic. Institutional incentives may explain why people compromise their values, but they do not make those compromises inevitable or remove personal responsibility for them.
 
-Freedom in this sense does not mean having unlimited options or being able to fix the organization by yourself. It means recognizing the choices that remain and deciding consciously what you are—and are not—willing to exchange for another step up the ladder.
+Freedom in this sense does not mean having unlimited options or being able to fix the organization by yourself. It means recognizing the choices that remain and deciding consciously what you are - and are not - willing to exchange for another step up the ladder.
 
 Seen this way, career success might mean more than accumulating status. It might also mean preserving your capacity to disagree, refuse, leave and remain someone whose values are not determined entirely by the institution employing you.

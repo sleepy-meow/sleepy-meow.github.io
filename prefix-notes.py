@@ -4,7 +4,7 @@
 The vault wants its notes to read in the order the page index lists them, so
 push-learnings.sh renames them "<section>.<position> <name>.md" on the way in
 ("1.1 introduction.md"). pull-learnings.sh takes the prefixes back off, so the
-repo copy — which the website orders from the index itself — stays clean.
+repo copy - which the website orders from the index itself - stays clean.
 
 Both modes write into a staging folder and leave the source untouched; the
 sync scripts then mirror that folder with rsync.
@@ -23,7 +23,7 @@ import shutil
 import sys
 
 PREFIX = re.compile(r"^\d+\.\d+ ")
-# [[target]], [[target|alias]], [[target#heading]] — target is group 2.
+# [[target]], [[target|alias]], [[target#heading]] - target is group 2.
 LINK = re.compile(r"(!?\[\[)([^\]|#]+)")
 
 

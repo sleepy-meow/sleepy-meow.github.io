@@ -14,15 +14,15 @@ It's hard for anyone to do their best work when they're afraid.
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
 
 ## What a safe environment looks like
-Speaking up is received with appreciation and curiosity, and engaging in meaningful dialogue doesn't require profound courage or encouragement. There's plenty of debate, questions, admitting mistakes early, half-formed ideas and suggestions, challenging each others thinking, and disagreeing openly. Bad news travels up fast, leaders listen and the speaker feels genuinely heard. Feedback is about the work, not the person.
+Speaking up is received with appreciation and curiosity, and engaging in meaningful dialogue doesn't require profound courage or encouragement. There's plenty of debate, questions, admitting mistakes early, half-formed ideas and suggestions, challenging each others thinking, and disagreeing openly, and bad news travels up fast.
 
-## Red flags of an unsafe environment
+## Red flags 
 Everyone is just very "nice", spicy topics are avoided or met with silence, the same few people talk all the time in meetings, reaching fast consensus with no dissent. Concerns come up in the hallway instead of meetings. Bad news gets watered down upwards, and people seem to be walking around on eggshells.
 
 # What causes the fear
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
-> Hierarchy — or, more specifically, the fear it can create when not handled well — reduces psychological safety.
+> Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety.
 
 The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become. This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
 

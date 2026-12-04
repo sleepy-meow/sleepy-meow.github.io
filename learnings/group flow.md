@@ -30,7 +30,7 @@ when all participants play an equal role in the collective creation of the final
 
 > [!EXAMPLE] wikipedia: [flow (psychology)](<https://en.wikipedia.org/wiki/Flow_(psychology)>)
 
-> [!EXAMPLE] article: [Flow at Workplace — How to incorporate an environment which is conducive to Flow](https://medium.com/@arjunvijeth/flow-at-workplace-how-organization-could-incorporate-an-environment-which-is-conducive-to-flow-80e7788b66d3)
+> [!EXAMPLE] article: [Flow at Workplace - How to incorporate an environment which is conducive to Flow](https://medium.com/@arjunvijeth/flow-at-workplace-how-organization-could-incorporate-an-environment-which-is-conducive-to-flow-80e7788b66d3)
 
 > [!TIP] Daniel Coyle - Flourish
 

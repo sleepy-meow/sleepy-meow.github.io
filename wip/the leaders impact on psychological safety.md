@@ -27,28 +27,28 @@ The four following concerns powerfully shape our willingness to speak up:
 - ﻿﻿**Being seen as negative**: The risk of being seen as negative often stops people from critically evaluating things. People often believe that critiquing others' performance will make them seem overly critical or hard to work with. Bad news also rarely travels well up the hierarchy.
 - ﻿﻿**Being seen as disruptive**: Fearful of disrupting or imposing upon others' time, people avoid seeking feedback, information, or help.
 
-People are naturally averse to losing standing — so high safety isn't the absence of that instinct, it's an environment that keeps overriding it. 
+People are naturally averse to losing standing - so high safety isn't the absence of that instinct, it's an environment that keeps overriding it. 
 %%
 ## when it's eroding, find the cause
 
-Psychological safety is an accumulation of evidence, so when it drops, something changed the evidence. Erosion is caused, not spontaneous — and treating the symptom skips the only question that matters: *what made silence the smart choice?*
+Psychological safety is an accumulation of evidence, so when it drops, something changed the evidence. Erosion is caused, not spontaneous - and treating the symptom skips the only question that matters: *what made silence the smart choice?*
 
-> You can't restore safety you can't explain the loss of. The first move isn't a new ritual or a pep talk about candor — it's an honest diagnosis of what changed. Fix the cause, then let consistent behaviour re-accumulate the evidence.
+> You can't restore safety you can't explain the loss of. The first move isn't a new ritual or a pep talk about candor - it's an honest diagnosis of what changed. Fix the cause, then let consistent behaviour re-accumulate the evidence.
 
-Silence is a lagging indicator. By the time the room goes quiet, the cause has been operating a while — people update fast on bad evidence and slow on good.
+Silence is a lagging indicator. By the time the room goes quiet, the cause has been operating a while - people update fast on bad evidence and slow on good.
 
 Reframe the question. Not "why won't they speak up?", but "what makes not-speaking rational right now?" Their calculator started returning a different answer. Find what changed the inputs:
-- Who recently spoke up, admitted a mistake, or challenged something — and what visibly happened to them?
-- What changed in the stakes? A reorg, layoffs, a missed target, a new deadline — anything spiking the fear of losing standing raises the cost of every risk.
+- Who recently spoke up, admitted a mistake, or challenged something - and what visibly happened to them?
+- What changed in the stakes? A reorg, layoffs, a missed target, a new deadline - anything spiking the fear of losing standing raises the cost of every risk.
 - What changed in the room? A new senior presence, a leadership change, a steeper power gradient, more ambiguity about who decides.
 
 If the whole team went cautious, look for a systemic cause everyone witnessed. If a teammate suddenly became more hesitant and withdrawn than usual, get curious rather than assume.
 
-Put yourself at the top of the suspect list. The most common cause is the leader's own behaviour — and the hardest to see, because power dulls the empathy you'd need to notice it. 
+Put yourself at the top of the suspect list. The most common cause is the leader's own behaviour - and the hardest to see, because power dulls the empathy you'd need to notice it. 
 
-Move fast — caution is contagious, and each quiet meeting becomes evidence for the next. Predictability is expensive to rebuild and cheap to protect.
+Move fast - caution is contagious, and each quiet meeting becomes evidence for the next. Predictability is expensive to rebuild and cheap to protect.
 
-> Eroded safety is an open door for power. Voice is the check on unchecked power; fear removes it. A frightened, isolated, silenced group can't compare notes, can't form a united front, and can't get bad news to the people who could intervene — so an opportunist consolidates uncontested. Worse, the grab and the erosion reinforce each other: low safety enables the grab, and the grab manufactures more fear. This is why psychological safety is a safeguard against power abuse, not just a driver of innovation — and why it has to be built before it's needed, because once it's gone, the tool you'd use to resist is already offline.
+> Eroded safety is an open door for power. Voice is the check on unchecked power; fear removes it. A frightened, isolated, silenced group can't compare notes, can't form a united front, and can't get bad news to the people who could intervene - so an opportunist consolidates uncontested. Worse, the grab and the erosion reinforce each other: low safety enables the grab, and the grab manufactures more fear. This is why psychological safety is a safeguard against power abuse, not just a driver of innovation - and why it has to be built before it's needed, because once it's gone, the tool you'd use to resist is already offline.
 
 ## the vacuum test
 
@@ -56,14 +56,14 @@ Move fast — caution is contagious, and each quiet meeting becomes evidence for
 
 A leadership gap is the moment safety gets stress-tested, because a vacuum invites someone to fill it. Whether that's a rescue or a capture depends almost entirely on the safety already banked.
 
-- **High safety holds the line.** The group can surface concerns, and *evaluate the newcomer's behaviour out loud* — leaving no darkness to operate in, and a genuine steward gets tested fairly and trusted quickly. The culture keeps running without its author. A resilient culture survives the person who built it.
+- **High safety holds the line.** The group can surface concerns, and *evaluate the newcomer's behaviour out loud* - leaving no darkness to operate in, and a genuine steward gets tested fairly and trusted quickly. The culture keeps running without its author. A resilient culture survives the person who built it.
 - **Low safety is a wide-open door.** An already-isolated, silent group offers no check. Whoever swoops in gets to define reality unchallenged, and if they're self-serving they consolidate before anyone dares compare notes. Nobody can form a united front, so the grab looks like consensus.
 
 Two things make the transition itself especially dangerous:
 
-**It's a spike of ambiguity — right when it's most costly.** Who decides now? What are the new rules? Ambiguity is a top killer of safety (people go quiet to stay safe), so the calculus of voice tips toward silence exactly when scrutiny of the newcomer matters most.
+**It's a spike of ambiguity - right when it's most costly.** Who decides now? What are the new rules? Ambiguity is a top killer of safety (people go quiet to stay safe), so the calculus of voice tips toward silence exactly when scrutiny of the newcomer matters most.
 
-**It reveals whether safety was *built* or merely *borrowed*.** Safety that lived only in one good leader's personal behaviour is a form of the dangerous gap — it feels real until they're gone, then evaporates, and the group finds out the hard way that it was never structural. Safety built into norms, structures, and distributed decision-making outlives any individual.
+**It reveals whether safety was *built* or merely *borrowed*.** Safety that lived only in one good leader's personal behaviour is a form of the dangerous gap - it feels real until they're gone, then evaporates, and the group finds out the hard way that it was never structural. Safety built into norms, structures, and distributed decision-making outlives any individual.
 
 **The defence is to make yourself redundant.** If the culture only works while you're in the room, you *are* the bus factor. This is why *"the goal of leadership is to produce more leaders, not followers"*: every person you develop into someone who can hold the tone, make the call, and keep voice alive is one more point of resilience, and one less way for the whole thing to hinge on you.
 
@@ -90,7 +90,7 @@ words of interest and availability:
 
 # a leaders checklist for psychological safety
 **Setting the Stage**
-- pointing out that small failures are the currency of improvement — that you can't get something new "right the first time"
+- pointing out that small failures are the currency of improvement - that you can't get something new "right the first time"
 - articulating clearly *why our work matters, and for whom*
 - Even if it seems obvious, talking about *what's at stake*
 

@@ -14,7 +14,7 @@ Shifts the conversation away from personal preferences and toward a shared goal.
 
 *"What am I missing?"*
 *"Where might I be wrong about this?"*
-*"I may have missed something here — what are you seeing?"*
+*"I may have missed something here - what are you seeing?"*
 These lower the risk of looking ignorant/incompetent by going first.
 
 *"What might we be missing?"*
@@ -62,7 +62,7 @@ A nod or silence may be the easiest response, especially when disagreeing feels 
 **The "gotcha" / interrogation**
 *"Why didn't you catch this?"*
 *"Who's responsible for this mess?"*
-Triggers self-protection and blame (the fundamental attribution error in action) — the fastest way to teach people to hide problems. → Better: "What did we learn from how this unfolded?" / "What in the system let this through?"
+Triggers self-protection and blame (the fundamental attribution error in action) - the fastest way to teach people to hide problems. → Better: "What did we learn from how this unfolded?" / "What in the system let this through?"
 
 **Quizzing people without making the purpose clear**
 *"Can anyone tell me what our Q3 target was?"* (when you're quizzing, not asking)
@@ -70,7 +70,7 @@ When a question feels like an exam, people may focus on avoiding a wrong answer.
 
 **The vague throwaway (no foothold)**
 *"Thoughts?" / "Any feedback?"*
-too broad to engage — a "powerful question" (World Café) channels attention and focuses inquiry; this does the opposite, so people default to "looks good." → Better: "What's the weakest part of this proposal?"
+too broad to engage - a "powerful question" (World Café) channels attention and focuses inquiry; this does the opposite, so people default to "looks good." → Better: "What's the weakest part of this proposal?"
 
 **The double-barrelled / loaded question**
 *"Why are we still using this broken process, and who approved it?"*

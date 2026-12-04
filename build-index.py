@@ -110,7 +110,7 @@ def folder_note_order(path: str):
         links = re.findall(r"\[\[([^\]|#]+)", s)
         for l in links:
             targets.append(l.strip().lower())
-        # Whatever remains after removing links and list markers — if there's
+        # Whatever remains after removing links and list markers - if there's
         # real text, this isn't a pure index/folder note.
         rest = re.sub(r"\[\[[^\]]*\]\]", "", s)
         rest = re.sub(r"^[-*+]|\d+[.)]", "", rest).strip()
@@ -129,7 +129,7 @@ def order_files(files: list, order: list) -> None:
 
 
 def strip_comments(text: str) -> str:
-    """Remove Obsidian %%comments%% — paired, and an unclosed %% to the end."""
+    """Remove Obsidian %%comments%% - paired, and an unclosed %% to the end."""
     text = re.sub(r"%%[\s\S]*?%%", "", text)
     return re.sub(r"%%[\s\S]*$", "", text)
 
@@ -165,7 +165,7 @@ def folders_from_index(index_path: str, notes: dict):
     (resolved against `notes`, unresolved links skipped). Trailing markers set
     a page's state for the site's sidebar switches: "?" → "draft": true (work
     in progress, greyed out), "!!" → "done": true (finished, the only ones
-    shown by default), "!!!" → "done" plus "star": true (a highlight — done,
+    shown by default), "!!!" → "done" plus "star": true (a highlight - done,
     and called out in colour). Markers combine, so "!! ?" is a done page still
     marked as a draft. Returns None if the file can't be read.
     """
@@ -196,7 +196,7 @@ def folders_from_index(index_path: str, notes: dict):
             if "?" in marker:
                 entry["draft"] = True
             bangs = marker.count("!")
-            if bangs >= 3:              # "!!!" — done, and highlighted
+            if bangs >= 3:              # "!!!" - done, and highlighted
                 entry["done"] = True
                 entry["star"] = True
             elif bangs == 2:
@@ -299,7 +299,7 @@ def write_manifest(folders, landing) -> None:
         f.write("\n")
 
     total = sum(len(fo["files"]) for fo in folders)
-    print(f"Wrote files.json — {len(folders)} folder(s), {total} file(s).")
+    print(f"Wrote files.json - {len(folders)} folder(s), {total} file(s).")
 
 
 if __name__ == "__main__":

@@ -2,10 +2,10 @@
 
 Emergent facilitation sets up conditions for a group's direction to arise from participants rather than from a pre-built agenda, and let solutions emerge organically.
 # what is it?
-You don't change a group by handing it answers — you change it by **shifting the conversation**. The idea is to turn passive attendees into owners, surface the intelligence already in the room, and work precisely where top-down planning fails: large groups, ambiguous problems, no single right answer.
+You don't change a group by handing it answers - you change it by **shifting the conversation**. The idea is to turn passive attendees into owners, surface the intelligence already in the room, and work precisely where top-down planning fails: large groups, ambiguous problems, no single right answer.
 
-- **Participant-led, not agenda-led** — the group sets the direction, so what emerges is theirs to carry.
-- **Generate ownership and commitment, not just ideas** — engagement is a *result* of being trusted to shape the outcome, not something you can demand.
+- **Participant-led, not agenda-led** - the group sets the direction, so what emerges is theirs to carry.
+- **Generate ownership and commitment, not just ideas** - engagement is a *result* of being trusted to shape the outcome, not something you can demand.
 - **Scale to large, diverse groups** and to adaptive challenges where the answer can't be pre-scripted.
 
 # examples
@@ -22,9 +22,9 @@ The key question is how much participants can influence the outcome. A planned w
 | ------------------ | ------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
 | the answer         | lives in the room; surfaces through the process                    | already decided; the session delivers/ratifies it                                |
 | fixed in advance   | only the *question*                                                | the *conclusion*                                                                 |
-| facilitator's role | host — holds space                                                 | director — steers to the destination                                             |
+| facilitator's role | host - holds space                                                 | director - steers to the destination                                             |
 | what it produces   | ownership and commitment                                           | compliance and alignment                                                         |
-| best when          | the problem is *adaptive* — no known answer, needs buy-in to stick | the problem is *technical* — known answer, clear constraints, speed matters      |
+| best when          | the problem is *adaptive* - no known answer, needs buy-in to stick | the problem is *technical* - known answer, clear constraints, speed matters      |
 | main risk          | messy, unpredictable; no guaranteed output                         | manufactured consensus; people comply but don't commit; dissent goes underground |
 
 

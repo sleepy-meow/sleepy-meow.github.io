@@ -77,13 +77,13 @@ A useful disagreement helps people understand what matters, examine their assump
 
 It helps to assume you will be misunderstood at least once, and to treat checking as a normal part of the conversation rather than a sign it's going badly.
 
-> “Communication usually fails, except by accident.” — [Wiio's law](https://en.wikipedia.org/wiki/Wiio%27s_laws)
+> “Communication usually fails, except by accident.” - [Wiio's law](https://en.wikipedia.org/wiki/Wiio%27s_laws)
 
 # before a difficult conversation
 
 - **Work out what the disagreement is about.** Is it about the work itself, how decisions are made, or how people have treated each other? These can overlap. A debate about a deadline may also involve broken trust or unclear responsibilities.
 - **Know what you want from the conversation.** What needs to be understood, decided, or repaired? “Convince them I'm right” leaves little room to learn anything.
-- **Separate what happened from the story you're telling yourself.** What did you actually see or hear? What have you inferred about the other person's intentions? The further you move from observable behaviour towards motive, the easier it is to mistake an interpretation for a fact — see [[clear is kind]].
+- **Separate what happened from the story you're telling yourself.** What did you actually see or hear? What have you inferred about the other person's intentions? The further you move from observable behaviour towards motive, the easier it is to mistake an interpretation for a fact - see [[clear is kind]].
 - **Work out what your part is.** What did you contribute to the situation, including by staying quiet about it until now? It's rare to be entirely outside a disagreement you're in, and arriving with an answer to this makes the rest of the conversation easier to have.
 
 > “You were quiet in that meeting, and the story I'm telling myself is that you were unhappy about the sprint split. How did you see it?”
@@ -105,7 +105,7 @@ The invitation only works if you're willing to hear a different explanation.
    Strong feeling is not the problem, and treating it as the problem is how concerns get dismissed. Specific behaviour is fair to address: “Being angry is okay. Yelling is not okay.” / “The emotion is okay. Interrupting and put-downs are not okay.” This also works on yourself.
 
 5. **Slow down when listening becomes difficult.**  
-   The signs usually show up in your body before they show up in your argument: hot face, tight chest, dry mouth, arms folded. Later, you'll notice you're interrupting, repeating yourself, or rehearsing your reply. Either way, pause. “I'm getting wound up and I'm not listening well. Can we take ten minutes and come back?” Four counts in, hold for four, four out, hold for four, until you can think again. Agree when to return so the pause doesn't become avoidance — and so the ten minutes don't turn into the meeting after the meeting.
+   The signs usually show up in your body before they show up in your argument: hot face, tight chest, dry mouth, arms folded. Later, you'll notice you're interrupting, repeating yourself, or rehearsing your reply. Either way, pause. “I'm getting wound up and I'm not listening well. Can we take ten minutes and come back?” Four counts in, hold for four, four out, hold for four, until you can think again. Agree when to return so the pause doesn't become avoidance - and so the ten minutes don't turn into the meeting after the meeting.
 
 6. **Agree on what happens next.**  
    What is settled, what is still disputed, and what would help resolve it? That might be more information, a small experiment, or a decision by the person responsible. Be clear about who will do what and when you'll follow up. See [[a decison making process]] and [[logging decisions]].
@@ -123,7 +123,7 @@ The invitation only works if you're willing to hear a different explanation.
 **Listening leaves you free to make up your own mind.** You can take someone's perspective seriously, change your view where it makes sense, and still disagree.
 
 > “I'm brave enough to listen. I don't have to take it all in or add it to my load, but I'm brave enough to listen.”
-> — Brené Brown, [*Dare to Lead*](https://brenebrown.com/book/dare-to-lead/)
+> \- Brené Brown, [*Dare to Lead*](https://brenebrown.com/book/dare-to-lead/)
 
 # what not to do
 
@@ -140,17 +140,17 @@ The invitation only works if you're willing to hear a different explanation.
 
 # practise before the stakes are high
 
-Make disagreement part of ordinary work: compare approaches, invite objections, and show that changing your mind is acceptable. A playful debate about pineapple on pizza builds the mechanics — making a case, hearing an objection, giving a point away. Only the everyday response to real disagreement shows whether speaking honestly is welcome.
+Make disagreement part of ordinary work: compare approaches, invite objections, and show that changing your mind is acceptable. A playful debate about pineapple on pizza builds the mechanics - making a case, hearing an objection, giving a point away. Only the everyday response to real disagreement shows whether speaking honestly is welcome.
 
 # useful books
 
-> [!TIP] Priya Parker — [The Art of Fighting: The Transformative Power of Conflict](https://www.penguin.co.uk/books/482052/the-art-of-fighting-by-parker-priya/9780241830956)
+> [!TIP] Priya Parker - [The Art of Fighting: The Transformative Power of Conflict](https://www.penguin.co.uk/books/482052/the-art-of-fighting-by-parker-priya/9780241830956)
 
-> [!TIP] Patterson, Grenny, McMillan & Switzler — [Crucial Conversations: Tools for Talking When Stakes Are High](https://cruciallearning.com/books/crucial-conversations-book/)
+> [!TIP] Patterson, Grenny, McMillan & Switzler - [Crucial Conversations: Tools for Talking When Stakes Are High](https://cruciallearning.com/books/crucial-conversations-book/)
 
-> [!TIP] Oren Jay Sofer — [Say What You Mean](https://www.orenjaysofer.com/book) (mindful nonviolent communication, active listening, and common humanity)
+> [!TIP] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book) (mindful nonviolent communication, active listening, and common humanity)
 
-> [!TIP] Brené Brown — [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) (courage, vulnerability, and the tools quoted above)
+> [!TIP] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) (courage, vulnerability, and the tools quoted above)
 
 
 separate needs (see [[universal human needs]]) vs wants

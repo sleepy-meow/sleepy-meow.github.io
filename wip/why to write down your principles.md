@@ -25,13 +25,13 @@ _Why it’s unactionable:_ It doesn’t specify what should be shared, when peop
 
 **Context:** Decisions often affect people who were not involved in making them. Sharing only the final outcome can create confusion and prevent useful input.
 
-**Explanation:** Transparency means communicating the problem, constraints, decision-maker, and opportunities for input—not involving everyone in every decision. Ask for feedback early enough for it to matter, then explain the final decision and its reasoning.
+**Explanation:** Transparency means communicating the problem, constraints, decision-maker, and opportunities for input - not involving everyone in every decision. Ask for feedback early enough for it to matter, then explain the final decision and its reasoning.
 
 **Examples:**
-Before changing a team workflow, share the problem and proposed approach with the people who use it. If a decision must be made urgently, make it—but explain the reasoning afterward. If information is confidential, say what cannot be shared and why rather than pretending the process is fully open.
+Before changing a team workflow, share the problem and proposed approach with the people who use it. If a decision must be made urgently, make it - but explain the reasoning afterward. If information is confidential, say what cannot be shared and why rather than pretending the process is fully open.
 
 # integrity
-> Only establish principles you genuinely intend to follow. Integrity matters: principles aren’t meant to please everyone, but to create clarity and alignment. Some healthy controversy is valuable—if they don’t spark discussion, they may not be pointed enough.
+> Only establish principles you genuinely intend to follow. Integrity matters: principles aren’t meant to please everyone, but to create clarity and alignment. Some healthy controversy is valuable - if they don’t spark discussion, they may not be pointed enough.
 
 %%
 > If we as leaders of our own company can not follow our own principles, then we will destroy the trust of the teams and it would destroy our culture.

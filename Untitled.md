@@ -117,4 +117,4 @@ Bring relevant discussions and decisions into shared spaces where affected peopl
     
 - Daniel Coyle - _The Culture Playbook_: practical exercises and behaviors for building healthier team cultures.
     
-- Amy Edmondson - _The Fearless Organization**_ — understanding why psychological safety matters and how leaders influence it.
+- Amy Edmondson - _The Fearless Organization**_ - understanding why psychological safety matters and how leaders influence it.

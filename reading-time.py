@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Estimate reading time for the notes the site actually shows.
 
-Reads files.json — the same manifest the sidebar is built from — so the set
+Reads files.json - the same manifest the sidebar is built from - so the set
 of pages and their order match what a reader sees. Pages marked "?" in the
 page index ("draft": true, the very-WIP ones hidden behind the sidebar
 switch) are left out unless you ask for them.

@@ -1,10 +1,10 @@
-> Struggles don’t necessarily reflect the absence of ability — often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
+> Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
 
 # what we see and what we don't
 
 It's easy to compare people's outcomes without considering the circumstances under which they were achieved. We see what someone produced, but rarely everything they had to navigate to produce it.
 
-Two people achieving the same result may have expended vastly different amounts of effort. Similarly, a difference in performance doesn't necessarily reflect a difference in ability or motivation.
+Two people achieving the same result may have expended vastly different amounts of effort. A difference in performance doesn't necessarily reflect a difference in ability or motivation.
 
 Someone may be working with less information, less support, conflicting expectations, difficult personal circumstances, or an unsafe environment that is taking up 99% of their brain capacity.
 

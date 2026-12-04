@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Combine every note listed in the page index into a single markdown file.
 
-Reads `page index.md` — the same note that defines the sidebar — and stitches
+Reads `page index.md` - the same note that defines the sidebar - and stitches
 its pages together in index order, keeping the index's "# heading" lines as
 section headings. `landing page.md` goes in first, as the site's welcome page
 does. Useful for printing, exporting, or handing the whole thing to something
 that wants one file.
 
 Only finished pages go in: an entry needs the "!!" (or "!!!") marker, and one
-also marked "?" is still a work in progress and is left out — the same set the
+also marked "?" is still a work in progress and is left out - the same set the
 site shows before you flip its "very WIP" switch. Entries commented out with
 %%…%% are skipped, and %%…%% inside a note is dropped from its body.
 (For the WIP pages as well, run build-combined-wip.py, which reuses this one.)
@@ -25,7 +25,7 @@ and an HTML comment naming the note it came from.
   python3 build-combined.py --no-landing    # skip the landing page
   python3 build-combined.py --all           # every indexed page, WIP included
 
-Nothing here touches files.json or the site — run build-index.py for that.
+Nothing here touches files.json or the site - run build-index.py for that.
 """
 import argparse
 import os
@@ -54,15 +54,15 @@ RULE = "---"
 SECTION_LEVEL = 2
 NOTE_LEVEL = SECTION_LEVEL + 1
 MAX_LEVEL = 6
-# The landing page has no heading of its own — the document title is its
-# heading — so its own headings only drop far enough to sit under that.
+# The landing page has no heading of its own - the document title is its
+# heading - so its own headings only drop far enough to sit under that.
 LANDING_LEVEL = SECTION_LEVEL - 1
 
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*)$")
 FENCE_RE = re.compile(r"^\s*(```|~~~)")
 # Index entry: [[note]] or [[note|alias]] plus its trailing state markers.
 # Markers combine and can be spaced freely ("!! ?"), so the whole run is
-# captured and read as a set — matching how build-index.py reads them.
+# captured and read as a set - matching how build-index.py reads them.
 ENTRY_RE = re.compile(r"\[\[([^\]|#]+)[^\]]*\]\][ \t]*((?:[!?][ \t]*)*)")
 # Obsidian embeds and links, as index.html's renderer understands them.
 EMBED_RE = re.compile(r"!\[\[([^\]|]+)(?:\|([^\]]*))?\]\]")
@@ -70,7 +70,7 @@ LINK_RE = re.compile(r"(?<!!)\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|([^\]]*))?\]\]")
 
 
 def strip_comments(text: str) -> str:
-    """Remove Obsidian %%comments%% — paired, and an unclosed %% to the end."""
+    """Remove Obsidian %%comments%% - paired, and an unclosed %% to the end."""
     text = re.sub(r"%%[\s\S]*?%%", "", text)
     return re.sub(r"%%[\s\S]*$", "", text)
 
@@ -147,12 +147,12 @@ def find_special(name: str):
 # Which pages to take, read off an index entry's trailing markers. These are
 # the site's sidebar switches: "!!"/"!!!" is finished, "?" is a draft.
 def keep_done(marker: str) -> bool:
-    """Finished pages only — what the site shows by default."""
+    """Finished pages only - what the site shows by default."""
     return marker.count("!") >= 2 and "?" not in marker
 
 
 def keep_done_or_wip(marker: str) -> bool:
-    """Finished pages plus the drafts — the site's "very WIP" view."""
+    """Finished pages plus the drafts - the site's "very WIP" view."""
     return marker.count("!") >= 2
 
 
@@ -167,7 +167,7 @@ def parse_index(index_path: str, notes: dict, keep=keep_done):
     "# heading" lines open a section; the [[wikilinks]] under it are its pages,
     in order. Unresolved links and repeats are reported and skipped.
 
-    `keep` decides which pages make it in, from an entry's trailing markers —
+    `keep` decides which pages make it in, from an entry's trailing markers - 
     by default the finished ones, matching what the site shows before its
     "very WIP" switch is flipped. Entries inside %%…%% are gone before this
     runs, so they never appear either.
@@ -280,9 +280,9 @@ def render_body(path: str, title: str, shift: int, assets: dict,
     body, missing_links = convert_links(body, anchors)
 
     for name in missing_imgs:
-        warnings.append(f"{title}: image not found — {name}")
+        warnings.append(f"{title}: image not found - {name}")
     for name in sorted(set(missing_links)):
-        warnings.append(f"{title}: link to a page outside the index — [[{name}]]")
+        warnings.append(f"{title}: link to a page outside the index - [[{name}]]")
 
     return shift_headings(body, shift).strip()
 
@@ -307,12 +307,12 @@ def build(sections, assets, out_dir: str, toc: bool, landing=None) -> tuple:
     parts = [f"# {TITLE}", ""]
 
     def add_rule():
-        """A rule between top-level chunks — skipped while we're still right
+        """A rule between top-level chunks - skipped while we're still right
         under the title, or if the last chunk already ended with one."""
         if parts[-2:] not in ([f"# {TITLE}", ""], [RULE, ""]):
             parts.extend([RULE, ""])
 
-    # The landing page opens the document, the way it opens the site — under
+    # The landing page opens the document, the way it opens the site - under
     # the title, above the contents, with no heading of its own.
     if landing:
         body = render_body(landing, title_from(os.path.basename(landing)),
@@ -349,7 +349,7 @@ def build(sections, assets, out_dir: str, toc: bool, landing=None) -> tuple:
 def main(keep=keep_done, default_output: str = DEFAULT_OUTPUT,
          description: str = __doc__) -> None:
     """Run the combine. `keep` and `default_output` let a sibling script reuse
-    all of this with a different set of pages — see build-combined-wip.py."""
+    all of this with a different set of pages - see build-combined-wip.py."""
     ap = argparse.ArgumentParser(description=description,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("-o", "--output", default=os.path.join(ROOT, default_output),
@@ -364,7 +364,7 @@ def main(keep=keep_done, default_output: str = DEFAULT_OUTPUT,
 
     index_path = find_special(INDEX_FILE)
     if not index_path:
-        raise SystemExit(f"{INDEX_FILE} not found — nothing to combine.")
+        raise SystemExit(f"{INDEX_FILE} not found - nothing to combine.")
 
     notes = find_notes()
     sections, missing, dupes, skipped = parse_index(
@@ -391,18 +391,18 @@ def main(keep=keep_done, default_output: str = DEFAULT_OUTPUT,
     words = len(text.split())
     rel = os.path.relpath(out_path, ROOT)
     lead = " + the landing page" if landing_path else ""
-    print(f"Wrote {rel} (+ {os.path.relpath(txt_path, ROOT)}) — {len(sections)} section(s), "
+    print(f"Wrote {rel} (+ {os.path.relpath(txt_path, ROOT)}) - {len(sections)} section(s), "
           f"{pages} page(s){lead}, {words} words.")
     if skipped:
         print(f"  left out {len(skipped)} unfinished page(s): "
               + ", ".join(sorted(skipped)))
 
     if args.landing and not landing_path:
-        warnings.insert(0, f"{LANDING_FILE} not found — left out")
+        warnings.insert(0, f"{LANDING_FILE} not found - left out")
     for name in missing:
-        warnings.insert(0, f"{INDEX_FILE}: [[{name}]] has no matching note — skipped")
+        warnings.insert(0, f"{INDEX_FILE}: [[{name}]] has no matching note - skipped")
     for name in dupes:
-        warnings.insert(0, f"{INDEX_FILE}: [[{name}]] listed more than once — included once")
+        warnings.insert(0, f"{INDEX_FILE}: [[{name}]] listed more than once - included once")
     for w in warnings:
         print(f"  warning: {w}")
 

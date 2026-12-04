@@ -8,7 +8,7 @@
 #
 # Notes are renamed "<section>.<position> <name>.md" on the way in, numbered
 # from learnings/page index.md so the vault reads in the same order the site
-# does — the count runs across both folders, so a wip note keeps its slot.
+# does - the count runs across both folders, so a wip note keeps its slot.
 # Wikilinks are rewritten to match, so links still resolve in the vault.
 # pull-learnings.sh takes the prefixes back off.
 #
@@ -78,13 +78,13 @@ for f in $FOLDERS; do
   dst="$DST_ROOT/$f"
 
   if [ ! -d "$src" ]; then
-    echo "skipping $f/ — no such folder: $src" >&2
+    echo "skipping $f/ - no such folder: $src" >&2
     continue
   fi
   # A folder that lost its notes would silently empty its counterpart, so
   # it is skipped rather than mirrored. Delete the other side by hand.
   if [ -z "$(find "$src" -maxdepth 1 -name '*.md' -print -quit)" ]; then
-    echo "skipping $f/ — no .md files in $src (would empty $dst)" >&2
+    echo "skipping $f/ - no .md files in $src (would empty $dst)" >&2
     continue
   fi
 
@@ -106,7 +106,7 @@ done
 
 # ---- images those notes embed ---------------------------------------------
 # Staged the same way, so the mirror carries exactly the images that are
-# still referenced — one no longer embedded gets deleted from the vault
+# still referenced - one no longer embedded gets deleted from the vault
 # copy, just like a deleted note.
 stage="$tmp/.images"
 mkdir -p "$stage"
@@ -125,7 +125,7 @@ if [ -d "$IMG_SRC" ]; then
     fi
   done <<< "$(collect_images)"
 else
-  echo "skipping images — no such folder: $IMG_SRC" >&2
+  echo "skipping images - no such folder: $IMG_SRC" >&2
 fi
 
 images=0
@@ -140,12 +140,12 @@ if [ "$staged" -gt 0 ]; then
     total=$(( total + $(wc -l < "$tmp/images.plan") ))
   fi
 elif [ -d "$IMG_SRC" ]; then
-  echo "skipping images — no embedded images found (would empty $IMG_DST)" >&2
+  echo "skipping images - no embedded images found (would empty $IMG_DST)" >&2
 fi
 
 # ---- report ---------------------------------------------------------------
 if [ -z "$synced" ]; then
-  echo "nothing to sync — no usable source folders" >&2
+  echo "nothing to sync - no usable source folders" >&2
   exit 1
 fi
 
@@ -171,11 +171,11 @@ for f in $changed; do
 done
 
 echo
-echo "$total change(s) — $deletions deletion(s) — into $DST_ROOT"
+echo "$total change(s) - $deletions deletion(s) - into $DST_ROOT"
 [ "$images" -eq 1 ] && echo "($staged image(s) referenced by the notes)"
 
 if [ "$dry_run" -eq 1 ]; then
-  echo "(dry run — nothing written)"
+  echo "(dry run - nothing written)"
   exit 0
 fi
 

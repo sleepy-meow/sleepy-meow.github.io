@@ -17,16 +17,16 @@ Lack of accommodation to different ways of thinking can contribute to [groupthin
 
 > [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
-**Hyperfocus on genuinely interesting problems**. Long, deep, uninterrupted stretches on something that has hooked the interest — often producing in a day what a scattered week wouldn't.
+**Hyperfocus on genuinely interesting problems**. Long, deep, uninterrupted stretches on something that has hooked the interest - often producing in a day what a scattered week wouldn't.
 **Crisis performance**. Urgency and high stakes supply the stimulation that ordinary work doesn't. Many people with ADHD are notably calm and decisive when everything's on fire, while others freeze.
-**Divergent thinking and idea generation.** Weaker filtering means more remote associations surface. Valuable in early-stage ideation, naming, design, strategy — the messy front end where the "obvious" answer is the enemy.
+**Divergent thinking and idea generation.** Weaker filtering means more remote associations surface. Valuable in early-stage ideation, naming, design, strategy - the messy front end where the "obvious" answer is the enemy.
 **Pattern-spotting across domains**. A wide, magpie-ish base of half-absorbed knowledge means noticing that this problem is structurally the same as one from a completely unrelated field.
 **Tolerance for ambiguity and change**. Novelty is rewarding rather than threatening. Reorgs, pivots, and undefined briefs that destabilize others can be energizing.
-**Willingness to question the process**. Low tolerance for pointless friction leads to "why do we do it this way?" — sometimes annoying, often the origin of a real improvement.
-**Directness and low tact-filtering**. Genuinely useful in cultures that want candor: the thing nobody's saying often gets said. (Double-edged — it can land badly, and the same trait produces interruptions.)
+**Willingness to question the process**. Low tolerance for pointless friction leads to "why do we do it this way?" - sometimes annoying, often the origin of a real improvement.
+**Directness and low tact-filtering**. Genuinely useful in cultures that want candor: the thing nobody's saying often gets said. (Double-edged - it can land badly, and the same trait produces interruptions.)
 **Empathy for the struggling**. Many have a long personal history of being the one who's behind, and become unusually good at noticing when a colleague is drowning and quietly not making it worse.
 **Urgency and bias to action**. Prototypes get built while others are still scoping. Momentum, at the cost of polish.
-**Recovery from setbacks**. Frequent small failures build a durable working relationship with being wrong — useful in any team that actually needs to learn rather than look right.
+**Recovery from setbacks**. Frequent small failures build a durable working relationship with being wrong - useful in any team that actually needs to learn rather than look right.
 # Unhelpful approaches
 > [!EXAMPLE] article: [ADHD, Accountability, and Shame: Why "Just Try Harder" Never Works](https://adhdreimagined.substack.com/p/adhd-accountability-and-shame-why)
 

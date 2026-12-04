@@ -1,4 +1,4 @@
-> Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence—much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
+> Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
 
 # why to keep a log
 - Constraints that shaped a decision get lost over time. A good log captures what was decided, who decided, when, and why.
@@ -18,7 +18,7 @@ Owning a decision doesn’t mean everyone must agree with it. It means making cl
 # what to document
 > Transparency doesn't mean sharing every detail. Transparency means providing the context for the decisions we make.
 
-Document decisions that someone may later need to understand, question, or revisit—and whose reasoning won’t be obvious from the outcome alone.
+Document decisions that someone may later need to understand, question, or revisit - and whose reasoning won’t be obvious from the outcome alone.
 
 A short record is especially useful when a decision:
 
@@ -38,14 +38,14 @@ Keep the log somewhere the people affected can easily find it. Whoever owns the 
 
 Start with four things: **what was decided, who decided, when, and why**. A few sentences are often enough. Add constraints, alternatives, trade-offs, and people consulted when those details help explain the choice.
 
-For temporary decisions, say when—or under what conditions—they should be revisited. When a decision changes, preserve the earlier reasoning and link to the decision that replaces it. People should be able to see both what applies now and how we got here.
+For temporary decisions, say when - or under what conditions - they should be revisited. When a decision changes, preserve the earlier reasoning and link to the decision that replaces it. People should be able to see both what applies now and how we got here.
 
 Make it easy to contribute missing context or ask questions. Keep changes to the decision itself explicit, so editing the record doesn’t silently change what people have agreed to do.
 
 ```
 **Decision:** [short, descriptive title]
 
-**What:** What are we doing—or choosing not to do?
+**What:** What are we doing - or choosing not to do?
 **Who decided:** Person or group responsible; who can answer questions.
 **When:** Date of the decision.
 **Why:** The problem this addresses and why this option was chosen.

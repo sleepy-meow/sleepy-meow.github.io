@@ -47,7 +47,7 @@ Even disagreement can be a valuable creative ingredient. Rather than having to c
 
 # creating the conditions
 
-> The gardener cannot actually “grow” tomatoes, squash, or beans—she can only foster an environment in which the plants do so.
+> The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
 
 Creating those conditions is part of the work: making knowledge accessible, inviting questions, and giving people time and support to explore useful possibilities. Encouragement alone does not make room in someone’s workload.
 
@@ -65,7 +65,7 @@ All the ingredients for a useful idea may already be there, just distributed bet
 ## resources
 
 ### further reading
-- **[_Teaming_ — Amy Edmondson](https://www.library.hbs.edu/working-knowledge/the-importance-of-teaming?utm_source=chatgpt.com).** How people combine their knowledge and learn while working together, including across changing teams. 
-- **[_Right Kind of Wrong_ — Amy Edmondson](https://www.exed.hbs.edu/blog/framing-failure-for-learning-innovation?utm_source=chatgpt.com).** How to distinguish useful experiments from avoidable mistakes, keep risks proportionate, and learn from the results.
-- **[_Team of Teams_ — Stanley McChrystal](https://www.mcchrystalgroup.com/insights/detail/2022/10/12/how-to-be-a-Great-Team-Leader?utm_source=chatgpt.com).** Sharing context across teams and creating conditions in which people can act on what they know. 
+- **[_Teaming_ - Amy Edmondson](https://www.library.hbs.edu/working-knowledge/the-importance-of-teaming?utm_source=chatgpt.com).** How people combine their knowledge and learn while working together, including across changing teams. 
+- **[_Right Kind of Wrong_ - Amy Edmondson](https://www.exed.hbs.edu/blog/framing-failure-for-learning-innovation?utm_source=chatgpt.com).** How to distinguish useful experiments from avoidable mistakes, keep risks proportionate, and learn from the results.
+- **[_Team of Teams_ - Stanley McChrystal](https://www.mcchrystalgroup.com/insights/detail/2022/10/12/how-to-be-a-Great-Team-Leader?utm_source=chatgpt.com).** Sharing context across teams and creating conditions in which people can act on what they know. 
 

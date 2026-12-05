@@ -6,6 +6,18 @@ Psychological safety isn't something we can declare into existence. People learn
 > [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
 
 > [!TIP] Daniel Coyle - the culture playbook (a long list of practical advice)
+
+# the unwritten rules of speaking up
+People often carry assumptions about when it is and isn't safe to speak up at work. These rules are rarely explicitly communicated, yet they can strongly influence what information reaches decision-makers:
+- Don't criticize something the boss may feel ownership over.
+- Don't speak up without solid data or a well-developed solution.
+- Don't raise concerns in front of your boss's boss.
+- Don't challenge the boss publicly without discussing it privately first.
+- Speaking up has career consequences.
+
+Simply telling people that their input is welcome may not be enough. People need experiences that demonstrate that these rules no longer apply.
+
+_Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work._
 # simple things anyone can do
 Acknowledging that you are a fallible human being gives others permission to do the same, for example:
 _"I don't know"_
@@ -95,6 +107,7 @@ The more creativity and innovation are required to achieve a goal, the more this
 | others (non-bosses) are… | subordinates, expected to do as they're told                         | valued contributors - people with crucial knowledge and insight                                              |
 | why people speak up      | they don't - fear is sensible; think carefully about what you reveal | because it improves decision-making and execution                                                            |
 | result                   | interpersonal fear is rational → silence                             | psychological safety becomes necessary → voice                                                               |
+
 (source: amy edmondson - the fearless organization)
 
 ---
@@ -114,4 +127,6 @@ The more creativity and innovation are required to achieve a goal, the more this
 | Tolerating Discrimination and a "Fitting-In" Culture             | Cultivating a Culture of Belonging, Inclusivity, and Diverse Perspectives |
 | Zigzagging and Avoiding                                          | Talking Straight and Taking Action                                        |
 | Leading from Hurt                                                | Leading from Heart                                                        |
+
 (source: brene brown - dare to lead)
+

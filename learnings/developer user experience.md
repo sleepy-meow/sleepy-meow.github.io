@@ -16,10 +16,19 @@ The same questions we ask about a user interface apply here: Is it clear what to
 
 [Usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) give useful prompts for noticing this friction. A request that disappears without acknowledgment is a visibility problem. A workflow that depends on remembering instructions from a meeting places a burden on memory. A temporary process with no way to revisit it leaves people stuck.
 
+| UX principle                   | Organizational equivalent                     |
+| ------------------------------ | --------------------------------------------- |
+| Visibility of system status    | Knowing what happened to a request            |
+| Recognition rather than recall | Accessible decisions and instructions         |
+| Error recovery                 | Being able to reverse a decision              |
+| User control                   | Having discretion over how to solve a problem |
+| Consistency                    | Predictable expectations across teams         |
+
 Some useful questions
 - *How does this impact the cognitive load of individuals and the team overall, in the long run?*
 - *How does this scale? (and does it need to)*
 - *What are we actually trying to solve here?*
+
 
 # the cost of interrupted work
 *Spending 50% on one project and 50% on another does not add up to 100%.*

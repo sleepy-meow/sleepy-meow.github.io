@@ -1,5 +1,117 @@
 Psychological safety isn't something we can declare into existence. People learn whether it's safe to speak up from what happens when someone actually does.
 
+Rather than asking people to speak up more, we can work on making it **safe, easy, and worthwhile to speak up.**
+
+# the unwritten rules of speaking up
+
+People often carry assumptions about when it is and isn't safe to speak up at work. These rules are rarely explicitly communicated, yet they strongly influence what information reaches decision-makers:
+- Don't criticize something the boss may feel ownership over.
+- Don't speak up without solid data or a well-developed solution.
+- Don't raise concerns in front of your boss's boss.
+- Don't challenge the boss publicly without discussing it privately first.
+- Speaking up has career consequences.
+
+_Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work._
+
+Simply telling people that their input is welcome may not be enough. People need experiences that demonstrate that these rules no longer apply.
+
+# things anyone can do
+
+**Model openness.** Acknowledging that you are a fallible human being gives others permission to do the same:
+
+_"I don't know."_
+_"I need help."_
+_"I made a mistake."_
+_"I'm sorry."_
+
+**Show curiosity.** Ask questions with a genuine interest in the answer:
+
+_"What am I missing?"_
+_"What are you up against?"_
+_"What can I do to help?"_
+
+**Be the second voice.** When someone raises a concern you share, say so. A simple "I noticed that too" can break the impression that they are alone.
+
+**Don't leave the messenger alone afterwards.** Check in with them and support them publicly where you can.
+
+**Share unfinished thinking.** Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
+
+**Build connections and share context.** Maintain relationships across teams and make important discussions and decisions accessible to the people affected.
+
+Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
+
+# things for leads
+
+> The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
+
+## make it safe
+
+**Respond well.** Thank the person, stay curious, and understand what they are seeing before evaluating whether they are right.
+
+**Protect the messenger.** Make sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
+
+**Treat mistakes and bad news as information first.** Understand what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
+
+**Apply standards consistently.** Address contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
+
+**Own your mistakes.** Acknowledge when you were wrong or handled something badly, and repair what can be repaired.
+
+## make it easy
+
+**Invite input before decisions are final.** Ask specific questions and make space for less senior and less outspoken people before the most powerful voices shape the discussion.
+
+**Lower the bar for participation.** Welcome rough ideas, incomplete questions, and concerns without ready-made solutions.
+
+**Build regular opportunities for input.** Don't rely on people finding the courage or the right moment to raise something. Make participation a routine part of the work.
+
+**Reduce ambiguity.** Clarify expectations, priorities, constraints, and decision rights. Explain what is open for discussion and what isn't.
+
+## make it worthwhile
+
+**Follow up.** Let people know what happened to their input. Even when no action is taken, explain the reasoning.
+
+**Be willing to change your mind.** Inviting input is more meaningful when people can see that it sometimes changes decisions.
+
+**Explain the purpose and nature of the work.** What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
+
+# make safety predictable
+
+A single good response cannot outweigh a long pattern of defensiveness or punishment.
+
+If people have previously learned that speaking up comes with consequences, their hesitation may be a perfectly reasonable response to experience. Reassurance alone is unlikely to undo that learning.
+
+Rebuilding safety may require acknowledging what happened, repairing the consequences, and changing the conditions that allowed it to happen.
+
+Consistent behaviour over time gives people new evidence on which to base their expectations.
+
+# reframing the boss
+
+The more creativity and innovation the work requires, the more useful this reframe becomes:
+
+| dimension                | default frame                                                        | reframe                                                                                                      |
+| ------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| the boss has…            | the answers                                                          | direction to set - but not all the answers (the work is uncertain)                                           |
+| the boss's job           | to give orders / direct                                              | to set direction, then invite input to clarify and improve it, and create conditions for continuous learning |
+| stance toward the work   | to assess whether orders were executed well (judge)                  | to enable excellence through learning                                                                        |
+| others (non-bosses) are… | subordinates, expected to do as they're told                         | valued contributors - people with crucial knowledge and insight                                              |
+| why people speak up      | they don't - fear is sensible; think carefully about what you reveal | because it improves decision-making and execution                                                            |
+| result                   | interpersonal fear is rational → silence                             | psychological safety becomes necessary → voice                                                               |
+
+(source: amy edmondson – the fearless organization)
+
+# useful practical resources
+
+> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
+
+> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
+
+> [!TIP] Daniel Coyle - the culture playbook (a long list of practical advice)
+
+
+%%
+
+Psychological safety isn't something we can declare into existence. People learn whether it's safe to speak up from what happens when someone actually does.
+
 # Useful practical resources
 > [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
 
@@ -15,9 +127,12 @@ People often carry assumptions about when it is and isn't safe to speak up at wo
 - Don't challenge the boss publicly without discussing it privately first.
 - Speaking up has career consequences.
 
+_Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work._
+
 Simply telling people that their input is welcome may not be enough. People need experiences that demonstrate that these rules no longer apply.
 
-_Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work._
+
+> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up.
 # simple things anyone can do
 Acknowledging that you are a fallible human being gives others permission to do the same, for example:
 _"I don't know"_

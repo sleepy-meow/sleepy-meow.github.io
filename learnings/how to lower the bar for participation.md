@@ -1,3 +1,67 @@
+People often set the bar too high for how polished, certain, senior, or important a contribution needs to be before it's worth saying out loud.
+
+**Lowering the bar for participation is not lowering the bar for standards.** The bar we want to keep high is the standard of the work. The bar we want to keep low is what it costs someone to speak.
+
+# things that help
+
+### *lower the bar on polish and certainty*
+
+- Explicitly welcome half-formed ideas, rough drafts, and observations without ready-made solutions.
+- "What's your hunch, even if you can't fully justify it yet?"
+- Model unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
+
+### *lower the bar on standing*
+
+- Explicitly invite perspectives from people whose voices might otherwise go unheard.
+- "I'd especially like to hear from the people closest to the problem."
+
+A personal invitation tells someone it is their place to contribute.
+
+### *lower the bar on bravery*
+
+Don't make people fight for airtime.
+
+- Round-robin: give everyone an opportunity to speak, with permission to pass.
+- Think-pair-share: discuss in pairs or small groups before sharing with everyone.
+- Write before speaking: use silent brainstorming or shared documents to reduce performance pressure and the influence of whoever speaks first.
+
+### *lower the bar on exposure*
+
+- Offer anonymous channels where appropriate.
+- Accept input asynchronously through chat, DMs, or document comments, not just live in meetings.
+
+### *lower the bar on the question itself*
+
+- "What's one thing that didn't work this sprint?" is easier to answer than "Any feedback?"
+- "What would have to be true for this to fail?" makes identifying risks part of the task rather than an act of disloyalty.
+
+See also [how to ask the right questions](#how-to-ask-the-right-questions).
+
+### *lower the bar on understanding*
+
+Use plain language and concrete examples. Don't make people demonstrate mastery of the vocabulary before they're allowed to question the idea.
+
+### *make participation routine, not exceptional*
+
+Create recurring opportunities for input, such as retrospectives and Q&As. Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
+
+# keep it worth participating
+
+- Separate idea generation from evaluation.
+- Listen without interrupting, multitasking, or immediately picking apart someone's contribution.
+- Follow up on input, even when the decision is not to act on it.
+
+Inviting input and repeatedly ignoring it teaches people that participation is pointless.
+
+Ultimately, what happens when someone speaks up determines how likely they are to do it again.
+
+See also [why not to shoot the messenger](#why-not-to-shoot-the-messenger).
+
+
+
+
+%%
+
 People's sense of how polished, certain, senior, or important a contribution has to be before it's worth the interpersonal risk of saying it out loud, is almost always set too high.
 
 Lowering the bar to participation is not lowering the bar on standards. The bar you want to keep high is the standard of the work. The bar you want to keep low is what it costs someone to speak.
@@ -66,7 +130,6 @@ Silence already wins unless you actively counter it. So the first way to keep th
 - Blaming the person, not the system (fundamental attribution error) teaches everyone to hide problems.
 - Arguing with or picking apart the first concern offered kills the next ten.
 - Treating all failure as blameworthy (managers treat 70–90% as blameworthy when only ~1–4% are).
-> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up.
 
 ### *Making hierarchy and status loud*
 - Letting only senior/tenured voices count ("not your place," "not senior enough").

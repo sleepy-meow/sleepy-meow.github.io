@@ -56,4 +56,4 @@ The unconscious cognitive bias to continue with the original plan despite of cha
 # Culture transfer rate
 > People will generally just work in the way they have previously done, simply because that's what they know. 
 
-Learning and unlearning ingrained habits takes time. 
+Learning and unlearning engrained habits takes time.

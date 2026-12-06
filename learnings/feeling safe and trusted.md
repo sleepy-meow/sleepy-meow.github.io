@@ -56,6 +56,9 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
+A discrepancy between stated values and actual behaviour can be particularly damaging. People may take interpersonal risks based on the organization's stated principles, only to discover that those principles don't hold up in practice.
+
+> If we as leaders of our own company can not follow our own principles, then we will destroy the trust of the teams and it would destroy our culture.
 
 # Why it's bad for business
 > "Your greatest fear as a CEO is that people aren't telling you the truth."
@@ -85,7 +88,6 @@ Edmondson talks about four different zones:
 | low psychological safety  | *Apathy Zone*   | *Anxiety Zone*                     |
 
 If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
-
 # the stakes for speaking up are not equal
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)

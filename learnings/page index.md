@@ -13,7 +13,7 @@
 # learning & thinking
 [[a learning mindset]] !!
 [[how to fail]] !!
-[[how to question your own thinking]] !! ?
+[[how to question your own thinking]] !!
 [[group flow]] !! ?
 [[diversity of thought]] !! ?
 # ways of working

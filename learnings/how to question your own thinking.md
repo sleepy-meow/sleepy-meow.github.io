@@ -1,52 +1,67 @@
 An explanation can make perfect sense to us and still be missing something important. Questioning our thinking means asking: What am I assuming? What else could explain this? What would make me change my mind?
 
-Some good books on this topic:
-
 > [!TIP] adam grant - think again
 
-> [!TIP] nassim nicholas taleb - the black swan
-
-also read books you disagree with. 
-
 # cognitive biases
-Learning about cognitive biases can help identify where our own reasoning might need another look (not just finding labels for what everyone else gets wrong). Here are some that have seemed worth writing down to not forget about them:
+Learning about cognitive biases can help identify where our own reasoning might need another look. Here are some examples:
+## understanding the problem
+**curse of knowledge** – assuming that others share our knowledge or understanding.
 
-**curse of knowledge** - occurs when a person who has specialized knowledge assumes that others share in that knowledge
+_Example: you create a tool and then wonder why others don't understand how to use it._
 
-**fundamental attribution error** - when something goes wrong, we blame the person, not the situation.
+**confirmation bias** – favouring information that supports our existing beliefs while overlooking contradictory evidence.
 
-**motive attribution asymmetry** - overattributing bad intent to others.
+_Example: you've formed a theory about what's causing a bug and start interpreting everything you observe in a way that supports it._
 
-**groupthink** - Occurs within a group of people in which the desire for harmony or conformity in the group results in an irrational or dysfunctional decision-making outcome.
-[symptoms & preventative measures](https://www.atlassian.com/blog/teamwork/groupthink)
+## making decisions
 
-**pluralistic ignorance** - A phenomenon in which people mistakenly believe that others predominantly hold an opinion different from their own.
+**anchoring bias** – giving disproportionate weight to the first piece of information we receive.
 
-**shared information bias** - the tendency to spend more time discussing information that all members are already familiar with vs information that only some members are aware of. 
+_Example: someone suggests that a feature will take two weeks to implement. All subsequent estimates revolve around that number, even though it was a complete guess._
 
-**anchoring bias** - the first opinion stated in a meeting influences others perception
+**escalation of commitment** – continuing with a decision despite mounting evidence that it isn't working.
 
-**escalation of commitment** - when a person or group facing increasingly negative outcomes from a decision nevertheless continue the behavior instead of altering course.
+_Example: we've spent six months developing this feature, so abandoning it now would feel like wasting six months of work._
 
-**information overload** - “the difficulty in understanding an issue and effectively making decisions when one has too much information about it, and is generally associated with the excessive quantity of daily information.”
+## making use of collective intelligence
 
-**social proof** - the assumption that the surrounding people possess more knowledge about the current situation.
+**shared information bias** – the tendency to spend more time discussing information everyone already knows than information held by individual group members.
 
-**diffusion of responsibility** - i.e. the bystander effect
+_Example: a multidisciplinary team spends most of a meeting discussing things everyone already understands, rather than exploring what each discipline knows that the others don't._
 
-**authority bias** - an assumption that a fancy title comes with enhanced brain capacity
+**authority bias** – giving disproportionate weight to someone's opinion because of their position or status.
 
-**illusory truth effect** - the tendency to believe false information to be correct after repeated exposure.
+_Example: a lead's guess about a technical problem carries more weight than the observations of someone who works with it every day._
 
-**confirmation bias** - the tendency to search for, interpret, favor and recall information in a way that confirms or supports one's prior beliefs or values
+# cognitive biases & AI
+LLMs tend to tell us what we want to hear, and can construct convincing explanations around our assumptions, creating a feedback loop that reinforces our existing biases.
 
-**response bias** - a wide range of tendencies for participants to respond inaccurately or falsely to questions, and can have a large impact on the validity of questionnaires or surveys.
+The danger is that we may mistake agreement for independent validation.
 
-**automation bias** - i.e. "computer says no".
+Rather than asking AI to confirm our thinking, we can use it to:
+- Identify assumptions in our reasoning.
+- Explore alternative explanations.
+- Make the strongest case against our conclusion.
+- Identify what information is missing or what evidence might change our minds.
+# assumptions
 
-**bias blind spot**
-It’s easier to spot biases in the decision making of others than our own
-related: [dunning-kruger](https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect) & [illusory superiority](https://en.wikipedia.org/wiki/Illusory_superiority)
+> Assumptions is the mother of all fuckups. (principle from Paradox Interactive)
+
+We need assumptions to make progress. The problem isn't making them, but forgetting that we've made them and beginning to treat them as facts.
+
+In collaborative work, making our assumptions explicit gives others an opportunity to notice things we've missed.
+
+Some useful questions:
+
+- What are we taking for granted?
+- What do we know, and what are we assuming?
+- What would have to be true for this to work?
+- How could we test that assumption?
+- What if the opposite were true?
+
+Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered.
+
+> [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
 # resources
 - cognitive biases [wiki](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
@@ -55,10 +70,6 @@ related: [dunning-kruger](https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_e
 - social phenomena [wiki]
 - [cognitive bias codex](https://upload.wikimedia.org/wikipedia/commons/6/65/Cognitive_bias_codex_en.svg)
 
-Caveat: Not all biases have equally strong research behind them (research often comes from some kind of catastrophic failure).
-
-# cognitive biases & AI
-LLMs are also equally susceptible to biases as humans, and can act as a feedback loop.
 
 %%
 # Doomscrolling

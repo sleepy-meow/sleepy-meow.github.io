@@ -1,18 +1,16 @@
 It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ The people already there may have knowledge nobody knows to ask for, or ideas they don't feel it's their place to contribute.
 
 # the best ideas come from networks, not individuals
-Yet having different kinds of expertise is not the same as being able to use them together.
+Having different kinds of expertise is not the same as being able to use them together.
 
-An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or simply watching someone work.
+An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or just watching someone work.
 
 This is why [free flow of information](#free-flow-of-information) matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
 # diversity of thought
 
 Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
 
-Using the Swiss cheese analogy, if everyone has similar experiences, knowledge, and biases, the holes in the cheese are more likely to line up.
-
-Different perspectives help us notice things we wouldn't have noticed on our own. Yet having different kinds of expertise is not the same as being able to use them together.
+Using the Swiss cheese analogy, if everyone has similar life experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
 
 This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
 
@@ -24,9 +22,11 @@ _Just like a plant sapling, new ideas are often fragile and need to be shielded 
 
 If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
 
+> "Don't bring me problems, bring me solutions"
+
 The same applies to problems. Expecting people to bring solutions rather than problems can prevent us from collectively exploring what actually needs solving.
 
-[Lowering the bar for participation](#how-to-lower-the-bar-for-participation) doesn't mean lowering standards. It means allowing people to think together before their thinking is finished.
+[Lowering the bar for participation](#how-to-lower-the-bar-for-participation) also allows people to think together before their thinking is finished.
 
 # when ideas become collective
 

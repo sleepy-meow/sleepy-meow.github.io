@@ -191,6 +191,9 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
+A discrepancy between stated values and actual behaviour can be particularly damaging. People may take interpersonal risks based on the organization's stated principles, only to discover that those principles don't hold up in practice.
+
+> If we as leaders of our own company can not follow our own principles, then we will destroy the trust of the teams and it would destroy our culture.
 
 #### Why it's bad for business
 > "Your greatest fear as a CEO is that people aren't telling you the truth."
@@ -220,7 +223,6 @@ Edmondson talks about four different zones:
 | low psychological safety  | *Apathy Zone*   | *Anxiety Zone*                     |
 
 If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
-
 #### the stakes for speaking up are not equal
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
@@ -257,7 +259,7 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 Psychological safety isn't something we can declare into existence. People learn whether it's safe to speak up from what happens when someone actually does.
 
-Rather than asking people to speak up more, we can work on making it **safe, easy, and worthwhile to speak up.**
+> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up.
 
 #### the unwritten rules of speaking up
 
@@ -271,6 +273,15 @@ People often carry assumptions about when it is and isn't safe to speak up at wo
 _Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work._
 
 Simply telling people that their input is welcome may not be enough. People need experiences that demonstrate that these rules no longer apply.
+
+A good starting point is to make sure we're not inadvertently reinforcing these assumptions. Every response to someone speaking up is an opportunity to either reinforce or challenge these unwritten rules.
+
+#### the top 10 things
+There is room for variation in how we foster psychological safety, but the underlying human needs and dynamics remain largely the same:
+
+> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
+
+
 
 #### things anyone can do
 
@@ -294,6 +305,8 @@ _"What can I do to help?"_
 **Share unfinished thinking.** Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
 
 **Build connections and share context.** Maintain relationships across teams and make important discussions and decisions accessible to the people affected.
+
+**Make disagreement ordinary.** Demonstrate that people can disagree about ideas without it affecting their relationships, or require special courage or preparation. (see [conflict avoidance](#conflict-avoidance))
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
@@ -444,12 +457,13 @@ When a teammate raises a concern but finds themselves in a situation like this..
 
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
 
+In other words, when you shoot the messenger, you shoot yourself in the foot. Silencing the person reporting a leak doesn't make the ship any less likely to sink.
 #### what to do instead
 When someone comes to you with a concern, thank them for bringing it up, it doesn't matter whether they are right or wrong (you can figure this out later) - followed by understanding, action where appropriate, and follow-up.
 
 > this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
 
-<img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="398">
+<img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="327">
 The more difficult of a topic, the more thank yous may be needed.
 
 ---
@@ -704,10 +718,19 @@ The same questions we ask about a user interface apply here: Is it clear what to
 
 [Usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) give useful prompts for noticing this friction. A request that disappears without acknowledgment is a visibility problem. A workflow that depends on remembering instructions from a meeting places a burden on memory. A temporary process with no way to revisit it leaves people stuck.
 
+| UX principle                   | Organizational equivalent                     |
+| ------------------------------ | --------------------------------------------- |
+| Visibility of system status    | Knowing what happened to a request            |
+| Recognition rather than recall | Accessible decisions and instructions         |
+| Error recovery                 | Being able to reverse a decision              |
+| User control                   | Having discretion over how to solve a problem |
+| Consistency                    | Predictable expectations across teams         |
+
 Some useful questions
 - *How does this impact the cognitive load of individuals and the team overall, in the long run?*
 - *How does this scale? (and does it need to)*
 - *What are we actually trying to solve here?*
+
 
 #### the cost of interrupted work
 *Spending 50% on one project and 50% on another does not add up to 100%.*
@@ -1613,7 +1636,7 @@ The unconscious cognitive bias to continue with the original plan despite of cha
 #### Culture transfer rate
 > People will generally just work in the way they have previously done, simply because that's what they know. 
 
-Learning and unlearning ingrained habits takes time.
+Learning and unlearning engrained habits takes time.
 
 ---
 

@@ -17,13 +17,6 @@ Simply telling people that their input is welcome may not be enough. People need
 
 A good starting point is to make sure we're not inadvertently reinforcing these assumptions. Every response to someone speaking up is an opportunity to either reinforce or challenge these unwritten rules.
 
-# the top 10 things
-There is room for variation in how we foster psychological safety, but the underlying human needs and dynamics remain largely the same:
-
-> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
-
-
-
 # things anyone can do
 
 **Model openness.** Acknowledging that you are a fallible human being gives others permission to do the same:

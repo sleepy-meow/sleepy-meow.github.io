@@ -25,10 +25,22 @@ The same questions we ask about a user interface apply here: Is it clear what to
 | Consistency                    | Predictable expectations across teams         |
 
 Some useful questions
-- *How does this impact the cognitive load of individuals and the team overall, in the long run?*
-- *How does this scale? (and does it need to)*
-- *What are we actually trying to solve here?*
+-*How does this impact the cognitive load of individuals and the team overall, in the long run?*
+-*How does this scale? (or does it need to)*
+-*What are we actually trying to solve here?*
 
+
+# designing for different kinds of minds
+
+Just as there is no single user, there is no single developer. People differ in how they process information, communicate, concentrate, and solve problems.
+
+> “No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.”
+
+Designing for neurodiversity is generally also just good UX. Providing different ways to access information, participate in discussions, and organize work can reduce unnecessary friction for everyone.
+
+The goal is not necessarily to standardize how people work, but to make it easier for different people to do their best work.
+
+> [!EXAMPLE] [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 
 # the cost of interrupted work
 *Spending 50% on one project and 50% on another does not add up to 100%.*
@@ -41,7 +53,6 @@ On average, 9-23 minutes is lost each time context switching. Our brains cannot 
 
 > [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
 
-*"some people are just better at multitasking"*
 Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
 
 The distance between contexts matters as well. An artist solving a technical issue will expend more energy than a programmer who is already in a technical problem solving mindset.
@@ -60,7 +71,7 @@ A common misconception is that processes and bureaucracy are the same thing, but
 
 Processes also differ in what they do to autonomy. Some support it, set the goal and the boundaries, then get out of the way. Others dictate the steps and the approvals, moving judgment from the person doing the work to the person signing off. The first kind makes it safe to decide, and the second makes it unnecessary to think.
 
-Put simply, bureaucracy is simply bad UX applied to processes.
+Put simply, bureaucracy is just bad UX applied to processes.
 
 # user task flows
 High-level task flows reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.

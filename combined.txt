@@ -20,9 +20,6 @@ Pick one from the sidebar to start reading!
 
 disclaimer: it's a work in progress, and probably always will be. different perspectives, missing pieces, and reading recommendations are always welcome
 
-*quote sources:
-Antoine de Saint-Exupéry, _Citadelle_ (1948)*
-
 ---
 
 ## contents
@@ -148,7 +145,6 @@ Making knowledge accessible, welcoming different perspectives, and giving people
 All the ingredients for a useful idea may already be there, just distributed between different people.
 
 ###### links and resources
-> [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
 > [!EXAMPLE] [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
 

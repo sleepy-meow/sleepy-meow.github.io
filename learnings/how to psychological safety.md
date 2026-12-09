@@ -17,7 +17,7 @@ Simply telling people that their input is welcome may not be enough. People need
 
 A good starting point is to make sure we're not inadvertently reinforcing these assumptions. Every response to someone speaking up is an opportunity to either reinforce or challenge these unwritten rules.
 
-# things anyone can do
+# simple everyday behaviours
 
 **Model openness.** Acknowledging that you are a fallible human being gives others permission to do the same:
 
@@ -44,11 +44,11 @@ _"What can I do to help?"_
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
-# things for leads
+# what leaders can do differently
 
 > The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
 
-## make it safe
+## making it safe to speak up
 
 **Respond well.** Thank the person, stay curious, and understand what they are seeing before evaluating whether they are right.
 
@@ -60,7 +60,7 @@ Everyone can contribute to psychological safety, but not everyone has the same p
 
 **Own your mistakes.** Acknowledge when you were wrong or handled something badly, and repair what can be repaired.
 
-## make it easy
+## making it easy to participate
 
 **Invite input before decisions are final.** Ask specific questions and make space for less senior and less outspoken people before the most powerful voices shape the discussion.
 
@@ -70,7 +70,7 @@ Everyone can contribute to psychological safety, but not everyone has the same p
 
 **Reduce ambiguity.** Clarify expectations, priorities, constraints, and decision rights. Explain what is open for discussion and what isn't.
 
-## make it worthwhile
+## making participation worthwhile
 
 **Follow up.** Let people know what happened to their input. Even when no action is taken, explain the reasoning.
 
@@ -78,7 +78,7 @@ Everyone can contribute to psychological safety, but not everyone has the same p
 
 **Explain the purpose and nature of the work.** What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
 
-# make safety predictable
+# making safety predictable
 
 A single good response cannot outweigh a long pattern of defensiveness or punishment.
 
@@ -95,7 +95,7 @@ If a lead cannot safely challenge expectations, communicate bad news, or advocat
 
 Improving psychological safety within a team may therefore require looking beyond the team itself.
 
-# reframing the boss
+# judging vs enabling performance
 
 The more creativity and innovation the work requires, the more useful this reframe becomes:
 
@@ -110,7 +110,7 @@ The more creativity and innovation the work requires, the more useful this refra
 
 (source: amy edmondson – the fearless organization)
 
-# useful practical resources
+### links and resources
 
 > [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
 

@@ -6,7 +6,7 @@
 When people seem unmotivated, it's worth getting curious about their experience of the work before concluding that they lack motivation.
 
 
-## intrinsic vs extrinsic motivation
+# intrinsic vs extrinsic motivation
 
 - **Intrinsic motivation:** doing something because the activity itself is interesting, enjoyable, or satisfying.
     
@@ -19,7 +19,7 @@ People also need to be paid fairly. Finding meaning in one's work doesn't make u
 
 Relying too heavily on external rewards and pressure can undermine people's existing interest in the work.
 
-## having some control over the work
+# autonomy and ownership of the work
 
 > It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel. Put simply: less control, more stress.
 
@@ -29,7 +29,7 @@ Autonomy doesn't mean being left alone to figure everything out. Clear goals, us
 
 Sometimes processes introduced to help people get things done end up removing the very parts of the work they found engaging.
 
-## flow
+# creating the conditions for flow
 
 > _“The flow state is an optimal state of intrinsic motivation, where the person is fully immersed in what they are doing. It amplifies performance, accelerates learning, and heightens creativity.”_
 
@@ -57,7 +57,7 @@ Some conditions that make flow more likely:
 - uninterrupted time
 - room to experiment and adjust
 %%
-## seeing that our work makes a difference
+# seeing that our work makes a difference
 
 > Our bosses telling us how important our work is, is nowhere near as powerful as us getting to see it ourselves. (simon sinek, leaders eat last)
 
@@ -69,7 +69,7 @@ Connecting people with the effects of their work serves both learning and motiva
 
 Meaning doesn't require an ambitious company mission. Making a colleague's work easier, creating something beautiful, or solving an interesting problem can all be meaningful.
 
-## a sense of purpose
+# a sense of purpose
 
 > _"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."_
 
@@ -80,7 +80,7 @@ But communicating a purpose isn't the same as giving people a sense of purpose. 
 Being able to connect everyday decisions to a meaningful outcome is more useful than being periodically reminded of a mission statement.
 
 
-## recognition
+# recognition is more than praise
 
 Recognition doesn't have to take the form of praise. Taking an interest in someone's thinking, asking about something they've learned, or building on their ideas also communicates that their contribution matters.
 
@@ -88,7 +88,7 @@ This is another reason why [free flow of information](#free-flow-of-information)
 
 Someone whose suggestions repeatedly go unanswered may gradually stop making them, without having stopped caring about the outcome.
 
-## commitment vs compliance
+# commitment vs compliance
 
 Someone who understands and cares about the outcome may notice when a plan no longer serves its purpose, look for a better approach, or seek help from others.
 
@@ -98,7 +98,7 @@ Compliance is useful when known procedures need to be followed reliably, but les
 
 We can't demand commitment, but we can give people opportunities to understand and influence what they're working toward.
 
-## some useful questions
+# what's getting in the way of motivation?
 
 When someone is struggling to engage with their work:
 
@@ -112,7 +112,7 @@ When someone is struggling to engage with their work:
 
 We won't always be able to make work interesting or meaningful for everyone. But there's often quite a lot we can do to avoid making otherwise interesting work unnecessarily frustrating.
 
-## resources
+### links and resources
 
 > [!TIP] daniel pink - drive
 

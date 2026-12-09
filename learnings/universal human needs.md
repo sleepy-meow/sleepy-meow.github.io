@@ -10,7 +10,7 @@ Two people may disagree strongly about what to do while having very similar unde
 
 Understanding the underlying needs can help us discover alternatives that weren't apparent when we were arguing about the solutions.
 
-# how to figure out what people need
+# understanding the needs behind behaviour
 - Consider what their environment looks like.
 - Explore what needs might not be met.
 - Ask questions rather than assume.

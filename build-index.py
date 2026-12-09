@@ -17,9 +17,35 @@ IGNORE_DIRS = {".git", ".obsidian", ".github", "node_modules"}
 IGNORE_FILES = {"README.md", "CLAUDE.md"}
 # This note is rendered as the landing/welcome page, not listed as a note.
 LANDING_FILE = "landing page.md"
+# This note fills the "page summaries" box on the landing page. Its path goes
+# in the manifest even when the page index doesn't list it.
+SUMMARIES_FILE = "annotated table of contents.md"
 # If present, this note defines the whole sidebar: each "# heading" is a
 # category and the [[wikilinks]] under it are that category's pages, in order.
 INDEX_FILE = "page index.md"
+# This note ends with a generated list of every external link on the site.
+# Everything below LINKS_HEADING is rewritten on each run - edit above it.
+LINKS_FILE = "links & resource.md"
+LINKS_HEADING = "# all links mentioned on the page"
+# Readable names for links whose own text doesn't stand alone in a list
+# ("source", "wiki", a phrase lifted from mid-sentence), keyed by URL.
+LINK_LABELS = {
+    "https://en.wikipedia.org/wiki/List_of_cognitive_biases": "list of cognitive biases (wikipedia)",
+    "https://en.wikipedia.org/wiki/Anti-pattern": "anti-patterns (wikipedia)",
+    "https://en.wikipedia.org/wiki/List_of_fallacies": "list of fallacies (wikipedia)",
+    "https://en.wikipedia.org/wiki/Diffusion_of_responsibility": "diffusion of responsibility (wikipedia)",
+    "https://growth.design/psychology": "growth.design - psychology",
+    "https://brenebrown.com/resources/the-engaged-feedback-checklist/": "the engaged feedback checklist (brené brown)",
+    "https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f": "AI teams and the common information effect",
+    "http://www.allancohen.com/": "allan cohen",
+    "https://open.spotify.com/episode/11pvNbFqM2T5woIbFtFn7h?si=P3z90f1xQ8m272KRr5Kbpg&utm_source=copy-link": "BS disclaimers, invisible armies, and the importance of the words we choose (the curiosity shop podcast)",
+    "https://open.spotify.com/episode/0iBQFU9NuiYOYa5s3ByZXR?si=6e54f47b478f4cc6": "can conflict actually make our relationships stronger? (the curiosity shop podcast)",
+    "https://ics.uci.edu/~gmark/chi08-mark.pdf": "the cost of interrupted work (gloria mark)",
+    "https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development": "unlocking the power of neurodiversity in game development (GDC 2023)",
+    "https://readingraphics.com/book-summary-team-of-teams/": "team of teams - book summary",
+    "https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9": "team of teams - key takeaways",
+    "https://psychsafety.com/psychological-safety-behaviours/": "psychological safety behaviours",
+}
 # Sidebar category order (by lowercase name); anything else follows, sorted.
 # Only used for the folder-based fallback when there's no INDEX_FILE.
 CATEGORY_ORDER = ["practical tools", "learnings", "books"]
@@ -94,9 +120,10 @@ def extract_tags(path: str) -> list:
 
 def extract_headings(path: str) -> list:
     """Collect a note's top-level section headings, in order, as plain text -
-    for the landing page's table of contents. "Top-level" is the highest
-    level the note actually uses, so a note written in "## " sections still
-    lists them. Skips fenced code and %%comments%%, and strips simple inline
+    for the landing page's table of contents - each with its sub-headings.
+    "Top-level" is the highest level the note actually uses, so a note
+    written in "## " sections still lists them. "### " and deeper are never
+    included. Skips fenced code and %%comments%%, and strips simple inline
     markdown (emphasis, code, [[wikilink|alias]], [text](url))."""
     try:
         with open(path, encoding="utf-8") as fh:
@@ -118,8 +145,19 @@ def extract_headings(path: str) -> list:
         h = re.sub(r"[*_`]", "", h).strip()
         if h:
             headings.append((len(m.group(1)), h))
+    # Only "# " and "## " make it into the table of contents - "### " and
+    # deeper are left out entirely.
+    headings = [(lvl, h) for lvl, h in headings if lvl <= 2]
+    # Each top-level section carries the headings one level below it (its
+    # "## "s under a "# "), as "sub" - omitted when it has none.
     top = min((lvl for lvl, _ in headings), default=0)
-    return [h for lvl, h in headings if lvl == top]
+    sections = []
+    for lvl, h in headings:
+        if lvl == top:
+            sections.append({"title": h})
+        elif lvl == top + 1 and sections:
+            sections[-1].setdefault("sub", []).append(h)
+    return sections
 
 
 def folder_note_order(path: str):
@@ -180,8 +218,12 @@ def find_note_index():
                 continue
             fpath = os.path.join(dirpath, fn)
             rel = os.path.relpath(fpath, ROOT).replace(os.sep, "/")
-            notes[title_from(fn).lower()] = {
-                "name": title_from(fn),
+            # Keyed and named by the file name exactly, so [[wikilinks]] in
+            # the page index match - title_from() would turn "decision-making"
+            # into "decision making" and the link would never resolve.
+            name = fn[:-3]
+            notes[name.lower()] = {
+                "name": name,
                 "path": rel,
                 "tags": extract_tags(fpath),
                 "headings": extract_headings(fpath),
@@ -197,8 +239,9 @@ def folders_from_index(index_path: str, notes: dict):
     a page's state for the site's sidebar switches: "?" → "draft": true (work
     in progress, greyed out), "!!" → "done": true (finished, the only ones
     shown by default), "!!!" → "done" plus "star": true (a highlight - done,
-    and called out in colour). Markers combine, so "!! ?" is a done page still
-    marked as a draft. Returns None if the file can't be read.
+    and called out in colour), "<3" → "heart": true (its name a little brighter in the
+    sidebar). Markers combine, so "!! ?" is a done page still marked as a
+    draft. Returns None if the file can't be read.
     """
     try:
         with open(index_path, encoding="utf-8") as fh:
@@ -218,12 +261,15 @@ def folders_from_index(index_path: str, notes: dict):
             continue
         # Markers may be combined and spaced freely ("!! ?"), so grab the whole
         # trailing run and read each state out of it.
-        for m in re.finditer(r"\[\[([^\]|#]+)[^\]]*\]\][ \t]*((?:[!?][ \t]*)*)", s):
+        for m in re.finditer(r"\[\[([^\]|#]+)[^\]]*\]\][ \t]*((?:(?:[!?]|<3)[ \t]*)*)", s):
             note = notes.get(m.group(1).strip().lower())
             if not note or current is None:
                 continue
             entry = dict(note)          # copy: a note may be listed twice
             marker = re.sub(r"[ \t]", "", m.group(2))
+            if "<3" in marker:
+                entry["heart"] = True
+                marker = marker.replace("<3", "")
             if "?" in marker:
                 entry["draft"] = True
             bangs = marker.count("!")
@@ -235,6 +281,75 @@ def folders_from_index(index_path: str, notes: dict):
             if entry not in current["files"]:
                 current["files"].append(entry)
     return [f for f in folders if f["files"]]
+
+
+# [text](url) or [text](<url>) - text may hold one level of [brackets].
+MD_LINK_RE = re.compile(
+    r"(!?)\[((?:[^\[\]]|\[[^\]]*\])*)\]\((?:<(https?://[^>]+)>|(https?://[^)\s]+))\)")
+BARE_URL_RE = re.compile(r"<?(https?://[^\s<>\]]+)>?")
+
+
+def page_links(path: str) -> list:
+    """External links in a note, in order, as (text, url) - text is "" for a
+    bare URL. Skips %%comments%%, fenced code and images."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            text = strip_comments(fh.read())
+    except (OSError, UnicodeDecodeError):
+        return []
+    text = re.sub(r"^\s*(```|~~~)[\s\S]*?^\s*\1", "", text, flags=re.M)
+    links = [(m.start(), m.group(2), m.group(3) or m.group(4))
+             for m in MD_LINK_RE.finditer(text) if not m.group(1)]
+    # Blank out the markdown links so their URLs aren't found again as bare.
+    rest = MD_LINK_RE.sub(lambda m: " " * len(m.group(0)), text)
+    links += [(m.start(), "", m.group(1).rstrip(".,;:"))
+              for m in BARE_URL_RE.finditer(rest)]
+    return [(t, u) for _, t, u in sorted(links)]
+
+
+def write_links_section(folders) -> None:
+    """Rewrite everything below LINKS_HEADING in LINKS_FILE with every
+    external link from the indexed pages, grouped by page in sidebar order,
+    inside a collapsed callout. Each URL is listed once, under the first page
+    that uses it. Does nothing if the note or the heading is missing."""
+    rel = find_special(LINKS_FILE)
+    if not rel:
+        return
+    path = os.path.join(ROOT, rel)
+    with open(path, encoding="utf-8") as fh:
+        text = fh.read()
+    at = re.search(r"^" + re.escape(LINKS_HEADING) + r"[ \t]*$", text, re.M)
+    if not at:
+        return
+
+    seen_pages, seen_urls, groups, total = set(), set(), [], 0
+    for folder in folders:
+        for f in folder["files"]:
+            if f["path"] in seen_pages or f["path"] == rel:
+                continue
+            seen_pages.add(f["path"])
+            rows = []
+            for label, url in page_links(os.path.join(ROOT, f["path"])):
+                label = LINK_LABELS.get(url) or re.sub(r"[*_]{2}", "", label).strip() or url
+                url = re.sub(r"[?&]utm_source=chatgpt\.com$", "", url)
+                if url in seen_urls:
+                    continue
+                seen_urls.add(url)
+                if "(" in url or " " in url:
+                    url = "<" + url + ">"
+                rows.append(f"- [{label}]({url})")
+            if rows:
+                groups.append(f"**[[{f['name']}]]**\n" + "\n".join(rows))
+                total += len(rows)
+
+    body = "\n\n".join(groups)
+    callout = (f"> [!example]- {total} links from {len(groups)} pages\n" +
+               "\n".join(("> " + ln) if ln else ">" for ln in body.splitlines()))
+    new = text[:at.end()] + "\n\n" + callout + "\n"
+    if new != text:
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(new)
+        print(f"Updated {rel} - {total} link(s) from {len(groups)} page(s).")
 
 
 def find_special(name: str):
@@ -253,6 +368,7 @@ def main() -> None:
     index_path = find_special(INDEX_FILE)
     if index_path:
         folders = folders_from_index(os.path.join(ROOT, index_path), find_note_index())
+        write_links_section(folders)
         write_manifest(folders, landing)
         return
 
@@ -325,6 +441,11 @@ def write_manifest(folders, landing) -> None:
     manifest = {"title": "learnings.team", "folders": folders}
     if landing:
         manifest["landing"] = landing
+    # Shown in a box on the landing page whether or not the page index lists
+    # it, so it can stay out of the sidebar.
+    summaries = find_special(SUMMARIES_FILE)
+    if summaries:
+        manifest["summaries"] = summaries
     with open(os.path.join(ROOT, "files.json"), "w") as f:
         json.dump(manifest, f, indent=2, ensure_ascii=False)
         f.write("\n")

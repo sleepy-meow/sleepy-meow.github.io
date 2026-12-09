@@ -45,7 +45,7 @@ Use plain language and concrete examples. Don't make people demonstrate mastery 
 
 Create recurring opportunities for input, such as retrospectives and Q&As. Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
 
-# keep it worth participating
+# keeping it worth participating
 
 - Separate idea generation from evaluation.
 - Listen without interrupting, multitasking, or immediately picking apart someone's contribution.

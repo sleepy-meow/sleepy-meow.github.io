@@ -63,7 +63,7 @@ Questioning assumptions isn't just a way to avoid mistakes. It can also be a cre
 
 > [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
-# resources
+### links and resources
 - cognitive biases [wiki](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
 - anti-patterns [wiki](https://en.wikipedia.org/wiki/Anti-pattern)
 - fallacies [wiki](https://en.wikipedia.org/wiki/List_of_fallacies)

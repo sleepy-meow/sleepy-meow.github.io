@@ -97,7 +97,7 @@ Understanding the circumstances helps us distinguish between what needs to chang
 
 If we misdiagnose a problem of circumstances as a problem of character, we may end up putting pressure on someone to overcome the very obstacles we could be helping to remove.
 
-# seeing potential
+# current performance isn't the same as potential
 
 How someone performs under their current circumstances tells us something about how they perform under those circumstances. It doesn't necessarily tell us what they are capable of in a different environment.
 

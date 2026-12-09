@@ -1,7 +1,7 @@
 > They thought they needed to provide answers, when instead they needed to ask the right questions.
 
 
-# rules for a good question
+# what makes a good question?
 1. Ask with the intention to understand, and be willing to revise what you think.
 2. When exploring someone’s perspective, invite more than agreement or disagreement. Closed questions can still help clarify facts or ask permission.
 3. Make the question specific enough to give them a starting point, while leaving room for an unexpected answer.

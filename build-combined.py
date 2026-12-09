@@ -87,9 +87,11 @@ def strip_frontmatter(text: str) -> str:
 
 
 def title_from(name: str) -> str:
-    """Turn a file name into a display title."""
+    """Turn a file name into a display title - the name exactly, so it matches
+    the [[wikilinks]] in the page index ("decision-making" stays hyphenated,
+    as build-index.py names notes)."""
     stem = name[:-3] if name.endswith(".md") else name
-    return stem.replace("-", " ").replace("_", " ").strip()
+    return stem.strip()
 
 
 def slug(text: str) -> str:

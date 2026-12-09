@@ -44,7 +44,7 @@ Making knowledge accessible, welcoming different perspectives, and giving people
 
 All the ingredients for a useful idea may already be there, just distributed between different people.
 
-# links
+### links and resources
 > [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
 > [!EXAMPLE] [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)

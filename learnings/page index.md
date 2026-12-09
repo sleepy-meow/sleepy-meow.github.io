@@ -5,7 +5,7 @@
 
 
 # psychological safety
-[[feeling safe and trusted]] !!
+[[feeling safe and trusted]] !! <3
 [[how to psychological safety]] !!
 [[how to lower the bar for participation]] !!
 [[why not to shoot the messenger]] !!
@@ -17,9 +17,9 @@
 [[group flow]] !! ?
 [[diversity of thought]] !! ?
 # ways of working
-[[a decison making process]] !!
+[[developer user experience]] !! <3
+[[distributed decision-making]] !!
 [[logging decisions]] !!
-[[developer user experience]] !!
 [[start with the users]] !! ?
 
 # feedback
@@ -41,7 +41,7 @@
 [[rigid teams vs teaming]] !!
 
 # other things
-[[people are doing the best they can with what they have]] !!
+[[people are doing the best they can with what they have]] !! <3
 [[hope is not an emotion]] !! ?
 [[leadership approaches]] !! ?
 [[motivation]] !!

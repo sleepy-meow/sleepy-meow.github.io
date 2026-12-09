@@ -2,7 +2,7 @@
 
 Most of us understand the value of ux in the products we build. But an often overlooked aspect is how those same principles can be applied to finding optimal ways of working and internal tooling.
 
-# why does it matter?
+# the accumulating cost of friction
 When a project evolves, things get more complex, more people join and iteration time slowly creeps up. It's easy to miss when you're just focused on making stuff, and to think *"we ain't got no time to look at all the time we're wasting"*.
 
 But these things add up, a lot. One person wasting 10 minutes each day does not sound like much, but when multiplied by everyone affected, over the course of a year, they can add up to somewhat unnerving numbers. 
@@ -79,7 +79,7 @@ Multitasking is mentally and physically stressful for everyone to the point that
 
 The distance between contexts matters as well. An artist solving a technical issue will expend more energy than a programmer who is already in a technical problem solving mindset.
 
-# understanding UX helps us make better decisions
+# UX maturity helps make better decisions
 
 Understanding UX gives us a better basis for choosing tools and ways of working. It can help us ask better questions before committing to a solution, and can really be applied to almost any kind of work. 
 
@@ -87,7 +87,7 @@ This is where [UX maturity](https://www.nngroup.com/articles/ux-maturity-model/)
 
 The principles don’t tell us which option is always best. They help us notice the trade-offs, test our assumptions, and make more informed decisions.
 
-# processes != bureaucracy
+# bureaucracy is just bad UX
 A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose. To tell them apart, keep asking what problem each step solves, and delete any step where no one has an answer.
 ![[Pasted image 20261203185119.png|445]]
 
@@ -95,7 +95,7 @@ Processes also differ in what they do to autonomy. Some support it, set the goal
 
 Put simply, bureaucracy is just bad UX applied to processes.
 
-# user task flows
+# understanding how work actually gets done
 High-level task flows reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.
 
 This is particularly useful when a workflow crosses multiple tools, disciplines, or teams. Each individual step may seem reasonable in isolation, while the overall experience is unnecessarily complicated.
@@ -108,7 +108,7 @@ Rather than mapping how a workflow is supposed to work, start by observing how p
 
 Once we understand the problem, we can explore possible improvements through small learning experiments.
 
-# links & resources
+### links and resources
 
 > [!TIP] [Designing the User Experience of Game Development Tools](https://uxofgametools.com/) (the best book ever on this topic, very condensed and practical advice)
 

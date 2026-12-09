@@ -2,7 +2,7 @@
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
 
-# Why it matters
+# how fear affects thinking and creativity
 It's hard for anyone to do their best work when they're afraid.
 > No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple. (brene brown, the call to courage)
 
@@ -17,7 +17,7 @@ In other words, low psychological safety can get in the way of nearly every aspe
 
 In addition, psychological safety also affects people's capacity to come up with those ideas in the first place. Sometimes solutions that seem obvious once someone is out of a stressful situation were genuinely difficult to see while they were in it.
 
-## what low psychological safety feels like
+# what low psychological safety feels like
 
 > The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common.
 
@@ -36,7 +36,7 @@ Speaking up is received with appreciation and curiosity, and engaging in meaning
 ## Red flags 
 Everyone is just very "nice", spicy topics are avoided or met with silence, the same few people talk all the time in meetings, reaching fast consensus with no dissent. Concerns come up in the hallway instead of meetings. Bad news gets watered down upwards, and people seem to be walking around on eggshells.
 %%
-# What causes the fear
+# what makes speaking up risky
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
 > Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety.
@@ -47,7 +47,7 @@ Under pressure to deliver results, leaders can gravitate towards certainty and c
 
 Power can also make its own effects less visible: the more fear a leader creates, the less likely people are to tell them about it.
 
-## Ambiguity
+# Ambiguity and predictability
 Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
 
 **The usual gap: feeling less safe than you actually are.** The default bias, most people systematically underweight how safe it really is. A leader can't just be safe: they have to actively, repeatedly demonstrate it, because people walk in assuming risk.
@@ -74,7 +74,7 @@ The less psychologically safe an organization is, the less accurate a picture it
 
 ![[Pasted image 20260908202757.png|356]]
 
-## The things we can control
+# The things we can control
 Every organization faces two sets of dangers:
 - **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 - **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
@@ -117,7 +117,7 @@ A "team climate" is not an isolated bubble, but affected by the organization aro
 
 %%
 
-# Links
+### links and resources
 > [!EXAMPLE] [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0) (the basics explained in 3 minutes)
 
 

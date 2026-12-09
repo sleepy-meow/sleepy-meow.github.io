@@ -2,10 +2,11 @@
 
 > [!EXAMPLE] how-to guide: [giving feedback with psychological safety ](https://psychsafety.com/giving-feedback-with-psychological-safety/)
 
-# Before the meeting
+# choosing the right moment
 Ask if they want to have the conversation now or some other time
 
-# engaged feedback checklist
+# am I ready to give feedback?
+Engaged feedback checklist:
 ```
 **I know that I’m ready to give feedback when …**
 1. I’m ready to sit next to you rather than across from you.
@@ -22,10 +23,11 @@ Ask if they want to have the conversation now or some other time
 ```
 [source](https://brenebrown.com/resources/the-engaged-feedback-checklist/)
 
-# the effective feedback model
+# is my feedback actually useful?
 
 > [!tip] John Amaechi - the promises of giants (chapter 9)
 
+The effective feedback model:
 ```
 **What is the feedback's intent?**  
 If you can't clearly articulate what behavior you're addressing, that's a sign the feedback is suspect and needs more thought.

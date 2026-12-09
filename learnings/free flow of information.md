@@ -22,7 +22,7 @@ The ability to learn, adapt, and innovate is what sets successful teams apart fr
 
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
 
-# the solution: shared consciousness
+# shared consciousness: autonomy requires context
 so instead of pushing decisions up, you push *understanding* down and out.
 
 - **Shared consciousness**: everyone holds a holistic picture of what the whole organization is doing and why, built through radically transparent communication
@@ -34,7 +34,7 @@ so instead of pushing decisions up, you push *understanding* down and out.
 ![[Pasted image 20260627140901.png]]
 
 > [!EXAMPLE] article: [book summary](https://readingraphics.com/book-summary-team-of-teams/) /  [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
-# why this leads to more innovation
+# innovation through unexpected connections
 Creativity generally involves crossing the boundaries of domains. 
 
 It happens through connecting ideas, memories, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
@@ -62,7 +62,7 @@ The more people a message needs to go through, the more of a telephone game it b
 
 
 
-## shared information bias
+# shared information bias
 Whether all the participants have the same information available or not has a dramatic effect on decision making quality:
 > Teams systematically over-discuss information that everyone already knows and underweight information that is unique, privately held, or uncomfortable. Decades of research show that this effect is so strong that it routinely defeats the very purpose of teamwork: combining diverse knowledge into better decisions. ([source](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f))
 

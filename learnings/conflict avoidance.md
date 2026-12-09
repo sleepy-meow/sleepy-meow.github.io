@@ -8,7 +8,7 @@ Avoiding an uncomfortable conversation may feel kind in the moment, but it can l
 
 This also depends on how people respond. Making conflict easier requires both practice and repeated evidence that honesty will be treated with care. 
 
-# normalising conflict
+# practising disagreement before the stakes are high
 
 Low-stakes disagreements gives an easier way to practise: making a case, hearing objections, changing our minds, and continuing to get along afterwards.
 
@@ -20,7 +20,7 @@ This connects to [[feeling safe and trusted#Predictability|predictability and ps
 The evidence has limits, though. Being able to argue about pineapple on pizza tells you something about the group, but it doesn't establish that questioning a leader's decision is safe. Small, real disagreements about everyday work provide opportunities to build that confidence: suggesting a different approach, questioning an estimate, or pointing out a concern.
 
 Over time, constructive responses can support a useful cycle: feeling safer makes it easier to disagree, and handling disagreement well gives people more reason to feel safe.
-# cultural / personal differences
+# different ways of expressing disagreement
 
 People can have different ideas about what respectful disagreement looks like. For one person, openly challenging an idea signals interest and engagement. For another, the same exchange can feel embarrassing or damaging to the relationship. Erin Meyer explores this in the culture map.
 
@@ -48,7 +48,7 @@ Circling back is a specific move rather than a vague intention: name what you di
 Be specific about what you did, make room for how it affected the other person, and follow through. You can apologise for how you handled a disagreement while still having a different view on the issue itself.
 
 Owning a mistake and repairing it can give people evidence that a difficult moment doesn't have to end the conversation. That evidence becomes stronger when your behaviour changes. 
-# some useful resources
+### links and resources
 
 > [!INFO] Can conflict actually make our relationships stronger? (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/0iBQFU9NuiYOYa5s3ByZXR?si=6e54f47b478f4cc6)
 
@@ -108,7 +108,7 @@ The invitation only works if you're willing to hear a different explanation.
    The signs usually show up in your body before they show up in your argument: hot face, tight chest, dry mouth, arms folded. Later, you'll notice you're interrupting, repeating yourself, or rehearsing your reply. Either way, pause. “I'm getting wound up and I'm not listening well. Can we take ten minutes and come back?” Four counts in, hold for four, four out, hold for four, until you can think again. Agree when to return so the pause doesn't become avoidance - and so the ten minutes don't turn into the meeting after the meeting.
 
 6. **Agree on what happens next.**  
-   What is settled, what is still disputed, and what would help resolve it? That might be more information, a small experiment, or a decision by the person responsible. Be clear about who will do what and when you'll follow up. See [[a decison making process]] and [[logging decisions]].
+   What is settled, what is still disputed, and what would help resolve it? That might be more information, a small experiment, or a decision by the person responsible. Be clear about who will do what and when you'll follow up. See [[distributed decision-making]] and [[logging decisions]].
 
 # useful things to remember
 

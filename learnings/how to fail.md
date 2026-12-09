@@ -2,6 +2,8 @@ Finding a good idea often means trying things that don’t work. Sometimes those
 
 We might not even entirely know what we are looking for in advance, but stumble upon an invention through failing at something else.
 
+# different kinds of failures
+
 Before deciding how to respond to a failure, we need to understand what kind it was. In the book *The Right Kind of Wrong*, amy edmondson defines three categories of failures:
 
 1. **Preventable:** deviation from a known good procedure in routine work. Never good news. Fix with training and system design.
@@ -37,7 +39,7 @@ The aim is to provide enough protection for people to explore, without making ex
 
 Failing well means being thoughtful about what we try, limiting the potential downside, and using what we learn to decide what to do next.
 
-# resources
+### links and resources
 
 > [!TIP] amy edmondson - the right kind of wrong: the science of failing well
 

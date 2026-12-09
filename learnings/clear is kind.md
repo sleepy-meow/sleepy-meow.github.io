@@ -13,7 +13,7 @@ The test isn’t whether the conversation starts out vague, but whether the pers
 
 > [!INFO] BS Disclaimers, Invisible Armies, and the Importance of the Words We Choose (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/11pvNbFqM2T5woIbFtFn7h?si=P3z90f1xQ8m272KRr5Kbpg&utm_source=copy-link)
 
-# What is feedback?
+# not everything we call feedback is feedback
 The word *feedback* is often used for almost any reaction to someone’s work or behaviour. Developmental feedback means information offered to help someone understand their work or behaviour, its effects, and what they might continue or change.
 
 Several other kinds of messages may appear in a feedback conversation, but they are not the same:
@@ -48,7 +48,7 @@ Feedback aimed at improvement needs to give the recipient something they can und
 
 Other conversations have legitimate purposes of their own. Someone raising a concern, describing harm, or setting a boundary does not have to turn their experience into a development opportunity for the person they are addressing.
 
-# What is bullshit?
+# when feedback has no substance
 Bullshit is not necessarily a deliberate lie. In this context, it is language that sounds meaningful or authoritative without being anchored in enough truth, clarity, or substance to examine.
 
 Feedback starts to become bullshit when it makes a consequential claim about someone but cannot answer basic questions:
@@ -80,6 +80,7 @@ Difficulty can reflect a gap in skill or commitment. It can also reflect unclear
 
 > [!EXAMPLE] [local rationality](https://psychsafety.com/local-rationality/)
 
+%%
 # expectations need to be established before evaluation
 
 There is a difference between communicating expectations to help someone succeed and communicating them retrospectively to explain why they haven't succeeded.
@@ -87,8 +88,9 @@ There is a difference between communicating expectations to help someone succeed
 Clear expectations also give people an opportunity to question their feasibility, identify conflicting priorities, and ask for the support they need.
 
 Clarity alone isn't enough if the expectations themselves are unrealistic.
+%%
 
-# Vague feedback and shame
+# how vague feedback creates shame
 Feedback needs enough concrete detail for the person to understand what is being assessed, check whether the account is accurate, and discuss what needs to change.
 
 Without specifics, you may find yourself filling in the blanks. Instead of asking _“What should I do differently?”_, you may start asking _“What is wrong with me?”_ This can lead to hiding, defensiveness, and rumination rather than curiosity, repair, and learning.

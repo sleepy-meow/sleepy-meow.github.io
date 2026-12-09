@@ -1,20 +1,20 @@
 part 1: [[clear is kind]]
-## Anonymous feedback
+# the limitations of anonymous feedback
 Anonymous feedback comes with structural limitations: you can't have a direct conversation with the person whose experience the feedback describes. It's also hard to resolve conflict if you don't know who to talk with.
 
 Anonymous information can be useful as a signal, but shouldn't automatically become conclusions.
 
 When feedback is left to someone else to deliver, you can’t assume it reached the recipient or that it conveyed what you intended.
-## The invisible army
+# the invisible army: speaking on behalf of others
 > "We don't want to change course," or "We don't like the direction you're taking the project." Voicing and owning our concern is brave. Pretending that we represent a lot of folks when we don't is cheap-seat behavior. (brene brown, dare to lead)
 
 *Feedback needs to support a conversation.* The person responsible for the assessment must be available to explain and discuss it.
 
-## Feedback and accountability
+# how anonymity can make repair harder
 Accountability means: *owning your mistakes, apologizing, and making amends*. 
 Anonymity can limit direct repair: you may be unable to ask the person what the experience cost them, apologize privately, or check with them whether things have improved. 
 
-## the direction of feedback matters
+# power and the direction of feedback
 *The case for anonymity depends partly on who needs protection from whom.*
 
 Anonymous upwards feedback can be useful as a signal that would otherwise never arrive at all. Someone reporting concerns about a person who controls their review, opportunities, or employment has a clear reason to fear consequences. 
@@ -28,12 +28,12 @@ The same problem applies to [[logging decisions#decisions without ownership|deci
 
 Giving downward feedback comes with a greater duty to be specific, evidence-based, actionable, and fair. People giving upward feedback may need protection from retaliation and room to describe an experience without presenting a polished case. Having more to lose in a situation [[feeling safe and trusted|can get in the way of communicating clearly]].
 
-## Responsibility of the messenger
+# passing on feedback is not a neutral act
 Just passing anonymous feedback on may feel neutral, but choosing to repeat a judgment gives it an audience and, depending on your role, authority.
 
 Before passing feedback on, ask what the recipient can reasonably do with it. See how many boxes it checks in [[feedback checklists|the effective feedback model]]. If it doesn't, consider whether it needs to be said at all.
 
-## Diffusion of responsibility / the bystander effect
+# how responsibility disappears as feedback travels
 When several people share a concern, each [tends to assume someone else will raise it](https://en.wikipedia.org/wiki/Diffusion_of_responsibility), or already has. Anonymity makes this more likely: feedback without a name has no owner, so nobody explains it, follows up, or checks whether anything changed.  
 Responsibility also thins out as feedback travels. One person writes it, another collects it, a third passes it on. Each step feels neutral, but at the end nobody owns the judgment, and the feedback received is the result of a telephone game.
 
@@ -45,7 +45,7 @@ As information travels, interpretations can become detached from their original 
 
 When an assessment has significant consequences for someone, it's worth understanding where the information originated and which parts have actually been independently corroborated.
 
-# Links
+### links and resources
 
 > [!EXAMPLE] [anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
 

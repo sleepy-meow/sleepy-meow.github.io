@@ -65,6 +65,11 @@
     --radius-s:       4px;
     --sidebar-w:      290px;
 
+    /* The disclosure triangle - an SVG mask rather than a "▸" glyph, so it
+       sits exactly on its row's vertical centre and can have rounded corners
+       (round stroke joins). Used by the TOC and foldable callouts. */
+    --tri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
     /* Headings: a slightly condensed grotesque against the Inter body. */
     --font-heading:   "Archivo", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
 
@@ -216,6 +221,10 @@
   /* Pages marked "!!!" in the page index - highlights, called out in pink. */
   nav a.star { color: var(--pink); }
   nav a.star:hover { color: var(--pink); }
+  /* Pages marked "<3" in the page index - a little brighter than the rest.
+     Before .draft and .active, so a "?" or the selected page still wins. */
+  nav a.fav { color: color-mix(in srgb, var(--nav) 25%, var(--heading)); }
+  nav a.fav:hover { color: var(--heading); }
   /* Pages marked "?" in the page index - grey, whatever else they're marked.
      Listed after .star so the "?" wins, and before .active so a selected
      draft still highlights normally. */
@@ -270,19 +279,17 @@
     border-radius: var(--radius);
   }
   .toc > summary::-webkit-details-marker { display: none; }
-  .toc > summary::before {
-    /* An SVG mask rather than a "▸" glyph, so it sits exactly on the row's
-       vertical centre and can have rounded corners (round stroke joins). */
+  .toc summary::before {
     content: ""; flex: 0 0 auto; width: .55em; height: .8em;
     background: currentColor;
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
-            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+    -webkit-mask: var(--tri); mask: var(--tri);
     opacity: .7; transition: transform .14s;
   }
-  .toc[open] > summary::before { transform: rotate(90deg); }
+  .toc[open] > summary::before, .toc-sec[open] > summary::before {
+    transform: rotate(90deg);
+  }
   .toc > summary:hover { background: var(--panel); }
   .toc > summary:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--ring); }
-  .toc .toc-count { margin-left: auto; font-size: .8em; color: var(--faint); font-weight: 400; }
   .toc-body { padding: 4px 14px 12px; }
   .toc ul { list-style: none; margin: 0; padding: 0; }
   .toc li { margin: 0; }
@@ -292,13 +299,47 @@
   .toc li a:hover { color: var(--accent-hover); }
   .toc li a.star { color: var(--pink); }
   .toc li a.draft { color: var(--nav-draft); }
-  /* A page's own "# " sections, indented beneath it. */
+  /* The annotated table of contents - a rendered note in a second box. Its
+     headings are category labels (sidebar style), not page headings. */
+  .toc + .toc { margin-top: 10px; }
+  .toc-annotated .toc-body { font-size: .92em; }
+  .toc-annotated .toc-body > :first-child { margin-top: .4em; }
+  .md .toc-annotated :is(h1, h2, h3, h4, h5, h6) {
+    font-family: inherit; font-size: .78rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: .08em;
+    color: var(--nav-heading); margin: 1.8em 0 .4em;
+  }
+  .toc-annotated .toc-body p { margin: 0 0 .9em; }
+  .toc-annotated .toc-body p:has(> strong:only-child) { margin-bottom: .15em; }
+  /* The title comes from the note's lowercase heading - capitalise it on
+     screen, as the note's own headings are. */
+  .toc-annotated .toc-title { display: inline-block; }
+  .toc-annotated .toc-title::first-letter { text-transform: uppercase; }
+  .md .toc-annotated strong a { color: var(--heading); text-decoration: none; }
+  .md .toc-annotated strong a:hover { color: var(--accent-hover); }
+  /* A page's own sections, indented beneath it. */
   .toc .toc-sections {
     margin: 0 0 6px 2px; padding-left: 12px;
     border-left: 1px solid var(--border);
   }
   .toc .toc-sections a { padding: 1px 0; font-size: .85em; color: var(--muted); }
   .toc .toc-sections a:hover { color: var(--accent-hover); }
+  /* A section with sub-headings is a collapsed <details>: the arrow toggles
+     them, the title is still a link. Sections without any are indented to
+     line up with the titles beside an arrow. */
+  .toc-sec > summary {
+    list-style: none; display: flex; align-items: center; gap: 6px;
+    cursor: pointer; user-select: none; color: var(--faint); font-size: .85em;
+  }
+  .toc-sec > summary::-webkit-details-marker { display: none; }
+  .toc-sec > summary::before { width: .45em; height: .65em; }
+  .toc-sec > summary:hover { color: var(--muted); }
+  .toc-sec > summary:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--ring); border-radius: var(--radius-s); }
+  .toc .toc-sec > summary a { flex: 1 1 auto; font-size: 1em; }
+  .toc .toc-sections li.toc-leaf > a { padding-left: calc(.45em + 6px); }
+  /* The sub-headings, one step further in and quieter. */
+  .toc .toc-sub { margin: 0 0 4px calc(.85em * .45 + 6px); padding-left: 12px; }
+  .toc .toc-sub a { font-size: .8em; color: var(--faint); }
 
   /* ---------- Rendered markdown ---------- */
   /* Note headings, the page title and callout titles share the heading face.
@@ -402,6 +443,19 @@
     font-weight: 400; color: hsl(var(--cl) calc(45% * var(--cs)) 55%);
   }
   .md .callout-icon { width: 1.1em; height: 1.1em; flex: 0 0 auto; }
+  /* Foldable callouts ("[!x]-" / "[!x]+") are <details>: the title toggles
+     the body, with the disclosure triangle after it, as in Obsidian. */
+  .md details.callout > summary { list-style: none; cursor: pointer; user-select: none; }
+  .md details.callout > summary::-webkit-details-marker { display: none; }
+  .md details.callout > summary::after {
+    content: ""; flex: 0 0 auto; width: .45em; height: .65em;
+    background: currentColor; -webkit-mask: var(--tri); mask: var(--tri);
+    opacity: .7; transition: transform .14s;
+  }
+  .md details.callout[open] > summary::after { transform: rotate(90deg); }
+  .md details.callout > summary:focus-visible {
+    outline: none; box-shadow: 0 0 0 2px var(--ring); border-radius: var(--radius-s);
+  }
   .md .callout-body { margin-top: .4em; }
   .md .callout-body > :first-child { margin-top: 0; }
   .md .callout-body > :last-child { margin-bottom: 0; }
@@ -1487,13 +1541,15 @@ marked.use({ extensions: [
     return m ? m.index + m[1].length : undefined;
   },
   tokenizer(src) {
-    const m = /^[ \t]*>[ \t]*\[!(\w+)\][+-]?[ \t]*([^\n]*)(?:\n|$)((?:[ \t]*>[^\n]*(?:\n|$))*)/.exec(src);
+    const m = /^[ \t]*>[ \t]*\[!(\w+)\]([+-]?)[ \t]*([^\n]*)(?:\n|$)((?:[ \t]*>[^\n]*(?:\n|$))*)/.exec(src);
     if (!m) return;
-    const body = m[3].replace(/^[ \t]*>[ \t]?/gm, '').replace(/\s+$/, '');
-    const title = m[2].trim();
+    const body = m[4].replace(/^[ \t]*>[ \t]?/gm, '').replace(/\s+$/, '');
+    const title = m[3].trim();
     const token = {
       type: 'callout', raw: m[0],
       kind: m[1].toLowerCase(), title, tokens: [],
+      // "[!x]-" folds the callout (collapsed), "[!x]+" too but starts open.
+      fold: m[2],
       // Titles carry markdown too - links, bold, wikilinks.
       titleTokens: title ? this.lexer.inlineTokens(title) : null,
     };
@@ -1506,6 +1562,14 @@ marked.use({ extensions: [
       ? dimParens(this.parser.parseInline(token.titleTokens))
       : meta.label;
     const body = this.parser.parse(token.tokens);
+    if (token.fold) {
+      return '<details class="callout" data-callout="' + token.kind + '" style="--cl:' + meta.hue + '"' +
+        (token.fold === '+' ? ' open' : '') + '>' +
+        '<summary class="callout-title">' + calloutIconSvg(meta.icon) +
+        '<span>' + titleText + '</span></summary>' +
+        (body ? '<div class="callout-body">' + body + '</div>' : '') +
+        '</details>';
+    }
     return '<div class="callout" data-callout="' + token.kind + '" style="--cl:' + meta.hue + '">' +
       '<div class="callout-title">' + calloutIconSvg(meta.icon) +
       '<span>' + titleText + '</span></div>' +
@@ -1609,6 +1673,8 @@ function buildNav(folders) {
       const a = document.createElement('a');
       a.href = '#' + encodeURIComponent(slugFor(file.path));
       a.textContent = file.name;
+      // Pages marked "<3" in the page index - shown a little brighter.
+      if (file.heart) a.classList.add('fav');
       a.dataset.path = file.path;
       if (file.draft) a.classList.add('draft');
       if (file.star) a.classList.add('star');
@@ -1698,24 +1764,35 @@ async function loadFile(path, anchor) {
 // categories. Drafts are left out unless the WIP switch is on. The open state
 // is kept when it's rebuilt (e.g. after flipping the switch).
 function renderToc() {
-  const old = content.querySelector('.toc');
+  // (Not the page-summaries box, which also has .toc and sits above this one.)
+  const old = content.querySelector('.toc:not(.toc-annotated)');
   const toc = document.createElement('details');
   toc.className = 'toc';
   toc.open = !!(old && old.open);
+  // Sections whose sub-headings were expanded stay expanded across a rebuild.
+  const openSecs = new Set(old ? [...old.querySelectorAll('.toc-sec[open] > summary a')]
+    .map(a => a.getAttribute('href')) : []);
   // One flat list in sidebar order - a page listed under two categories
   // appears once.
   const seen = new Set();
   const files = manifest.folders.flatMap(folder => folder.files)
     .filter(f => (showWip || !f.draft) && !seen.has(f.path) && seen.add(f.path));
-  const count = files.length;
   const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
-  toc.innerHTML = '<summary>Table of contents<span class="toc-count">' +
-    count + ' page' + (count === 1 ? '' : 's') + '</span></summary>' +
+  toc.innerHTML = '<summary>Table of contents</summary>' +
     '<div class="toc-body"><ul>' + files.map(f => {
         const cls = [f.draft && 'draft', f.star && 'star'].filter(Boolean).join(' ');
-        const sections = (f.headings || []).map(h =>
-          '<li><a href="' + headingRoute(f.path, h) + '">' + esc(h) + '</a></li>').join('');
+        const link = (href, text) => '<a href="' + href + '">' + esc(text) + '</a>';
+        // A section with sub-headings is a collapsed <details>: the arrow
+        // toggles them, the title is still a link to the section.
+        const sections = (f.headings || []).map(s => {
+          const href = headingRoute(f.path, s.title);
+          if (!s.sub) return '<li class="toc-leaf">' + link(href, s.title) + '</li>';
+          return '<li><details class="toc-sec"' + (openSecs.has(href) ? ' open' : '') +
+            '><summary>' + link(href, s.title) + '</summary><ul class="toc-sub">' +
+            s.sub.map(h => '<li>' + link(headingRoute(f.path, h), h) + '</li>').join('') +
+            '</ul></details></li>';
+        }).join('');
         return '<li><a href="#' + encodeURIComponent(slugFor(f.path)) + '"' +
           (cls ? ' class="' + cls + '"' : '') + '>' + esc(f.name) + '</a>' +
           (sections ? '<ul class="toc-sections">' + sections + '</ul>' : '') + '</li>';
@@ -1723,6 +1800,61 @@ function renderToc() {
 
   if (old) old.replaceWith(toc);
   else (content.querySelector('.welcome') || content).appendChild(toc);
+}
+
+// A second box, above the table of contents: the "annotated table of contents"
+// note, rendered as-is. Its bold page names become links to those pages.
+const ANNOTATED_NOTE = 'annotated table of contents';
+
+async function renderAnnotated() {
+  // The manifest names it even when the page index doesn't list it.
+  const path = manifest.summaries || resolveNote(ANNOTATED_NOTE);
+  let raw = null;
+  if (path) {
+    try {
+      const res = await fetch(encodeURI(path), { cache: 'no-cache' });
+      if (res.ok) raw = await res.text();
+    } catch {}
+  }
+  if (!body.classList.contains('is-welcome')) return;   // navigated away
+  const old = content.querySelector('.toc-annotated');
+  if (raw === null) { if (old) old.remove(); return; }
+
+  const box = document.createElement('details');
+  box.className = 'toc toc-annotated';
+  box.open = !!(old && old.open);
+  box.innerHTML = '<summary><span class="toc-title"></span></summary><div class="toc-body">' +
+    DOMPurify.sanitize(marked.parse(stripComments(raw))) + '</div>';
+  // The note's opening heading ("# page summaries") becomes the box's title.
+  const first = box.querySelector('.toc-body').firstElementChild;
+  const isHeading = first && /^H[1-6]$/.test(first.tagName);
+  box.querySelector('.toc-title').textContent =
+    isHeading ? first.textContent.trim() : 'Annotated table of contents';
+  if (isHeading) first.remove();
+  // A bold page name opening a paragraph - alone, or followed by a line break
+  // and its summary - links to that page.
+  box.querySelectorAll('.toc-body p > strong:first-child').forEach(s => {
+    const next = s.nextSibling;
+    const leads = s.parentElement.textContent.trimStart().startsWith(s.textContent) &&
+      (!next || next.nodeName === 'BR');
+    const target = leads && resolveNote(s.textContent);
+    if (!target) return;
+    const a = document.createElement('a');
+    a.href = '#' + encodeURIComponent(slugFor(target));
+    a.textContent = s.textContent;
+    s.replaceChildren(a);
+  });
+  box.querySelectorAll('a[href^="http"]').forEach(a => {
+    a.target = '_blank'; a.rel = 'noopener noreferrer';
+  });
+
+  if (old) old.replaceWith(box);
+  else {
+    // Above the table of contents.
+    const toc = content.querySelector('.toc:not(.toc-annotated)');
+    if (toc) toc.before(box);
+    else (content.querySelector('.welcome') || content).appendChild(box);
+  }
 }
 
 async function showWelcome() {
@@ -1749,6 +1881,7 @@ async function showWelcome() {
           a.addEventListener('click', e => { e.preventDefault(); selectTag(a.dataset.tag); });
         });
         renderToc();
+        renderAnnotated();
         return;
       }
     } catch {}
@@ -1761,6 +1894,7 @@ async function showWelcome() {
     '<p>A small collection of ' + count + ' note' + (count === 1 ? '' : 's') +
     '. Pick one from the sidebar to start reading.</p></div>';
   renderToc();
+  renderAnnotated();
 }
 
 const tagsPane = document.getElementById('tags');
@@ -1985,7 +2119,7 @@ async function refreshManifest() {
     applyFilter();
     const slug = decodeURIComponent(location.hash.slice(1)).split(':')[0];
     setActive(slug ? pathForSlug(slug) : null);
-    if (body.classList.contains('is-welcome')) renderToc();
+    if (body.classList.contains('is-welcome')) { renderToc(); renderAnnotated(); }
   } catch {}
 }
 window.addEventListener('focus', refreshManifest);

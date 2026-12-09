@@ -7,7 +7,7 @@ Many of these ideas and practical tools are useful for anyone who wants to make 
 Pick one from the sidebar to start reading!
 
 # below tables
-*(i read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and information needs somewhere to go, so i made this website -laura)*
+_i read_ [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) _and figured i'd try and make the useful bits easier to find. -- laura_
 
 %%
 *No time to read? paste the [entire collection (.txt)](https://learnings.team/combined.txt) to some AI assistant and ask questions about the content.*%%

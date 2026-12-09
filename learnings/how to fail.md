@@ -1,3 +1,5 @@
+> Failure isn't a necessary evil. In fact, it isn't evil at all. It is a necessary consequence of doing something new.
+
 Finding a good idea often means trying things that don’t work. Sometimes those attempts help us refine an idea; sometimes they reveal something we weren’t looking for.
 
 We might not even entirely know what we are looking for in advance, but stumble upon an invention through failing at something else.
@@ -27,13 +29,14 @@ Involve the people doing the work throughout the experiment, rather than just as
 
 The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
 # Making it safer to experiment
+
+> Trust doesn't mean that you trust that someone won't screw up—it means you trust them even when they do screw up.
+
 Reducing avoidable failures can give us more room to try new things. When a small mistake is less likely to cause serious harm, we can spend less energy worrying about what might go wrong and more on exploring what might work.
 
 One approach is to layer safeguards. The Swiss cheese model illustrates this: every layer has gaps, but another layer can catch what slips through. The layers reduce the chance that a mistake turns into a larger failure.
 
 ![[Pasted image 20260820092041.png|384]]
-
-We can also make mistakes easier to recover from. An undo button, for example, lets us experiment without losing our work.
 
 The aim is to provide enough protection for people to explore, without making experimentation unnecessarily difficult.
 

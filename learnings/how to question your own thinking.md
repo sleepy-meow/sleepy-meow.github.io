@@ -63,6 +63,9 @@ Questioning assumptions isn't just a way to avoid mistakes. It can also be a cre
 
 > [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
+_Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered._
+
+> How do I find the smartest people who disagree with me?
 ### links and resources
 - cognitive biases [wiki](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
 - anti-patterns [wiki](https://en.wikipedia.org/wiki/Anti-pattern)
@@ -70,6 +73,10 @@ Questioning assumptions isn't just a way to avoid mistakes. It can also be a cre
 - social phenomena [wiki]
 - [cognitive bias codex](https://upload.wikimedia.org/wikipedia/commons/6/65/Cognitive_bias_codex_en.svg)
 
+# footer
+quote sources:
+kim nordström - up down up
+reid hoffman, masters of scale
 
 %%
 # Doomscrolling

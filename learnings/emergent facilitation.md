@@ -7,7 +7,6 @@ You don't change a group by handing it answers - you change it by **shifting the
 - **Participant-led, not agenda-led** - the group sets the direction, so what emerges is theirs to carry.
 - **Generate ownership and commitment, not just ideas** - engagement is a *result* of being trusted to shape the outcome, not something you can demand.
 - **Scale to large, diverse groups** and to adaptive challenges where the answer can't be pre-scripted.
-
 # practical facilitation methods
 **6 conversations** (Peter Block): a sequence of six questions (invitation, possibility, ownership, dissent, commitment, gifts) that deliberately shifts a group out of blame and problem-solving and into accountability and belonging. Useful when you want the *quality* of the conversation to change, not just its topic. 
 
@@ -16,6 +15,9 @@ You don't change a group by handing it answers - you change it by **shifting the
 **Future Search**: a structured large-group planning method that brings diverse stakeholders together to explore their shared past, present, and desired future, then identify common ground and agree on practical next steps. Its agenda is predefined, while the ideas and actions come from participants.
 
 # creating ownership vs. manufacturing consensus
+
+> People will be accountable and committed to what they have a hand in creating.
+
 The key question is how much participants can influence the outcome. A planned workshop can leave the answer open; an open discussion can still be steered toward a predetermined conclusion. Be explicit about what participants can shape, what is already decided, and who makes the final call. Destination-known methods ask _"do you agree?"_; emergent methods ask _"what should we even be asking?"_
 
 |                    | **emergent**                                                       | **outcome-controlling**                                                          |
@@ -44,6 +46,10 @@ The key question is how much participants can influence the outcome. A planned w
 - [**SessionLab – Library**](https://www.sessionlab.com/library?utm_source=chatgpt.com) is more of a practical activity library. It's useful for finding _specific exercises to run in workshops or meetings_, often with instructions, timing, and group sizes.
 
 - http://www.allancohen.com/ *"For senior leadership teams in seemingly impossible circumstances or with seemingly impossible ambitions who want to break with the strategies of the past and create an unprecedented future"*
+
+# footer
+quote sources:
+peter block - community
 
 %%
 

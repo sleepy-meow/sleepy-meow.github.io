@@ -1,6 +1,5 @@
 > They thought they needed to provide answers, when instead they needed to ask the right questions.
 
-
 # what makes a good question?
 1. Ask with the intention to understand, and be willing to revise what you think.
 2. When exploring someone’s perspective, invite more than agreement or disagreement. Closed questions can still help clarify facts or ask permission.
@@ -76,6 +75,9 @@ too broad to engage - a "powerful question" (World Café) channels attention and
 *"Why are we still using this broken process, and who approved it?"*
 stacks multiple questions plus a buried accusation, so people answer the safest part or freeze.
 
+# footer
+quote sources:
+amy edmondson, teaming
 
 
 %%

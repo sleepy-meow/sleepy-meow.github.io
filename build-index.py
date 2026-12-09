@@ -143,7 +143,8 @@ def extract_headings(path: str) -> list:
         h = re.sub(r"\[\[([^\]]+)\]\]", r"\1", h)
         h = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", h)
         h = re.sub(r"[*_`]", "", h).strip()
-        if h:
+        # "# footer" / "# below tables" are layout markers, not sections.
+        if h and h.lower() not in ("footer", "below tables"):
             headings.append((len(m.group(1)), h))
     # Only "# " and "## " make it into the table of contents - "### " and
     # deeper are left out entirely.

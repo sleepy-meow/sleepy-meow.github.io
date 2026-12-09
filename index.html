@@ -317,6 +317,16 @@
   .md .welcome-after :is(p, li, strong, em, a, blockquote) { color: var(--faint); }
   .md .welcome-after blockquote { border-left-color: var(--faint); }
   .md .welcome-after a:hover { color: var(--muted); }
+  /* A note's "# footer" section (see wrapFooter): smaller, and darker. */
+  .md .note-footer { font-size: .95em; font-style: italic; margin-top: 3.5em; }
+  .md .note-footer :is(h1, h2, h3, h4, h5, h6, p, li, strong, em, a, blockquote) {
+    color: color-mix(in srgb, var(--faint) 85%, var(--bg));
+  }
+  .md .note-footer :is(h1, h2, h3, h4, h5, h6) {
+    font-family: inherit; font-size: 1em; font-weight: 600; line-height: inherit;
+    margin: 0; padding: 0; border: 0;
+  }
+  .md .note-footer :is(h1, h2, h3, h4, h5, h6) + * { margin-top: 0; }
   .toc-annotated .toc-body { font-size: .92em; }
   .toc-annotated .toc-body > :first-child { margin-top: .4em; }
   .md .toc-annotated :is(h1, h2, h3, h4, h5, h6) {
@@ -1759,6 +1769,7 @@ async function loadFile(path, anchor) {
     content.querySelectorAll('a.tag').forEach(a => {
       a.addEventListener('click', e => { e.preventDefault(); selectTag(a.dataset.tag); });
     });
+    wrapFooter(content);
     // Give headings ids so "#note:heading" routes can scroll to them. Prefixed
     // so they can't clash with the page's own element ids.
     const seen = new Set();
@@ -1773,6 +1784,18 @@ async function loadFile(path, anchor) {
     content.innerHTML = '<div class="welcome"><h1>Couldn’t load that note</h1>' +
       '<p>' + path + '</p></div>';
   }
+}
+
+// A "# footer" heading in any note is a marker: what follows it becomes a
+// quieter block of its own (smaller, darker), and the heading isn't shown.
+function wrapFooter(root) {
+  const foot = [...root.querySelectorAll('h1, h2, h3, h4, h5, h6')].find(el =>
+    el.textContent.trim().toLowerCase() === 'footer');
+  if (!foot) return;
+  const box = document.createElement('div');
+  box.className = 'note-footer';
+  while (foot.nextSibling) box.appendChild(foot.nextSibling);
+  foot.replaceWith(box);
 }
 
 // Expandable table of contents for the landing page, mirroring the sidebar's
@@ -1912,6 +1935,7 @@ async function showWelcome() {
           while (marker.nextSibling) after.appendChild(marker.nextSibling);
           marker.replaceWith(after);
         }
+        wrapFooter(wel);
         renderToc();
         renderAnnotated();
         return;

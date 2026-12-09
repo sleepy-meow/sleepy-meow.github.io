@@ -41,7 +41,7 @@ The level of directness also depends on individual preferences, and on the exist
 Sometimes a conversation just ends up being a train wreck. Even when we know what a good conversation looks like, we get defensive, interrupt, make assumptions, or say something sharper than we intended. This is totally normal. What people remember is usually the repair, not the mistake.
 
 
-> I agree to practice empathy, screw it up, circle back, clean it up, and try again. (Brene Brown, Dare to Lead)
+> I agree to practice empathy, screw it up, circle back, clean it up, and try again. 
 
 Circling back is a specific move rather than a vague intention: name what you did, resist explaining why it was justified, and ask for another attempt. *“You raised something hard and I got defensive instead of listening. Could we try that again?”* Treating an apology as a skill to practise, backed by different behaviour next time, is more useful than treating it as something you concede once you've run out of arguments.
 
@@ -61,7 +61,9 @@ Owning a mistake and repairing it can give people evidence that a difficult mome
 
 > [!TIP] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) (many useful things about tough conversations at work)
 
-
+# footer
+quote sources:
+brene brown, dare to lead
 
 %%
 

@@ -23,3 +23,7 @@ The consequences of speaking up aren't always immediate.
 Someone may be thanked for raising a concern, only to discover much later that doing so affected how others perceived their attitude, suitability, or performance.
 
 Making it safe to speak up means more than responding well in the moment. It also means ensuring that honesty doesn't quietly become a liability afterwards.
+
+# footer
+quote sources:
+amy edmondson, the fearless organization

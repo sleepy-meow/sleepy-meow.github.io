@@ -6,16 +6,6 @@ Having different kinds of expertise is not the same as being able to use them to
 An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or just watching someone work.
 
 This is why [free flow of information](#free-flow-of-information) matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
-# diversity of thought
-
-Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
-
-Using the Swiss cheese analogy, if everyone has similar life experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
-
-This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
-
-A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking.
-
 # ideas need room to be unfinished
 
 _Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower._
@@ -36,6 +26,29 @@ Someone's observation may trigger an idea in someone else, which challenges an a
 
 This requires treating ideas as starting points rather than finished proposals.
 
+# diversity of thought
+
+Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+
+> If you hire people who fit your culture, you’ll end up with people who reinforce rather than challenge one another’s perspectives.
+
+Using the Swiss cheese analogy, if everyone has similar life experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
+
+This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
+
+A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking.
+
+> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
+# culture fit vs culture contribution
+Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
+
+We can share values without sharing perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
+
+> When we create a culture of fitting in and seeking approval at work, we are not only stifling individuality, we are inhibiting people's sense of true belonging. People desperately want to be part of something, and they want to experience profound connection with others, but they don't want to sacrifice their authenticity, freedom, or power to do it.
+
+> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+
 # creating the conditions
 
 > The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
@@ -49,9 +62,17 @@ All the ingredients for a useful idea may already be there, just distributed bet
 
 > [!EXAMPLE] [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
 
-> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
     
-> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+
+
+# footer
+quote sources:
+simon sinek - start with why
+simon sinek
+stanley mcchrystal - team of teams
+adam grant, originals
+brene brown, braving the wilderness
 
 
 %%

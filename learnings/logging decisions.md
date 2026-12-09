@@ -60,3 +60,7 @@ Make it easy to contribute missing context or ask questions. Keep changes to the
 **Revisit when:** A date, changed assumption, or other trigger.
 **Related records:** Supporting information, earlier decisions, or the decision replacing this one.
 ```
+
+# footer
+quote sources:
+simon sinek

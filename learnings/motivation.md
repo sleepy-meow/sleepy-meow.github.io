@@ -1,4 +1,4 @@
-> _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ (simon sinek, start with why)
+> _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ 
 
 
 "Motivating the team" is often described as something a leader does to people. But much of what influences motivation lies in the everyday experience of doing the work: finding it interesting, having some influence over it, making progress, and seeing that it matters.
@@ -59,7 +59,7 @@ Some conditions that make flow more likely:
 %%
 # seeing that our work makes a difference
 
-> Our bosses telling us how important our work is, is nowhere near as powerful as us getting to see it ourselves. (simon sinek, leaders eat last)
+> Our bosses telling us how important our work is, is nowhere near as powerful as us getting to see it ourselves. 
 
 Actually seeing the people you help vs just looking at numbers and data can have a dramatic effect on motivation.
 
@@ -122,3 +122,8 @@ We won't always be able to make work interesting or meaningful for everyone. But
 
 > [!TIP] peter block & peter koestenbaum - confronting our freedom
 
+# footer
+quote sources:
+simon sinek, start with why
+simon sinek, leaders eat last
+Mihaly Csikszentmihaly - Flow: The Psychology of Optimal Experience

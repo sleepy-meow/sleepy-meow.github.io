@@ -118,6 +118,9 @@ The more creativity and innovation the work requires, the more useful this refra
 
 > [!TIP] Daniel Coyle - the culture playbook (a long list of practical advice)
 
+# footer
+quote sources:
+amy edmondson - the fearless organization
 
 %%
 

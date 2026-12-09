@@ -10,7 +10,16 @@ Many of these ideas and practical tools are useful for anyone who wants to make 
 
 Pick one from the sidebar to start reading!
 
-_i read_ [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) _and figured i'd try and make the useful bits easier to find. -- laura_
+
+
+
+
+
+*i read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make the useful bits easier to find.
+-- laura*
+
+*quote sources:
+Antoine de Saint-Exupéry, _Citadelle_ (1948)*
 
 ---
 
@@ -62,9 +71,14 @@ _i read_ [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a9
 
 It's not always obvious where to find the information to learn these skills. The goal of this page is to show what concrete tools there are and where they live, and to lower the effort it takes to pick them up.
 
-> There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, leaders eat last)
+> There's an entire section in the bookstore called self-help, but there's no section called help others.
 
 Most of these skills aren’t exclusive to any job title, or even limited to the workplace. They’re about how we listen, understand each other, and work through things together. We aren’t born knowing how to do all of this, and we can get better with practice.
+
+
+
+quote sources:
+simon sinek, leaders eat last
 
 ---
 
@@ -80,16 +94,6 @@ Having different kinds of expertise is not the same as being able to use them to
 An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or just watching someone work.
 
 This is why [free flow of information](#free-flow-of-information) matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
-#### diversity of thought
-
-Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
-
-Using the Swiss cheese analogy, if everyone has similar life experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
-
-This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
-
-A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking.
-
 #### ideas need room to be unfinished
 
 _Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower._
@@ -110,6 +114,29 @@ Someone's observation may trigger an idea in someone else, which challenges an a
 
 This requires treating ideas as starting points rather than finished proposals.
 
+#### diversity of thought
+
+Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+
+> If you hire people who fit your culture, you’ll end up with people who reinforce rather than challenge one another’s perspectives.
+
+Using the Swiss cheese analogy, if everyone has similar life experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
+
+This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
+
+A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking.
+
+> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
+#### culture fit vs culture contribution
+Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
+
+We can share values without sharing perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
+
+> When we create a culture of fitting in and seeking approval at work, we are not only stifling individuality, we are inhibiting people's sense of true belonging. People desperately want to be part of something, and they want to experience profound connection with others, but they don't want to sacrifice their authenticity, freedom, or power to do it.
+
+> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+
 #### creating the conditions
 
 > The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
@@ -123,9 +150,16 @@ All the ingredients for a useful idea may already be there, just distributed bet
 
 > [!EXAMPLE] [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
 
-> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
     
-> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+
+
+quote sources:
+simon sinek - start with why
+simon sinek
+stanley mcchrystal - team of teams
+adam grant, originals
+brene brown, braving the wilderness
 
 ---
 
@@ -135,18 +169,18 @@ All the ingredients for a useful idea may already be there, just distributed bet
 
 ### feeling safe and trusted
 
-> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek)
+> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
 
 #### how fear affects thinking and creativity
 It's hard for anyone to do their best work when they're afraid.
-> No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple. (brene brown, the call to courage)
+> No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
 
 <img src="pasted%20images/Pasted%20image%2020260908202819.png" alt="Pasted image 20260908202819.png" width="426">
 
 
-> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. 
+> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult.
 
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
 
@@ -201,7 +235,7 @@ A discrepancy between stated values and actual behaviour can be particularly dam
 
 The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
 
-> _When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside._
+> When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
 
 <img src="pasted%20images/Pasted%20image%2020260908202757.png" alt="Pasted image 20260908202757.png" width="356">
 
@@ -213,7 +247,7 @@ Every organization faces two sets of dangers:
 Fear doesn't vanish when there's nothing to fear inside. It just gets pointed somewhere more useful than office politics.
 
 #### Laziness vs. anxiety
-> _“Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.”_ (amy edmondson, the fearless organization)
+> Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
 
 Edmondson talks about four different zones:
 
@@ -227,7 +261,7 @@ If we mistake anxiety for complacency, we may respond by increasing pressure, in
 Before asking how we can get better performance out of someone, it's worth asking what is currently getting in the way of their performance.
 #### the stakes for speaking up are not equal
 
->  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
+>  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing.
 
 But sharing the same needs doesn't mean sharing the same risks.
 
@@ -236,6 +270,8 @@ What feels like a casual disagreement to one person may feel like risking their 
 Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.
 
 Although there's nothing inherently wrong with encouraging people to be braver, the goal should be to make speaking up require less courage in the first place.
+
+> We can't ask the people we're protecting to be braver than we're willing to be.
 
 ![Pasted image 20261203211720.png](pasted%20images/Pasted%20image%2020261203211720.png)
 
@@ -252,6 +288,15 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 > [!EXAMPLE] article: [the circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
 
 > [!TIP] amy edmondson - the fearless organization (the #1 book to cause frustration about no one else having read it)
+
+
+
+quote sources:
+simon sinek, leaders eat last
+brene brown, the call to courage
+amy edmondson, the fearless organization
+psychsafety.org
+mike monteiro, ruined by design
 
 ---
 
@@ -379,6 +424,9 @@ The more creativity and innovation the work requires, the more useful this refra
 
 > [!TIP] Daniel Coyle - the culture playbook (a long list of practical advice)
 
+quote sources:
+amy edmondson - the fearless organization
+
 ---
 
 <!-- learnings/how to lower the bar for participation.md -->
@@ -476,6 +524,9 @@ Someone may be thanked for raising a concern, only to discover much later that d
 
 Making it safe to speak up means more than responding well in the moment. It also means ensuring that honesty doesn't quietly become a liability afterwards.
 
+quote sources:
+amy edmondson, the fearless organization
+
 ---
 
 ## learning & thinking
@@ -488,9 +539,11 @@ A learning mindset reframes *"did you do it right?"* to *"what did we learn?"*.
 
 Learning is essential in any complex work, simply because we are generally pretty bad at predicting things.
 
-> ..we are not easily able to conceive of future inventions. If we were, they would have already been invented. (The black Swan, nassim taleb)
+> ..we are not easily able to conceive of future inventions. If we were, they would have already been invented.
 
 In complex work, we rarely know every step in advance, and even the goal can change along the way. Learning and adapting are part of making progress. (Creativity and innovation are, by definition, messy and unpredictable, and so is the world around us)
+
+> What makes Pixar special is that we will acknowledge we will always have problems, many of them hidden from our view.
 
 #### The curiosity gap
 
@@ -505,7 +558,6 @@ Deep curiosity requires courage and humility for the simple reason that choosing
 Questions cry out for answers; they create a vacuum that serves as a voice opportunity for someone.
 
 > [!EXAMPLE] article: [george leowenstein - the psychology of curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
-
 
 
 
@@ -526,12 +578,18 @@ Questions cry out for answers; they create a vacuum that serves as a voice oppor
 | Watercooler conversation    | About the weather                                                                 | About the work                       |
 | Business goal               | Make money now.                                                                   | Make money later.                    |
 | Works when                  | Path forward is clear.                                                            | *Path forward is not clear.*         |
+quote sources:
+The black Swan, nassim taleb
+brene brown, dare to lead
+ed catmull, creativity inc
 
 ---
 
 <!-- learnings/how to fail.md -->
 
 ### how to fail
+
+> Failure isn't a necessary evil. In fact, it isn't evil at all. It is a necessary consequence of doing something new.
 
 Finding a good idea often means trying things that don’t work. Sometimes those attempts help us refine an idea; sometimes they reveal something we weren’t looking for.
 
@@ -562,13 +620,14 @@ Involve the people doing the work throughout the experiment, rather than just as
 
 The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
 #### Making it safer to experiment
+
+> Trust doesn't mean that you trust that someone won't screw up—it means you trust them even when they do screw up.
+
 Reducing avoidable failures can give us more room to try new things. When a small mistake is less likely to cause serious harm, we can spend less energy worrying about what might go wrong and more on exploring what might work.
 
 One approach is to layer safeguards. The Swiss cheese model illustrates this: every layer has gaps, but another layer can catch what slips through. The layers reduce the chance that a mistake turns into a larger failure.
 
 <img src="pasted%20images/Pasted%20image%2020260820092041.png" alt="Pasted image 20260820092041.png" width="384">
-
-We can also make mistakes easier to recover from. An undo button, for example, lets us experiment without losing our work.
 
 The aim is to provide enough protection for people to explore, without making experimentation unnecessarily difficult.
 
@@ -655,12 +714,19 @@ Questioning assumptions isn't just a way to avoid mistakes. It can also be a cre
 
 > [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
+_Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered._
+
+> How do I find the smartest people who disagree with me?
 ###### links and resources
 - cognitive biases [wiki](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
 - anti-patterns [wiki](https://en.wikipedia.org/wiki/Anti-pattern)
 - fallacies [wiki](https://en.wikipedia.org/wiki/List_of_fallacies)
 - social phenomena [wiki]
 - [cognitive bias codex](https://upload.wikimedia.org/wikipedia/commons/6/65/Cognitive_bias_codex_en.svg)
+
+quote sources:
+kim nordström - up down up
+reid hoffman, masters of scale
 
 ---
 
@@ -717,9 +783,13 @@ The better someone becomes at putting out fires, the less incentive there may be
 It's worth asking whether we're getting better at solving problems or simply getting better at living with them.
 
 #### a culture of busyness
-> _‘Psychological safety is definitely important to me, but if I ask people to speak up, I’ve no time to deal with what they say.’_
+> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
 
-Creativity requires space to think. Being busy all the time can often 'feel' productive, but in the end it's hard to be truly present when the day is filled with back to back meetings.
+Attention is a finite organizational resource. What we ask people to attend to determines what they have the capacity to notice, understand, and improve.
+
+Creativity requires space to think. Being busy all the time can often feel productive, but it's hard to be truly present when the day is filled with back-to-back meetings.
+
+When designing tools and ways of working, it's worth asking whether we're reducing the demands on the organization's collective attention or simply moving them from one person to another.
 
 > [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
 
@@ -776,6 +846,8 @@ It's worth looking at where people spend their time and mental energy: searching
 
 The goal isn't necessarily to optimize individual steps, but to reduce the effort required by the group as a whole. An improvement that makes one person's work easier may simply move the friction somewhere else.
 
+> Privilege and personal circumstances can obscure the value of a solution to other people.
+
 Rather than mapping how a workflow is supposed to work, start by observing how people actually work.
 
 Once we understand the problem, we can explore possible improvements through small learning experiments.
@@ -791,6 +863,11 @@ Once we understand the problem, we can explore possible improvements through sma
 > [!EXAMPLE] [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
 
 > [!EXAMPLE] [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
+
+
+quote sources:
+chris hayes - the sirens call
+the venture mindset
 
 ---
 
@@ -912,6 +989,9 @@ Make it easy to contribute missing context or ask questions. Keep changes to the
 **Related records:** Supporting information, earlier decisions, or the decision replacing this one.
 ```
 
+quote sources:
+simon sinek
+
 ---
 
 ## feedback
@@ -989,7 +1069,7 @@ Would your assessment come as no surprise to others familiar with the situation?
 > 
 > Most of us avoid clarity because we tell ourselves that we're being kind, when what we're actually doing is being unkind and unfair. Feeding people half-truths or bullshit to make them feel better - which is almost always about making ourselves feel more comfortable - is unkind. 
 > 
-> Not getting clear with a colleague about your expectations because it feels too hard, yet holding them accountable or blaming them for not delivering is unkind. (Brene Brown - Dare to Lead)
+> Not getting clear with a colleague about your expectations because it feels too hard, yet holding them accountable or blaming them for not delivering is unkind. 
 
 An observation, a concern, or a sense that something isn’t working can open a conversation. The person raising it doesn’t need all the details or a ready-made solution.
 
@@ -1089,6 +1169,9 @@ Clear feedback gives the recipient something to understand, question, repair, an
 
 part 2: [feedback without ownership](#feedback-without-ownership)
 
+quote sources:
+brene brown, dare to lead
+
 ---
 
 <!-- learnings/feedback without ownership.md -->
@@ -1118,7 +1201,7 @@ Anonymous upwards feedback can be useful as a signal that would otherwise never 
 
 When the person giving feedback holds more power than the recipient, the case for anonymity is much weaker. They have little to fear, and the recipient loses the chance to ask questions.
 
-> "good leaders should aspire to have their fingerprints all over hard decisions" (mike monteiro, ruined by design)
+> good leaders should aspire to have their fingerprints all over hard decisions
 
 The same problem applies to [decisions without ownership](#logging-decisions): when something 'has been decided' without anyone owning the reasoning or answering questions. 
 
@@ -1150,6 +1233,10 @@ When an assessment has significant consequences for someone, it's worth understa
 
 > [!TIP] Peter Block, Peter Koestenbaum - Confronting Our Freedom (A good take on 360 reviews, anonymous surveys, and accountability)
 
+quote sources:
+brene brown, dare to lead
+mike monteiro, ruined by design
+
 ---
 
 ## other conversations
@@ -1159,7 +1246,6 @@ When an assessment has significant consequences for someone, it's worth understa
 ### how to ask the right questions
 
 > They thought they needed to provide answers, when instead they needed to ask the right questions.
-
 
 #### what makes a good question?
 1. Ask with the intention to understand, and be willing to revise what you think.
@@ -1236,6 +1322,9 @@ too broad to engage - a "powerful question" (World Café) channels attention and
 *"Why are we still using this broken process, and who approved it?"*
 stacks multiple questions plus a buried accusation, so people answer the safest part or freeze.
 
+quote sources:
+amy edmondson, teaming
+
 ---
 
 <!-- learnings/emergent facilitation.md -->
@@ -1251,7 +1340,6 @@ You don't change a group by handing it answers - you change it by **shifting the
 - **Participant-led, not agenda-led** - the group sets the direction, so what emerges is theirs to carry.
 - **Generate ownership and commitment, not just ideas** - engagement is a *result* of being trusted to shape the outcome, not something you can demand.
 - **Scale to large, diverse groups** and to adaptive challenges where the answer can't be pre-scripted.
-
 #### practical facilitation methods
 **6 conversations** (Peter Block): a sequence of six questions (invitation, possibility, ownership, dissent, commitment, gifts) that deliberately shifts a group out of blame and problem-solving and into accountability and belonging. Useful when you want the *quality* of the conversation to change, not just its topic. 
 
@@ -1260,6 +1348,9 @@ You don't change a group by handing it answers - you change it by **shifting the
 **Future Search**: a structured large-group planning method that brings diverse stakeholders together to explore their shared past, present, and desired future, then identify common ground and agree on practical next steps. Its agenda is predefined, while the ideas and actions come from participants.
 
 #### creating ownership vs. manufacturing consensus
+
+> People will be accountable and committed to what they have a hand in creating.
+
 The key question is how much participants can influence the outcome. A planned workshop can leave the answer open; an open discussion can still be steered toward a predetermined conclusion. Be explicit about what participants can shape, what is already decided, and who makes the final call. Destination-known methods ask _"do you agree?"_; emergent methods ask _"what should we even be asking?"_
 
 |                    | **emergent**                                                       | **outcome-controlling**                                                          |
@@ -1289,21 +1380,25 @@ The key question is how much participants can influence the outcome. A planned w
 
 - http://www.allancohen.com/ *"For senior leadership teams in seemingly impossible circumstances or with seemingly impossible ambitions who want to break with the strategies of the past and create an unprecedented future"*
 
+quote sources:
+peter block - community
+
 ---
 
 <!-- learnings/universal human needs.md -->
 
 ### universal human needs
 
-_what every single person on the planet needs_
+> Everything we do, we do to meet a need.
 
-Beneath our actions are universal human needs. While we share these needs, we may have very different ways of trying to meet them.
+_Beneath our actions are universal human needs. While we share these needs, we may have very different ways of trying to meet them._
 
 Seeing behaviour as an attempt to meet a need can help us become more curious about what's driving it, rather than getting stuck judging the behaviour itself.
 
 #### needs vs. strategies
-
 Two people may disagree strongly about what to do while having very similar underlying needs. One person may want more structure, while another wants fewer processes. Both may be looking for a sense of autonomy, clarity, or effectiveness.
+
+> I need you to listen to me" or "I need you to be on time." These are strategies—ideas about how to meet our needs. Needs are what matter beneath our strategies.
 
 Understanding the underlying needs can help us discover alternatives that weren't apparent when we were arguing about the solutions.
 
@@ -1370,7 +1465,7 @@ The level of directness also depends on individual preferences, and on the exist
 Sometimes a conversation just ends up being a train wreck. Even when we know what a good conversation looks like, we get defensive, interrupt, make assumptions, or say something sharper than we intended. This is totally normal. What people remember is usually the repair, not the mistake.
 
 
-> I agree to practice empathy, screw it up, circle back, clean it up, and try again. (Brene Brown, Dare to Lead)
+> I agree to practice empathy, screw it up, circle back, clean it up, and try again. 
 
 Circling back is a specific move rather than a vague intention: name what you did, resist explaining why it was justified, and ask for another attempt. *“You raised something hard and I got defensive instead of listening. Could we try that again?”* Treating an apology as a skill to practise, backed by different behaviour next time, is more useful than treating it as something you concede once you've run out of arguments.
 
@@ -1389,6 +1484,9 @@ Owning a mistake and repairing it can give people evidence that a difficult mome
 > [!TIP] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book) (mindful nonviolent communication, active listening, and common humanity)
 
 > [!TIP] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) (many useful things about tough conversations at work)
+
+quote sources:
+brene brown, dare to lead
 
 ---
 
@@ -1457,6 +1555,13 @@ Whether all the participants have the same information available or not has a dr
 
 <img src="pasted%20images/Pasted%20image%2020260910163235.png" alt="Pasted image 20260910163235.png" width="421">
 
+
+
+quote sources:
+reinventing organizations
+stanley mcchrystal - team of teams
+amy edmondson, the fearless organization
+
 ---
 
 <!-- learnings/rigid teams vs teaming.md -->
@@ -1467,7 +1572,7 @@ We often organize work by assembling a team with the skills we expect to need, t
 
 #### we don't always know whose expertise we'll need
 
-> Teaming in today's and tomorrow's world will be about learning. Old formulas for what a group should be, how it should be organized and run, will not work. One of these old formulas emphasizes group composition-find out what everyone's personal style and competence is and fit the parts together. The most obvious limitation to this formula is that the changing nature of complex tasks makes it difficult to decide ahead of time what personal style and competency set to measure. (amy edmondson, teaming)
+> Teaming in today's and tomorrow's world will be about learning. Old formulas for what a group should be, how it should be organized and run, will not work. One of these old formulas emphasizes group composition-find out what everyone's personal style and competence is and fit the parts together. The most obvious limitation to this formula is that the changing nature of complex tasks makes it difficult to decide ahead of time what personal style and competency set to measure. 
 
 Amy Edmondson uses _teaming_ to shift attention from the structure of a team to the activity of working together: coordinating, sharing knowledge, and learning with the people needed for the task, even when they don’t normally work together. 
 
@@ -1485,6 +1590,9 @@ Stable teams can provide continuity and established relationships. Teaming lets 
 
 > [!EXAMPLE] article: [how teams grow organically](https://frederickvanbrabant.com/blog/2025-08-22-how-teams-grow-organically/)
 
+quote sources:
+amy edmondson, teaming
+
 ---
 
 ## other things
@@ -1493,7 +1601,7 @@ Stable teams can provide continuity and established relationships. Teaming lets 
 
 ### people are doing the best they can with what they have
 
-> Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
+> Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. 
 
 We see what someone produced, but rarely everything they had to navigate to produce it. Differences in performance don't necessarily reflect differences in ability or motivation.
 
@@ -1510,6 +1618,14 @@ When we're struggling, we have much more visibility into the circumstances surro
 Someone who seems disengaged may be exhausted. Someone who seems indecisive may be navigating conflicting expectations. Someone who doesn't take initiative may have learned from experience that doing so comes with consequences.
 
 The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. The same behaviour can have different explanations, and those explanations call for different responses.
+
+> Quit thinking and look.
+
+When debugging a technical problem, we know that a convincing explanation isn't the same as an accurate one. We need to understand the system, observe what actually happens, and test our assumptions.
+
+The same applies when trying to understand people's behaviour.
+
+We tend to explain other people's behaviour in terms of who they are, while underestimating the influence of their circumstances.
 
 #### local rationality
 
@@ -1600,13 +1716,18 @@ Rather than asking only how well someone is performing, we can also ask how far 
 
 Sometimes developing someone's potential is less about adding something to the person and more about removing something that stands in their way.
 
+quote sources:
+adam grant, hidden potential
+brene brown, rising strong
+amy edmondson, teaming
+
 ---
 
 <!-- learnings/motivation.md -->
 
 ### motivation
 
-> _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ (simon sinek, start with why)
+> _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ 
 
 
 "Motivating the team" is often described as something a leader does to people. But much of what influences motivation lies in the everyday experience of doing the work: finding it interesting, having some influence over it, making progress, and seeing that it matters.
@@ -1659,7 +1780,7 @@ From this perspective, motivation is also a [developer user experience](#develop
 
 #### seeing that our work makes a difference
 
-> Our bosses telling us how important our work is, is nowhere near as powerful as us getting to see it ourselves. (simon sinek, leaders eat last)
+> Our bosses telling us how important our work is, is nowhere near as powerful as us getting to see it ourselves. 
 
 Actually seeing the people you help vs just looking at numbers and data can have a dramatic effect on motivation.
 
@@ -1721,6 +1842,11 @@ We won't always be able to make work interesting or meaningful for everyone. But
 > [!TIP] simon sinek - leaders eat last
 
 > [!TIP] peter block & peter koestenbaum - confronting our freedom
+
+quote sources:
+simon sinek, start with why
+simon sinek, leaders eat last
+Mihaly Csikszentmihaly - Flow: The Psychology of Optimal Experience
 
 ---
 
@@ -1786,6 +1912,9 @@ Things like commitment level, IP ownership, exit expectations etc are cheap to t
 > People will generally just work in the way they have previously done, simply because that's what they know. 
 
 Learning and unlearning engrained habits takes time.
+
+quote sources:
+kim nordström - up down up
 
 ---
 

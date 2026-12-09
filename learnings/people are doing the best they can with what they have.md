@@ -1,4 +1,4 @@
-> Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
+> Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. 
 
 We see what someone produced, but rarely everything they had to navigate to produce it. Differences in performance don't necessarily reflect differences in ability or motivation.
 
@@ -15,6 +15,14 @@ When we're struggling, we have much more visibility into the circumstances surro
 Someone who seems disengaged may be exhausted. Someone who seems indecisive may be navigating conflicting expectations. Someone who doesn't take initiative may have learned from experience that doing so comes with consequences.
 
 The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. The same behaviour can have different explanations, and those explanations call for different responses.
+
+> Quit thinking and look.
+
+When debugging a technical problem, we know that a convincing explanation isn't the same as an accurate one. We need to understand the system, observe what actually happens, and test our assumptions.
+
+The same applies when trying to understand people's behaviour.
+
+We tend to explain other people's behaviour in terms of who they are, while underestimating the influence of their circumstances.
 
 # local rationality
 
@@ -104,3 +112,9 @@ How someone performs under their current circumstances tells us something about 
 Rather than asking only how well someone is performing, we can also ask how far they've come, what they've had to overcome, and what they might be capable of with the right conditions.
 
 Sometimes developing someone's potential is less about adding something to the person and more about removing something that stands in their way.
+
+# footer
+quote sources:
+adam grant, hidden potential
+brene brown, rising strong
+amy edmondson, teaming

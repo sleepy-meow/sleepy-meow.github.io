@@ -56,3 +56,7 @@ Things like commitment level, IP ownership, exit expectations etc are cheap to t
 > People will generally just work in the way they have previously done, simply because that's what they know. 
 
 Learning and unlearning engrained habits takes time.
+
+# footer
+quote sources:
+kim nordström - up down up

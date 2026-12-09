@@ -21,7 +21,7 @@ Anonymous upwards feedback can be useful as a signal that would otherwise never 
 
 When the person giving feedback holds more power than the recipient, the case for anonymity is much weaker. They have little to fear, and the recipient loses the chance to ask questions.
 
-> "good leaders should aspire to have their fingerprints all over hard decisions" (mike monteiro, ruined by design)
+> good leaders should aspire to have their fingerprints all over hard decisions
 
 The same problem applies to [[logging decisions#decisions without ownership|decisions without ownership]]: when something 'has been decided' without anyone owning the reasoning or answering questions. 
 
@@ -52,3 +52,8 @@ When an assessment has significant consequences for someone, it's worth understa
 > [!EXAMPLE] article: [Ditch Annual Performance Reviews. Here's How Netflix Did It.](https://www.corporate-rebels.com/blog/annual-performance-reviews)
 
 > [!TIP] Peter Block, Peter Koestenbaum - Confronting Our Freedom (A good take on 360 reviews, anonymous surveys, and accountability)
+
+# footer
+quote sources:
+brene brown, dare to lead
+mike monteiro, ruined by design

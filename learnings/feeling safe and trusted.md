@@ -1,15 +1,15 @@
-> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek)
+> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
 
 # how fear affects thinking and creativity
 It's hard for anyone to do their best work when they're afraid.
-> No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple. (brene brown, the call to courage)
+> No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
 
 ![[Pasted image 20260908202819.png|426]]
 
 
-> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. 
+> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult.
 
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
 
@@ -70,7 +70,7 @@ A discrepancy between stated values and actual behaviour can be particularly dam
 
 The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
 
-> _When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside._
+> When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
 
 ![[Pasted image 20260908202757.png|356]]
 
@@ -82,7 +82,7 @@ Every organization faces two sets of dangers:
 Fear doesn't vanish when there's nothing to fear inside. It just gets pointed somewhere more useful than office politics.
 
 # Laziness vs. anxiety
-> _“Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.”_ (amy edmondson, the fearless organization)
+> Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
 
 Edmondson talks about four different zones:
 
@@ -96,7 +96,7 @@ If we mistake anxiety for complacency, we may respond by increasing pressure, in
 Before asking how we can get better performance out of someone, it's worth asking what is currently getting in the way of their performance.
 # the stakes for speaking up are not equal
 
->  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
+>  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing.
 
 But sharing the same needs doesn't mean sharing the same risks.
 
@@ -105,6 +105,8 @@ What feels like a casual disagreement to one person may feel like risking their 
 Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.
 
 Although there's nothing inherently wrong with encouraging people to be braver, the goal should be to make speaking up require less courage in the first place.
+
+> We can't ask the people we're protecting to be braver than we're willing to be.
 
 ![[Pasted image 20261203211720.png]]
 
@@ -130,3 +132,10 @@ A "team climate" is not an isolated bubble, but affected by the organization aro
 
 
 
+# footer
+quote sources:
+simon sinek, leaders eat last
+brene brown, the call to courage
+amy edmondson, the fearless organization
+psychsafety.org
+mike monteiro, ruined by design

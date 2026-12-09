@@ -70,3 +70,8 @@ Whether all the participants have the same information available or not has a dr
 
 
 
+# footer
+quote sources:
+reinventing organizations
+stanley mcchrystal - team of teams
+amy edmondson, the fearless organization

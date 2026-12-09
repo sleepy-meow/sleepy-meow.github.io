@@ -2,9 +2,11 @@ A learning mindset reframes *"did you do it right?"* to *"what did we learn?"*.
 
 Learning is essential in any complex work, simply because we are generally pretty bad at predicting things.
 
-> ..we are not easily able to conceive of future inventions. If we were, they would have already been invented. (The black Swan, nassim taleb)
+> ..we are not easily able to conceive of future inventions. If we were, they would have already been invented.
 
 In complex work, we rarely know every step in advance, and even the goal can change along the way. Learning and adapting are part of making progress. (Creativity and innovation are, by definition, messy and unpredictable, and so is the world around us)
+
+> What makes Pixar special is that we will acknowledge we will always have problems, many of them hidden from our view.
 
 # The curiosity gap
 
@@ -19,7 +21,6 @@ Deep curiosity requires courage and humility for the simple reason that choosing
 Questions cry out for answers; they create a vacuum that serves as a voice opportunity for someone.
 
 > [!EXAMPLE] article: [george leowenstein - the psychology of curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
-
 
 
 %%
@@ -58,3 +59,8 @@ The question then becomes not just _“what did we learn?”_, but _“what will
 | Watercooler conversation    | About the weather                                                                 | About the work                       |
 | Business goal               | Make money now.                                                                   | Make money later.                    |
 | Works when                  | Path forward is clear.                                                            | *Path forward is not clear.*         |
+# footer
+quote sources:
+The black Swan, nassim taleb
+brene brown, dare to lead
+ed catmull, creativity inc

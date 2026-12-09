@@ -45,9 +45,13 @@ The better someone becomes at putting out fires, the less incentive there may be
 It's worth asking whether we're getting better at solving problems or simply getting better at living with them.
 
 # a culture of busyness
-> _‘Psychological safety is definitely important to me, but if I ask people to speak up, I’ve no time to deal with what they say.’_
+> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
 
-Creativity requires space to think. Being busy all the time can often 'feel' productive, but in the end it's hard to be truly present when the day is filled with back to back meetings.
+Attention is a finite organizational resource. What we ask people to attend to determines what they have the capacity to notice, understand, and improve.
+
+Creativity requires space to think. Being busy all the time can often feel productive, but it's hard to be truly present when the day is filled with back-to-back meetings.
+
+When designing tools and ways of working, it's worth asking whether we're reducing the demands on the organization's collective attention or simply moving them from one person to another.
 
 > [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
 
@@ -104,6 +108,8 @@ It's worth looking at where people spend their time and mental energy: searching
 
 The goal isn't necessarily to optimize individual steps, but to reduce the effort required by the group as a whole. An improvement that makes one person's work easier may simply move the friction somewhere else.
 
+> Privilege and personal circumstances can obscure the value of a solution to other people.
+
 Rather than mapping how a workflow is supposed to work, start by observing how people actually work.
 
 Once we understand the problem, we can explore possible improvements through small learning experiments.
@@ -121,8 +127,10 @@ Once we understand the problem, we can explore possible improvements through sma
 > [!EXAMPLE] [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
 
 
-
-
+# footer
+quote sources:
+chris hayes - the sirens call
+the venture mindset
 
 %%
 # watch where the effort goes

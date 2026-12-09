@@ -60,7 +60,8 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
-A discrepancy between stated values and actual behaviour can be particularly damaging. People may take interpersonal risks based on the organization's stated principles, only to discover that those principles don't hold up in practice.
+
+A gap between stated values and everyday behaviour can be particularly damaging to trust. People may rely on an organization's stated principles when deciding whether it's safe to take interpersonal risks. When their experiences contradict those principles, it becomes harder to know what they can safely do or say.
 
 > If we as leaders of our own company can not follow our own principles, then we will destroy the trust of the teams and it would destroy our culture.
 

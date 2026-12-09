@@ -16,14 +16,6 @@ When someone comes to you with a concern, thank them for bringing it up, it does
 ![[Pasted image 20261203224909.png|327]]
 The more difficult of a topic, the more thank yous may be needed. 
 
-# psychological safety has a long memory
-
-The consequences of speaking up aren't always immediate.
-
-Someone may be thanked for raising a concern, only to discover much later that doing so affected how others perceived their attitude, suitability, or performance.
-
-Making it safe to speak up means more than responding well in the moment. It also means ensuring that honesty doesn't quietly become a liability afterwards.
-
 # footer
 quote sources:
 amy edmondson, the fearless organization

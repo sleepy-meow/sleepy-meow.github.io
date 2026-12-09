@@ -46,9 +46,11 @@ Rather than asking _"why would anyone do that?"_, we can ask _"what made this a 
 
 > Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.
 
-People often work in the ways they have previously worked, simply because that's what they know. Much of what we consider normal at work is shaped by the environments we've been part of, without us necessarily being conscious of it.
+Much of what we consider normal at work is shaped by the environments we've been part of, without us necessarily being conscious of it.
 
 Someone who has spent years in a hierarchical organization may instinctively seek permission before making decisions. Someone who has only experienced feedback as criticism may naturally become defensive when receiving it. A leader may rely on control because that's what leadership has always looked like to them.
+
+> People work in the ways they know and are used to, and if they run teams, departments, or even studios, their ways of working will be changed too.
 
 It's difficult to question a way of working if we've never experienced an alternative.
 
@@ -118,3 +120,4 @@ quote sources:
 adam grant, hidden potential
 brene brown, rising strong
 amy edmondson, teaming
+kim nordström, up down up

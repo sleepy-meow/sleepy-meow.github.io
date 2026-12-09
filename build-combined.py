@@ -278,6 +278,11 @@ def render_body(path: str, title: str, shift: int, assets: dict,
     `shift` levels. Anything that couldn't be resolved is noted in `warnings`."""
     with open(path, encoding="utf-8") as fh:
         body = strip_comments(strip_frontmatter(fh.read()))
+    # The landing page's "# below tables" heading is only a layout marker for
+    # the site (what follows goes below its table-of-contents boxes) - here
+    # there are no boxes, so drop the heading and keep the text in place.
+    body = re.sub(r"^#{1,6}[ \t]+below tables[ \t]*\n", "", body,
+                  flags=re.M | re.I)
     body, missing_imgs = convert_embeds(body, assets, out_dir)
     body, missing_links = convert_links(body, anchors)
 

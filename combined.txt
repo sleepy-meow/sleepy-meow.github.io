@@ -10,13 +10,14 @@ Many of these ideas and practical tools are useful for anyone who wants to make 
 
 Pick one from the sidebar to start reading!
 
+> i read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and information needs somewhere to go, so i made this website -laura
+
 ---
 
 ## contents
 
 - **start here**
   - [introduction](#introduction)
-  - [annotated table of contents](#annotated-table-of-contents)
   - [how to come up with big ideas](#how-to-come-up-with-big-ideas)
 - **psychological safety**
   - [feeling safe and trusted](#feeling-safe-and-trusted)
@@ -28,9 +29,9 @@ Pick one from the sidebar to start reading!
   - [how to fail](#how-to-fail)
   - [how to question your own thinking](#how-to-question-your-own-thinking)
 - **ways of working**
+  - [developer user experience](#developer-user-experience)
   - [distributed decision-making](#distributed-decision-making)
   - [logging decisions](#logging-decisions)
-  - [developer user experience](#developer-user-experience)
 - **feedback**
   - [feedback checklists](#feedback-checklists)
   - [clear is kind](#clear-is-kind)
@@ -64,86 +65,6 @@ It's not always obvious where to find the information to learn these skills. The
 > There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, leaders eat last)
 
 Most of these skills aren’t exclusive to any job title, or even limited to the workplace. They’re about how we listen, understand each other, and work through things together. We aren’t born knowing how to do all of this, and we can get better with practice.
-
----
-
-<!-- learnings/annotated table of contents.md -->
-
-### annotated table of contents
-
-#### what's inside
-
-**introduction**
-If we want a culture of open disagreement, honest feedback, and collaboration, what skills do people actually need to make it happen, and where can they learn them?
-
-**how to come up with big ideas**
-How to make better use of the knowledge, creativity, and different perspectives that already exist within an organization, and create the conditions for ideas that no individual could have come up with alone.
-
-**feeling safe and trusted**
-Understanding what might be happening in a team that isn't visible from the outside. Why silence can look like agreement, anxiety can look like underperformance, and power can obscure its own effects.
-
-**how to psychological safety**
-How to turn psychological safety from an abstract aspiration into something we can deliberately work on, through everyday behaviours and changes to how we work together.
-
-**how to lower the bar for participation**
-How to hear from more of the people in the room, access knowledge that might otherwise go unshared, and make contributing less dependent on confidence, seniority, or courage.
-
-**why not to shoot the messenger**
-Understanding how our responses to unwelcome information shape the accuracy of the information we'll receive in the future.
-
-**a learning mindset**
-Recognizing when our ways of working are designed for predictable execution rather than discovery, and why that distinction matters in creative and complex work.
-
-**how to fail**
-How to get more value out of things that don't work, distinguish worthwhile failures from avoidable ones, and make experimentation less risky.
-
-**how to question your own thinking**
-Tools for noticing gaps in our reasoning, challenging explanations we're already convinced by, and making better use of both other people's perspectives and AI.
-
-**logging decisions**
-How to preserve organizational memory, avoid repeatedly revisiting the same problems, and recognize when existing rules no longer serve their original purpose.
-
-**developer user experience**
-A different lens for understanding organizational efficiency: applying UX principles to uncover the hidden costs of processes, interruptions, cognitive load, and everyday friction.
-
-**feedback checklists**
-Practical tools for checking whether the feedback we're about to give is fair, grounded, and likely to help someone improve.
-
-**clear is kind**
-How to recognize when feedback isn't giving someone enough information to learn from, and prevent assumptions, preferences, and interpretations from becoming unquestioned assessments.
-
-**feedback without ownership**
-Understanding the limitations of anonymous and second-hand feedback, how information becomes distorted as it travels, and how to assess the reliability of an apparent consensus.
-
-**how to ask the right questions**
-Practical ways to ask questions that help us discover what we don't know, invite different perspectives, and uncover concerns that might otherwise remain unspoken.
-
-**emergent facilitation**
-Approaches for helping groups work through complex problems where nobody has the answer yet, while creating genuine involvement and ownership of the outcome.
-
-**universal human needs**
-A useful lens for understanding why people behave the way they do, getting underneath seemingly incompatible viewpoints, and finding alternative ways to resolve disagreements.
-
-**conflict avoidance**
-Understanding the hidden costs of avoiding difficult conversations, and how to make disagreement an ordinary and constructive part of working together.
-
-**free flow of information**
-How to make better use of the organization's collective knowledge, enable more informed autonomous decisions, and create opportunities for unexpected connections across teams.
-
-**rigid teams vs teaming**
-How to access the right expertise as problems evolve, without being unnecessarily constrained by existing team structures or having to reorganize around every new challenge.
-
-**people are doing the best they can with what they have**
-A different way to approach performance problems, mistakes, and interpersonal difficulties -- understanding what contributes to them so we can address their causes rather than just their symptoms.
-
-**motivation**
-Understanding what enables or undermines people's engagement with their work, and what we might be overlooking when someone appears unmotivated.
-
-**some pitfalls**
-A collection of patterns worth recognizing.
-
-**links & resource**
-A list of practical toolkits, books, and links.
 
 ---
 
@@ -745,126 +666,6 @@ Questioning assumptions isn't just a way to avoid mistakes. It can also be a cre
 
 ## ways of working
 
-<!-- learnings/distributed decision-making.md -->
-
-### distributed decision-making
-
-*A simple process for distributed decision making*
-
-There are many ways to make decisions, and different situations call for different approaches. During an emergency, for example, you may need to make a quick call with limited consultation (and explain their reasoning to those affected once the emergency has passed). The advice process is useful when there is time to seek input and people close to the work have the authority to act on it.
-#### the advice process
-People closest to a problem often have useful knowledge about how to solve it. But they may not see every consequence, constraint, or connection to someone else’s work.
-
-The advice process lets them act while drawing on what others know. It avoids sending every decision up a hierarchy, while keeping responsibility for the choice clear.
-
-#### how it works
-
-any person (when the organization has actually delegated that authority) can make any decision after seeking advice from
-
-1) everyone who will be meaningfully affected, and
-2) people with expertise in the matter.
-
-Sometimes it's useful to include in the first group people who have different perspectives as well as people who have expertise from a single specialist perspective.
-
-Advice must be taken seriously, but it's only advice. Advice does not give someone a veto simply because they are more senior.
-
-*Ownership of the issue stays clearly with one person: the decision maker.* Convinced of having made the best possible decision, they can see things through and accept responsibility for mistakes.
-
-> *If someone tells you what to decide, they are making that decision, not you. You may be responsible for carrying it out, but ownership of the choice belongs to them. That should be explicit, so people know whose reasoning shaped the decision and who can answer for it.*
-
-#### how to do it
-
-1. **Define the decision.**  
-   Explain the problem, what you’re considering, and the constraints. Be clear about what is within your authority.
-
-2. **Seek advice while it can still change your thinking.**  
-   Ask affected people and people with relevant expertise. Include perspectives that could reveal something you’ve missed.
-
-3. **Weigh the advice and decide.**  
-   When advice conflicts, understand the different concerns and trade-offs. You don’t need everyone to agree, but you should be able to explain why you chose one option over another.
-
-4. **Communicate the decision and its reasoning.**  
-   Tell affected people what will happen and why. Explain how significant concerns were considered, especially when you chose against the advice given. Preserve useful context in a [decision log](#logging-decisions).
-
-5. **Follow through and revisit when needed.**  
-   Check the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
-
-###### further reading
-> [!EXAMPLE] [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
-
-> [!EXAMPLE] [https://reinventingorganizationswiki.com/en/theory/decision-making/](https://reinventingorganizationswiki.com/en/theory/decision-making/#:~:text=In%20Practice)
-
----
-
-<!-- learnings/logging decisions.md -->
-
-### logging decisions
-
-> Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
-
-#### why to keep a log
-- Constraints that shaped a decision get lost over time. A good log captures what was decided, who decided, when, and why.
-- Improves problem solving, learning from mistakes, and future decisions
-- To avoid re-deciding what was already decided, or drifting to "we've always done it that way" with no one able to say why.
-- Accountability for decision-making. Similarly to the [invisible army in feedback](#feedback-without-ownership), saying "it has been decided" can be a way to obscure responsibility
-> [!EXAMPLE] [monkeys, bananas and ladder experiment: obeying absurd rules](https://psychologyfor.com/the-monkeys-bananas-and-ladder-experiment-obeying-absurd-rules/)
-##### decisions without ownership
-Decisions can also arrive without anyone taking responsibility for them. It's easy to say 'we've been asked to…' when relaying something we didn't decide.
-
-This can leave the authority behind a decision unquestionable and its reasoning inaccessible. Who decided? What problem were they trying to solve? What constraints shaped the choice? Who can answer questions or consider information they may have missed?
-
-A person communicating a decision may not have made it, and shouldn’t have to pretend otherwise. But there should still be a clear path to whoever is responsible. Collective decisions can have ownership too: a group can explain its reasoning and identify someone who will answer for it.
-
-Owning a decision doesn’t mean everyone must agree with it. It means making clear who made it, why, and how affected people can raise questions. A decision log helps preserve that context.
-
-#### what to document
-> Transparency doesn't mean sharing every detail. Transparency means providing the context for the decisions we make.
-
-Document decisions that someone may later need to understand, question, or revisit - and whose reasoning won’t be obvious from the outcome alone.
-
-A short record is especially useful when a decision:
-
-- **Affects others:** changes how people work, crosses team boundaries, or creates expectations others need to follow.
-- **Involves a meaningful choice:** several reasonable options existed, and understanding the trade-off matters.
-- **Depends on conditions that may change:** limited time, resources, missing information, or an assumption that needs checking.
-- **Will shape future work:** introduces a lasting constraint, sets a precedent, or is difficult to reverse.
-- **Changes an earlier decision:** replaces previous guidance or introduces a temporary exception.
-
-Temporary workarounds deserve particular attention. Record why they were needed and what would let you retire them, so they don’t quietly become permanent rules.
-
-Routine, easily reversible choices usually don’t need their own entry. Keep the detail proportional to what someone will need later: sometimes one sentence explaining the reason is enough.
-
-#### how to do it
-
-Keep the log somewhere the people affected can easily find it. Whoever owns the decision should make sure it is recorded while the reasoning is still fresh.
-
-Start with four things: **what was decided, who decided, when, and why**. A few sentences are often enough. Add constraints, alternatives, trade-offs, and people consulted when those details help explain the choice.
-
-For temporary decisions, say when - or under what conditions - they should be revisited. When a decision changes, preserve the earlier reasoning and link to the decision that replaces it. People should be able to see both what applies now and how we got here.
-
-Make it easy to contribute missing context or ask questions. Keep changes to the decision itself explicit, so editing the record doesn’t silently change what people have agreed to do.
-
-```
-**Decision:** [short, descriptive title]
-
-**What:** What are we doing - or choosing not to do?
-**Who decided:** Person or group responsible; who can answer questions.
-**When:** Date of the decision.
-**Why:** The problem this addresses and why this option was chosen.
-
-### Add where useful
-
-**Context and constraints:** What circumstances shaped the choice?
-**Alternatives and trade-offs:** What else did we consider? What are we accepting or giving up?
-**People consulted:** Whose input informed the decision?
-**People affected:** Who needs to know, and who will tell them?
-**Status:** Proposed / decided / superseded.
-**Revisit when:** A date, changed assumption, or other trigger.
-**Related records:** Supporting information, earlier decisions, or the decision replacing this one.
-```
-
----
-
 <!-- learnings/developer user experience.md -->
 
 ### developer user experience
@@ -990,6 +791,126 @@ Once we understand the problem, we can explore possible improvements through sma
 > [!EXAMPLE] [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
 
 > [!EXAMPLE] [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
+
+---
+
+<!-- learnings/distributed decision-making.md -->
+
+### distributed decision-making
+
+*A simple process for distributed decision making*
+
+There are many ways to make decisions, and different situations call for different approaches. During an emergency, for example, you may need to make a quick call with limited consultation (and explain their reasoning to those affected once the emergency has passed). The advice process is useful when there is time to seek input and people close to the work have the authority to act on it.
+#### the advice process
+People closest to a problem often have useful knowledge about how to solve it. But they may not see every consequence, constraint, or connection to someone else’s work.
+
+The advice process lets them act while drawing on what others know. It avoids sending every decision up a hierarchy, while keeping responsibility for the choice clear.
+
+#### how it works
+
+any person (when the organization has actually delegated that authority) can make any decision after seeking advice from
+
+1) everyone who will be meaningfully affected, and
+2) people with expertise in the matter.
+
+Sometimes it's useful to include in the first group people who have different perspectives as well as people who have expertise from a single specialist perspective.
+
+Advice must be taken seriously, but it's only advice. Advice does not give someone a veto simply because they are more senior.
+
+*Ownership of the issue stays clearly with one person: the decision maker.* Convinced of having made the best possible decision, they can see things through and accept responsibility for mistakes.
+
+> *If someone tells you what to decide, they are making that decision, not you. You may be responsible for carrying it out, but ownership of the choice belongs to them. That should be explicit, so people know whose reasoning shaped the decision and who can answer for it.*
+
+#### how to do it
+
+1. **Define the decision.**  
+   Explain the problem, what you’re considering, and the constraints. Be clear about what is within your authority.
+
+2. **Seek advice while it can still change your thinking.**  
+   Ask affected people and people with relevant expertise. Include perspectives that could reveal something you’ve missed.
+
+3. **Weigh the advice and decide.**  
+   When advice conflicts, understand the different concerns and trade-offs. You don’t need everyone to agree, but you should be able to explain why you chose one option over another.
+
+4. **Communicate the decision and its reasoning.**  
+   Tell affected people what will happen and why. Explain how significant concerns were considered, especially when you chose against the advice given. Preserve useful context in a [decision log](#logging-decisions).
+
+5. **Follow through and revisit when needed.**  
+   Check the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
+
+###### further reading
+> [!EXAMPLE] [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
+
+> [!EXAMPLE] [https://reinventingorganizationswiki.com/en/theory/decision-making/](https://reinventingorganizationswiki.com/en/theory/decision-making/#:~:text=In%20Practice)
+
+---
+
+<!-- learnings/logging decisions.md -->
+
+### logging decisions
+
+> Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
+
+#### why to keep a log
+- Constraints that shaped a decision get lost over time. A good log captures what was decided, who decided, when, and why.
+- Improves problem solving, learning from mistakes, and future decisions
+- To avoid re-deciding what was already decided, or drifting to "we've always done it that way" with no one able to say why.
+- Accountability for decision-making. Similarly to the [invisible army in feedback](#feedback-without-ownership), saying "it has been decided" can be a way to obscure responsibility
+> [!EXAMPLE] [monkeys, bananas and ladder experiment: obeying absurd rules](https://psychologyfor.com/the-monkeys-bananas-and-ladder-experiment-obeying-absurd-rules/)
+##### decisions without ownership
+Decisions can also arrive without anyone taking responsibility for them. It's easy to say 'we've been asked to…' when relaying something we didn't decide.
+
+This can leave the authority behind a decision unquestionable and its reasoning inaccessible. Who decided? What problem were they trying to solve? What constraints shaped the choice? Who can answer questions or consider information they may have missed?
+
+A person communicating a decision may not have made it, and shouldn’t have to pretend otherwise. But there should still be a clear path to whoever is responsible. Collective decisions can have ownership too: a group can explain its reasoning and identify someone who will answer for it.
+
+Owning a decision doesn’t mean everyone must agree with it. It means making clear who made it, why, and how affected people can raise questions. A decision log helps preserve that context.
+
+#### what to document
+> Transparency doesn't mean sharing every detail. Transparency means providing the context for the decisions we make.
+
+Document decisions that someone may later need to understand, question, or revisit - and whose reasoning won’t be obvious from the outcome alone.
+
+A short record is especially useful when a decision:
+
+- **Affects others:** changes how people work, crosses team boundaries, or creates expectations others need to follow.
+- **Involves a meaningful choice:** several reasonable options existed, and understanding the trade-off matters.
+- **Depends on conditions that may change:** limited time, resources, missing information, or an assumption that needs checking.
+- **Will shape future work:** introduces a lasting constraint, sets a precedent, or is difficult to reverse.
+- **Changes an earlier decision:** replaces previous guidance or introduces a temporary exception.
+
+Temporary workarounds deserve particular attention. Record why they were needed and what would let you retire them, so they don’t quietly become permanent rules.
+
+Routine, easily reversible choices usually don’t need their own entry. Keep the detail proportional to what someone will need later: sometimes one sentence explaining the reason is enough.
+
+#### how to do it
+
+Keep the log somewhere the people affected can easily find it. Whoever owns the decision should make sure it is recorded while the reasoning is still fresh.
+
+Start with four things: **what was decided, who decided, when, and why**. A few sentences are often enough. Add constraints, alternatives, trade-offs, and people consulted when those details help explain the choice.
+
+For temporary decisions, say when - or under what conditions - they should be revisited. When a decision changes, preserve the earlier reasoning and link to the decision that replaces it. People should be able to see both what applies now and how we got here.
+
+Make it easy to contribute missing context or ask questions. Keep changes to the decision itself explicit, so editing the record doesn’t silently change what people have agreed to do.
+
+```
+**Decision:** [short, descriptive title]
+
+**What:** What are we doing - or choosing not to do?
+**Who decided:** Person or group responsible; who can answer questions.
+**When:** Date of the decision.
+**Why:** The problem this addresses and why this option was chosen.
+
+### Add where useful
+
+**Context and constraints:** What circumstances shaped the choice?
+**Alternatives and trade-offs:** What else did we consider? What are we accepting or giving up?
+**People consulted:** Whose input informed the decision?
+**People affected:** Who needs to know, and who will tell them?
+**Status:** Proposed / decided / superseded.
+**Revisit when:** A date, changed assumption, or other trigger.
+**Related records:** Supporting information, earlier decisions, or the decision replacing this one.
+```
 
 ---
 

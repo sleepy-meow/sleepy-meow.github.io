@@ -302,6 +302,12 @@
   /* The annotated table of contents - a rendered note in a second box. Its
      headings are category labels (sidebar style), not page headings. */
   .toc + .toc { margin-top: 10px; }
+  /* Landing-note content after its "# below tables" marker. */
+  .welcome-after { margin-top: 2.5em; }
+  /* …in a darker, quieter tone - text, quote bar and links alike. */
+  .md .welcome-after :is(p, li, strong, em, a, blockquote) { color: var(--faint); }
+  .md .welcome-after blockquote { border-left-color: var(--faint); }
+  .md .welcome-after a:hover { color: var(--muted); }
   .toc-annotated .toc-body { font-size: .92em; }
   .toc-annotated .toc-body > :first-child { margin-top: .4em; }
   .md .toc-annotated :is(h1, h2, h3, h4, h5, h6) {
@@ -1799,7 +1805,12 @@ function renderToc() {
       }).join('') + '</ul></div>';
 
   if (old) old.replaceWith(toc);
-  else (content.querySelector('.welcome') || content).appendChild(toc);
+  else {
+    // Above anything the landing note put "below tables" (see showWelcome).
+    const after = content.querySelector('.welcome-after');
+    if (after) after.before(toc);
+    else (content.querySelector('.welcome') || content).appendChild(toc);
+  }
 }
 
 // A second box, above the table of contents: the "annotated table of contents"
@@ -1880,6 +1891,18 @@ async function showWelcome() {
         content.querySelectorAll('a.tag').forEach(a => {
           a.addEventListener('click', e => { e.preventDefault(); selectTag(a.dataset.tag); });
         });
+        // A "# below tables" heading in the landing note is a marker: what
+        // follows it goes below the table-of-contents boxes, and the heading
+        // itself isn't shown.
+        const wel = content.querySelector('.welcome');
+        const marker = [...wel.children].find(el => /^H[1-6]$/.test(el.tagName) &&
+          el.textContent.trim().toLowerCase() === 'below tables');
+        if (marker) {
+          const after = document.createElement('div');
+          after.className = 'welcome-after';
+          while (marker.nextSibling) after.appendChild(marker.nextSibling);
+          marker.replaceWith(after);
+        }
         renderToc();
         renderAnnotated();
         return;

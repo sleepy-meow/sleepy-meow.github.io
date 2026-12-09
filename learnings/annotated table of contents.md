@@ -33,6 +33,9 @@ How to preserve organizational memory, avoid repeatedly revisiting the same prob
 **developer user experience**
 A different lens for understanding organizational efficiency: applying UX principles to uncover the hidden costs of processes, interruptions, cognitive load, and everyday friction.
 
+**distributed decision-making**
+How to make better use of the knowledge of people closest to the work, while balancing autonomy, consultation, and clear accountability for decisions.
+
 **feedback checklists**
 Practical tools for checking whether the feedback we're about to give is fair, grounded, and likely to help someone improve.
 

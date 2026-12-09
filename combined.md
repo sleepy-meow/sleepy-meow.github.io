@@ -10,9 +10,6 @@ Many of these ideas and practical tools are useful for anyone who wants to make 
 
 Pick one from the sidebar to start reading!
 
-
-*No time to read? paste the [entire collection (.txt)](https://learnings.team/combined.txt) to some AI assistant and ask questions about the content.*
-
 ---
 
 ## contents
@@ -28,6 +25,7 @@ Pick one from the sidebar to start reading!
 - **learning & thinking**
   - [a learning mindset](#a-learning-mindset)
   - [how to fail](#how-to-fail)
+  - [how to question your own thinking](#how-to-question-your-own-thinking)
 - **ways of working**
   - [a decison making process](#a-decison-making-process)
   - [logging decisions](#logging-decisions)
@@ -72,57 +70,53 @@ Most of these skills aren’t exclusive to any job title, or even limited to the
 
 ### how to come up with big ideas
 
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. *But how would we know?* The people already there may be walking around with knowledge nobody knows to ask, or holding back ideas because they don’t feel it’s their place to contribute.
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ The people already there may have knowledge nobody knows to ask for, or ideas they don't feel it's their place to contribute.
 
 #### the best ideas come from networks, not individuals
-That said, having different kinds of expertise is not the same as being able to use them together.
+Having different kinds of expertise is not the same as being able to use them together.
 
-An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or simply watching someone work. They may have become used to a workaround, have no reason to suspect that something difficult for them would be easy to improve.
+An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or just watching someone work.
 
 This is why [free flow of information](#free-flow-of-information) matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
-
 #### diversity of thought
+
 Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
 
-Using the swiss cheese analogy, if everyone has similar experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
+Using the Swiss cheese analogy, if everyone has similar life experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
+
+This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
 
 A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking.
 
-Diversity of thought alone isn't enough, though. We also need an environment where those differences can actually be expressed, explored, and built upon.
-
 #### ideas need room to be unfinished
-*Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower.*
 
-If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense. A group can spend so much effort making its thinking look competent that it leaves too little room to question their thinking.
+_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower._
 
-[feeling safe and trusted](#feeling-safe-and-trusted) to speak and making it easy to contribute give people a chance to build on each other’s thinking while it is still taking shape. It does not mean lowering standards, but not requiring every contribution to be finished work.
+If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
 
+> "Don't bring me problems, bring me solutions"
 
-#### problems need room to be explored
+The same applies to problems. Expecting people to bring solutions rather than problems can prevent us from collectively exploring what actually needs solving.
 
-> "Don't bring me problems, bring me solutions."
-
-Often the most difficult part is understanding the problem. It's easy to forget to ask "what are we trying to solve here?" and go on making a solution and only afterwards going to look for the problem.
+[Lowering the bar for participation](#how-to-lower-the-bar-for-participation) also allows people to think together before their thinking is finished.
 
 #### when ideas become collective
+
 > We know true collaboration happened when the idea can no longer be traced to one person.
 
-Someone's seemingly insignificant observation may trigger an idea in someone else, which in turn challenges an assumption a third person had been making. What emerges from the conversation may be something none of them would have thought of independently.
+Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered.
 
-> _individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately_
-
-This requires a willingness to treat our own ideas as starting points rather than finished proposals. Instead of becoming attached to a particular solution, we can get curious about what happens when other people get their hands on it.
-
-Even disagreement can be a valuable creative ingredient. Rather than having to choose between two opposing ideas, exploring the reasoning behind them may uncover a third possibility that neither person had considered.
+This requires treating ideas as starting points rather than finished proposals.
 
 #### creating the conditions
 
 > The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
 
-Creating those conditions is part of the work: making knowledge accessible, inviting questions, and giving people time and support to explore useful possibilities. Encouragement alone does not make room in someone’s workload.
+Making knowledge accessible, welcoming different perspectives, and giving people time and safety to explore are all part of creative work.
 
-All the ingredients for a useful idea may already be there, just distributed between different people. We cannot guarantee that the next conversation will lead to a breakthrough, but we can make it easier for the pieces to meet.
+All the ingredients for a useful idea may already be there, just distributed between different people.
 
+#### links
 > [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
 > [!EXAMPLE] [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
@@ -153,6 +147,10 @@ It's hard for anyone to do their best work when they're afraid.
 > _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. 
 
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
+
+> Bad news doesn't travel up the hierarchy. But what we found is that people err so far on the side of caution at work that they routinely hold back great ideas.
+
+In addition, psychological safety also affects people's capacity to come up with those ideas in the first place. Sometimes solutions that seem obvious once someone is out of a stressful situation were genuinely difficult to see while they were in it.
 
 ##### what low psychological safety feels like
 
@@ -223,6 +221,8 @@ Edmondson talks about four different zones:
 | low psychological safety  | *Apathy Zone*   | *Anxiety Zone*                     |
 
 If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
+
+Before asking how we can get better performance out of someone, it's worth asking what is currently getting in the way of their performance.
 #### the stakes for speaking up are not equal
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
@@ -275,13 +275,6 @@ _Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Grante
 Simply telling people that their input is welcome may not be enough. People need experiences that demonstrate that these rules no longer apply.
 
 A good starting point is to make sure we're not inadvertently reinforcing these assumptions. Every response to someone speaking up is an opportunity to either reinforce or challenge these unwritten rules.
-
-#### the top 10 things
-There is room for variation in how we foster psychological safety, but the underlying human needs and dynamics remain largely the same:
-
-> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
-
-
 
 #### things anyone can do
 
@@ -353,6 +346,13 @@ If people have previously learned that speaking up comes with consequences, thei
 Rebuilding safety may require acknowledging what happened, repairing the consequences, and changing the conditions that allowed it to happen.
 
 Consistent behaviour over time gives people new evidence on which to base their expectations.
+
+#### psychological safety across the hierarchy
+A lead's ability to create psychological safety depends partly on how safe they feel themselves.
+
+If a lead cannot safely challenge expectations, communicate bad news, or advocate for their team, they may end up passing pressure down the hierarchy rather than absorbing or challenging it.
+
+Improving psychological safety within a team may therefore require looking beyond the team itself.
 
 #### reframing the boss
 
@@ -464,7 +464,15 @@ When someone comes to you with a concern, thank them for bringing it up, it does
 > this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
 
 <img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="327">
-The more difficult of a topic, the more thank yous may be needed.
+The more difficult of a topic, the more thank yous may be needed. 
+
+#### psychological safety has a long memory
+
+The consequences of speaking up aren't always immediate.
+
+Someone may be thanked for raising a concern, only to discover much later that doing so affected how others perceived their attitude, suitability, or performance.
+
+Making it safe to speak up means more than responding well in the moment. It also means ensuring that honesty doesn't quietly become a liability afterwards.
 
 ---
 
@@ -571,6 +579,84 @@ Failing well means being thoughtful about what we try, limiting the potential do
 > [!EXAMPLE] podcast: [how to succeed at failing ](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
 
 > [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+
+---
+
+<!-- learnings/how to question your own thinking.md -->
+
+### how to question your own thinking
+
+An explanation can make perfect sense to us and still be missing something important. Questioning our thinking means asking: What am I assuming? What else could explain this? What would make me change my mind?
+
+> [!TIP] adam grant - think again
+
+#### cognitive biases
+Learning about cognitive biases can help identify where our own reasoning might need another look. Here are some examples:
+##### understanding the problem
+**curse of knowledge** – assuming that others share our knowledge or understanding.
+
+_Example: you create a tool and then wonder why others don't understand how to use it._
+
+**confirmation bias** – favouring information that supports our existing beliefs while overlooking contradictory evidence.
+
+_Example: you've formed a theory about what's causing a bug and start interpreting everything you observe in a way that supports it._
+
+##### making decisions
+
+**anchoring bias** – giving disproportionate weight to the first piece of information we receive.
+
+_Example: someone suggests that a feature will take two weeks to implement. All subsequent estimates revolve around that number, even though it was a complete guess._
+
+**escalation of commitment** – continuing with a decision despite mounting evidence that it isn't working.
+
+_Example: we've spent six months developing this feature, so abandoning it now would feel like wasting six months of work._
+
+##### making use of collective intelligence
+
+**shared information bias** – the tendency to spend more time discussing information everyone already knows than information held by individual group members.
+
+_Example: a multidisciplinary team spends most of a meeting discussing things everyone already understands, rather than exploring what each discipline knows that the others don't._
+
+**authority bias** – giving disproportionate weight to someone's opinion because of their position or status.
+
+_Example: a lead's guess about a technical problem carries more weight than the observations of someone who works with it every day._
+
+#### cognitive biases & AI
+LLMs tend to tell us what we want to hear, and can construct convincing explanations around our assumptions, creating a feedback loop that reinforces our existing biases.
+
+The danger is that we may mistake agreement for independent validation.
+
+Rather than asking AI to confirm our thinking, we can use it to:
+- Identify assumptions in our reasoning.
+- Explore alternative explanations.
+- Make the strongest case against our conclusion.
+- Identify what information is missing or what evidence might change our minds.
+#### assumptions
+
+> Assumptions is the mother of all fuckups. (principle from Paradox Interactive)
+
+We need assumptions to make progress. The problem isn't making them, but forgetting that we've made them and beginning to treat them as facts.
+
+In collaborative work, making our assumptions explicit gives others an opportunity to notice things we've missed.
+
+Some useful questions:
+
+- What are we taking for granted?
+- What do we know, and what are we assuming?
+- What would have to be true for this to work?
+- How could we test that assumption?
+- What if the opposite were true?
+
+Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered.
+
+> [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
+
+#### resources
+- cognitive biases [wiki](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
+- anti-patterns [wiki](https://en.wikipedia.org/wiki/Anti-pattern)
+- fallacies [wiki](https://en.wikipedia.org/wiki/List_of_fallacies)
+- social phenomena [wiki]
+- [cognitive bias codex](https://upload.wikimedia.org/wikipedia/commons/6/65/Cognitive_bias_codex_en.svg)
 
 ---
 
@@ -727,10 +813,44 @@ The same questions we ask about a user interface apply here: Is it clear what to
 | Consistency                    | Predictable expectations across teams         |
 
 Some useful questions
-- *How does this impact the cognitive load of individuals and the team overall, in the long run?*
-- *How does this scale? (and does it need to)*
-- *What are we actually trying to solve here?*
+-*How does this impact the cognitive load of individuals and the team overall, in the long run?*
+-*How does this scale? (or does it need to)*
+-*What are we actually trying to solve here?*
 
+#### the invisible work behind visible results
+
+Documentation, onboarding, planning, knowledge sharing and research rarely produce immediately visible results. Instead, they improve our ability to produce results in the future.
+
+When we consistently prioritize visible output over these activities, we accumulate organizational debt. People spend increasing amounts of time rediscovering information, navigating complexity, and fixing problems that could have been prevented.
+
+If this work is something we only do when we have spare time, a sufficiently busy organization will never do it.
+
+#### the firefighting trap
+When an organization is constantly firefighting, preventative work can start to look like a luxury.
+
+The better someone becomes at putting out fires, the less incentive there may be to give them time to prevent fires. Meanwhile, successful prevention is often invisible: nobody notices the problem that didn't happen.
+
+It's worth asking whether we're getting better at solving problems or simply getting better at living with them.
+
+#### a culture of busyness
+> _‘Psychological safety is definitely important to me, but if I ask people to speak up, I’ve no time to deal with what they say.’_
+
+Creativity requires space to think. Being busy all the time can often 'feel' productive, but in the end it's hard to be truly present when the day is filled with back to back meetings.
+
+> [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
+
+
+#### designing for different kinds of minds
+
+Just as there is no single user, there is no single developer. People differ in how they process information, communicate, concentrate, and solve problems.
+
+> “No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.”
+
+Designing for neurodiversity is generally also just good UX. Providing different ways to access information, participate in discussions, and organize work can reduce unnecessary friction for everyone.
+
+The goal is not necessarily to standardize how people work, but to make it easier for different people to do their best work.
+
+> [!EXAMPLE] [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 
 #### the cost of interrupted work
 *Spending 50% on one project and 50% on another does not add up to 100%.*
@@ -743,7 +863,6 @@ On average, 9-23 minutes is lost each time context switching. Our brains cannot 
 
 > [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
 
-*"some people are just better at multitasking"*
 Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
 
 The distance between contexts matters as well. An artist solving a technical issue will expend more energy than a programmer who is already in a technical problem solving mindset.
@@ -762,7 +881,7 @@ A common misconception is that processes and bureaucracy are the same thing, but
 
 Processes also differ in what they do to autonomy. Some support it, set the goal and the boundaries, then get out of the way. Others dictate the steps and the approvals, moving judgment from the person doing the work to the person signing off. The first kind makes it safe to decide, and the second makes it unnecessary to think.
 
-Put simply, bureaucracy is simply bad UX applied to processes.
+Put simply, bureaucracy is just bad UX applied to processes.
 
 #### user task flows
 High-level task flows reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.
@@ -940,6 +1059,13 @@ Difficulty can reflect a gap in skill or commitment. It can also reflect unclear
 
 > [!EXAMPLE] [local rationality](https://psychsafety.com/local-rationality/)
 
+#### expectations need to be established before evaluation
+
+There is a difference between communicating expectations to help someone succeed and communicating them retrospectively to explain why they haven't succeeded.
+
+Clear expectations also give people an opportunity to question their feasibility, identify conflicting priorities, and ask for the support they need.
+
+Clarity alone isn't enough if the expectations themselves are unrealistic.
 
 #### Vague feedback and shame
 Feedback needs enough concrete detail for the person to understand what is being assessed, check whether the account is accurate, and discuss what needs to change.
@@ -976,8 +1102,6 @@ Anonymous feedback comes with structural limitations: you can't have a direct co
 Anonymous information can be useful as a signal, but shouldn't automatically become conclusions.
 
 When feedback is left to someone else to deliver, you can’t assume it reached the recipient or that it conveyed what you intended.
-
-
 ##### The invisible army
 > "We don't want to change course," or "We don't like the direction you're taking the project." Voicing and owning our concern is brave. Pretending that we represent a lot of folks when we don't is cheap-seat behavior. (brene brown, dare to lead)
 
@@ -1009,6 +1133,14 @@ Before passing feedback on, ask what the recipient can reasonably do with it. Se
 ##### Diffusion of responsibility / the bystander effect
 When several people share a concern, each [tends to assume someone else will raise it](https://en.wikipedia.org/wiki/Diffusion_of_responsibility), or already has. Anonymity makes this more likely: feedback without a name has no owner, so nobody explains it, follows up, or checks whether anything changed.  
 Responsibility also thins out as feedback travels. One person writes it, another collects it, a third passes it on. Each step feels neutral, but at the end nobody owns the judgment, and the feedback received is the result of a telephone game.
+
+#### the illusion of consensus
+
+Hearing the same assessment from several people can create an impression of consensus. But several people repeating the same account is not the same as several people independently observing the same thing.
+
+As information travels, interpretations can become detached from their original observations and eventually be treated as established facts.
+
+When an assessment has significant consequences for someone, it's worth understanding where the information originated and which parts have actually been independently corroborated.
 
 #### Links
 
@@ -1205,7 +1337,7 @@ Avoiding conflict can feel comfortable in the moment. Sometimes we call this bei
 
 The concern doesn't go away, though; it just changes form. Other people may read our silence as agreement, while frustration builds around something they haven't had a chance to understand or address. 
 
-> Most of us avoid clarity because we tell ourselves that we're being kind, when what we're actually doing is being unkind and unfair. Feeding people half-truths or bullshit to make them feel better - which is almost always about making ourselves feel more comfortable - is unkind. (Brene Brown - Dare to Lead)
+Avoiding an uncomfortable conversation may feel kind in the moment, but it can leave someone dealing with consequences they were never given a chance to prevent. (see [clear is kind](#clear-is-kind))
 
 This also depends on how people respond. Making conflict easier requires both practice and repeated evidence that honesty will be treated with care. 
 
@@ -1363,9 +1495,7 @@ Stable teams can provide continuity and established relationships. Teaming lets 
 
 > Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
 
-It's easy to compare people's outcomes without considering the circumstances under which they were achieved. We see what someone produced, but rarely everything they had to navigate to produce it.
-
-Two people achieving the same result may have expended vastly different amounts of effort. A difference in performance doesn't necessarily reflect a difference in ability or motivation.
+We see what someone produced, but rarely everything they had to navigate to produce it. Differences in performance don't necessarily reflect differences in ability or motivation.
 
 Someone may be working with less information, less support, conflicting expectations, difficult personal circumstances, or an unsafe environment that is taking up 99% of their brain capacity.
 
@@ -1426,6 +1556,26 @@ Accountability shouldn't only flow upwards. Those who shape other people's worki
 > [!EXAMPLE] [accountability (psychsafety.org)](https://psychsafety.com/accountability/)
 
 > [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+
+A leader may be under considerable pressure themselves, making their decisions understandable while still causing harm to others.
+
+Understanding the pressures helps us identify what needs to change. Accountability helps us ensure that something actually does.
+
+#### treating systemic problems as interpersonal problems
+
+Organizational problems often become visible through friction between individuals.
+
+Two people may struggle to collaborate because of conflicting responsibilities, unrealistic expectations, incompatible incentives, or pressure coming from elsewhere in the organization.
+
+Helping them communicate better may improve their relationship without resolving the conditions that caused the friction.
+
+Before treating something as an interpersonal conflict, it's worth asking what would happen if we replaced both people but kept the same system.
+#### responsibility needs to match influence
+Being responsible for improving an outcome is different from being in control of that outcome.
+
+Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
+
+The same applies to how we measure performance.
 
 #### what would make this behaviour make sense?
 
@@ -1597,13 +1747,18 @@ Workflows that may be fine for a small team don't necessarily scale for a larger
 
 > [!EXAMPLE] article: [dunbar's number, psychological safety and team size](https://psychsafety.com/psychological-safety-82-dunbars-number-and-team-size/)
 
+#### "what isn't measured won't be done"
 
-#### a culture of busyness
-> _‘Psychological safety is definitely important to me, but if I ask people to speak up, I’ve no time to deal with what they say.’_
+> Goodhart's law: when a measure becomes a target, it can cease to be a good measure.
 
-Creativity requires space to think. Being busy all the time can often 'feel' productive, but in the end it's hard to be truly present when the day is filled with back to back meetings.
+A metric can be useful for understanding how well a system is working without being a useful measure of an individual's performance.
 
-> [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
+For example, user satisfaction can help us identify problems with a product. But it tells us very little about the performance of an individual designer if many of the decisions affecting that experience are made by other people.
+
+Before using a metric to evaluate someone, we should understand what influences it, what it leaves out, and what behaviours rewarding it might encourage.
+
+Metrics are useful starting points for inquiry, but poor substitutes for understanding.
+
 
 #### missing structural guardrails / leaving agreements implicit
 The trick is to put them in place *before* they are actually needed. It may feel comfortable in the moment to avoid an awkward discussion, but it can be 100x more uncomfortable later down the road. 
@@ -1615,19 +1770,13 @@ Things like commitment level, IP ownership, exit expectations etc are cheap to t
 > [!TIP] Eric Ries - Incorruptible (practical things aimed more at established companies, good thoughts on why the timing matters)
 
 
+
 #### "This ship can never sink."
 > The state of mind one possesses when one becomes so successful, he/she disregards the inefficiencies and lost opportunities.
 
 > [!EXAMPLE] podcast episode: [worklife with adam grant: the creative power of misfits](https://www.ted.com/talks/worklife_with_adam_grant_the_creative_power_of_misfits)
 
 > [!EXAMPLE] article: [The fat cat syndrome prevents innovation and opens the door for disruption](https://medium.com/@arnoldbeekes/the-fat-cat-syndrome-prevents-innovation-and-opens-the-door-for-disruption-9a37643d38a4)
-
-
-#### plan continuation bias
-*i.e. sunk cost fallacy*
-The unconscious cognitive bias to continue with the original plan despite of changing conditions.
-
-> [!EXAMPLE] https://psychsafety.com/plan-continuation-bias/
 
 #### throwing people at the problem
 > The typical response to slow progress is to add more and more people to the teams.

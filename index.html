@@ -257,6 +257,49 @@
   .welcome p:has(a[href$="combined.txt"]) { font-size: .85em; margin-top: 3em; }
   .welcome p:has(a[href$="combined.txt"]) a:hover { color: var(--muted); }
 
+  /* Landing page table of contents - built from the manifest, collapsed by
+     default. Follows the sidebar's WIP switch. */
+  .toc {
+    margin-top: 2.5em;
+    border: 1px solid var(--border); border-radius: var(--radius);
+  }
+  .toc > summary {
+    cursor: pointer; user-select: none; list-style: none;
+    padding: 10px 14px; display: flex; align-items: center; gap: 8px;
+    font-family: var(--font-heading); font-weight: 500; color: var(--heading);
+    border-radius: var(--radius);
+  }
+  .toc > summary::-webkit-details-marker { display: none; }
+  .toc > summary::before {
+    /* An SVG mask rather than a "▸" glyph, so it sits exactly on the row's
+       vertical centre and can have rounded corners (round stroke joins). */
+    content: ""; flex: 0 0 auto; width: .55em; height: .8em;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+    opacity: .7; transition: transform .14s;
+  }
+  .toc[open] > summary::before { transform: rotate(90deg); }
+  .toc > summary:hover { background: var(--panel); }
+  .toc > summary:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--ring); }
+  .toc .toc-count { margin-left: auto; font-size: .8em; color: var(--faint); font-weight: 400; }
+  .toc-body { padding: 4px 14px 12px; }
+  .toc ul { list-style: none; margin: 0; padding: 0; }
+  .toc li { margin: 0; }
+  .toc li a {
+    display: block; padding: 3px 0; text-decoration: none; color: var(--text);
+  }
+  .toc li a:hover { color: var(--accent-hover); }
+  .toc li a.star { color: var(--pink); }
+  .toc li a.draft { color: var(--nav-draft); }
+  /* A page's own "# " sections, indented beneath it. */
+  .toc .toc-sections {
+    margin: 0 0 6px 2px; padding-left: 12px;
+    border-left: 1px solid var(--border);
+  }
+  .toc .toc-sections a { padding: 1px 0; font-size: .85em; color: var(--muted); }
+  .toc .toc-sections a:hover { color: var(--accent-hover); }
+
   /* ---------- Rendered markdown ---------- */
   /* Note headings, the page title and callout titles share the heading face.
      The sidebar stays on the body font - its labels are chrome, not content. */
@@ -1331,11 +1374,19 @@ function resolveNote(target) {
 // A note's hash route is its file name slugified - "#some-note" - with the
 // folder and extension dropped, since note names are unique across the vault.
 function slugFor(path) {
-  return path.split('/').pop()
-    .replace(/\.md$/i, '')
-    .toLowerCase()
+  return slugify(path.split('/').pop().replace(/\.md$/i, ''));
+}
+
+function slugify(text) {
+  return text.toLowerCase()
     .replace(/[^\p{L}\p{N}]+/gu, '-')   // spaces, "&", punctuation → one dash
     .replace(/^-+|-+$/g, '');
+}
+
+// A section of a note is routed as "#note:heading" - both parts slugified.
+// Note slugs never contain ":", so the first one splits them.
+function headingRoute(path, heading) {
+  return '#' + encodeURIComponent(slugFor(path)) + ':' + encodeURIComponent(slugify(heading));
 }
 
 // The reverse: find the note a hash route points at. Slugifying the route too
@@ -1585,7 +1636,20 @@ function titleFor(path) {
   return base.replace(/[-_]/g, ' ').trim();
 }
 
-async function loadFile(path) {
+// Scroll to a heading of the loaded note by its slug (see headingRoute).
+function scrollToHeading(anchor) {
+  const el = anchor && document.getElementById('h-' + anchor);
+  if (el) el.scrollIntoView();
+  return !!el;
+}
+
+let currentPath = null;
+
+async function loadFile(path, anchor) {
+  // Same note, different section - just scroll, don't re-fetch.
+  if (path === currentPath && !body.classList.contains('is-welcome') &&
+      scrollToHeading(anchor)) return;
+  currentPath = path;
   setActive(path);
   closeNav();
   body.classList.remove('is-welcome');
@@ -1614,14 +1678,55 @@ async function loadFile(path) {
     content.querySelectorAll('a.tag').forEach(a => {
       a.addEventListener('click', e => { e.preventDefault(); selectTag(a.dataset.tag); });
     });
-    window.scrollTo(0, 0);
+    // Give headings ids so "#note:heading" routes can scroll to them. Prefixed
+    // so they can't clash with the page's own element ids.
+    const seen = new Set();
+    content.querySelectorAll('h1:not(.page-title), h2, h3, h4, h5, h6').forEach(h => {
+      const base = slugify(h.textContent);
+      if (!base || seen.has(base)) return;
+      seen.add(base);
+      h.id = 'h-' + base;
+    });
+    if (!scrollToHeading(anchor)) window.scrollTo(0, 0);
   } catch (e) {
     content.innerHTML = '<div class="welcome"><h1>Couldn’t load that note</h1>' +
       '<p>' + path + '</p></div>';
   }
 }
 
+// Expandable table of contents for the landing page, mirroring the sidebar's
+// categories. Drafts are left out unless the WIP switch is on. The open state
+// is kept when it's rebuilt (e.g. after flipping the switch).
+function renderToc() {
+  const old = content.querySelector('.toc');
+  const toc = document.createElement('details');
+  toc.className = 'toc';
+  toc.open = !!(old && old.open);
+  // One flat list in sidebar order - a page listed under two categories
+  // appears once.
+  const seen = new Set();
+  const files = manifest.folders.flatMap(folder => folder.files)
+    .filter(f => (showWip || !f.draft) && !seen.has(f.path) && seen.add(f.path));
+  const count = files.length;
+  const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+
+  toc.innerHTML = '<summary>Table of contents<span class="toc-count">' +
+    count + ' page' + (count === 1 ? '' : 's') + '</span></summary>' +
+    '<div class="toc-body"><ul>' + files.map(f => {
+        const cls = [f.draft && 'draft', f.star && 'star'].filter(Boolean).join(' ');
+        const sections = (f.headings || []).map(h =>
+          '<li><a href="' + headingRoute(f.path, h) + '">' + esc(h) + '</a></li>').join('');
+        return '<li><a href="#' + encodeURIComponent(slugFor(f.path)) + '"' +
+          (cls ? ' class="' + cls + '"' : '') + '>' + esc(f.name) + '</a>' +
+          (sections ? '<ul class="toc-sections">' + sections + '</ul>' : '') + '</li>';
+      }).join('') + '</ul></div>';
+
+  if (old) old.replaceWith(toc);
+  else (content.querySelector('.welcome') || content).appendChild(toc);
+}
+
 async function showWelcome() {
+  currentPath = null;
   document.title = manifest.title || 'Notes';
   setActive(null);
   body.classList.add('is-welcome');
@@ -1643,6 +1748,7 @@ async function showWelcome() {
         content.querySelectorAll('a.tag').forEach(a => {
           a.addEventListener('click', e => { e.preventDefault(); selectTag(a.dataset.tag); });
         });
+        renderToc();
         return;
       }
     } catch {}
@@ -1654,6 +1760,7 @@ async function showWelcome() {
     '<div class="welcome">' + titleHtml +
     '<p>A small collection of ' + count + ' note' + (count === 1 ? '' : 's') +
     '. Pick one from the sidebar to start reading.</p></div>';
+  renderToc();
 }
 
 const tagsPane = document.getElementById('tags');
@@ -1727,16 +1834,21 @@ wipCheck.addEventListener('change', () => {
   showWip = wipCheck.checked;
   try { localStorage.setItem(WIP_KEY, showWip ? '1' : '0'); } catch {}
   applyFilter();
+  if (body.classList.contains('is-welcome')) renderToc();
 });
 
 function route() {
-  const slug = decodeURIComponent(location.hash.slice(1));
-  if (!slug) { showWelcome(); return; }
+  const hash = decodeURIComponent(location.hash.slice(1));
+  if (!hash) { showWelcome(); return; }
+  const cut = hash.indexOf(':');
+  const slug = cut < 0 ? hash : hash.slice(0, cut);
+  const anchor = cut < 0 ? '' : slugify(hash.slice(cut + 1));
   const path = pathForSlug(slug);
   // Rewrite old folder-qualified links to the short form, in place.
-  const canon = encodeURIComponent(slugFor(path));
+  const canon = encodeURIComponent(slugFor(path)) +
+    (anchor ? ':' + encodeURIComponent(anchor) : '');
   if (location.hash.slice(1) !== canon) history.replaceState(null, '', '#' + canon);
-  loadFile(path);
+  loadFile(path, anchor);
 }
 window.addEventListener('hashchange', route);
 
@@ -1871,8 +1983,9 @@ async function refreshManifest() {
     buildNav(manifest.folders);
     buildTags(manifest.folders);
     applyFilter();
-    const slug = decodeURIComponent(location.hash.slice(1));
+    const slug = decodeURIComponent(location.hash.slice(1)).split(':')[0];
     setActive(slug ? pathForSlug(slug) : null);
+    if (body.classList.contains('is-welcome')) renderToc();
   } catch {}
 }
 window.addEventListener('focus', refreshManifest);

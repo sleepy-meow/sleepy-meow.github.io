@@ -13,6 +13,10 @@ It's hard for anyone to do their best work when they're afraid.
 
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
 
+> Bad news doesn't travel up the hierarchy. But what we found is that people err so far on the side of caution at work that they routinely hold back great ideas.
+
+In addition, psychological safety also affects people's capacity to come up with those ideas in the first place. Sometimes solutions that seem obvious once someone is out of a stressful situation were genuinely difficult to see while they were in it.
+
 ## what low psychological safety feels like
 
 > The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common.
@@ -88,6 +92,8 @@ Edmondson talks about four different zones:
 | low psychological safety  | *Apathy Zone*   | *Anxiety Zone*                     |
 
 If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
+
+Before asking how we can get better performance out of someone, it's worth asking what is currently getting in the way of their performance.
 # the stakes for speaking up are not equal
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)

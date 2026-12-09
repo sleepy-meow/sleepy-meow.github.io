@@ -62,6 +62,26 @@ Accountability shouldn't only flow upwards. Those who shape other people's worki
 
 > [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
 
+A leader may be under considerable pressure themselves, making their decisions understandable while still causing harm to others.
+
+Understanding the pressures helps us identify what needs to change. Accountability helps us ensure that something actually does.
+
+# treating systemic problems as interpersonal problems
+
+Organizational problems often become visible through friction between individuals.
+
+Two people may struggle to collaborate because of conflicting responsibilities, unrealistic expectations, incompatible incentives, or pressure coming from elsewhere in the organization.
+
+Helping them communicate better may improve their relationship without resolving the conditions that caused the friction.
+
+Before treating something as an interpersonal conflict, it's worth asking what would happen if we replaced both people but kept the same system.
+# responsibility needs to match influence
+Being responsible for improving an outcome is different from being in control of that outcome.
+
+Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
+
+The same applies to how we measure performance.
+
 # what would make this behaviour make sense?
 
 Rather than starting with what's wrong with someone, it can be useful to ask:

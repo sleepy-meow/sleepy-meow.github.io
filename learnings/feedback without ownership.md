@@ -5,8 +5,6 @@ Anonymous feedback comes with structural limitations: you can't have a direct co
 Anonymous information can be useful as a signal, but shouldn't automatically become conclusions.
 
 When feedback is left to someone else to deliver, you can’t assume it reached the recipient or that it conveyed what you intended.
-
-
 ## The invisible army
 > "We don't want to change course," or "We don't like the direction you're taking the project." Voicing and owning our concern is brave. Pretending that we represent a lot of folks when we don't is cheap-seat behavior. (brene brown, dare to lead)
 
@@ -38,6 +36,14 @@ Before passing feedback on, ask what the recipient can reasonably do with it. Se
 ## Diffusion of responsibility / the bystander effect
 When several people share a concern, each [tends to assume someone else will raise it](https://en.wikipedia.org/wiki/Diffusion_of_responsibility), or already has. Anonymity makes this more likely: feedback without a name has no owner, so nobody explains it, follows up, or checks whether anything changed.  
 Responsibility also thins out as feedback travels. One person writes it, another collects it, a third passes it on. Each step feels neutral, but at the end nobody owns the judgment, and the feedback received is the result of a telephone game.
+
+# the illusion of consensus
+
+Hearing the same assessment from several people can create an impression of consensus. But several people repeating the same account is not the same as several people independently observing the same thing.
+
+As information travels, interpretations can become detached from their original observations and eventually be treated as established facts.
+
+When an assessment has significant consequences for someone, it's worth understanding where the information originated and which parts have actually been independently corroborated.
 
 # Links
 

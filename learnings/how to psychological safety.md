@@ -88,6 +88,13 @@ Rebuilding safety may require acknowledging what happened, repairing the consequ
 
 Consistent behaviour over time gives people new evidence on which to base their expectations.
 
+# psychological safety across the hierarchy
+A lead's ability to create psychological safety depends partly on how safe they feel themselves.
+
+If a lead cannot safely challenge expectations, communicate bad news, or advocate for their team, they may end up passing pressure down the hierarchy rather than absorbing or challenging it.
+
+Improving psychological safety within a team may therefore require looking beyond the team itself.
+
 # reframing the boss
 
 The more creativity and innovation the work requires, the more useful this reframe becomes:

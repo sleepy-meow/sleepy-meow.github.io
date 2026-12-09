@@ -4,7 +4,7 @@ Avoiding conflict can feel comfortable in the moment. Sometimes we call this bei
 
 The concern doesn't go away, though; it just changes form. Other people may read our silence as agreement, while frustration builds around something they haven't had a chance to understand or address. 
 
-> Most of us avoid clarity because we tell ourselves that we're being kind, when what we're actually doing is being unkind and unfair. Feeding people half-truths or bullshit to make them feel better - which is almost always about making ourselves feel more comfortable - is unkind. (Brene Brown - Dare to Lead)
+Avoiding an uncomfortable conversation may feel kind in the moment, but it can leave someone dealing with consequences they were never given a chance to prevent. (see [[clear is kind]])
 
 This also depends on how people respond. Making conflict easier requires both practice and repeated evidence that honesty will be treated with care. 
 

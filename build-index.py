@@ -92,6 +92,36 @@ def extract_tags(path: str) -> list:
     return tags
 
 
+def extract_headings(path: str) -> list:
+    """Collect a note's top-level section headings, in order, as plain text -
+    for the landing page's table of contents. "Top-level" is the highest
+    level the note actually uses, so a note written in "## " sections still
+    lists them. Skips fenced code and %%comments%%, and strips simple inline
+    markdown (emphasis, code, [[wikilink|alias]], [text](url))."""
+    try:
+        with open(path, encoding="utf-8") as fh:
+            text = strip_comments(fh.read())
+    except (OSError, UnicodeDecodeError):
+        return []
+
+    headings, in_fence = [], False
+    for ln in text.splitlines():
+        if FENCE_RE.match(ln):
+            in_fence = not in_fence
+            continue
+        m = None if in_fence else re.match(r"(#{1,6})\s+(.+?)\s*#*\s*$", ln)
+        if not m:
+            continue
+        h = re.sub(r"\[\[([^\]|]+)\|([^\]]+)\]\]", r"\2", m.group(2))
+        h = re.sub(r"\[\[([^\]]+)\]\]", r"\1", h)
+        h = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", h)
+        h = re.sub(r"[*_`]", "", h).strip()
+        if h:
+            headings.append((len(m.group(1)), h))
+    top = min((lvl for lvl, _ in headings), default=0)
+    return [h for lvl, h in headings if lvl == top]
+
+
 def folder_note_order(path: str):
     """If `path` is a folder note (its non-empty lines are all wikilinks),
     return the ordered list of linked note names (lowercased). Else None.
@@ -154,6 +184,7 @@ def find_note_index():
                 "name": title_from(fn),
                 "path": rel,
                 "tags": extract_tags(fpath),
+                "headings": extract_headings(fpath),
             }
     return notes
 

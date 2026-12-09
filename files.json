@@ -8,12 +8,21 @@
           "name": "introduction",
           "path": "learnings/introduction.md",
           "tags": [],
+          "headings": [],
           "done": true
         },
         {
           "name": "how to come up with big ideas",
           "path": "learnings/how to come up with big ideas.md",
           "tags": [],
+          "headings": [
+            "the best ideas come from networks, not individuals",
+            "diversity of thought",
+            "ideas need room to be unfinished",
+            "when ideas become collective",
+            "creating the conditions",
+            "links"
+          ],
           "done": true
         }
       ]
@@ -25,24 +34,49 @@
           "name": "feeling safe and trusted",
           "path": "learnings/feeling safe and trusted.md",
           "tags": [],
+          "headings": [
+            "Why it matters",
+            "What causes the fear",
+            "Why it's bad for business",
+            "Laziness vs. anxiety",
+            "the stakes for speaking up are not equal",
+            "Links"
+          ],
           "done": true
         },
         {
           "name": "how to psychological safety",
           "path": "learnings/how to psychological safety.md",
           "tags": [],
+          "headings": [
+            "the unwritten rules of speaking up",
+            "things anyone can do",
+            "things for leads",
+            "make safety predictable",
+            "psychological safety across the hierarchy",
+            "reframing the boss",
+            "useful practical resources"
+          ],
           "done": true
         },
         {
           "name": "how to lower the bar for participation",
           "path": "learnings/how to lower the bar for participation.md",
           "tags": [],
+          "headings": [
+            "things that help",
+            "keep it worth participating"
+          ],
           "done": true
         },
         {
           "name": "why not to shoot the messenger",
           "path": "learnings/why not to shoot the messenger.md",
           "tags": [],
+          "headings": [
+            "what to do instead",
+            "psychological safety has a long memory"
+          ],
           "done": true
         }
       ]
@@ -54,24 +88,42 @@
           "name": "a learning mindset",
           "path": "learnings/a learning mindset.md",
           "tags": [],
+          "headings": [
+            "The curiosity gap",
+            "organizing to execute vs organizing to learn"
+          ],
           "done": true
         },
         {
           "name": "how to fail",
           "path": "learnings/how to fail.md",
           "tags": [],
+          "headings": [
+            "Making it safer to experiment",
+            "resources"
+          ],
           "done": true
         },
         {
           "name": "how to question your own thinking",
           "path": "learnings/how to question your own thinking.md",
           "tags": [],
+          "headings": [
+            "cognitive biases",
+            "cognitive biases & AI",
+            "assumptions",
+            "resources"
+          ],
           "done": true
         },
         {
           "name": "group flow",
           "path": "learnings/group flow.md",
           "tags": [],
+          "headings": [
+            "Examples:",
+            "conditions of group flow"
+          ],
           "draft": true,
           "done": true
         },
@@ -79,6 +131,12 @@
           "name": "diversity of thought",
           "path": "learnings/diversity of thought.md",
           "tags": [],
+          "headings": [
+            "why to hire people who think differently",
+            "groupthink",
+            "designing for diverse audiences",
+            "culture fit"
+          ],
           "draft": true,
           "done": true
         }
@@ -91,24 +149,50 @@
           "name": "a decison making process",
           "path": "learnings/a decison making process.md",
           "tags": [],
+          "headings": [
+            "the advice process",
+            "how it works",
+            "how to do it"
+          ],
           "done": true
         },
         {
           "name": "logging decisions",
           "path": "learnings/logging decisions.md",
           "tags": [],
+          "headings": [
+            "why to keep a log",
+            "what to document",
+            "how to do it"
+          ],
           "done": true
         },
         {
           "name": "developer user experience",
           "path": "learnings/developer user experience.md",
           "tags": [],
+          "headings": [
+            "why does it matter?",
+            "ways of working have a user experience",
+            "the invisible work behind visible results",
+            "the firefighting trap",
+            "a culture of busyness",
+            "designing for different kinds of minds",
+            "the cost of interrupted work",
+            "understanding UX helps us make better decisions",
+            "processes != bureaucracy",
+            "user task flows",
+            "links & resources"
+          ],
           "done": true
         },
         {
           "name": "start with the users",
           "path": "learnings/start with the users.md",
           "tags": [],
+          "headings": [
+            "Resources"
+          ],
           "draft": true,
           "done": true
         }
@@ -121,18 +205,35 @@
           "name": "feedback checklists",
           "path": "learnings/feedback checklists.md",
           "tags": [],
+          "headings": [
+            "Before the meeting",
+            "engaged feedback checklist",
+            "the effective feedback model",
+            "other relevant topics"
+          ],
           "done": true
         },
         {
           "name": "clear is kind",
           "path": "learnings/clear is kind.md",
           "tags": [],
+          "headings": [
+            "What is feedback?",
+            "What is bullshit?",
+            "Separating observation from interpretation",
+            "expectations need to be established before evaluation",
+            "Vague feedback and shame"
+          ],
           "done": true
         },
         {
           "name": "feedback without ownership",
           "path": "learnings/feedback without ownership.md",
           "tags": [],
+          "headings": [
+            "the illusion of consensus",
+            "Links"
+          ],
           "done": true
         }
       ]
@@ -144,12 +245,21 @@
           "name": "how to ask the right questions",
           "path": "learnings/how to ask the right questions.md",
           "tags": [],
+          "headings": [
+            "rules for a good question",
+            "questions that create psychological safety",
+            "things to avoid"
+          ],
           "done": true
         },
         {
           "name": "empathy misses",
           "path": "learnings/empathy misses.md",
           "tags": [],
+          "headings": [
+            "Empathy",
+            "Empathy misses"
+          ],
           "draft": true,
           "done": true
         },
@@ -157,18 +267,33 @@
           "name": "emergent facilitation",
           "path": "learnings/emergent facilitation.md",
           "tags": [],
+          "headings": [
+            "what is it?",
+            "examples",
+            "emergent vs. controlling the outcome"
+          ],
           "done": true
         },
         {
           "name": "universal human needs",
           "path": "learnings/universal human needs.md",
           "tags": [],
+          "headings": [
+            "needs vs. strategies",
+            "how to figure out what people need"
+          ],
           "done": true
         },
         {
           "name": "conflict avoidance",
           "path": "learnings/conflict avoidance.md",
           "tags": [],
+          "headings": [
+            "normalising conflict",
+            "cultural / personal differences",
+            "screwing up and trying again",
+            "some useful resources"
+          ],
           "done": true
         }
       ]
@@ -180,12 +305,18 @@
           "name": "free flow of information",
           "path": "learnings/free flow of information.md",
           "tags": [],
+          "headings": [
+            "A team of teams",
+            "the solution: shared consciousness",
+            "why this leads to more innovation"
+          ],
           "done": true
         },
         {
           "name": "rigid teams vs teaming",
           "path": "learnings/rigid teams vs teaming.md",
           "tags": [],
+          "headings": [],
           "done": true
         }
       ]
@@ -197,12 +328,25 @@
           "name": "people are doing the best they can with what they have",
           "path": "learnings/people are doing the best they can with what they have.md",
           "tags": [],
+          "headings": [
+            "fundamental attribution error",
+            "local rationality",
+            "we work in the ways we know",
+            "accountability without blame",
+            "treating systemic problems as interpersonal problems",
+            "responsibility needs to match influence",
+            "what would make this behaviour make sense?",
+            "seeing potential"
+          ],
           "done": true
         },
         {
           "name": "hope is not an emotion",
           "path": "learnings/hope is not an emotion.md",
           "tags": [],
+          "headings": [
+            "why it matters"
+          ],
           "draft": true,
           "done": true
         },
@@ -210,6 +354,7 @@
           "name": "leadership approaches",
           "path": "learnings/leadership approaches.md",
           "tags": [],
+          "headings": [],
           "draft": true,
           "done": true
         },
@@ -217,18 +362,42 @@
           "name": "motivation",
           "path": "learnings/motivation.md",
           "tags": [],
+          "headings": [
+            "intrinsic vs extrinsic motivation",
+            "having some control over the work",
+            "flow",
+            "seeing that our work makes a difference",
+            "a sense of purpose",
+            "recognition",
+            "commitment vs compliance",
+            "some useful questions",
+            "resources"
+          ],
           "done": true
         },
         {
           "name": "some pitfalls",
           "path": "learnings/some pitfalls.md",
           "tags": [],
+          "headings": [
+            "the vision getting blurry",
+            "lines of communication",
+            "\"what isn't measured won't be done\"",
+            "missing structural guardrails / leaving agreements implicit",
+            "\"This ship can never sink.\"",
+            "throwing people at the problem",
+            "Culture transfer rate"
+          ],
           "done": true
         },
         {
           "name": "links & resource",
           "path": "learnings/links & resource.md",
           "tags": [],
+          "headings": [
+            "toolkits",
+            "books"
+          ],
           "done": true
         }
       ]

@@ -29,6 +29,28 @@ Some useful questions
 -*How does this scale? (or does it need to)*
 -*What are we actually trying to solve here?*
 
+# the invisible work behind visible results
+
+Documentation, onboarding, planning, knowledge sharing and research rarely produce immediately visible results. Instead, they improve our ability to produce results in the future.
+
+When we consistently prioritize visible output over these activities, we accumulate organizational debt. People spend increasing amounts of time rediscovering information, navigating complexity, and fixing problems that could have been prevented.
+
+If this work is something we only do when we have spare time, a sufficiently busy organization will never do it.
+
+# the firefighting trap
+When an organization is constantly firefighting, preventative work can start to look like a luxury.
+
+The better someone becomes at putting out fires, the less incentive there may be to give them time to prevent fires. Meanwhile, successful prevention is often invisible: nobody notices the problem that didn't happen.
+
+It's worth asking whether we're getting better at solving problems or simply getting better at living with them.
+
+# a culture of busyness
+> _‘Psychological safety is definitely important to me, but if I ask people to speak up, I’ve no time to deal with what they say.’_
+
+Creativity requires space to think. Being busy all the time can often 'feel' productive, but in the end it's hard to be truly present when the day is filled with back to back meetings.
+
+> [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
+
 
 # designing for different kinds of minds
 

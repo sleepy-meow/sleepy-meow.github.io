@@ -80,6 +80,13 @@ Difficulty can reflect a gap in skill or commitment. It can also reflect unclear
 
 > [!EXAMPLE] [local rationality](https://psychsafety.com/local-rationality/)
 
+# expectations need to be established before evaluation
+
+There is a difference between communicating expectations to help someone succeed and communicating them retrospectively to explain why they haven't succeeded.
+
+Clear expectations also give people an opportunity to question their feasibility, identify conflicting priorities, and ask for the support they need.
+
+Clarity alone isn't enough if the expectations themselves are unrealistic.
 
 # Vague feedback and shame
 Feedback needs enough concrete detail for the person to understand what is being assessed, check whether the account is accurate, and discuss what needs to change.

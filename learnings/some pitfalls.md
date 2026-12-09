@@ -17,13 +17,18 @@ Workflows that may be fine for a small team don't necessarily scale for a larger
 
 > [!EXAMPLE] article: [dunbar's number, psychological safety and team size](https://psychsafety.com/psychological-safety-82-dunbars-number-and-team-size/)
 
+# "what isn't measured won't be done"
 
-# a culture of busyness
-> _‘Psychological safety is definitely important to me, but if I ask people to speak up, I’ve no time to deal with what they say.’_
+> Goodhart's law: when a measure becomes a target, it can cease to be a good measure.
 
-Creativity requires space to think. Being busy all the time can often 'feel' productive, but in the end it's hard to be truly present when the day is filled with back to back meetings.
+A metric can be useful for understanding how well a system is working without being a useful measure of an individual's performance.
 
-> [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
+For example, user satisfaction can help us identify problems with a product. But it tells us very little about the performance of an individual designer if many of the decisions affecting that experience are made by other people.
+
+Before using a metric to evaluate someone, we should understand what influences it, what it leaves out, and what behaviours rewarding it might encourage.
+
+Metrics are useful starting points for inquiry, but poor substitutes for understanding.
+
 
 # missing structural guardrails / leaving agreements implicit
 The trick is to put them in place *before* they are actually needed. It may feel comfortable in the moment to avoid an awkward discussion, but it can be 100x more uncomfortable later down the road. 
@@ -35,19 +40,13 @@ Things like commitment level, IP ownership, exit expectations etc are cheap to t
 > [!TIP] Eric Ries - Incorruptible (practical things aimed more at established companies, good thoughts on why the timing matters)
 
 
+
 # "This ship can never sink."
 > The state of mind one possesses when one becomes so successful, he/she disregards the inefficiencies and lost opportunities.
 
 > [!EXAMPLE] podcast episode: [worklife with adam grant: the creative power of misfits](https://www.ted.com/talks/worklife_with_adam_grant_the_creative_power_of_misfits)
 
 > [!EXAMPLE] article: [The fat cat syndrome prevents innovation and opens the door for disruption](https://medium.com/@arnoldbeekes/the-fat-cat-syndrome-prevents-innovation-and-opens-the-door-for-disruption-9a37643d38a4)
-
-
-# plan continuation bias
-*i.e. sunk cost fallacy*
-The unconscious cognitive bias to continue with the original plan despite of changing conditions.
-
-> [!EXAMPLE] https://psychsafety.com/plan-continuation-bias/
 
 # throwing people at the problem
 > The typical response to slow progress is to add more and more people to the teams.

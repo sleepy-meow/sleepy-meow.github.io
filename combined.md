@@ -18,6 +18,8 @@ Pick one from the sidebar to start reading!
 *i read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make the useful bits easier to find.
 -- laura*
 
+disclaimer: it's a work in progress, and probably always will be. different perspectives, missing pieces, and reading recommendations are always welcome
+
 *quote sources:
 Antoine de Saint-Exupéry, _Citadelle_ (1948)*
 
@@ -225,7 +227,8 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
-A discrepancy between stated values and actual behaviour can be particularly damaging. People may take interpersonal risks based on the organization's stated principles, only to discover that those principles don't hold up in practice.
+
+A gap between stated values and everyday behaviour can be particularly damaging to trust. People may rely on an organization's stated principles when deciding whether it's safe to take interpersonal risks. When their experiences contradict those principles, it becomes harder to know what they can safely do or say.
 
 > If we as leaders of our own company can not follow our own principles, then we will destroy the trust of the teams and it would destroy our culture.
 
@@ -507,7 +510,6 @@ When a teammate raises a concern but finds themselves in a situation like this..
 
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
 
-In other words, when you shoot the messenger, you shoot yourself in the foot. Silencing the person reporting a leak doesn't make the ship any less likely to sink.
 #### what to do instead
 When someone comes to you with a concern, thank them for bringing it up, it doesn't matter whether they are right or wrong (you can figure this out later) - followed by understanding, action where appropriate, and follow-up.
 
@@ -515,14 +517,6 @@ When someone comes to you with a concern, thank them for bringing it up, it does
 
 <img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="327">
 The more difficult of a topic, the more thank yous may be needed. 
-
-#### psychological safety has a long memory
-
-The consequences of speaking up aren't always immediate.
-
-Someone may be thanked for raising a concern, only to discover much later that doing so affected how others perceived their attitude, suitability, or performance.
-
-Making it safe to speak up means more than responding well in the moment. It also means ensuring that honesty doesn't quietly become a liability afterwards.
 
 quote sources:
 amy edmondson, the fearless organization
@@ -1649,9 +1643,11 @@ Rather than asking _"why would anyone do that?"_, we can ask _"what made this a 
 
 > Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.
 
-People often work in the ways they have previously worked, simply because that's what they know. Much of what we consider normal at work is shaped by the environments we've been part of, without us necessarily being conscious of it.
+Much of what we consider normal at work is shaped by the environments we've been part of, without us necessarily being conscious of it.
 
 Someone who has spent years in a hierarchical organization may instinctively seek permission before making decisions. Someone who has only experienced feedback as criticism may naturally become defensive when receiving it. A leader may rely on control because that's what leadership has always looked like to them.
+
+> People work in the ways they know and are used to, and if they run teams, departments, or even studios, their ways of working will be changed too.
 
 It's difficult to question a way of working if we've never experienced an alternative.
 
@@ -1720,6 +1716,7 @@ quote sources:
 adam grant, hidden potential
 brene brown, rising strong
 amy edmondson, teaming
+kim nordström, up down up
 
 ---
 

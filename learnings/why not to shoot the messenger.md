@@ -7,7 +7,6 @@ When a teammate raises a concern but finds themselves in a situation like this..
 
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
 
-In other words, when you shoot the messenger, you shoot yourself in the foot. Silencing the person reporting a leak doesn't make the ship any less likely to sink.
 # what to do instead
 When someone comes to you with a concern, thank them for bringing it up, it doesn't matter whether they are right or wrong (you can figure this out later) - followed by understanding, action where appropriate, and follow-up.
 

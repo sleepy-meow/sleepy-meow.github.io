@@ -19,8 +19,6 @@ Pick one from the sidebar to start reading!
 
 disclaimer: it's a work in progress, and probably always will be. different perspectives, missing pieces, and reading recommendations are always welcome
 
-*quote sources:
-Antoine de Saint-Exupéry, _Citadelle_ (1948)*
 
 %%
 > [!WARNING] This page is still wip

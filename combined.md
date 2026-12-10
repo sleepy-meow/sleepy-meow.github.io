@@ -116,6 +116,8 @@ Interviewers tend to prefer candidates who remind them of themselves (similarity
 
 If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
 
+This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
+
 This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
 
 A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
@@ -141,9 +143,9 @@ We can share values without sharing perspectives or ways of thinking. A healthy 
 
 > The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
 
-Making knowledge accessible, welcoming different perspectives, and giving people time and safety to explore are all part of creative work.
+Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
 
-All the ingredients for a useful idea may already be there, just distributed between different people.
+Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it's something that can be deliberately designed.
 
 
     
@@ -168,8 +170,9 @@ brene brown, braving the wilderness
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
 #### how fear affects thinking and creativity
-It's hard for anyone to do their best work when they're afraid.
 > No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
+
+It's hard for anyone to do their best work when they're afraid.
 
 <img src="pasted%20images/Pasted%20image%2020260908202819.png" alt="Pasted image 20260908202819.png" width="426">
 
@@ -180,15 +183,11 @@ In other words, low psychological safety can get in the way of nearly every aspe
 
 > Bad news doesn't travel up the hierarchy. But what we found is that people err so far on the side of caution at work that they routinely hold back great ideas.
 
-Psychological safety also affects people's capacity to come up with those ideas in the first place. Sometimes solutions that seem obvious once someone is out of a stressful situation were genuinely difficult to see while they were in it.
-
 #### what low psychological safety feels like
 
 > The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common.
 
-From the outside, it's easy to mistake silence for agreement, a lack of ideas, or a lack of interest. What's much harder to see is the internal deliberation that may have preceded it.
-
-Someone may spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the potential consequences.
+From the outside, it's easy to mistake silence for agreement, a lack of ideas, or a lack of interest. When actually someone may spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the risk.
 
 In a psychologically safe environment, much less energy goes into making these calculations. Questions, disagreements, half-formed ideas, and admissions of mistakes become ordinary parts of working together.
 
@@ -208,9 +207,11 @@ Power can also make its own effects less visible: the more fear a leader creates
 #### Ambiguity and predictability
 Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
 
-**The usual gap: feeling less safe than you actually are.** The default bias, most people systematically underweight how safe it really is. A leader can't just be safe: they have to actively, repeatedly demonstrate it, because people walk in assuming risk.
+**The usual gap: feeling less safe than you actually are**
+The default bias, most people systematically underweight how safe it really is. A leader can't just be safe: they have to actively, repeatedly demonstrate it, because people walk in assuming risk.
 
-**The dangerous gap: feeling safer than you actually are.** You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two betrayals to teach a whole group the real lesson.
+**The dangerous gap: feeling safer than you actually are**
+You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two betrayals to teach a whole group the real lesson.
 
 It's difficult to feel safe when we can't predict how honesty will be received.
 
@@ -219,7 +220,7 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
 
-A gap between stated values and everyday behaviour can be particularly damaging to trust. When their experiences contradict those principles, it becomes harder to know what they can safely do or say.
+A gap between stated values and everyday behaviour can be particularly damaging. When people's lived experiences contradict those principles, it becomes harder to know what they can safely do or say.
 
 > If we as leaders of our own company can not follow our own principles, then we will destroy the trust of the teams and it would destroy our culture.
 
@@ -233,7 +234,6 @@ The less psychologically safe an organization is, the less accurate a picture it
 
 <img src="pasted%20images/Pasted%20image%2020260908202757.png" alt="Pasted image 20260908202757.png" width="356">
 
-#### The things we can control
 Every organization faces two sets of dangers:
 - **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 - **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
@@ -443,57 +443,97 @@ amy edmondson - the fearless organization
 
 ### how to lower the bar for participation
 
-People often set the bar too high for how polished, certain, senior, or important a contribution needs to be before it's worth saying out loud.
+People's sense of how polished, certain, senior, or important a contribution has to be before it's worth the interpersonal risk of saying it out loud, is almost always set too high.
 
-**Lowering the bar for participation is not lowering the bar for standards.** The bar we want to keep high is the standard of the work. The bar we want to keep low is what it costs someone to speak.
+Lowering the bar to participation is not lowering the bar on standards. The bar you want to keep high is the standard of the work. The bar you want to keep low is what it costs someone to speak.
 
 #### things that help
 
-**lower the bar on polish and certainty**
-Explicitly welcome half-formed ideas, rough drafts, and observations without ready-made solutions.
-Model unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
+**Lower the bar on polish**
+- Explicitly ask for rough material: "I want half-formed ideas, not polished proposals."
+- "What's your gut reaction, even if you can't fully justify it yet?"
+- Model it yourself with a tentative idea, so people see unfinished is welcome.
+- Leave your own presentations a little bit scrappy and rough around the edges, at least, match the level of polish of the content itself. A visually flawless presentation can discourage feedback, and raises the bar for others to present things.
+- Use your own words instead of sterilizing your voice with AI. A message that comes across as authentic and human builds trust and encourages dialogue where business jargon often does not.
 
-**lower the bar on standing**
-Explicitly invite perspectives from people whose voices might otherwise go unheard.
-"I'd especially like to hear from the people closest to the problem."
+**Lower the bar on certainty**
+- "You don't need data for this - what's your hunch?"
+- "What are you noticing, even if you're not sure it matters?"
+- This directly counters the implicit rule "don't speak unless you have solid data."
 
-**lower the bar on bravery**
-Don't make people fight for airtime.
-- Round-robin: give everyone an opportunity to speak, with permission to pass.
-- Think-pair-share: discuss in pairs or small groups before sharing with everyone.
-- Write before speaking: use silent brainstorming or shared documents to reduce performance pressure and the influence of whoever speaks first.
+**Lower the bar on standing**
+- Name whose voice you want: "I'd especially like to hear from the people closest to the customers."
+- A direct, personal invitation tells someone it is their place.
 
-###### *lower the bar on exposure*
+**Lower the bar on bravery / don't make people fight for airtime**
+- Go-arounds / round-robin: "let's hear one thing from each person" removes needing to interrupt or be bold. (give people the permission to pass)
+- Think-pair-share / small breakouts first: it's far easier to say something to two people than to thirty, then the pair reports out. (Edmondson: "When you join a focus group, your input is explicitly requested. It feels more awkward to remain silent than to offer your thoughts.")
+- Write before speaking: silent sticky-note brainstorming or a shared doc first. this takes away the on-the-spot performance pressure, and reduces the anchoring bias (whoever speaks first)
 
-- Offer anonymous channels where appropriate.
-- Accept input asynchronously through chat, DMs, or document comments, not just live in meetings.
+**Lower the bar on exposure**
+- Anonymous channels: blameless reporting systems, anonymous surveys, anonymous live Q&A
+- Async / any-channel input: accept concerns by chat, DM, or doc comment, not only live in the meeting.
 
-###### *lower the bar on the question itself*
+**Lower the bar on the question itself**
+- Narrow and concrete beats broad: "What's one thing that didn't work this sprint?" is far easier to answer than "Any feedback?"
+- "What would have to be true for this to fail?" makes raising a risk feel like the assigned task, not disloyalty.
 
-- "What's one thing that didn't work this sprint?" is easier to answer than "Any feedback?"
-- "What would have to be true for this to fail?" makes identifying risks part of the task rather than an act of disloyalty.
+**Lower the bar on understanding**
+- Avoid jargon or unnecessarily complicated language. If someone first has to decode the vocabulary before they can contribute, you've raised the cost to enter the conversation.
+- Prefer concrete examples over abstractions.
+- Explain unfamiliar terms rather than using them as status markers.
+- Don't make people demonstrate that they understand the language before they're allowed to question the idea.
 
-See also [how to ask the right questions](#how-to-ask-the-right-questions).
+**Lower the bar on getting shot down**
+- In idea-generation, no evaluation allowed. removes the "looking negative / being criticized" risk during the vulnerable part.
+- A facilitator whose explicit job is to draw out and protect quieter voices.
 
-###### *lower the bar on understanding*
+**Make participation routine, not exceptional**
+- Recurring forums (retros, standups, all-hands Q&A) so speaking up is expected rather than a brave one-off. Edmondson's whole "designing structures for input" point: don't rely on courage, build the structure that makes voice the path of least resistance.
 
-Use plain language and concrete examples. Don't make people demonstrate mastery of the vocabulary before they're allowed to question the idea.
+#### things to avoid
 
-###### *make participation routine, not exceptional*
+Silence already wins unless you actively counter it. So the first way to keep the bar high is simply to do nothing and assume "no news is good news."
 
-Create recurring opportunities for input, such as retrospectives and Q&As. Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
+**Acting like you already have the answers**
+- Running a "culture of telling" - broadcasting your view, asking few real questions.
+- Being the knower: being quick with answers, never saying "I don't know." People won't impose ideas "when the boss appears to think he or she knows everything."
+- Projecting certainty and control ramps up people's fear.
 
-#### keeping it worth participating
+**Asking fake questions**
+- Rhetorical ones ("Don't we all agree this is right?") announces a conclusion.
+- Leading ones ("You're on board, right?") signals the "correct" answer.
+- Gotcha / interrogation ("Why didn't you catch this?") triggers self-protection and blame.
+- Yes/No closers ("Any questions?" "Are we good?") the easiest answer is silence.
 
-- Separate idea generation from evaluation.
-- Listen without interrupting, multitasking, or immediately picking apart someone's contribution.
-- Follow up on input, even when the decision is not to act on it.
+**Responding badly when someone does speak (the biggest one)**
+- Anger, disdain, or impatience "if a boss responds with anger or disdain… the safety will quickly evaporate."
+- Shooting the messenger / making bad news unpleasant to deliver "the primary result of responding to failures in a negative way is that you don't hear about them."
+- Blaming the person, not the system (fundamental attribution error) teaches everyone to hide problems.
+- Arguing with or picking apart the first concern offered kills the next ten.
+- Treating all failure as blameworthy (managers treat 70–90% as blameworthy when only ~1–4% are).
 
-Inviting input and repeatedly ignoring it teaches people that participation is pointless.
+**Making hierarchy and status loud**
+- Letting only senior/tenured voices count ("it's none of your business," "not senior enough").
+- Reinforcing the implicit theories of voice: don't go over your boss's head, don't speak when the boss's boss is present, don't criticize something the boss built.
 
-Ultimately, what happens when someone speaks up determines how likely they are to do it again.
+**Setting the entry requirements too high**
+- Demanding proof/data before anyone may speak ("you'd better have evidence").
+- Demanding polish: only finished, defensible proposals welcome (so rough, early ideas - essential for creative work - never surface).
+- Requiring people to be brave: free-for-all meetings where you must fight for airtime, interrupt, or be the lone dissenter.
 
-See also [why not to shoot the messenger](#why-not-to-shoot-the-messenger).
+**Inviting input, then ignoring it**
+- The Cassandra culture: people speak up and warnings go ignored. Asking for concerns and then doing nothing is worse than not asking. it proves voice is pointless and breeds the "why bother?" futility.
+- "My door is always open" with no structure behind it. a vague, passive invitation that puts all the effort on the employee.
+
+**Letting the structures themselves raise the bar**
+- Clunky, surveilling, or distrusted reporting tools/surveys signal invitation while collecting silence.
+- No recurring forums, so speaking up is always an exceptional, high-stakes one-off rather than routine.
+
+**Small behaviors that quietly raise it**
+- Multitasking, checking your phone, or finishing people's sentences while they talk.
+- Public criticism that makes someone lose face.
+- Rushing to fast consensus; rewarding only the people with answers, never the people with good questions.
 
 ---
 
@@ -645,58 +685,10 @@ Failing well means being thoughtful about what we try, limiting the potential do
 
 An explanation can make perfect sense to us and still be missing something important. Questioning our thinking means asking: What am I assuming? What else could explain this? What would make me change my mind?
 
-> [!TIP] adam grant - think again
-
-#### cognitive biases
-Learning about cognitive biases can help identify where our own reasoning might need another look. Here are some examples:
-##### understanding the problem
-
-> story
-> if there is one single cognitive bias that i feel like i should tattoo on my forehead, it's this. it's so easy to learn something incredibly difficult and then think afterwards "well even a child would know this". it happens all the time, even when aware of the bias.
-
-**curse of knowledge** – assuming that others share our knowledge or understanding.
-
-_Example: you create a tool and then wonder why others don't understand how to use it._
-
-**confirmation bias** – favouring information that supports our existing beliefs while overlooking contradictory evidence.
-
-_Example: you've formed a theory about what's causing a bug and start interpreting everything you observe in a way that supports it._
-
-##### making decisions
-
-**anchoring bias** – giving disproportionate weight to the first piece of information we receive.
-
-_Example: someone suggests that a feature will take two weeks to implement. All subsequent estimates revolve around that number, even though it was a complete guess._
-
-**escalation of commitment** – continuing with a decision despite mounting evidence that it isn't working.
-
-_Example: we've spent six months developing this feature, so abandoning it now would feel like wasting six months of work._
-
-##### making use of collective intelligence
-
-**shared information bias** – the tendency to spend more time discussing information everyone already knows than information held by individual group members.
-
-_Example: a multidisciplinary team spends most of a meeting discussing things everyone already understands, rather than exploring what each discipline knows that the others don't._
-
-**authority bias** – giving disproportionate weight to someone's opinion because of a fancy title.
-
-_Example: a lead's guess about a technical problem carries more weight than the observations of someone who works with it every day._
-
-#### cognitive biases & AI
-LLMs tend to tell us what we want to hear, and can construct convincing explanations around our assumptions, creating a feedback loop that reinforces our existing biases.
-
-The danger is that we may mistake agreement for independent validation.
-
-Rather than asking AI to confirm our thinking, we can use it to:
-- Identify assumptions in our reasoning.
-- Explore alternative explanations.
-- Make the strongest case against our conclusion.
-- Identify what information is missing or what evidence might change our minds.
-
-The convincing answers add to the damage. 
 #### assumptions
 
-> Assumptions is the mother of all fuckups. (principle from Paradox Interactive)
+> Assumptions is the mother of all fuckups.
+> (a principle from Paradox Interactive)
 
 We need assumptions to make progress. The problem isn't making them, but forgetting that we've made them and beginning to treat them as facts.
 
@@ -718,9 +710,114 @@ Questioning assumptions isn't just a way to avoid mistakes. It can also be a cre
 > [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
 _Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered._
+#### cognitive biases
+Learning about cognitive biases can help identify where our own reasoning might need another look. Here are some examples:
+
+> [!quote|book]- curse of knowledge
+> _"…occurs when a person who has specialized knowledge assumes that others share in that knowledge."_
+
+> story
+> if there is one single cognitive bias that i feel like i should tattoo on my forehead, it's this. it's so easy to learn something incredibly difficult and then think afterwards "well even a child would know this". it happens all the time, even when aware of the bias.
+---
+
+> [!quote|anchor]- anchoring bias
+> _"a psychological phenomenon in which an individual's judgments or decisions are influenced by a reference point or "anchor" which can be completely irrelevant."_
+>
+> > [!example]- examples
+> > the first opinion stated in a meeting influences others' perception
+
+> [!quote|escalator-up]- escalation of commitment
+> _"In the field of organizational behavior, **escalation of commitment** is a human behavior pattern in which an individual or group facing increasingly negative outcomes from a decision, action, or investment nevertheless continue the behavior instead of altering course."_
+
+> [!quote|info-circle]- information overload
+> _"the difficulty in understanding an issue and effectively making decisions when one has too much information about it, and is generally associated with the excessive quantity of daily information."_
+
+> [!quote|hierarchy]- authority bias
+> _"An individual is more influenced by the opinion of an authority figure, believing their views to be more credible, and hence place greater emphasis on the authority figure's viewpoint and are more likely to obey them."_
+
+> [!quote|sun]- halo effect
+> _"..affects the way people interpret the information about someone with whom they have formed a positive perception."_
+>
+> > [!note]- notes
+> > works the other way around too, messing up first impressions makes an uphill battle :D
+
+> [!quote|bed]- status quo bias
+> _"a preference for the maintenance of one's existing state of affairs / inaction"_
+
+> [!quote|cloud]- groupthink
+> _"..occurs within a group of people in which the desire for harmony or conformity in the group results in an irrational or dysfunctional decision-making outcome."_
+>
+> relevant symptom: lack of dissent/diversity of perspectives
+>
+> > [!quote|chart-line]- pluralistic ignorance
+> > _"In social psychology, pluralistic ignorance (also known as a collective illusion) is a phenomenon in which people mistakenly believe that others predominantly hold an opinion different from their own."_
+>
+> > [!quote|car]- abilene paradox
+> > _"The Abilene paradox is a collective fallacy, in which a group of people collectively decide on a course of action that is counter to the preferences of most or all individuals in the group, while each individual believes it to be aligned with the preferences of most of the others. It involves a breakdown of group communication in which each member mistakenly believes that their own preferences are counter to the group's, and therefore does not raise objections. They even go so far as to state support for an outcome they do not want."_
+
+> [!quote|run]- action bias
+> _"favoring action over inaction, even when there is no indication that doing so would point towards a better result."_
+
+> [!quote|click]- default effect
+> _"the tendency to generally accept the default option"_
+
+> [!quote|users]- social proof
+> _"Social proof is used in ambiguous social situations where people are unable to determine the appropriate mode of behavior, and is driven by the assumption that the surrounding people possess more knowledge about the current situation."_
+
+> [!quote|circle-check]- confirmation bias
+> _"the tendency to search for, interpret, favor and recall information in a way that confirms or supports one's prior beliefs or values."_
+
+> [!quote|wand]- illusory truth effect
+> _"the tendency to believe false information to be correct after repeated exposure."_
+
+> [!quote|clock]- availability heuristic
+> _"a bias toward recently acquired information - i.e. the notion that, if something can be recalled, it must be important, or at least more important than alternative solutions not as readily recalled"_
+
+> [!quote|mountain]- construal level theory (psychological distance)
+> _"the relation between psychological distance and the extent to which people's thinking is abstract or concrete"_
+
+> [!quote|edit]- response bias
+> _"a wide range of tendencies for participants to respond inaccurately or falsely to questions, and can have a large impact on the validity of questionnaires or surveys."_
+
+> [!quote|chart-line]- negativity bias
+> we tend to pay more attention to negative than positive things
+
+> [!quote|mist]- diffusion of responsibility
+> (bystander effect)
+
+> [!quote|arrow-forward-up]- shared information bias
+> _"when individuals make decisions as part of a group, there is a tendency to exhibit a bias towards discussing shared information, as opposed to unshared information."_
+
+> [!quote|terminal-2]- automation bias
+> (computer says no)
+> _"tendency to favor suggestions from automated decision-making systems and to ignore contradictory information made without automation, even if it is correct."_
+>
+> _"The availability of automated decision aids," states one study by Linda Skitka, "can sometimes feed into the general human tendency to travel the road of least cognitive effort."_
+
+#### cognitive biases & AI
+LLMs tend to tell us what we want to hear, and can construct convincing explanations around our assumptions, creating a feedback loop that reinforces our existing biases.
+
+The danger is that we may mistake agreement for independent validation.
+
+Even when asking it to make the strongest case against our conclusions, it's hard to get around this.
+
+> story
+> in my experience, a better approach, depending a bit on the topic, has been to find people with sufficient domain knowledge and ask them what they think, or read books i know i'll probably disagree with, just to understand the perspectives of people who have read those same books.
+> 
+> It's absolutely not comfortable, but being able to truly listen, even for a while, to someone who strongly disagrees on things, has been the best way to see the same underlying human needs in all of us.
 
 > How do I find the smartest people who disagree with me?
-###### links and resources
+
+
+
+###### links & resources
+> [!TIP] adam grant - think again
+
+> [!TIP] celia hodent - the gamer's brain
+
+> [!TIP] david marquet - leadership is language
+
+Lists of biases & other thinking errors:
 - cognitive biases [wiki](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
 - anti-patterns [wiki](https://en.wikipedia.org/wiki/Anti-pattern)
 - fallacies [wiki](https://en.wikipedia.org/wiki/List_of_fallacies)
@@ -1324,6 +1421,7 @@ too broad to engage - a "powerful question" (World Café) channels attention and
 *"Why are we still using this broken process, and who approved it?"*
 stacks multiple questions plus a buried accusation, so people answer the safest part or freeze.
 
+![Pasted image 20261210175642.png](Pasted%20image%2020261210175642.png)
 quote sources:
 amy edmondson, teaming
 
@@ -2012,7 +2110,7 @@ my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b2
 > - [how to succeed at failing](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
 > - [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
 >
-> **[how to question your own thinking](#how-to-question-your-own-thinking)**
+> **how to question your own thinking2**
 > - [list of cognitive biases (wikipedia)](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
 > - [anti-patterns (wikipedia)](https://en.wikipedia.org/wiki/Anti-pattern)
 > - [list of fallacies (wikipedia)](https://en.wikipedia.org/wiki/List_of_fallacies)

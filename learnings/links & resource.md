@@ -105,7 +105,7 @@ my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b2
 > - [how to succeed at failing](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
 > - [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
 >
-> **[[how to question your own thinking]]**
+> **[[how to question your own thinking2]]**
 > - [list of cognitive biases (wikipedia)](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
 > - [anti-patterns (wikipedia)](https://en.wikipedia.org/wiki/Anti-pattern)
 > - [list of fallacies (wikipedia)](https://en.wikipedia.org/wiki/List_of_fallacies)

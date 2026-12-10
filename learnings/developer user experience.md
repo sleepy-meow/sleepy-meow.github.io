@@ -389,7 +389,7 @@ writing user manuals
     [manufacturer’s guide to developing consumer product instructions](https://www.cpsc.gov/s3fs-public/pdfs/guide.pdf) (some good instructions / checklists for writing guides)
     [https://teachtogether.tech/en/index.html#](https://teachtogether.tech/en/index.html#)
     
-some relevant cognitive biases: [[how to question your own thinking]]
+some relevant cognitive biases: [[how to question your own thinking2]]
 
 also:
 [https://growth.design/psychology](https://growth.design/psychology)

@@ -57,9 +57,6 @@
               "title": "Why it's bad for business"
             },
             {
-              "title": "The things we can control"
-            },
-            {
               "title": "Laziness vs. anxiety"
             },
             {
@@ -109,7 +106,7 @@
               "title": "things that help"
             },
             {
-              "title": "keeping it worth participating"
+              "title": "things to avoid"
             }
           ],
           "done": true
@@ -167,18 +164,13 @@
           "tags": [],
           "headings": [
             {
-              "title": "cognitive biases",
-              "sub": [
-                "understanding the problem",
-                "making decisions",
-                "making use of collective intelligence"
-              ]
+              "title": "assumptions"
+            },
+            {
+              "title": "cognitive biases"
             },
             {
               "title": "cognitive biases & AI"
-            },
-            {
-              "title": "assumptions"
             }
           ],
           "done": true

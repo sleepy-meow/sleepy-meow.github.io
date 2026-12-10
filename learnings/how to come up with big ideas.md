@@ -1,14 +1,8 @@
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients for a useful idea may already be there, just distributed between different people.
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
 
 > Creativity generally involves crossing the boundaries of domains. 
 
 Having different kinds of expertise is not the same as being able to use them together.
-
-%%
-An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or just watching someone work.
-
-This is why [free flow of information](#free-flow-of-information) matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
-%%
 
 It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
 
@@ -17,7 +11,7 @@ It happens through connecting ideas, experiences, or concepts that don’t seem 
 > *individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately*
 # ideas need room to be unfinished
 
-_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower._
+_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional lawnmower._
 
 If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
 
@@ -25,15 +19,15 @@ Expecting people to bring solutions rather than problems can also prevent us fro
 
 > We know true collaboration happened when the idea can no longer be traced to one person.
 
-Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered.
-
-This requires treating ideas as starting points rather than finished proposals.
+Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered, but this requires treating ideas as starting points rather than finished proposals.
 
 # diversity of thought
 
 Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
 
-Using the Swiss cheese analogy, if everyone has similar life experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
+If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
+
+This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
 
 This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
 
@@ -60,9 +54,9 @@ We can share values without sharing perspectives or ways of thinking. A healthy 
 
 > The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
 
-Making knowledge accessible, welcoming different perspectives, and giving people time and safety to explore are all part of creative work.
+Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
 
-All the ingredients for a useful idea may already be there, just distributed between different people.
+Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it's something that can be deliberately designed.
 
 %%
 ### links and resources

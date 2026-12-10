@@ -68,9 +68,6 @@ disclaimer: it's a work in progress, and probably always will be. different pers
 
 *"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable, practiceable skills.
 
-> story
-> I'm by no means an expert in this. It's easier said than done 
-
 
 It's not always obvious where to find the information to learn these skills. The goal of this page is to show what concrete tools there are and where they live, and to lower the effort it takes to pick them up.
 
@@ -90,89 +87,74 @@ brene brown, dare to lead
 
 ### how to come up with big ideas
 
-It's easy to look at a team that isn't coming up with many new ideas and assume we need more creative people. _But how would we know?_ How much of what the people on the team already know and think actually makes it into our conversations?
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
 
-> story
-> In work that often spans across many differeny domains and teams, you inevitable come across these things. 
+> Creativity generally involves crossing the boundaries of domains. 
 
-#### the best ideas come from networks, not individuals
+Having different kinds of expertise is not the same as being able to use them together.
 
-Having people with different kinds of expertise on a team doesn't necessarily mean we're making use of that expertise.
+It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
 
-Sometimes an idea comes from overhearing someone complain about something, finding out why a particular decision was made, or sitting next to someone and seeing how they work.
+> [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
-This is why free flow of information matters. If I only know what I need to know to do my part of the work, I might never realize that I could help solve a problem somewhere else.
-
+> *individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately*
 #### ideas need room to be unfinished
 
-_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower._
+_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional lawnmower._
 
-Sometimes you have half an idea that you can't quite make sense of yet. Talking it through with someone else might be exactly what's needed to get somewhere with it.
+If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
 
-> "Don't bring me problems, bring me solutions"
-
-Someone might be in a very good position to notice a problem but have little idea how to solve it. Why would we want to discourage them from telling us about it?
-
-Lowering the bar for participation gives us more opportunities to figure things out together.
-
-#### when ideas become collective
+Expecting people to bring solutions rather than problems can also prevent us from collectively exploring what actually needs solving.
 
 > We know true collaboration happened when the idea can no longer be traced to one person.
 
-Someone makes an observation, someone else builds on it, a third person points out something neither had thought of, and we end up somewhere quite different from where we started.
-
-This is also what makes disagreement interesting. Sometimes the most useful part of a conversation is finding out why someone sees something so differently from you.
+Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered, but this requires treating ideas as starting points rather than finished proposals.
 
 #### diversity of thought
 
-When interviewing people, we tend to gravitate towards people who remind us of ourselves (similarity bias). But wouldn't we benefit from having people around us who notice things we don't?
+Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
 
-> If you hire people who fit your culture, you’ll end up with people who reinforce rather than challenge one another’s perspectives.
+If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
 
-Using the Swiss cheese analogy. If we all have similar backgrounds, knowledge, experiences and biases, there's a good chance many of our holes will line up.
+This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
 
-This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little point in bringing together people who think differently if we then expect everyone to think, communicate and work in the same way.
+A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
 
-Another thing to be mindful of is _groupthink_. Sometimes we become so accustomed to agreeing with each other that we stop questioning things. Or we might simply feel that bringing up a different opinion isn't worth the friction.
+> story
+> The tv series Pluribus, especially the first episode, is a great depiction of groupthink. If it feels like another day at the office, you might want to check out the link below :)
 
-[how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
+The most obvious sign of it is lack of dissent, there are other reasons that can cause it, but generally none of them are good.
+
 
 #### culture fit vs culture contribution
+Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
 
-When we talk about someone being a good culture fit, what do we actually mean? That we share the same values? That we get along? That we're comfortable with the way they think and work?
+We can share values without sharing perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
 
-An alternative is to think about _culture contribution_. What might this person bring to our culture that we don't already have?
+> When hiring managers say things like “They just didn’t feel like a fit”, it’s usually not about qualifications or potential. It’s about comfort.
 
-> When we create a culture of fitting in and seeking approval at work, we are not only stifling individuality, we are inhibiting people's sense of true belonging. People desperately want to be part of something, and they want to experience profound connection with others, but they don't want to sacrifice their authenticity, freedom, or power to do it.
-
-[the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
 
 #### creating the conditions
 
 > The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
 
-Rather than asking how we can get people to be more creative, perhaps it's worth looking at the conditions they're working in.
+Making knowledge accessible, welcoming different perspectives, and giving people time and safety to explore are all part of creative work.
 
-Do people know enough about what's happening around them? Do they have opportunities to work things out together? Is there time to explore something that might lead nowhere? How comfortable are people sharing something they haven't fully thought through?
+All the ingredients for a useful idea may already be there, just distributed between different people.
 
-The pieces of a good idea might already exist within the team. They just haven't found their way into the same conversation yet.
 
-###### links and resources
-
-[Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
+    
 
 
 quote sources:
-
-- simon sinek - start with why
-    
-- simon sinek
-    
-- stanley mcchrystal - team of teams
-    
-- adam grant, originals
-    
-- brene brown, braving the wilderness
+simon sinek - start with why
+simon sinek
+stanley mcchrystal - team of teams
+adam grant, originals
+brene brown, braving the wilderness
 
 ---
 
@@ -204,9 +186,6 @@ Psychological safety also affects people's capacity to come up with those ideas 
 
 > The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common.
 
-> story
-> It's been interesting to notice that the fear may not even originate directly from the person you're talking with. I've encountered situations where I couldn't think of any trace of evidence of the person in the room being a scary person, no matter how much i tried, yet still feeling incredibly afraid. What ended up helping is just taking some time to do some kind of staring contest with fear, just sitting with the feeling until eventually it dissipated into thin air. 
-
 From the outside, it's easy to mistake silence for agreement, a lack of ideas, or a lack of interest. What's much harder to see is the internal deliberation that may have preceded it.
 
 Someone may spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the potential consequences.
@@ -216,7 +195,7 @@ In a psychologically safe environment, much less energy goes into making these c
 > This kind of fear cannot be directly seen. Silence - when voice was possible - rarely announces itself!
 
 
-#### what makes speaking up risky
+#### what causes the fear
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
 > Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety.
@@ -226,7 +205,6 @@ The more influence someone has over our work, reputation, or livelihood, the mor
 Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
 
 Power can also make its own effects less visible: the more fear a leader creates, the less likely people are to tell them about it.
-
 #### Ambiguity and predictability
 Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
 
@@ -241,7 +219,7 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
 
-A gap between stated values and everyday behaviour can be particularly damaging to trust. People may rely on an organization's stated principles when deciding whether it's safe to take interpersonal risks. When their experiences contradict those principles, it becomes harder to know what they can safely do or say.
+A gap between stated values and everyday behaviour can be particularly damaging to trust. When their experiences contradict those principles, it becomes harder to know what they can safely do or say.
 
 > If we as leaders of our own company can not follow our own principles, then we will destroy the trust of the teams and it would destroy our culture.
 
@@ -260,7 +238,7 @@ Every organization faces two sets of dangers:
 - **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 - **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
 
-Fear doesn't vanish when there's nothing to fear inside. It just gets pointed somewhere more useful than office politics.
+Knowing where the pressure is coming from also matters. Pressure from the outside generally makes people pull together, but without context, it can feel like the danger is coming from inside the house.
 
 #### Laziness vs. anxiety
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
@@ -274,7 +252,7 @@ Edmondson talks about four different zones:
 
 If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
 
-Before asking how we can get better performance out of someone, it's worth asking what is currently getting in the way of their performance.
+Before asking how we can get better performance out of someone, it's worth asking what is getting in the way.
 #### the stakes for speaking up are not equal
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing.
@@ -320,13 +298,21 @@ mike monteiro, ruined by design
 
 ### how to psychological safety
 
-Psychological safety isn't something we can declare into existence. People learn whether it's safe to speak up from what happens when someone actually does.
+Psychological safety isn't something we can declare into existence.
 
 > Speaking up is only the first step. The true test is how leaders respond when people actually do speak up.
 
+
+> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
+
+> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
+
+> [!TIP] Daniel Coyle - the culture playbook (a long list of practical advice)
+
+
 #### the unwritten rules of speaking up
 
-People often carry assumptions about when it is and isn't safe to speak up at work. These rules are rarely explicitly communicated, yet they strongly influence what information reaches decision-makers:
+People often carry assumptions about when it is and isn't safe to speak up at work:
 - Don't criticize something the boss may feel ownership over.
 - Don't speak up without solid data or a well-developed solution.
 - Don't raise concerns in front of your boss's boss.
@@ -341,28 +327,32 @@ A good starting point is to make sure we're not inadvertently reinforcing these 
 
 #### simple everyday behaviours
 
-**Model openness.** Acknowledging that you are a fallible human being gives others permission to do the same:
+**Model openness**
+Acknowledging that you are a fallible human being gives others permission to do the same:
 
 _"I don't know."_
 _"I need help."_
 _"I made a mistake."_
 _"I'm sorry."_
 
-**Show curiosity.** Ask questions with a genuine interest in the answer:
+**Show curiosity**
+Ask questions with a genuine interest in the answer:
 
 _"What am I missing?"_
 _"What are you up against?"_
 _"What can I do to help?"_
 
-**Be the second voice.** When someone raises a concern you share, say so. A simple "I noticed that too" can break the impression that they are alone.
+**Be the second voice**
+When someone raises a concern you share, say so. A simple "I noticed that too" can break the impression that they are alone.
 
-**Don't leave the messenger alone afterwards.** Check in with them and support them publicly where you can.
+**Share unfinished thinking**
+Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
 
-**Share unfinished thinking.** Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
+**Build connections and share context**
+Maintain relationships across teams and make important discussions and decisions accessible to the people affected.
 
-**Build connections and share context.** Maintain relationships across teams and make important discussions and decisions accessible to the people affected.
-
-**Make disagreement ordinary.** Demonstrate that people can disagree about ideas without it affecting their relationships, or require special courage or preparation. (see [conflict avoidance](#conflict-avoidance))
+**Make disagreement ordinary**
+Demonstrate that people can disagree about ideas without it affecting their relationships, or require special courage or preparation. (see [conflict avoidance](#conflict-avoidance))
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
@@ -372,33 +362,45 @@ Everyone can contribute to psychological safety, but not everyone has the same p
 
 ##### making it safe to speak up
 
-**Respond well.** Thank the person, stay curious, and understand what they are seeing before evaluating whether they are right.
+**Respond well**
+Thank the person, stay curious, and understand what they are seeing before evaluating whether they are right.
 
-**Protect the messenger.** Make sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
+**Protect the messenger**
+Make sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
 
-**Treat mistakes and bad news as information first.** Understand what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
+**Treat mistakes and bad news as information first**
+Understand what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
 
-**Apply standards consistently.** Address contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
+**Apply standards consistently**
+Address contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
 
-**Own your mistakes.** Acknowledge when you were wrong or handled something badly, and repair what can be repaired.
+**Own your mistakes**
+Acknowledge when you were wrong or handled something badly, and repair what can be repaired.
 
 ##### making it easy to participate
 
-**Invite input before decisions are final.** Ask specific questions and make space for less senior and less outspoken people before the most powerful voices shape the discussion.
+**Invite input before decisions are final**
+Ask specific questions and make space for less senior and less outspoken people before the most powerful voices shape the discussion.
 
-**Lower the bar for participation.** Welcome rough ideas, incomplete questions, and concerns without ready-made solutions.
+**Lower the bar for participation**
+Welcome rough ideas, incomplete questions, and concerns without ready-made solutions.
 
-**Build regular opportunities for input.** Don't rely on people finding the courage or the right moment to raise something. Make participation a routine part of the work.
+**Build regular opportunities for input**
+Don't rely on people finding the courage or the right moment to raise something. Make participation a routine part of the work.
 
-**Reduce ambiguity.** Clarify expectations, priorities, constraints, and decision rights. Explain what is open for discussion and what isn't.
+**Reduce ambiguity**
+Clarify expectations, priorities, constraints, and decision rights. Explain what is open for discussion and what isn't.
 
 ##### making participation worthwhile
 
-**Follow up.** Let people know what happened to their input. Even when no action is taken, explain the reasoning.
+**Follow up**
+Let people know what happened to their input. Even when no action is taken, explain the reasoning.
 
-**Be willing to change your mind.** Inviting input is more meaningful when people can see that it sometimes changes decisions.
+**Be willing to change your mind**
+Inviting input is more meaningful when people can see that it sometimes changes decisions.
 
-**Explain the purpose and nature of the work.** What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
+**Explain the purpose and nature of the work**
+What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
 
 #### making safety predictable
 
@@ -432,14 +434,6 @@ The more creativity and innovation the work requires, the more useful this refra
 
 (source: amy edmondson – the fearless organization)
 
-###### links and resources
-
-> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
-
-> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
-
-> [!TIP] Daniel Coyle - the culture playbook (a long list of practical advice)
-
 quote sources:
 amy edmondson - the fearless organization
 
@@ -455,23 +449,16 @@ People often set the bar too high for how polished, certain, senior, or importan
 
 #### things that help
 
-###### *lower the bar on polish and certainty*
+**lower the bar on polish and certainty**
+Explicitly welcome half-formed ideas, rough drafts, and observations without ready-made solutions.
+Model unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
 
-- Explicitly welcome half-formed ideas, rough drafts, and observations without ready-made solutions.
-- "What's your hunch, even if you can't fully justify it yet?"
-- Model unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
+**lower the bar on standing**
+Explicitly invite perspectives from people whose voices might otherwise go unheard.
+"I'd especially like to hear from the people closest to the problem."
 
-###### *lower the bar on standing*
-
-- Explicitly invite perspectives from people whose voices might otherwise go unheard.
-- "I'd especially like to hear from the people closest to the problem."
-
-A personal invitation tells someone it is their place to contribute.
-
-###### *lower the bar on bravery*
-
+**lower the bar on bravery**
 Don't make people fight for airtime.
-
 - Round-robin: give everyone an opportunity to speak, with permission to pass.
 - Think-pair-share: discuss in pairs or small groups before sharing with everyone.
 - Write before speaking: use silent brainstorming or shared documents to reduce performance pressure and the influence of whoever speaks first.
@@ -602,9 +589,6 @@ Finding a good idea often means trying things that don’t work. Sometimes those
 
 We might not even entirely know what we are looking for in advance, but stumble upon an invention through failing at something else.
 
-> story
-> i've always tried to have the mindset that ideas are cheap, most of them are crap, and the trick is to figure out which ones survive
-
 #### different kinds of failures
 
 Before deciding how to respond to a failure, we need to understand what kind it was. In the book *The Right Kind of Wrong*, amy edmondson defines three categories of failures:
@@ -668,7 +652,7 @@ Learning about cognitive biases can help identify where our own reasoning might 
 ##### understanding the problem
 
 > story
-> if there is one single cognitive bias that i feel like i should tattoo on my forehead, it's this. it's so easy to learn something incredibly difficult and then think afterwards "well even a child would know this". 
+> if there is one single cognitive bias that i feel like i should tattoo on my forehead, it's this. it's so easy to learn something incredibly difficult and then think afterwards "well even a child would know this". it happens all the time, even when aware of the bias.
 
 **curse of knowledge** – assuming that others share our knowledge or understanding.
 
@@ -694,7 +678,7 @@ _Example: we've spent six months developing this feature, so abandoning it now w
 
 _Example: a multidisciplinary team spends most of a meeting discussing things everyone already understands, rather than exploring what each discipline knows that the others don't._
 
-**authority bias** – giving disproportionate weight to someone's opinion because of their position or status.
+**authority bias** – giving disproportionate weight to someone's opinion because of a fancy title.
 
 _Example: a lead's guess about a technical problem carries more weight than the observations of someone who works with it every day._
 
@@ -708,6 +692,8 @@ Rather than asking AI to confirm our thinking, we can use it to:
 - Explore alternative explanations.
 - Make the strongest case against our conclusion.
 - Identify what information is missing or what evidence might change our minds.
+
+The convincing answers add to the damage. 
 #### assumptions
 
 > Assumptions is the mother of all fuckups. (principle from Paradox Interactive)
@@ -724,7 +710,10 @@ Some useful questions:
 - How could we test that assumption?
 - What if the opposite were true?
 
+> Confabulation shows up at work when we share what we believe is factual information, but it's really just our opinion.
+
 Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered.
+
 
 > [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
@@ -941,7 +930,6 @@ Advice must be taken seriously, but it's only advice. Advice does not give someo
 ### logging decisions
 
 > Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
-
 #### why to keep a log
 - Constraints that shaped a decision get lost over time. A good log captures what was decided, who decided, when, and why.
 - Improves problem solving, learning from mistakes, and future decisions
@@ -1510,8 +1498,7 @@ brene brown, dare to lead
 
 ### free flow of information
 
-> Free flow of information is a fundamental prerequisite for self-managing organizations.
-
+> Give away everything you know, and more will come back to you. – If you give away everything, you are left with nothing. This forces you to look, to be aware, to replenish. -paul arden
 
 Freely sharing information helps to build and maintain trust. It signals that people are treated as capable, trusted adults, which increases psychological safety. This boosts engagement, ownership, and intrinsic motivation, reduces single points of failure and reinventing the wheel.
 
@@ -1520,6 +1507,7 @@ Some other benefits include:
 - **decision speed** - raw data is useful, curated data is slow and loses context
 - **innovation through unexpected connections** - Ideas often emerge when information from one domain meets a person working in another. 
 - **accountability** - Transparency makes it easier for people to hold themselves and each other accountable, because actions and reasoning are visible.
+
 
 #### A team of teams
 In the book Team of Teams, stanley mcchrystal argues how one of the limiting factors of hierarchical communication and decision making structures is individual brain capacity.
@@ -1535,7 +1523,10 @@ The ability to learn, adapt, and innovate is what sets successful teams apart fr
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
 
 #### shared consciousness: autonomy requires context
-so instead of pushing decisions up, you push *understanding* down and out.
+
+> Free flow of information is a fundamental prerequisite for self-managing organizations.
+
+Instead of pushing decisions up, you push *understanding* down and out.
 
 - **Shared consciousness**: everyone holds a holistic picture of what the whole organization is doing and why, built through radically transparent communication
 - **Empowered execution**: once people share that picture, they can act without asking permission, because they can predict what the org would want. Distributed decision-making requires shared consciousness: empower people without context and they just fumble in the dark.
@@ -1546,14 +1537,7 @@ so instead of pushing decisions up, you push *understanding* down and out.
 ![Pasted image 20260627140901.png](pasted%20images/Pasted%20image%2020260627140901.png)
 
 > [!EXAMPLE] article: [book summary](https://readingraphics.com/book-summary-team-of-teams/) /  [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
-#### innovation through unexpected connections
-Creativity generally involves crossing the boundaries of domains. 
 
-It happens through connecting ideas, memories, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
-
-> [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
-
-> *individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately*
 
 
 
@@ -1631,15 +1615,7 @@ When we're struggling, we have much more visibility into the circumstances surro
 
 Someone who seems disengaged may be exhausted. Someone who seems indecisive may be navigating conflicting expectations. Someone who doesn't take initiative may have learned from experience that doing so comes with consequences.
 
-The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. The same behaviour can have different explanations, and those explanations call for different responses.
-
-> Quit thinking and look.
-
-When debugging a technical problem, we know that a convincing explanation isn't the same as an accurate one. We need to understand the system, observe what actually happens, and test our assumptions.
-
-The same applies when trying to understand people's behaviour.
-
-We tend to explain other people's behaviour in terms of who they are, while underestimating the influence of their circumstances.
+The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. 
 
 #### local rationality
 
@@ -1648,10 +1624,6 @@ We tend to explain other people's behaviour in terms of who they are, while unde
 The principle of local rationality asks us to understand people's actions from their vantage point rather than our own. We often evaluate decisions with the benefit of hindsight, information people didn't have, and without the pressures they were experiencing at the time.
 
 Staying silent about a problem may seem irresponsible to someone who has learned that speaking up is safe and valued. Conversely, raising concerns may seem reckless or disruptive to someone who has learned to avoid conflict. Both may be acting rationally based on what their environments have taught them.
-
-A developer who bypasses an established process may appear careless in hindsight. But the process may have been impractical, the deadline approaching, and the workaround one that had worked a hundred times before.
-
-If we simply tell them to follow the process next time, we may leave intact the very conditions that made bypassing it a reasonable choice.
 
 > The way to keep yourself from making assumptions is to ask questions.
 
@@ -1702,7 +1674,7 @@ Two people may struggle to collaborate because of conflicting responsibilities, 
 Helping them communicate better may improve their relationship without resolving the conditions that caused the friction.
 
 Before treating something as an interpersonal conflict, it's worth asking what would happen if we replaced both people but kept the same system.
-#### responsibility needs to match influence
+
 Being responsible for improving an outcome is different from being in control of that outcome.
 
 Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
@@ -1750,8 +1722,6 @@ kim nordström, up down up
 "Motivating the team" is often described as something a leader does to people. But instead, when people seem unmotivated, it's worth getting curious about their experience of the work before concluding that they lack motivation.
 
 #### intrinsic vs extrinsic motivation
-> story
-> One day in a meeting i was presented with a supposedly motivating goal: to make more money, with nothing to connect it to my daily work. So slowly it started feeling more and more difficult to get out of bed in the morning. I hadn't actually lost my motivation, it just shifted to something else. In this case, trying to understand how motivation works. 
 
 - **Intrinsic motivation:** doing something because the activity itself is interesting, enjoyable, or satisfying.
     

@@ -16,7 +16,7 @@ A bunch of concrete things we can actually do to make it easier for people to sp
 
 How much confidence, courage or preparation does someone need just to contribute to a conversation? And what can we do about that?
 
-**why not to shoot the messenger**
+**why to thank the messenger**
 
 How to accidentally teach people not to tell you things you probably really need to know.
 

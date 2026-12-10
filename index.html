@@ -316,13 +316,19 @@
   /* Landing-note content after its "# below tables" marker. */
   .welcome-after { margin-top: 2.5em; }
   /* …in a darker, quieter tone - text, quote bar and links alike. */
-  .md .welcome-after :is(p, li, strong, em, a, blockquote) { color: var(--faint); }
-  .md .welcome-after blockquote { border-left-color: var(--faint); }
+  .md .welcome-after :is(p, li, strong, em, a, blockquote) {
+    color: color-mix(in srgb, var(--faint) 60%, var(--muted));
+  }
+  .md .welcome-after blockquote { border-left-color: color-mix(in srgb, var(--faint) 60%, var(--muted)); }
   .md .welcome-after a:hover { color: var(--muted); }
   /* A note's "# footer" section (see wrapFooter): smaller, and darker. */
   .md .note-footer { font-size: .95em; font-style: italic; margin-top: 3.5em; }
   .md .note-footer :is(h1, h2, h3, h4, h5, h6, p, li, strong, em, a, blockquote) {
     color: color-mix(in srgb, var(--faint) 85%, var(--bg));
+  }
+  /* …but a little brighter on the landing page. */
+  .md .welcome .note-footer :is(h1, h2, h3, h4, h5, h6, p, li, strong, em, a, blockquote) {
+    color: color-mix(in srgb, var(--faint) 60%, var(--muted));
   }
   .md .note-footer :is(h1, h2, h3, h4, h5, h6) {
     font-family: inherit; font-size: 1em; font-weight: 600; line-height: inherit;

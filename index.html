@@ -328,7 +328,15 @@
   }
   /* …but a little brighter on the landing page. */
   .md .welcome .note-footer :is(h1, h2, h3, h4, h5, h6, p, li, strong, em, a, blockquote) {
-    color: color-mix(in srgb, var(--faint) 60%, var(--muted));
+    color: color-mix(in srgb, var(--faint) 40%, var(--muted));
+  }
+  .md .welcome .note-footer a,
+  .md .welcome .note-footer a :is(strong, em) {
+    color: color-mix(in srgb, var(--muted) 70%, var(--heading));
+  }
+  .md .welcome .note-footer a:hover,
+  .md .welcome .note-footer a:hover :is(strong, em) {
+    color: var(--heading);
   }
   .md .note-footer :is(h1, h2, h3, h4, h5, h6) {
     font-family: inherit; font-size: 1em; font-weight: 600; line-height: inherit;

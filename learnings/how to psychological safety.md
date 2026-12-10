@@ -27,28 +27,32 @@ A good starting point is to make sure we're not inadvertently reinforcing these 
 
 # simple everyday behaviours
 
-**Model openness.** Acknowledging that you are a fallible human being gives others permission to do the same:
+**Model openness**
+Acknowledging that you are a fallible human being gives others permission to do the same:
 
 _"I don't know."_
 _"I need help."_
 _"I made a mistake."_
 _"I'm sorry."_
 
-**Show curiosity.** Ask questions with a genuine interest in the answer:
+**Show curiosity**
+Ask questions with a genuine interest in the answer:
 
 _"What am I missing?"_
 _"What are you up against?"_
 _"What can I do to help?"_
 
-**Be the second voice.** When someone raises a concern you share, say so. A simple "I noticed that too" can break the impression that they are alone.
+**Be the second voice**
+When someone raises a concern you share, say so. A simple "I noticed that too" can break the impression that they are alone.
 
-**Don't leave the messenger alone afterwards.** Check in with them and support them publicly where you can.
+**Share unfinished thinking**
+Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
 
-**Share unfinished thinking.** Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
+**Build connections and share context**
+Maintain relationships across teams and make important discussions and decisions accessible to the people affected.
 
-**Build connections and share context.** Maintain relationships across teams and make important discussions and decisions accessible to the people affected.
-
-**Make disagreement ordinary.** Demonstrate that people can disagree about ideas without it affecting their relationships, or require special courage or preparation. (see [[conflict avoidance]])
+**Make disagreement ordinary**
+Demonstrate that people can disagree about ideas without it affecting their relationships, or require special courage or preparation. (see [[conflict avoidance]])
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
@@ -58,33 +62,45 @@ Everyone can contribute to psychological safety, but not everyone has the same p
 
 ## making it safe to speak up
 
-**Respond well.** Thank the person, stay curious, and understand what they are seeing before evaluating whether they are right.
+**Respond well**
+Thank the person, stay curious, and understand what they are seeing before evaluating whether they are right.
 
-**Protect the messenger.** Make sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
+**Protect the messenger**
+Make sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
 
-**Treat mistakes and bad news as information first.** Understand what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
+**Treat mistakes and bad news as information first**
+Understand what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
 
-**Apply standards consistently.** Address contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
+**Apply standards consistently**
+Address contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
 
-**Own your mistakes.** Acknowledge when you were wrong or handled something badly, and repair what can be repaired.
+**Own your mistakes**
+Acknowledge when you were wrong or handled something badly, and repair what can be repaired.
 
 ## making it easy to participate
 
-**Invite input before decisions are final.** Ask specific questions and make space for less senior and less outspoken people before the most powerful voices shape the discussion.
+**Invite input before decisions are final**
+Ask specific questions and make space for less senior and less outspoken people before the most powerful voices shape the discussion.
 
-**Lower the bar for participation.** Welcome rough ideas, incomplete questions, and concerns without ready-made solutions.
+**Lower the bar for participation**
+Welcome rough ideas, incomplete questions, and concerns without ready-made solutions.
 
-**Build regular opportunities for input.** Don't rely on people finding the courage or the right moment to raise something. Make participation a routine part of the work.
+**Build regular opportunities for input**
+Don't rely on people finding the courage or the right moment to raise something. Make participation a routine part of the work.
 
-**Reduce ambiguity.** Clarify expectations, priorities, constraints, and decision rights. Explain what is open for discussion and what isn't.
+**Reduce ambiguity**
+Clarify expectations, priorities, constraints, and decision rights. Explain what is open for discussion and what isn't.
 
 ## making participation worthwhile
 
-**Follow up.** Let people know what happened to their input. Even when no action is taken, explain the reasoning.
+**Follow up**
+Let people know what happened to their input. Even when no action is taken, explain the reasoning.
 
-**Be willing to change your mind.** Inviting input is more meaningful when people can see that it sometimes changes decisions.
+**Be willing to change your mind**
+Inviting input is more meaningful when people can see that it sometimes changes decisions.
 
-**Explain the purpose and nature of the work.** What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
+**Explain the purpose and nature of the work**
+What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
 
 # making safety predictable
 

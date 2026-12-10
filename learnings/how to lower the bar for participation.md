@@ -4,23 +4,16 @@ People often set the bar too high for how polished, certain, senior, or importan
 
 # things that help
 
-### *lower the bar on polish and certainty*
+**lower the bar on polish and certainty**
+Explicitly welcome half-formed ideas, rough drafts, and observations without ready-made solutions.
+Model unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
 
-- Explicitly welcome half-formed ideas, rough drafts, and observations without ready-made solutions.
-- "What's your hunch, even if you can't fully justify it yet?"
-- Model unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
+**lower the bar on standing**
+Explicitly invite perspectives from people whose voices might otherwise go unheard.
+"I'd especially like to hear from the people closest to the problem."
 
-### *lower the bar on standing*
-
-- Explicitly invite perspectives from people whose voices might otherwise go unheard.
-- "I'd especially like to hear from the people closest to the problem."
-
-A personal invitation tells someone it is their place to contribute.
-
-### *lower the bar on bravery*
-
+**lower the bar on bravery**
 Don't make people fight for airtime.
-
 - Round-robin: give everyone an opportunity to speak, with permission to pass.
 - Think-pair-share: discuss in pairs or small groups before sharing with everyone.
 - Write before speaking: use silent brainstorming or shared documents to reduce performance pressure and the influence of whoever speaks first.

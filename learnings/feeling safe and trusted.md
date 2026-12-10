@@ -59,7 +59,7 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
 
-A gap between stated values and everyday behaviour can be particularly damaging to trust. People may rely on an organization's stated principles when deciding whether it's safe to take interpersonal risks. When their experiences contradict those principles, it becomes harder to know what they can safely do or say.
+A gap between stated values and everyday behaviour can be particularly damaging to trust. When their experiences contradict those principles, it becomes harder to know what they can safely do or say.
 
 > If we as leaders of our own company can not follow our own principles, then we will destroy the trust of the teams and it would destroy our culture.
 
@@ -78,7 +78,7 @@ Every organization faces two sets of dangers:
 - **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 - **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
 
-Fear doesn't vanish when there's nothing to fear inside. It just gets pointed somewhere more useful than office politics.
+Knowing where the pressure is coming from also matters. Pressure from the outside generally makes people pull together, but without context, it can feel like the danger is coming from inside the house.
 
 # Laziness vs. anxiety
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
@@ -92,7 +92,7 @@ Edmondson talks about four different zones:
 
 If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
 
-Before asking how we can get better performance out of someone, it's worth asking what is currently getting in the way of their performance.
+Before asking how we can get better performance out of someone, it's worth asking what is getting in the way.
 # the stakes for speaking up are not equal
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing.

@@ -1,24 +1,27 @@
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ The people already there may have knowledge nobody knows to ask for, or ideas they don't feel it's their place to contribute.
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients for a useful idea may already be there, just distributed between different people.
 
-# the best ideas come from networks, not individuals
+> Creativity generally involves crossing the boundaries of domains. 
+
 Having different kinds of expertise is not the same as being able to use them together.
 
+%%
 An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or just watching someone work.
 
 This is why [free flow of information](#free-flow-of-information) matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
+%%
+
+It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
+
+> [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
+
+> *individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately*
 # ideas need room to be unfinished
 
 _Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower._
 
 If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
 
-> "Don't bring me problems, bring me solutions"
-
-The same applies to problems. Expecting people to bring solutions rather than problems can prevent us from collectively exploring what actually needs solving.
-
-[Lowering the bar for participation](#how-to-lower-the-bar-for-participation) also allows people to think together before their thinking is finished.
-
-# when ideas become collective
+Expecting people to bring solutions rather than problems can also prevent us from collectively exploring what actually needs solving.
 
 > We know true collaboration happened when the idea can no longer be traced to one person.
 
@@ -30,22 +33,26 @@ This requires treating ideas as starting points rather than finished proposals.
 
 Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
 
-> If you hire people who fit your culture, you’ll end up with people who reinforce rather than challenge one another’s perspectives.
-
 Using the Swiss cheese analogy, if everyone has similar life experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
 
 This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
 
-A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking.
+A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
+
+> story
+> The tv series Pluribus, especially the first episode, is a great depiction of groupthink. If it feels like another day at the office, you might want to check out the link below :)
 
 > [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
+The most obvious sign of it is lack of dissent, there are other reasons that can cause it, but generally none of them are good.
+
 
 # culture fit vs culture contribution
 Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
 
 We can share values without sharing perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
 
-> When we create a culture of fitting in and seeking approval at work, we are not only stifling individuality, we are inhibiting people's sense of true belonging. People desperately want to be part of something, and they want to experience profound connection with others, but they don't want to sacrifice their authenticity, freedom, or power to do it.
+> When hiring managers say things like “They just didn’t feel like a fit”, it’s usually not about qualifications or potential. It’s about comfort.
 
 > [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
 
@@ -57,11 +64,13 @@ Making knowledge accessible, welcoming different perspectives, and giving people
 
 All the ingredients for a useful idea may already be there, just distributed between different people.
 
+%%
 ### links and resources
+> [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
 > [!EXAMPLE] [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
 
-
+%%
     
 
 

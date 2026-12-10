@@ -5,6 +5,10 @@ An explanation can make perfect sense to us and still be missing something impor
 # cognitive biases
 Learning about cognitive biases can help identify where our own reasoning might need another look. Here are some examples:
 ## understanding the problem
+
+> story
+> if there is one single cognitive bias that i feel like i should tattoo on my forehead, it's this. it's so easy to learn something incredibly difficult and then think afterwards "well even a child would know this". it happens all the time, even when aware of the bias.
+
 **curse of knowledge** – assuming that others share our knowledge or understanding.
 
 _Example: you create a tool and then wonder why others don't understand how to use it._
@@ -29,7 +33,7 @@ _Example: we've spent six months developing this feature, so abandoning it now w
 
 _Example: a multidisciplinary team spends most of a meeting discussing things everyone already understands, rather than exploring what each discipline knows that the others don't._
 
-**authority bias** – giving disproportionate weight to someone's opinion because of their position or status.
+**authority bias** – giving disproportionate weight to someone's opinion because of a fancy title.
 
 _Example: a lead's guess about a technical problem carries more weight than the observations of someone who works with it every day._
 
@@ -43,6 +47,8 @@ Rather than asking AI to confirm our thinking, we can use it to:
 - Explore alternative explanations.
 - Make the strongest case against our conclusion.
 - Identify what information is missing or what evidence might change our minds.
+
+The convincing answers add to the damage. 
 # assumptions
 
 > Assumptions is the mother of all fuckups. (principle from Paradox Interactive)
@@ -59,7 +65,10 @@ Some useful questions:
 - How could we test that assumption?
 - What if the opposite were true?
 
+> Confabulation shows up at work when we share what we believe is factual information, but it's really just our opinion.
+
 Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered.
+
 
 > [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 

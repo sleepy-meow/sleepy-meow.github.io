@@ -14,15 +14,7 @@ When we're struggling, we have much more visibility into the circumstances surro
 
 Someone who seems disengaged may be exhausted. Someone who seems indecisive may be navigating conflicting expectations. Someone who doesn't take initiative may have learned from experience that doing so comes with consequences.
 
-The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. The same behaviour can have different explanations, and those explanations call for different responses.
-
-> Quit thinking and look.
-
-When debugging a technical problem, we know that a convincing explanation isn't the same as an accurate one. We need to understand the system, observe what actually happens, and test our assumptions.
-
-The same applies when trying to understand people's behaviour.
-
-We tend to explain other people's behaviour in terms of who they are, while underestimating the influence of their circumstances.
+The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. 
 
 # local rationality
 
@@ -31,10 +23,6 @@ We tend to explain other people's behaviour in terms of who they are, while unde
 The principle of local rationality asks us to understand people's actions from their vantage point rather than our own. We often evaluate decisions with the benefit of hindsight, information people didn't have, and without the pressures they were experiencing at the time.
 
 Staying silent about a problem may seem irresponsible to someone who has learned that speaking up is safe and valued. Conversely, raising concerns may seem reckless or disruptive to someone who has learned to avoid conflict. Both may be acting rationally based on what their environments have taught them.
-
-A developer who bypasses an established process may appear careless in hindsight. But the process may have been impractical, the deadline approaching, and the workaround one that had worked a hundred times before.
-
-If we simply tell them to follow the process next time, we may leave intact the very conditions that made bypassing it a reasonable choice.
 
 > The way to keep yourself from making assumptions is to ask questions.
 
@@ -85,7 +73,7 @@ Two people may struggle to collaborate because of conflicting responsibilities, 
 Helping them communicate better may improve their relationship without resolving the conditions that caused the friction.
 
 Before treating something as an interpersonal conflict, it's worth asking what would happen if we replaced both people but kept the same system.
-# responsibility needs to match influence
+
 Being responsible for improving an outcome is different from being in control of that outcome.
 
 Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.

@@ -1,7 +1,6 @@
 > We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
-
 # how fear affects thinking and creativity
 It's hard for anyone to do their best work when they're afraid.
 > No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
@@ -15,7 +14,7 @@ In other words, low psychological safety can get in the way of nearly every aspe
 
 > Bad news doesn't travel up the hierarchy. But what we found is that people err so far on the side of caution at work that they routinely hold back great ideas.
 
-In addition, psychological safety also affects people's capacity to come up with those ideas in the first place. Sometimes solutions that seem obvious once someone is out of a stressful situation were genuinely difficult to see while they were in it.
+Psychological safety also affects people's capacity to come up with those ideas in the first place. Sometimes solutions that seem obvious once someone is out of a stressful situation were genuinely difficult to see while they were in it.
 
 # what low psychological safety feels like
 
@@ -36,7 +35,7 @@ Speaking up is received with appreciation and curiosity, and engaging in meaning
 ## Red flags 
 Everyone is just very "nice", spicy topics are avoided or met with silence, the same few people talk all the time in meetings, reaching fast consensus with no dissent. Concerns come up in the hallway instead of meetings. Bad news gets watered down upwards, and people seem to be walking around on eggshells.
 %%
-# what makes speaking up risky
+# what causes the fear
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
 > Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety.
@@ -46,7 +45,6 @@ The more influence someone has over our work, reputation, or livelihood, the mor
 Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
 
 Power can also make its own effects less visible: the more fear a leader creates, the less likely people are to tell them about it.
-
 # Ambiguity and predictability
 Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
 

@@ -1,10 +1,18 @@
-Psychological safety isn't something we can declare into existence. People learn whether it's safe to speak up from what happens when someone actually does.
+Psychological safety isn't something we can declare into existence.
 
 > Speaking up is only the first step. The true test is how leaders respond when people actually do speak up.
 
+
+> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
+
+> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
+
+> [!TIP] Daniel Coyle - the culture playbook (a long list of practical advice)
+
+
 # the unwritten rules of speaking up
 
-People often carry assumptions about when it is and isn't safe to speak up at work. These rules are rarely explicitly communicated, yet they strongly influence what information reaches decision-makers:
+People often carry assumptions about when it is and isn't safe to speak up at work:
 - Don't criticize something the boss may feel ownership over.
 - Don't speak up without solid data or a well-developed solution.
 - Don't raise concerns in front of your boss's boss.
@@ -109,14 +117,6 @@ The more creativity and innovation the work requires, the more useful this refra
 | result                   | interpersonal fear is rational → silence                             | psychological safety becomes necessary → voice                                                               |
 
 (source: amy edmondson – the fearless organization)
-
-### links and resources
-
-> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
-
-> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
-
-> [!TIP] Daniel Coyle - the culture playbook (a long list of practical advice)
 
 # footer
 quote sources:

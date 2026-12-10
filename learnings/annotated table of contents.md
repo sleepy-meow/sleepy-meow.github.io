@@ -1,76 +1,97 @@
 # what's inside
 
-**introduction**
-If we want a culture of open disagreement, honest feedback, and collaboration, what skills do people actually need to make it happen, and where can they learn them?
-
 **how to come up with big ideas**
-How to make better use of the knowledge, creativity, and different perspectives that already exist within an organization, and create the conditions for ideas that no individual could have come up with alone.
+
+What if the ingredients for a really good idea are already there, just distributed between different people?
 
 **feeling safe and trusted**
-Understanding what might be happening in a team that isn't visible from the outside. Why silence can look like agreement, anxiety can look like underperformance, and power can obscure its own effects.
+
+Some interesting things about psychological safety, and why it can be so difficult to see.
 
 **how to psychological safety**
-How to turn psychological safety from an abstract aspiration into something we can deliberately work on, through everyday behaviours and changes to how we work together.
+
+A bunch of concrete things we can actually do to make it easier for people to speak their minds.
 
 **how to lower the bar for participation**
-How to hear from more of the people in the room, access knowledge that might otherwise go unshared, and make contributing less dependent on confidence, seniority, or courage.
+
+How much confidence, courage or preparation does someone need just to contribute to a conversation? And what can we do about that?
 
 **why not to shoot the messenger**
-Understanding how our responses to unwelcome information shape the accuracy of the information we'll receive in the future.
+
+How to accidentally teach people not to tell you things you probably really need to know.
 
 **a learning mindset**
-Recognizing when our ways of working are designed for predictable execution rather than discovery, and why that distinction matters in creative and complex work.
+
+The difference between organizing to get things done and organizing to figure things out. Particularly relevant when we don't actually know what we're doing yet.
 
 **how to fail**
-How to get more value out of things that don't work, distinguish worthwhile failures from avoidable ones, and make experimentation less risky.
+
+Not all failures are created equal. Some are useful, and there are ways to get more out of them.
 
 **how to question your own thinking**
-Tools for noticing gaps in our reasoning, challenging explanations we're already convinced by, and making better use of both other people's perspectives and AI.
+
+Some tools for figuring out what might be missing from an explanation that makes perfect sense.
 
 **logging decisions**
-How to preserve organizational memory, avoid repeatedly revisiting the same problems, and recognize when existing rules no longer serve their original purpose.
+
+To not end up doing things a certain way because nobody remembers why we started doing them that way in the first place.
 
 **developer user experience**
-A different lens for understanding organizational efficiency: applying UX principles to uncover the hidden costs of processes, interruptions, cognitive load, and everyday friction.
+
+Applying the same UX principles to our ways of working as we do to the products we're building
 
 **distributed decision-making**
-How to make better use of the knowledge of people closest to the work, while balancing autonomy, consultation, and clear accountability for decisions.
+
+The advice process: a way of letting people make decisions without having to either ask for permission or figure everything out on their own.
 
 **feedback checklists**
-Practical tools for checking whether the feedback we're about to give is fair, grounded, and likely to help someone improve.
+
+Useful things to check before giving someone feedback.
 
 **clear is kind**
-How to recognize when feedback isn't giving someone enough information to learn from, and prevent assumptions, preferences, and interpretations from becoming unquestioned assessments.
+
+Some thoughts on what actually makes feedback useful, and all the other things we sometimes call feedback.
 
 **feedback without ownership**
-Understanding the limitations of anonymous and second-hand feedback, how information becomes distorted as it travels, and how to assess the reliability of an apparent consensus.
+
+What happens to information (and responsibility) when feedback travels through other people.
 
 **how to ask the right questions**
-Practical ways to ask questions that help us discover what we don't know, invite different perspectives, and uncover concerns that might otherwise remain unspoken.
+
+Some useful questions, and what makes a question good in the first place.
 
 **emergent facilitation**
-Approaches for helping groups work through complex problems where nobody has the answer yet, while creating genuine involvement and ownership of the outcome.
+
+How to help a group of people figure something out together when nobody has the answer yet (including the facilitator).
 
 **universal human needs**
-A useful lens for understanding why people behave the way they do, getting underneath seemingly incompatible viewpoints, and finding alternative ways to resolve disagreements.
+
+An interesting way of looking at human behaviour, specifically when what someone is doing doesn't make much sense to us.
 
 **conflict avoidance**
-Understanding the hidden costs of avoiding difficult conversations, and how to make disagreement an ordinary and constructive part of working together.
+
+The problems we create for ourselves by trying to avoid problems, and some ways to get better at disagreeing.
 
 **free flow of information**
-How to make better use of the organization's collective knowledge, enable more informed autonomous decisions, and create opportunities for unexpected connections across teams.
+
+It's difficult to make good decisions with information you don't know exists.
 
 **rigid teams vs teaming**
-How to access the right expertise as problems evolve, without being unnecessarily constrained by existing team structures or having to reorganize around every new challenge.
+
+We don't always know in advance whose expertise we'll need to solve a problem. Some thoughts on organizing around that.
 
 **people are doing the best they can with what they have**
-A different way to approach performance problems, mistakes, and interpersonal difficulties -- understanding what contributes to them so we can address their causes rather than just their symptoms.
+
+What would make someone's behaviour make sense? And how might understanding that change the way we approach the problem?
 
 **motivation**
-Understanding what enables or undermines people's engagement with their work, and what we might be overlooking when someone appears unmotivated.
+
+What makes people want to do things, and what gets in the way.
 
 **some pitfalls**
-A collection of patterns worth recognizing.
+
+A collection of things that are surprisingly easy to end up doing.
 
 **links & resource**
-A list of practical toolkits, books, and links.
+
+Toolkits, books and various useful corners of the internet.

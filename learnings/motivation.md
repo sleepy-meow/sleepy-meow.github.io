@@ -1,10 +1,7 @@
 > _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ 
 
 
-"Motivating the team" is often described as something a leader does to people. But much of what influences motivation lies in the everyday experience of doing the work: finding it interesting, having some influence over it, making progress, and seeing that it matters.
-
-When people seem unmotivated, it's worth getting curious about their experience of the work before concluding that they lack motivation.
-
+"Motivating the team" is often described as something a leader does to people. But instead, when people seem unmotivated, it's worth getting curious about their experience of the work before concluding that they lack motivation.
 
 # intrinsic vs extrinsic motivation
 

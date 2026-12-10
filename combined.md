@@ -68,6 +68,10 @@ disclaimer: it's a work in progress, and probably always will be. different pers
 
 *"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable, practiceable skills.
 
+> story
+> I'm by no means an expert in this. It's easier said than done 
+
+
 It's not always obvious where to find the information to learn these skills. The goal of this page is to show what concrete tools there are and where they live, and to lower the effort it takes to pick them up.
 
 > There's an entire section in the bookstore called self-help, but there's no section called help others.
@@ -78,6 +82,7 @@ Most of these skills aren’t exclusive to any job title, or even limited to the
 
 quote sources:
 simon sinek, leaders eat last
+brene brown, dare to lead
 
 ---
 
@@ -85,79 +90,89 @@ simon sinek, leaders eat last
 
 ### how to come up with big ideas
 
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ The people already there may have knowledge nobody knows to ask for, or ideas they don't feel it's their place to contribute.
+It's easy to look at a team that isn't coming up with many new ideas and assume we need more creative people. _But how would we know?_ How much of what the people on the team already know and think actually makes it into our conversations?
+
+> story
+> In work that often spans across many differeny domains and teams, you inevitable come across these things. 
 
 #### the best ideas come from networks, not individuals
-Having different kinds of expertise is not the same as being able to use them together.
 
-An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or just watching someone work.
+Having people with different kinds of expertise on a team doesn't necessarily mean we're making use of that expertise.
 
-This is why [free flow of information](#free-flow-of-information) matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
+Sometimes an idea comes from overhearing someone complain about something, finding out why a particular decision was made, or sitting next to someone and seeing how they work.
+
+This is why free flow of information matters. If I only know what I need to know to do my part of the work, I might never realize that I could help solve a problem somewhere else.
+
 #### ideas need room to be unfinished
 
 _Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional corporate lawnmower._
 
-If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
+Sometimes you have half an idea that you can't quite make sense of yet. Talking it through with someone else might be exactly what's needed to get somewhere with it.
 
 > "Don't bring me problems, bring me solutions"
 
-The same applies to problems. Expecting people to bring solutions rather than problems can prevent us from collectively exploring what actually needs solving.
+Someone might be in a very good position to notice a problem but have little idea how to solve it. Why would we want to discourage them from telling us about it?
 
-[Lowering the bar for participation](#how-to-lower-the-bar-for-participation) also allows people to think together before their thinking is finished.
+Lowering the bar for participation gives us more opportunities to figure things out together.
 
 #### when ideas become collective
 
 > We know true collaboration happened when the idea can no longer be traced to one person.
 
-Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered.
+Someone makes an observation, someone else builds on it, a third person points out something neither had thought of, and we end up somewhere quite different from where we started.
 
-This requires treating ideas as starting points rather than finished proposals.
+This is also what makes disagreement interesting. Sometimes the most useful part of a conversation is finding out why someone sees something so differently from you.
 
 #### diversity of thought
 
-Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+When interviewing people, we tend to gravitate towards people who remind us of ourselves (similarity bias). But wouldn't we benefit from having people around us who notice things we don't?
 
 > If you hire people who fit your culture, you’ll end up with people who reinforce rather than challenge one another’s perspectives.
 
-Using the Swiss cheese analogy, if everyone has similar life experiences, knowledge, and biases, the holes in the cheese are more likely to line up. Different perspectives help us notice things we wouldn't have noticed on our own.
+Using the Swiss cheese analogy. If we all have similar backgrounds, knowledge, experiences and biases, there's a good chance many of our holes will line up.
 
-This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
+This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little point in bringing together people who think differently if we then expect everyone to think, communicate and work in the same way.
 
-A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking.
+Another thing to be mindful of is _groupthink_. Sometimes we become so accustomed to agreeing with each other that we stop questioning things. Or we might simply feel that bringing up a different opinion isn't worth the friction.
 
-> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+[how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
 
 #### culture fit vs culture contribution
-Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
 
-We can share values without sharing perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
+When we talk about someone being a good culture fit, what do we actually mean? That we share the same values? That we get along? That we're comfortable with the way they think and work?
+
+An alternative is to think about _culture contribution_. What might this person bring to our culture that we don't already have?
 
 > When we create a culture of fitting in and seeking approval at work, we are not only stifling individuality, we are inhibiting people's sense of true belonging. People desperately want to be part of something, and they want to experience profound connection with others, but they don't want to sacrifice their authenticity, freedom, or power to do it.
 
-> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+[the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
 
 #### creating the conditions
 
 > The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
 
-Making knowledge accessible, welcoming different perspectives, and giving people time and safety to explore are all part of creative work.
+Rather than asking how we can get people to be more creative, perhaps it's worth looking at the conditions they're working in.
 
-All the ingredients for a useful idea may already be there, just distributed between different people.
+Do people know enough about what's happening around them? Do they have opportunities to work things out together? Is there time to explore something that might lead nowhere? How comfortable are people sharing something they haven't fully thought through?
+
+The pieces of a good idea might already exist within the team. They just haven't found their way into the same conversation yet.
 
 ###### links and resources
 
-> [!EXAMPLE] [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
-
-
-    
+[Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
 
 
 quote sources:
-simon sinek - start with why
-simon sinek
-stanley mcchrystal - team of teams
-adam grant, originals
-brene brown, braving the wilderness
+
+- simon sinek - start with why
+    
+- simon sinek
+    
+- stanley mcchrystal - team of teams
+    
+- adam grant, originals
+    
+- brene brown, braving the wilderness
 
 ---
 
@@ -170,7 +185,6 @@ brene brown, braving the wilderness
 > We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
-
 #### how fear affects thinking and creativity
 It's hard for anyone to do their best work when they're afraid.
 > No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
@@ -184,11 +198,14 @@ In other words, low psychological safety can get in the way of nearly every aspe
 
 > Bad news doesn't travel up the hierarchy. But what we found is that people err so far on the side of caution at work that they routinely hold back great ideas.
 
-In addition, psychological safety also affects people's capacity to come up with those ideas in the first place. Sometimes solutions that seem obvious once someone is out of a stressful situation were genuinely difficult to see while they were in it.
+Psychological safety also affects people's capacity to come up with those ideas in the first place. Sometimes solutions that seem obvious once someone is out of a stressful situation were genuinely difficult to see while they were in it.
 
 #### what low psychological safety feels like
 
 > The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common.
+
+> story
+> It's been interesting to notice that the fear may not even originate directly from the person you're talking with. I've encountered situations where I couldn't think of any trace of evidence of the person in the room being a scary person, no matter how much i tried, yet still feeling incredibly afraid. What ended up helping is just taking some time to do some kind of staring contest with fear, just sitting with the feeling until eventually it dissipated into thin air. 
 
 From the outside, it's easy to mistake silence for agreement, a lack of ideas, or a lack of interest. What's much harder to see is the internal deliberation that may have preceded it.
 
@@ -585,6 +602,9 @@ Finding a good idea often means trying things that don’t work. Sometimes those
 
 We might not even entirely know what we are looking for in advance, but stumble upon an invention through failing at something else.
 
+> story
+> i've always tried to have the mindset that ideas are cheap, most of them are crap, and the trick is to figure out which ones survive
+
 #### different kinds of failures
 
 Before deciding how to respond to a failure, we need to understand what kind it was. In the book *The Right Kind of Wrong*, amy edmondson defines three categories of failures:
@@ -646,6 +666,10 @@ An explanation can make perfect sense to us and still be missing something impor
 #### cognitive biases
 Learning about cognitive biases can help identify where our own reasoning might need another look. Here are some examples:
 ##### understanding the problem
+
+> story
+> if there is one single cognitive bias that i feel like i should tattoo on my forehead, it's this. it's so easy to learn something incredibly difficult and then think afterwards "well even a child would know this". 
+
 **curse of knowledge** – assuming that others share our knowledge or understanding.
 
 _Example: you create a tool and then wonder why others don't understand how to use it._
@@ -1723,12 +1747,11 @@ kim nordström, up down up
 > _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ 
 
 
-"Motivating the team" is often described as something a leader does to people. But much of what influences motivation lies in the everyday experience of doing the work: finding it interesting, having some influence over it, making progress, and seeing that it matters.
-
-When people seem unmotivated, it's worth getting curious about their experience of the work before concluding that they lack motivation.
-
+"Motivating the team" is often described as something a leader does to people. But instead, when people seem unmotivated, it's worth getting curious about their experience of the work before concluding that they lack motivation.
 
 #### intrinsic vs extrinsic motivation
+> story
+> One day in a meeting i was presented with a supposedly motivating goal: to make more money, with nothing to connect it to my daily work. So slowly it started feeling more and more difficult to get out of bed in the morning. I hadn't actually lost my motivation, it just shifted to something else. In this case, trying to understand how motivation works. 
 
 - **Intrinsic motivation:** doing something because the activity itself is interesting, enjoyable, or satisfying.
     

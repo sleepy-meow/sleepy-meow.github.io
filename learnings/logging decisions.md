@@ -1,5 +1,4 @@
 > Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
-
 # why to keep a log
 - Constraints that shaped a decision get lost over time. A good log captures what was decided, who decided, when, and why.
 - Improves problem solving, learning from mistakes, and future decisions

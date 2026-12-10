@@ -55,6 +55,7 @@
     --accent-hover:   #c3b3ff;
     --ring:           rgba(168, 146, 240, .28);  /* focus ring */
     --quote:          #c99f6f;  /* quote text + its left bar  */
+    --story:          #a9a0d6;  /* "> story" quotes            */
     --emph:           #cbad8b;  /* **bold** and *italic*      */
     --orange:         #e0ab7c;  /* **bold** inside a fence    */
     --pink:           #e08fb4;  /* "!!!" pages in the nav     */
@@ -104,6 +105,7 @@
       --accent-hover:   #5231b5;
       --ring:           rgba(107, 70, 214, .22);
       --quote:          #26787f;
+      --story:          #6a5aa8;
       --emph:           #9a5d24;
       --orange:         #9a5d24;
       --pink:           #b04a78;
@@ -505,6 +507,9 @@
   .md blockquote > :last-child { margin-bottom: 0; }
   /* "(author, book)" trailing a quote sits a shade back from the quote. */
   .md blockquote .dim-paren { color: var(--muted); }
+  /* A quote whose first line is "story" (see markStories): its own colour. */
+  .md blockquote.story { border-left-color: var(--story); }
+  .md blockquote.story :is(p, li, strong, em) { color: var(--story); }
   .md code {
     background: var(--code-bg); padding: .15em .4em;
     border-radius: var(--radius-s); font-size: .88em;
@@ -1770,6 +1775,7 @@ async function loadFile(path, anchor) {
       a.addEventListener('click', e => { e.preventDefault(); selectTag(a.dataset.tag); });
     });
     wrapFooter(content);
+    markStories(content);
     // Give headings ids so "#note:heading" routes can scroll to them. Prefixed
     // so they can't clash with the page's own element ids.
     const seen = new Set();
@@ -1796,6 +1802,21 @@ function wrapFooter(root) {
   box.className = 'note-footer';
   while (foot.nextSibling) box.appendChild(foot.nextSibling);
   foot.replaceWith(box);
+}
+
+// A quote whose first line is just "story" ("> story" then the story) gets
+// its own colour; that first line is only a marker and isn't shown.
+function markStories(root) {
+  root.querySelectorAll('blockquote').forEach(q => {
+    const p = q.firstElementChild;
+    if (!p || p.tagName !== 'P') return;
+    const first = p.firstChild, br = first && first.nextSibling;
+    if (!first || first.nodeType !== Node.TEXT_NODE ||
+        first.textContent.trim().toLowerCase() !== 'story') return;
+    first.remove();
+    if (br && br.nodeName === 'BR') br.remove();
+    q.classList.add('story');
+  });
 }
 
 // Expandable table of contents for the landing page, mirroring the sidebar's
@@ -1936,6 +1957,7 @@ async function showWelcome() {
           marker.replaceWith(after);
         }
         wrapFooter(wel);
+        markStories(wel);
         renderToc();
         renderAnnotated();
         return;

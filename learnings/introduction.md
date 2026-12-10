@@ -1,19 +1,31 @@
-*"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable, practiceable skills.
+*"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
 
 %%
 > when you have a value printed on posters hanging on the walls, but you don't dig into the behaviors that support it and teach people those behaviors, you're in bullshit territory
 
 %%
-It's not always obvious where to find the information to learn these skills. The goal of this page is to show what concrete tools there are and where they live, and to lower the effort it takes to pick them up.
+It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to put them into practice.
 
 > There's an entire section in the bookstore called self-help, but there's no section called help others.
 
-Most of these skills aren’t exclusive to any job title, or even limited to the workplace. They’re about how we listen, understand each other, and work through things together. We aren’t born knowing how to do all of this, and we can get better with practice.
+Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring-looking book covers.
+
+> story
+> Take *The Fearless Organization* by Amy Edmondson. 
+> 
+> Most people outside organizational psychology would probably never pick it up. Yet it's helped me make sense of how the world works in ways few other books have.
+> 
+> It makes me wonder how much useful knowledge we miss simply because we don't think of it as belonging to our field.
 
 %%
-Most of these skills are not exclusive to any job title, they're not even only limited to the workplace. For the most part they're just about how to be a decent human being. (and where the job title does matter, it can still be useful information)
-%%
+> story
+> A lot of the tech art job is about understanding what's getting in the way of people doing their best work, and figuring out how to make things a little easier for them.
+> 
+> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
+> 
+> That's what got me curious about culture in the first place.
 
+%%
 # footer
 quote sources:
 simon sinek, leaders eat last

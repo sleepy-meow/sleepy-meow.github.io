@@ -69,14 +69,24 @@ disclaimer: it's a work in progress, and probably always will be. different pers
 *"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable, practiceable skills.
 
 
-It's not always obvious where to find the information to learn these skills. The goal of this page is to show what concrete tools there are and where they live, and to lower the effort it takes to pick them up.
+It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to put them into practice.
 
 > There's an entire section in the bookstore called self-help, but there's no section called help others.
 
-Most of these skills aren’t exclusive to any job title, or even limited to the workplace. They’re about how we listen, understand each other, and work through things together. We aren’t born knowing how to do all of this, and we can get better with practice.
+Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring-looking book covers.
 
+One good example would be *The Fearless Organization* by Amy Edmondson. 
 
+I'd bet that many people who aren't actively interested in organizational psychology wouldn't see much reason to pick it up. Yet it's helped me make sense of how the world works in ways few other books have.
 
+It makes me wonder how much useful knowledge we miss simply because we don't think of it as belonging to our field.
+
+> story
+> A lot of the tech art job is about understanding what's getting in the way of people doing their best work, and figuring out how to make things a little easier for them.
+> 
+> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
+> 
+> Somehow, I've found culture to be an endlessly fascinating topic, especially how seemingly small things in our everyday interactions can shape what we're collectively capable of.
 quote sources:
 simon sinek, leaders eat last
 brene brown, dare to lead

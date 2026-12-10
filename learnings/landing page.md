@@ -17,7 +17,7 @@ Pick one from the sidebar to start reading!
 *i read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make the useful bits easier to find.
 -- laura*
 
-disclaimer: it's a work in progress, and probably always will be. different perspectives, missing pieces, and reading recommendations are always welcome
+work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
 
 
 %%

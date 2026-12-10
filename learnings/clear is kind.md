@@ -109,9 +109,6 @@ This makes a broad judgment about someone’s ability without explaining what ha
 
 Clear feedback gives the recipient something to understand, question, repair, and practise. It also makes it possible to examine whether the expectations themselves are clear and reasonable.
 
-
-part 2: [[feedback without ownership]]
-
 # footer
 quote sources:
 brene brown, dare to lead

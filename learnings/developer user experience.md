@@ -37,12 +37,14 @@ When we consistently prioritize visible output over these activities, we accumul
 
 If this work is something we only do when we have spare time, a sufficiently busy organization will never do it.
 
+%%
 # the firefighting trap
 When an organization is constantly firefighting, preventative work can start to look like a luxury.
 
 The better someone becomes at putting out fires, the less incentive there may be to give them time to prevent fires. Meanwhile, successful prevention is often invisible: nobody notices the problem that didn't happen.
 
 It's worth asking whether we're getting better at solving problems or simply getting better at living with them.
+%%
 
 # a culture of busyness
 > One way of defining culture is simply what everyone pays attention to and what they pay attention to together.

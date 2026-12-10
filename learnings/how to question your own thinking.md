@@ -97,12 +97,6 @@ Learning about cognitive biases can help identify where our own reasoning might 
 > [!quote|arrow-forward-up]+ shared information bias
 > when individuals make decisions as part of a group, there is a tendency to exhibit a bias towards discussing shared information, as opposed to unshared information.
 
-> [!quote|terminal-2]+ automation bias
-> (computer says no)
-> tendency to favor suggestions from automated decision-making systems and to ignore contradictory information made without automation, even if it is correct.
->
-> The availability of automated decision aids can sometimes feed into the general human tendency to travel the road of least cognitive effort. (Linda Skitka)
-
 # cognitive biases & AI
 LLMs tend to tell us what we want to hear, and can construct convincing explanations around our assumptions, creating a feedback loop that reinforces our existing biases.
 

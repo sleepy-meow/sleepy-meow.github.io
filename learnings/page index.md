@@ -8,7 +8,7 @@
 [[feeling safe and trusted]] !! <3
 [[how to psychological safety]] !!
 [[how to lower the bar for participation]] !!
-[[why not to shoot the messenger]] !!
+[[why to thank the messenger]] !!
 
 # learning & thinking
 [[a learning mindset]] !!

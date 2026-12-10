@@ -106,14 +106,14 @@
               "title": "things that help"
             },
             {
-              "title": "things to avoid"
+              "title": "keeping it worth participating"
             }
           ],
           "done": true
         },
         {
-          "name": "why not to shoot the messenger",
-          "path": "learnings/why not to shoot the messenger.md",
+          "name": "why to thank the messenger",
+          "path": "learnings/why to thank the messenger.md",
           "tags": [],
           "headings": [
             {
@@ -231,9 +231,6 @@
               "title": "the invisible work behind visible results"
             },
             {
-              "title": "the firefighting trap"
-            },
-            {
               "title": "a culture of busyness"
             },
             {
@@ -246,7 +243,7 @@
               "title": "UX maturity helps make better decisions"
             },
             {
-              "title": "bureaucracy is just bad UX"
+              "title": "processes != bureaucracy"
             },
             {
               "title": "understanding how work actually gets done"
@@ -334,7 +331,7 @@
               "title": "not everything we call feedback is feedback"
             },
             {
-              "title": "when feedback has no substance"
+              "title": "giving feedback substance"
             },
             {
               "title": "Separating observation from interpretation"
@@ -360,16 +357,13 @@
               "title": "how anonymity can make repair harder"
             },
             {
-              "title": "power and the direction of feedback"
+              "title": "the direction of feedback matters"
             },
             {
               "title": "passing on feedback is not a neutral act"
             },
             {
               "title": "how responsibility disappears as feedback travels"
-            },
-            {
-              "title": "the illusion of consensus"
             }
           ],
           "done": true
@@ -392,6 +386,9 @@
             },
             {
               "title": "things to avoid"
+            },
+            {
+              "title": "socratic questions"
             }
           ],
           "done": true
@@ -518,7 +515,7 @@
               "title": "accountability without blame"
             },
             {
-              "title": "treating systemic problems as interpersonal problems"
+              "title": "treating systemic problems as individual failures"
             },
             {
               "title": "what would make this behaviour make sense?"

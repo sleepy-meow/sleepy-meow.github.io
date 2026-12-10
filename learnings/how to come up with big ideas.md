@@ -34,19 +34,20 @@ This is also why creating a [neurodiversity-friendly environment](https://news.u
 A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
 
 > story
-> The tv series Pluribus, especially the first episode, is a great depiction of groupthink. If it feels like another day at the office, you might want to check out the link below :)
+> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
 
 > [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
 
-The most obvious sign of it is lack of dissent, there are other reasons that can cause it, but generally none of them are good.
+A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
 
 
 # culture fit vs culture contribution
 Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
 
-We can share values without sharing perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
+Sharing values can give us a foundation for working together, without requiring us to share perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
 
-> When hiring managers say things like “They just didn’t feel like a fit”, it’s usually not about qualifications or potential. It’s about comfort.
+> When we default to “culture fit,” we’re not just choosing teammates—we’re choosing the boundaries of belonging. And too often, those boundaries exclude people who would challenge, stretch, and _transform_ us for the better.
+
 
 > [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
 

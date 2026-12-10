@@ -2,7 +2,7 @@
 
 We see what someone produced, but rarely everything they had to navigate to produce it. Differences in performance don't necessarily reflect differences in ability or motivation.
 
-Someone may be working with less information, less support, conflicting expectations, difficult personal circumstances, or an unsafe environment that is taking up 99% of their brain capacity.
+Someone may be working with less information, less support, conflicting expectations, difficult personal circumstances, or an unsafe environment that is taking up much of their brain capacity.
 
 # fundamental attribution error
 
@@ -64,7 +64,7 @@ A leader may be under considerable pressure themselves, making their decisions u
 
 Understanding the pressures helps us identify what needs to change. Accountability helps us ensure that something actually does.
 
-# treating systemic problems as interpersonal problems
+# treating systemic problems as individual failures
 
 Organizational problems often become visible through friction between individuals.
 
@@ -72,13 +72,8 @@ Two people may struggle to collaborate because of conflicting responsibilities, 
 
 Helping them communicate better may improve their relationship without resolving the conditions that caused the friction.
 
-Before treating something as an interpersonal conflict, it's worth asking what would happen if we replaced both people but kept the same system.
+Being responsible for improving an outcome is different from being in control of that outcome. Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
 
-Being responsible for improving an outcome is different from being in control of that outcome.
-
-Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
-
-The same applies to how we measure performance.
 
 # what would make this behaviour make sense?
 

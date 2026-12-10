@@ -75,6 +75,8 @@ too broad to engage - a "powerful question" (World Café) channels attention and
 *"Why are we still using this broken process, and who approved it?"*
 stacks multiple questions plus a buried accusation, so people answer the safest part or freeze.
 
+# socratic questions
+
 ![[Pasted image 20261210175642.png]]
 # footer
 quote sources:

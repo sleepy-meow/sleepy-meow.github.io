@@ -48,18 +48,19 @@ Feedback aimed at improvement needs to give the recipient something they can und
 
 Other conversations have legitimate purposes of their own. Someone raising a concern, describing harm, or setting a boundary does not have to turn their experience into a development opportunity for the person they are addressing.
 
-# when feedback has no substance
-Bullshit is not necessarily a deliberate lie. In this context, it is language that sounds meaningful or authoritative without being anchored in enough truth, clarity, or substance to examine.
+# giving feedback substance
+Feedback can sound meaningful or authoritative without giving the recipient much information to work with.
 
-Feedback starts to become bullshit when it makes a consequential claim about someone but cannot answer basic questions:
-
+When feedback makes a consequential claim about someone’s work or behaviour, some useful questions to explore are:
 - What happened?
-- What led you to that conclusion?
+- What led us to that interpretation?
 - What effect did it have?
-- What expectation or standard is being applied?
-- What would improvement look like?
+- What expectation or standard are we applying?
+- What might improvement look like?
 
-When the person giving the feedback can't make the claim more concrete, the language performs the appearance of feedback without doing the work of feedback.
+We don't necessarily need to have all the answers before starting a conversation. These questions can help us develop a shared understanding of the issue, examine our assumptions, and identify what might need to change.
+
+The goal is to make the reasoning behind the feedback accessible to the recipient, rather than asking them to act on a conclusion they have no way of examining.
 
 # Separating observation from interpretation
 Good feedback separates what happened from the story we tell ourselves about why it happened.

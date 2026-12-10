@@ -49,7 +49,7 @@ Psychological safety depends partly on accumulated evidence about how interperso
 The default bias, most people systematically underweight how safe it really is. A leader can't just be safe: they have to actively, repeatedly demonstrate it, because people walk in assuming risk.
 
 **The dangerous gap: feeling safer than you actually are**
-You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two betrayals to teach a whole group the real lesson.
+You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two bad experiences to teach a whole group the real lesson.
 
 It's difficult to feel safe when we can't predict how honesty will be received.
 
@@ -57,10 +57,12 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
-
-A gap between stated values and everyday behaviour can be particularly damaging. When people's lived experiences contradict those principles, it becomes harder to know what they can safely do or say.
+%%
+A gap between stated values and everyday behaviour can also affect this. When people's lived experiences contradict those principles, it becomes harder to navigate what they can safely do or say.
 
 > If we as leaders of our own company can not follow our own principles, then we will destroy the trust of the teams and it would destroy our culture.
+
+%%
 
 # Why it's bad for business
 > "Your greatest fear as a CEO is that people aren't telling you the truth."
@@ -125,7 +127,7 @@ A "team climate" is not an isolated bubble, but affected by the organization aro
 
 > [!EXAMPLE] article: [the circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
 
-> [!TIP] amy edmondson - the fearless organization (the #1 book to cause frustration about no one else having read it)
+> [!TIP] amy edmondson - the fearless organization (one of those books that makes you wish everyone had read it. judging by how often it comes up in other books, i'm probably not alone)
 
 
 

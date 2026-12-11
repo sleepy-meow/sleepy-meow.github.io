@@ -78,7 +78,9 @@ Every organization faces two sets of dangers:
 - **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 - **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
 
+%%
 Knowing where the pressure is coming from also matters. Pressure from the outside generally makes people pull together, but without context, it can feel like the danger is coming from inside the house.
+%%
 
 # Laziness vs. anxiety
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.

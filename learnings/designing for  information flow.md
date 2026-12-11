@@ -25,14 +25,12 @@ The challenge is to enable information to travel across organizational boundarie
 In *Team of Teams*, Stanley McChrystal explores how individual brain capacity limits hierarchical communication and decision-making structures.
 
 > Complex environments are, by definition, too complicated for any one person to grasp fully.
-
+> 
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
 
 Past a certain size, no single team can hold the whole problem, so you split into many. Individually excellent teams can still add up to a dysfunctional whole.
 
 Great teams that don't talk to each other aren't a great organization; they're silos with good morale.
-
-> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.
 
 An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
 
@@ -74,14 +72,16 @@ We assume others already know what we know, or fail to recognize who might benef
 **Organizational silos**  
 People lack natural points of contact outside their immediate team.
 
-**Permission and ownership**  
-People feel they need approval to share information, or that it's someone else's responsibility.
-
 **The cost of sharing**  
 Information goes unshared if it takes too much effort to document or present.
 
 **Misaligned incentives**  
 Sharing knowledge may come at a personal cost if people are rewarded for individual or team performance, or if exclusive knowledge is a source of influence.
+
+**Permission and ownership**  
+People feel they need approval to share information, or that it's someone else's responsibility.
+
+> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody. (ed catmull, creativity inc)
 
 Rather than asking people to communicate more, it can be useful to ask what makes communicating difficult, costly or risky in the first place.
 

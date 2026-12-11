@@ -47,7 +47,8 @@ It's worth asking whether we're getting better at solving problems or simply get
 %%
 
 # a culture of busyness
-> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
+
+> We are very good at being busy, on task, going to meetings, following process and protocol… but less good at asking: Should we be doing this at all?
 
 Attention is a finite organizational resource. What we ask people to attend to determines what they have the capacity to notice, understand, and improve.
 

@@ -1641,8 +1641,6 @@ If a knowledge base is organized around teams, finding information may require k
 
 This creates a feedback loop: organizational silos shape the information architecture, and the information architecture in turn reinforces those silos.
 
-What if we organized information around people's needs, shared problems and domains of knowledge instead?
-
 ##### accessibility vs discoverability
 
 Making information available doesn't guarantee that it reaches the people who could benefit from it.
@@ -1685,23 +1683,13 @@ We can make more information available while reducing the amount people are expe
 
 However, making information available to everyone doesn't guarantee that anyone will act on it. Broadcasting a problem without clear ownership can lead to a diffusion of responsibility.
 
-##### who decides what's relevant?
 
-Filtering information involves making assumptions about what other people need to know.
-
-In interdisciplinary environments, the relevance of a piece of information may only be apparent to someone with a different area of expertise.
-
-Access to information also has implications for the distribution of power. Those who determine what information others receive influence what questions can be asked, what problems can be identified and what conclusions can be reached.
-
-*There is a difference between making information easy to ignore and making it impossible to discover.*
 
 ##### leveraging collective intelligence
 
 > No matter how quickly computers can process information, human attention remains a limiting factor.
 
 Part of what made Google's original search engine effective was that it incorporated existing human judgments about relevance and importance through the links people created between websites.
-
-Could we similarly leverage collective intelligence within organizations?
 
 Rather than everyone independently navigating the same abundance of information, we can make use of each other's discoveries, recommendations and connections between ideas.
 
@@ -1716,8 +1704,6 @@ While the division of labour enables specialization, it can also disconnect us f
 Understanding what others are working on, struggling with and excited about helps create a sense of being part of something larger, even when it isn't immediately relevant to our own work.
 
 What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
-
-*Culture is shaped not only by what an organization says it values, but by what consistently receives its collective attention.*
 
 #### designing for information flow
 
@@ -1758,6 +1744,10 @@ Rather than expecting people to adapt their behaviour to our information systems
 
 The goal isn't to maximize information consumption, but to help the right information receive the right attention.
 
+###### links & resources
+> [!TIP] stanley mcchrystal - a team of teams: New Rules of Engagement in a Complex World
+
+> [!TIP] chris hayes - a sirens' call: How Attention Became the World's Most Endangered Resource
 
 quote sources:
 Frederic Laloux – Reinventing Organizations

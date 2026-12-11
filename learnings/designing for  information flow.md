@@ -159,6 +159,7 @@ We can make more information available while reducing the amount people are expe
 
 However, making information available to everyone doesn't guarantee that anyone will act on it. Broadcasting a problem without clear ownership can lead to a diffusion of responsibility.
 
+%%
 ## who decides what's relevant?
 
 Filtering information involves making assumptions about what other people need to know.
@@ -166,6 +167,8 @@ Filtering information involves making assumptions about what other people need t
 In interdisciplinary environments, the relevance of a piece of information may only be apparent to someone with a different area of expertise. Access to information also has implications for the distribution of power ([arguably the most significant type of it](https://psychsafety.com/typologies-of-power/#:~:text=6%2E%20Informational)).
 
 *There is also a difference between making information easy to ignore and making it impossible to discover.*
+
+%%
 
 ## leveraging collective intelligence
 

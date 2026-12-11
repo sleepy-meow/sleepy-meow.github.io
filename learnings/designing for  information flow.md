@@ -115,8 +115,6 @@ If a knowledge base is organized around teams, finding information may require k
 
 This creates a feedback loop: organizational silos shape the information architecture, and the information architecture in turn reinforces those silos.
 
-What if we organized information around people's needs, shared problems and domains of knowledge instead?
-
 ## accessibility vs discoverability
 
 Making information available doesn't guarantee that it reaches the people who could benefit from it.

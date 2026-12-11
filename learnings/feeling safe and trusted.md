@@ -41,7 +41,9 @@ The more influence someone has over our work, reputation, or livelihood, the mor
 
 Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
 
+%%
 Power can also make its own effects less visible: the more fear a leader creates, the less likely people are to tell them about it.
+%%
 # Ambiguity and predictability
 Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
 

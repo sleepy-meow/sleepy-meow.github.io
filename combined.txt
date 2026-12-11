@@ -4,14 +4,13 @@
 
 > *"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."*
 
-A collection of learnings about *culture, collaboration, and what creative environments need to thrive*. 
-
-Many of these ideas and practical tools are useful for anyone who wants to make their environment a little clearer, safer, and easier to work in. 
+A collection of ideas, learnings, and practical tools about *culture, collaboration, and what creative environments need to thrive*. 
 .
 
 > [!QUOTE] who is this page for?
-> small teams and people who may not necessarily be leads themselves
+> Anyone who wants to make their environment a little clearer, safer, and easier to work in, regardless of their job title.
 
+.
 > [!tip|wand] Some favourites to start with
 > **Psychological safety:** the hidden cost of a quiet room.
 > → [feeling safe and trusted](#feeling-safe-and-trusted)
@@ -27,6 +26,7 @@ Many of these ideas and practical tools are useful for anyone who wants to make 
 
 .
 &i read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make the useful bits easier to find. It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome --laura
+.
 
 ---
 
@@ -1689,7 +1689,6 @@ Two people may struggle to collaborate because of conflicting responsibilities, 
 Helping them communicate better may improve their relationship without resolving the conditions that caused the friction.
 
 Being responsible for improving an outcome is different from being in control of that outcome. Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
-
 
 #### what would make this behaviour make sense?
 

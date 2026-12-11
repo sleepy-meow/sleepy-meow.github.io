@@ -30,7 +30,6 @@ Past a certain size no single team can hold the whole problem, so you split into
 The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors.
 
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
-
 # shared consciousness: autonomy requires context
 
 Instead of pushing decisions up, you push *understanding* down and out.
@@ -63,13 +62,19 @@ The more people a message needs to go through, the more of a telephone game it b
 
 > [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
+%%
 > Give away everything you know, and more will come back to you. – If you give away everything, you are left with nothing. This forces you to look, to be aware, to replenish. -paul arden
 
-# shared information bias
-Whether all the participants have the same information available or not has a dramatic effect on decision making quality:
-> Teams systematically over-discuss information that everyone already knows and underweight information that is unique, privately held, or uncomfortable. Decades of research show that this effect is so strong that it routinely defeats the very purpose of teamwork: combining diverse knowledge into better decisions. ([source](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f))
+%%
+# The common information effect
+Whether all the participants have the same information available or not has a dramatic effect on decision making quality.
+> Teams systematically over-discuss information that everyone already knows and underweight information that is unique, privately held, or uncomfortable. Decades of research show that this effect is so strong that it routinely defeats the very purpose of teamwork: combining diverse knowledge into better decisions.
 
 ![[Pasted image 20260910163235.png|421]]
+
+The article below explains how AI can amplify this effect, and practical ways to counteract it in teamwork (with or without AI).
+
+> [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
 
 

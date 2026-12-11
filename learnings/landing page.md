@@ -11,6 +11,9 @@ Many of these ideas and practical tools are useful for anyone who wants to make 
 > [!tip|wand] Some favourites to start with
 > **Psychological safety:** creating conditions for people to contribute.
 > → [[feeling safe and trusted]]
+> 
+> **Shared understanding:** building context across teams.
+> → [[free flow of information]]
 >
 > **Ways of working:** making collaboration and processes work better.
 > → [[developer user experience]]

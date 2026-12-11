@@ -1,12 +1,17 @@
-> Give away everything you know, and more will come back to you. – If you give away everything, you are left with nothing. This forces you to look, to be aware, to replenish. -paul arden
+> Free flow of information is a fundamental prerequisite for self-managing organizations.
 
-Freely sharing information helps to build and maintain trust. It signals that people are treated as capable, trusted adults, which increases psychological safety. This boosts engagement, ownership, and intrinsic motivation, reduces single points of failure and reinventing the wheel.
+
+Freely sharing information helps to build and maintain trust. It signals that people are treated as capable, trusted adults, which increases psychological safety. This boosts engagement, ownership, and intrinsic motivation.
 
 Some other benefits include:
 - **decision quality** - pooling information across members leads to more optimal decisions
 - **decision speed** - raw data is useful, curated data is slow and loses context
 - **innovation through unexpected connections** - Ideas often emerge when information from one domain meets a person working in another. 
 - **accountability** - Transparency makes it easier for people to hold themselves and each other accountable, because actions and reasoning are visible.
+
+Helps avoid
+- single points of failure
+- reinventing the wheel
 
 %%
 > story
@@ -27,8 +32,6 @@ The ability to learn, adapt, and innovate is what sets successful teams apart fr
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
 
 # shared consciousness: autonomy requires context
-
-> Free flow of information is a fundamental prerequisite for self-managing organizations.
 
 Instead of pushing decisions up, you push *understanding* down and out.
 
@@ -60,7 +63,7 @@ The more people a message needs to go through, the more of a telephone game it b
 
 > [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
-
+> Give away everything you know, and more will come back to you. – If you give away everything, you are left with nothing. This forces you to look, to be aware, to replenish. -paul arden
 
 # shared information bias
 Whether all the participants have the same information available or not has a dramatic effect on decision making quality:

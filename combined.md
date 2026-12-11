@@ -15,6 +15,9 @@ Many of these ideas and practical tools are useful for anyone who wants to make 
 > [!tip|wand] Some favourites to start with
 > **Psychological safety:** creating conditions for people to contribute.
 > → [feeling safe and trusted](#feeling-safe-and-trusted)
+> 
+> **Shared understanding:** building context across teams.
+> → [free flow of information](#free-flow-of-information)
 >
 > **Ways of working:** making collaboration and processes work better.
 > → [developer user experience](#developer-user-experience)
@@ -80,7 +83,17 @@ It's not always obvious where to look for help in developing these skills. The i
 
 Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
 
+Of course, much of this can't be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give us a better starting point for learning through experience.
 
+
+
+
+> story
+> A lot of the tech art job is about understanding what's getting in the way of people doing their best work.
+> 
+> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
+> 
+> it also turned out that culture is a fascinating topic in itself
 
 
 quote sources:
@@ -1511,15 +1524,20 @@ brene brown, dare to lead
 
 ### free flow of information
 
-> Give away everything you know, and more will come back to you. – If you give away everything, you are left with nothing. This forces you to look, to be aware, to replenish. -paul arden
+> Free flow of information is a fundamental prerequisite for self-managing organizations.
 
-Freely sharing information helps to build and maintain trust. It signals that people are treated as capable, trusted adults, which increases psychological safety. This boosts engagement, ownership, and intrinsic motivation, reduces single points of failure and reinventing the wheel.
+
+Freely sharing information helps to build and maintain trust. It signals that people are treated as capable, trusted adults, which increases psychological safety. This boosts engagement, ownership, and intrinsic motivation.
 
 Some other benefits include:
 - **decision quality** - pooling information across members leads to more optimal decisions
 - **decision speed** - raw data is useful, curated data is slow and loses context
 - **innovation through unexpected connections** - Ideas often emerge when information from one domain meets a person working in another. 
 - **accountability** - Transparency makes it easier for people to hold themselves and each other accountable, because actions and reasoning are visible.
+
+Helps avoid
+- single points of failure
+- reinventing the wheel
 
 
 #### A team of teams
@@ -1536,8 +1554,6 @@ The ability to learn, adapt, and innovate is what sets successful teams apart fr
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
 
 #### shared consciousness: autonomy requires context
-
-> Free flow of information is a fundamental prerequisite for self-managing organizations.
 
 Instead of pushing decisions up, you push *understanding* down and out.
 
@@ -1558,7 +1574,7 @@ Instead of pushing decisions up, you push *understanding* down and out.
 
 > [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
-
+> Give away everything you know, and more will come back to you. – If you give away everything, you are left with nothing. This forces you to look, to be aware, to replenish. -paul arden
 
 #### shared information bias
 Whether all the participants have the same information available or not has a dramatic effect on decision making quality:
@@ -1628,17 +1644,11 @@ When we're struggling, we have much more visibility into the circumstances surro
 
 Someone who seems disengaged may be exhausted. Someone who seems indecisive may be navigating conflicting expectations. Someone who doesn't take initiative may have learned from experience that doing so comes with consequences.
 
-The point isn't to replace an uncharitable assumption with a more charitable one, but to recognize that we may not know enough to draw a conclusion in the first place. 
-
 #### local rationality
 
 > People do reasonable things given their goals, knowledge, understanding of the situation and focus of attention at a particular moment.
 
 The principle of local rationality asks us to understand people's actions from their vantage point rather than our own. We often evaluate decisions with the benefit of hindsight, information people didn't have, and without the pressures they were experiencing at the time.
-
-Staying silent about a problem may seem irresponsible to someone who has learned that speaking up is safe and valued. Conversely, raising concerns may seem reckless or disruptive to someone who has learned to avoid conflict. Both may be acting rationally based on what their environments have taught them.
-
-> The way to keep yourself from making assumptions is to ask questions.
 
 Rather than asking _"why would anyone do that?"_, we can ask _"what made this a reasonable thing to do from where they were standing?"_.
 
@@ -1648,27 +1658,19 @@ Rather than asking _"why would anyone do that?"_, we can ask _"what made this a 
 
 > Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.
 
-Much of what we consider normal at work is shaped by the environments we've been part of, without us necessarily being conscious of it.
-
-Someone who has spent years in a hierarchical organization may instinctively seek permission before making decisions. Someone who has only experienced feedback as criticism may naturally become defensive when receiving it. A leader may rely on control because that's what leadership has always looked like to them.
+Someone who has spent years in a hierarchical organization may instinctively seek permission before making decisions. Someone who has only experienced feedback as criticism may naturally become defensive when receiving it. It's difficult to question a way of working if we've never experienced an alternative.
 
 > People work in the ways they know and are used to, and if they run teams, departments, or even studios, their ways of working will be changed too.
-
-It's difficult to question a way of working if we've never experienced an alternative.
 
 Rather than expecting people to simply behave differently, we may need to give them opportunities to experience, understand, and practise different ways of working.
 
 #### accountability without blame
-
-Understanding why someone did something doesn't mean that the behaviour was acceptable or that nothing needs to change.
 
 Rather than holding people accountable for outcomes that may not have been entirely within their control, we can ask them to explain their reasoning, decisions, and actions. This requires both a willingness to give an honest account and a willingness to receive it with an open mind.
 
 If honesty is punished, people learn to construct defensible accounts of what happened rather than truthful ones.
 
 Blame tends to end the inquiry once we've found someone to hold responsible. Accountability should help us understand what happened, repair the harm, and identify what needs to change and who is in a position to change it.
-
-Accountability shouldn't only flow upwards. Those who shape other people's working conditions should also be willing to explain their decisions and examine their own contributions to a problem.
 
 > [!EXAMPLE] [accountability (psychsafety.org)](https://psychsafety.com/accountability/)
 

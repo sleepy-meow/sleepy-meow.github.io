@@ -9,16 +9,16 @@ Many of these ideas and practical tools are useful for anyone who wants to make 
 > small teams and people who may not necessarily be leads themselves
 
 > [!tip|wand] Some favourites to start with
-> **Psychological safety:** creating conditions for people to contribute.
+> **Psychological safety:** the hidden cost of a quiet room.
 > → [[feeling safe and trusted]]
 > 
-> **Shared understanding:** building context across teams.
+> **Shared understanding:** why autonomy needs context.
 > → [[free flow of information]]
 >
-> **Ways of working:** making collaboration and processes work better.
+> **Workflow design:** ways of working have a user experience.
 > → [[developer user experience]]
 >
-> **Understanding behaviour:** looking beyond our initial interpretations.
+> **Behind behaviour:** we see what people do, not what they're up against.
 > → [[people are doing the best they can with what they have]]
 
 .

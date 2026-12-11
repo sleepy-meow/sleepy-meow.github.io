@@ -499,6 +499,8 @@
     color: color-mix(in srgb, var(--faint) 60%, var(--muted));
   }
   .md .dim-line a:hover { color: var(--muted); }
+  /* "&&": smaller too. */
+  .md .small-line { font-size: .85em; }
   .md code {
     background: var(--code-bg); padding: .15em .4em;
     border-radius: var(--radius-s); font-size: .88em;
@@ -1471,7 +1473,8 @@ marked.setOptions({
 });
 
 // A line starting with "&" is a quieter aside: the "&" is dropped and the rest
-// of the line is shown in darker text. A line that is just "." becomes an
+// of the line is shown in darker text; "&&" makes it smaller as well. A line
+// that is just "." becomes an
 // empty line - a gap markdown wouldn't otherwise keep. Both work inside quotes
 // and callouts too ("> & …", "> ."). Lines in code fences and HTML entities
 // ("&nbsp;") are left alone.
@@ -1487,8 +1490,9 @@ marked.use({ hooks: { preprocess(md) {
     if (fence) return ln;
     const dot = /^([ \t]*(?:>[ \t]*)*)\.[ \t]*$/.exec(ln);
     if (dot) return dot[1] + '&nbsp;';
-    return ln.replace(/^([ \t]*(?:>[ \t]*)*)&(?![#\w]+;)[ \t]*(\S.*)$/,
-      '$1<span class="dim-line">$2</span>');
+    return ln.replace(/^([ \t]*(?:>[ \t]*)*)&(&?)(?![#\w]+;)[ \t]*(\S.*)$/,
+      (m, pre, small, text) =>
+        pre + '<span class="dim-line' + (small ? ' small-line' : '') + '">' + text + '</span>');
   }).join('\n');
 } } });
 

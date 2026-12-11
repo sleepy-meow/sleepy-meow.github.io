@@ -19,15 +19,13 @@ People often carry assumptions about when it is and isn't safe to speak up at wo
 - Don't challenge the boss publicly without discussing it privately first.
 - Speaking up has career consequences.
 
-_Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work._
-
-Simply telling people that their input is welcome may not be enough. People need experiences that demonstrate that these rules no longer apply.
+&&*Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work.*
 
 A good starting point is to make sure we're not inadvertently reinforcing these assumptions. Every response to someone speaking up is an opportunity to either reinforce or challenge these unwritten rules.
 
 # simple everyday behaviours
 
-**Model openness**
+**Modeling openness**
 Acknowledging that you are a fallible human being gives others permission to do the same:
 
 _"I don't know."_
@@ -35,24 +33,24 @@ _"I need help."_
 _"I made a mistake."_
 _"I'm sorry."_
 
-**Show curiosity**
-Ask questions with a genuine interest in the answer:
+**Showing curiosity**
+Asking questions with a genuine interest in the answer:
 
 _"What am I missing?"_
 _"What are you up against?"_
 _"What can I do to help?"_
 
-**Be the second voice**
-When someone raises a concern you share, say so. A simple "I noticed that too" can break the impression that they are alone.
+**Being the second voice**
+Saying so when someone raises a concern you share. A simple "I noticed that too" can break the impression that they are alone.
 
-**Share unfinished thinking**
+**Sharing unfinished thinking**
 Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
 
-**Build connections and share context**
-Maintain relationships across teams and make important discussions and decisions accessible to the people affected.
+**Building connections and sharing context**
+Maintaining relationships across teams and making important discussions and decisions accessible to the people affected.
 
-**Make disagreement ordinary**
-Demonstrate that people can disagree about ideas without it affecting their relationships, or require special courage or preparation. (see [[conflict avoidance]])
+**Making disagreement ordinary**
+Demonstrating that people can disagree about ideas without it affecting their relationships or requiring special courage or preparation. (see [[conflict avoidance]])
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
@@ -62,44 +60,44 @@ Everyone can contribute to psychological safety, but not everyone has the same p
 
 ## making it safe to speak up
 
-**Respond well**
-Thank the person, stay curious, and understand what they are seeing before evaluating whether they are right.
+**Responding well**
+Thanking the person, staying curious, and understanding what they are seeing before evaluating whether they are right.
 
-**Protect the messenger**
-Make sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
+**Protecting the messenger**
+Making sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
 
-**Treat mistakes and bad news as information first**
-Understand what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
+**Treating mistakes and bad news as information first**
+Understanding what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
 
-**Apply standards consistently**
-Address contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
+**Applying standards consistently**
+Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
 
-**Own your mistakes**
-Acknowledge when you were wrong or handled something badly, and repair what can be repaired.
+**Owning your mistakes**
+Acknowledging when you were wrong or handled something badly, and repairing what can be repaired.
 
 ## making it easy to participate
 
-**Invite input before decisions are final**
-Ask specific questions and make space for less senior and less outspoken people before the most powerful voices shape the discussion.
+**Inviting input before decisions are final**
+Asking specific questions and making space for less senior and less outspoken people before the most powerful voices shape the discussion.
 
-**Lower the bar for participation**
-Welcome rough ideas, incomplete questions, and concerns without ready-made solutions.
+**Lowering the bar for participation**
+Welcoming rough ideas, incomplete questions, and concerns without ready-made solutions.
 
-**Build regular opportunities for input**
-Don't rely on people finding the courage or the right moment to raise something. Make participation a routine part of the work.
+**Building regular opportunities for input**
+Not relying on people finding the courage or the right moment to raise something, but making participation a routine part of the work.
 
-**Reduce ambiguity**
-Clarify expectations, priorities, constraints, and decision rights. Explain what is open for discussion and what isn't.
+**Reducing ambiguity**
+Clarifying expectations, priorities, constraints, and decision rights, and explaining what is open for discussion and what isn't.
 
 ## making participation worthwhile
 
-**Follow up**
-Let people know what happened to their input. Even when no action is taken, explain the reasoning.
+**Following up**
+Letting people know what happened to their input, and explaining the reasoning even when no action is taken.
 
-**Be willing to change your mind**
+**Being willing to change your mind**
 Inviting input is more meaningful when people can see that it sometimes changes decisions.
 
-**Explain the purpose and nature of the work**
+**Explaining the purpose and nature of the work**
 What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
 
 # making safety predictable
@@ -181,62 +179,62 @@ Small acts like these make openness easier for everyone else.
 # Useful things for leads
 > **The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.**
 
-1. **Respond well when someone speaks up.**  
+1. **Responding well when someone speaks up.**  
     Thank the person, stay curious, and understand what they are seeing before evaluating whether they are right.
     
-2. **Protect the messenger.**
+2. **Protecting the messenger.**
     Make sure speaking up does not lead to bad things later on.
     
-3. **Follow up.**  
+3. **Following up.**  
     Even when no action is taken, a clear and respectful explanation shows that speaking was worth it.
     
-4. **Admit mistakes and repair the consequences.**  
+4. **Admitting mistakes and repairing the consequences.**  
     Say when you were wrong, handled something badly, or lacked important information, and fix what can be fixed.
     
-5. **Invite disagreement before decisions are final.**  
+5. **Inviting disagreement before decisions are final.**  
     Ask specific questions such as, “What are we overlooking?” or “What would make this fail?” Make space for less senior and less outspoken people before the most powerful voices shape the discussion.
     
-6. **Clarify expectations, priorities, constraints, and decision rights.**  
+6. **Clarifying expectations, priorities, constraints, and decision rights.**  
     People should know what outcome matters, what “good enough” looks like, what is open for discussion, and who will make the final call. When priorities change, say so explicitly.
     
-7. **Treat mistakes and bad news as information first.**  
+7. **Treating mistakes and bad news as information first.**  
     Begin by understanding what happened, what the person knew at the time, and what conditions contributed to it. Recognize well-designed experiments that produce useful learning, even when they don’t achieve the intended result.
     
-8. **Apply standards consistently.**  
+8. **Applying standards consistently.**  
     Address bullying, interruption, contempt, and retaliation even when the person responsible is senior or highly valued. Distinguish good-faith mistakes from clear violations of agreed standards. People judge the real culture by what influential people are allowed to do. 
     
-9. **Lower the bar for participation.**  
+9. **Lowering the bar for participation.**  
     Welcome rough ideas, incomplete questions, early drafts, and concerns without ready-made solutions. ([[how to lower the bar for participation|more tips here]])
 
-10. **Explain the nature and purpose of the work.**
+10. **Explaining the nature and purpose of the work.**
 	What’s uncertain, why learning will involve small failures, who benefits, and what’s at stake.
 	
-11. **Build regular opportunities for input.**
+11. **Building regular opportunities for input.**
 	Recurring discussions, written input before meetings, or another dependable way to surface concerns without waiting for someone to volunteer.
 
-12. **Make safety predictable through consistency.**  
+12. **Making safety predictable through consistency.**  
     One good response cannot outweigh a long pattern of defensiveness or punishment. Repeatedly responding with curiosity, fairness, clarity, and follow-through is what turns isolated moments into a trustworthy team norm.
 
 # Useful things if you're not a lead
-1. **Speak up when you safely can.**  
+1. **Speaking up when you safely can.**  
     Being the 'village idiot' also gives others permission to do the same.
 
-2. **Be the second voice.**  
+2. **Being the second voice.**  
     When someone raises a concern, back them up: “I noticed that too.” A small show of support can break the impression that they are alone.
     
-3. **Don't leave the messenger alone afterwards.**  
+3. **Not leaving the messenger alone afterwards.**  
     Check in with them, support them publicly where you can, and reinforce that raising the issue was worthwhile.
     
-4. **Practice openness with peers.**  
+4. **Practicing openness with peers.**  
     Share unfinished thoughts, ask unpolished questions, and admit uncertainty. It lowers the pressure to perform certainty.
     
-5. **Ask instead of assert.**  
+5. **Asking instead of asserting.**  
     Questions often create more room for discussion than claims: “What am I missing?”, “What would make this fail?”, or “What are we actually trying to solve?”
     
-6. **Move things into the light.**  
+6. **Moving things into the light.**  
     Bring important discussions back to public channels and document decisions where affected people can see them.
     
-7. **Build lateral connections.**  
+7. **Building lateral connections.**  
     Maintain relationships across teams so information has more than one route to travel.
 
 

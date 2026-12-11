@@ -7,40 +7,40 @@ People often set the bar too high for how polished, certain, senior, or importan
 
 # things that help
 
-**lower the bar on polish and certainty**
-Explicitly welcome half-formed ideas, rough drafts, and observations without ready-made solutions.
-Model unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
+**lowering the bar on polish and certainty**
+Explicitly welcoming half-formed ideas, rough drafts, and observations without ready-made solutions.
+Modeling unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
 
-**lower the bar on standing**
-Explicitly invite perspectives from people whose voices might otherwise go unheard.
+**lowering the bar on standing**
+Explicitly inviting perspectives from people whose voices might otherwise go unheard.
 "I'd especially like to hear from the people closest to the problem."
 
-**lower the bar on bravery**
-Don't make people fight for airtime.
-- Round-robin: give everyone an opportunity to speak, with permission to pass.
-- Think-pair-share: discuss in pairs or small groups before sharing with everyone.
-- Write before speaking: use silent brainstorming or shared documents to reduce performance pressure and the influence of whoever speaks first.
+**lowering the bar on bravery**
+Not making people fight for airtime.
+- Round-robin: giving everyone an opportunity to speak, with permission to pass.
+- Think-pair-share: discussing in pairs or small groups before sharing with everyone.
+- Writing before speaking: using silent brainstorming or shared documents to reduce performance pressure and the influence of whoever speaks first.
 
-**lower the bar on exposure**
-Offer anonymous channels where appropriate.
-Accept input asynchronously through chat, DMs, or document comments, not just live in meetings.
+**lowering the bar on exposure**
+Offering anonymous channels where appropriate.
+Accepting input asynchronously through chat, DMs, or document comments, not just live in meetings.
 
-**lower the bar on the question itself**
+**lowering the bar on the question itself**
 "What's one thing that didn't work this sprint?" is easier to answer than "Any feedback?"
 "What would have to be true for this to fail?" makes identifying risks part of the task rather than an act of disloyalty.
 
 See also [how to ask the right questions](#how-to-ask-the-right-questions).
 
-**lower the bar on understanding**
-Use plain language and concrete examples. Don't make people demonstrate mastery of the vocabulary before they're allowed to question the idea.
+**lowering the bar on understanding**
+Using plain language and concrete examples, and not making people demonstrate mastery of the vocabulary before they're allowed to question the idea.
 
-**make participation routine, not exceptional**
-Create recurring opportunities for input, such as retrospectives and Q&As. Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
+**making participation routine, not exceptional**
+Creating recurring opportunities for input, such as retrospectives and Q&As. Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
 
 # keeping it worth participating
-- Separate idea generation from evaluation.
-- Listen without interrupting, multitasking, or immediately picking apart someone's contribution.
-- Follow up on input, even when the decision is not to act on it.
+- Separating idea generation from evaluation.
+- Listening without interrupting, multitasking, or immediately picking apart someone's contribution.
+- Following up on input, even when the decision is not to act on it.
 
 Inviting input and repeatedly ignoring it teaches people that participation is pointless.
 

@@ -23,20 +23,20 @@ Advice must be taken seriously, but it's only advice. Advice does not give someo
 
 # how to do it
 
-1. **Define the decision.**  
-   Explain the problem, what you’re considering, and the constraints. Be clear about what is within your authority.
+1. **Defining the decision.**  
+   Explaining the problem, what you’re considering, and the constraints, and being clear about what is within your authority.
 
-2. **Seek advice while it can still change your thinking.**  
-   Ask affected people and people with relevant expertise. Include perspectives that could reveal something you’ve missed.
+2. **Seeking advice while it can still change your thinking.**  
+   Asking affected people and people with relevant expertise, and including perspectives that could reveal something you’ve missed.
 
-3. **Weigh the advice and decide.**  
-   When advice conflicts, understand the different concerns and trade-offs. You don’t need everyone to agree, but you should be able to explain why you chose one option over another.
+3. **Weighing the advice and deciding.**  
+   Understanding the different concerns and trade-offs when advice conflicts. You don’t need everyone to agree, but you should be able to explain why you chose one option over another.
 
-4. **Communicate the decision and its reasoning.**  
-   Tell affected people what will happen and why. Explain how significant concerns were considered, especially when you chose against the advice given. Preserve useful context in a [[logging decisions|decision log]].
+4. **Communicating the decision and its reasoning.**  
+   Telling affected people what will happen and why, and explaining how significant concerns were considered, especially when you chose against the advice given. Preserving useful context in a [[logging decisions|decision log]].
 
-5. **Follow through and revisit when needed.**  
-   Check the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
+5. **Following through and revisiting when needed.**  
+   Checking the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
 
 ### further reading
 > [!EXAMPLE] [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)

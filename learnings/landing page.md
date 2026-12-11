@@ -6,7 +6,7 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > [!QUOTE] who is this page for?
 > Anyone who wants to make their environment a little clearer, safer, and easier to work in, regardless of their job title.
 
-
+.
 > [!tip|wand] Some favourites to start with
 > **Psychological safety:** the hidden cost of a quiet room.
 > → [[feeling safe and trusted]]
@@ -22,7 +22,7 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 
 .
 &i read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make the useful bits easier to find. It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome --laura
-
+.
 # below tables
 
 

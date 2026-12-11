@@ -169,7 +169,7 @@ my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b2
 > - [Say What You Mean](https://www.orenjaysofer.com/book)
 > - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/)
 >
-> **[[free flow of information]]**
+> **[[blalbadesigning for information flow old]]**
 > - [team of teams - book summary](https://readingraphics.com/book-summary-team-of-teams/)
 > - [team of teams - key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 > - [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)

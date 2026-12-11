@@ -87,7 +87,7 @@ That said, having different kinds of expertise is not the same as being able to 
 
 An unexpected connection might begin with hearing someone describe a random frustration, finding out why a decision was made, or simply watching someone work. They may have become used to a workaround, have no reason to suspect that something difficult for them would be easy to improve.
 
-This is why [[free flow of information]] matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
+This is why [[blalbadesigning for information flow old]] matters. Sharing only what someone needs to complete a task can hide the context that would let them suggest a better approach.
 
 # diversity of thought
 Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.

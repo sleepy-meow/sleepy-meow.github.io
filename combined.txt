@@ -16,7 +16,7 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > → [feeling safe and trusted](#feeling-safe-and-trusted)
 > 
 > **Shared understanding:** why autonomy needs context.
-> → [free flow of information](#free-flow-of-information)
+> → blalbadesigning for information flow old
 >
 > **Workflow design:** ways of working have a user experience.
 > → [developer user experience](#developer-user-experience)
@@ -58,7 +58,7 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
   - [universal human needs](#universal-human-needs)
   - [conflict avoidance](#conflict-avoidance)
 - **breaking down silos**
-  - [free flow of information](#free-flow-of-information)
+  - [designing for  information flow](#designing-for-information-flow)
   - [rigid teams vs teaming](#rigid-teams-vs-teaming)
 - **other things**
   - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
@@ -1520,74 +1520,274 @@ brene brown, dare to lead
 
 ## breaking down silos
 
-<!-- learnings/free flow of information.md -->
+<!-- learnings/designing for  information flow.md -->
 
-### free flow of information
+### designing for  information flow
 
 > Free flow of information is a fundamental prerequisite for self-managing organizations.
 
+In complex organizations, knowledge is distributed across many people. How effectively an organization can make use of its collective knowledge depends largely on how information flows within it.
 
-Freely sharing information helps to build and maintain trust. It signals that people are treated as capable, trusted adults, which increases psychological safety. This boosts engagement, ownership, and intrinsic motivation.
+Freely sharing information signals trust, supports autonomy and ownership, and reduces dependency on individual people.
 
-Some other benefits include:
-- **decision quality** - pooling information across members leads to more optimal decisions
-- **decision speed** - raw data is useful, curated data is slow and loses context
-- **innovation through unexpected connections** - Ideas often emerge when information from one domain meets a person working in another. 
-- **accountability** - Transparency makes it easier for people to hold themselves and each other accountable, because actions and reasoning are visible.
+Some other benefits:
 
-Helps avoid
-- single points of failure
-- reinventing the wheel
+**Decision quality**  
+Combining different pieces of knowledge gives us a more complete understanding of the situation.
 
+**Decision speed**  
+People can act without waiting for information to travel through layers of hierarchy.
 
-#### A team of teams
-In the book Team of Teams, stanley mcchrystal argues how one of the limiting factors of hierarchical communication and decision making structures is individual brain capacity.
+**Innovation through unexpected connections**  
+Ideas often emerge when information from one domain reaches someone working in another.
+
+**Organizational learning**  
+Learnings accumulate across teams instead of each team rediscovering the same things.
+
+The challenge is to enable information to travel across organizational boundaries without overwhelming people's limited attention.
+
+#### a team of teams
+
+In *Team of Teams*, Stanley McChrystal explores how individual brain capacity limits hierarchical communication and decision-making structures.
 
 > Complex environments are, by definition, too complicated for any one person to grasp fully.
 
-Past a certain size no single team can hold the whole problem, so you split into many, and now individually excellent teams can still add up to a dysfunctional whole. ***Great teams that don't talk to each other aren't a great organization***; they're silos with good morale.
-
-> The most effective teams are those that can rapidly adapt to the ever-changing environment. 
-
-The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors.
-
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
+
+Past a certain size, no single team can hold the whole problem, so you split into many. Individually excellent teams can still add up to a dysfunctional whole.
+
+Great teams that don't talk to each other aren't a great organization; they're silos with good morale.
+
+> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.
+
+An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
+
+> The most effective teams are those that can rapidly adapt to the ever-changing environment.
 
 #### shared consciousness: autonomy requires context
 
 Instead of pushing decisions up, you push *understanding* down and out.
 
-- **Shared consciousness**: everyone holds a holistic picture of what the whole organization is doing and why, built through radically transparent communication
-- **Empowered execution**: once people share that picture, they can act without asking permission, because they can predict what the org would want. Distributed decision-making requires shared consciousness: empower people without context and they just fumble in the dark.
-- **Connectivity, not full connection**: you don't need everyone to know everyone, but you need enough cross-team relationships that *"if everyone knows a couple of people, there's likely a connection to every other team."
+**Shared consciousness**  
+People understand enough of the broader organizational context, goals and interdependencies to make informed decisions.
+
+**Empowered execution**  
+People can act without constantly asking permission because they understand the intent behind the work.
+
+**Connectivity, not full connection**  
+Not everyone needs to know everyone or everything, but there need to be enough connections for information to travel where it's needed.
+
+Distributed decision-making requires both the authority to make decisions and the information needed to make them well.
 
 > **To contend with complexity, everyone in the organization must see how everything works together.** They have to understand the interdependencies and how the organization operates as a whole. When people understand these things, they make good decisions, quicker.
 
 ![Pasted image 20260627140901.png](pasted%20images/Pasted%20image%2020260627140901.png)
 
-> [!EXAMPLE] article: [book summary](https://readingraphics.com/book-summary-team-of-teams/) /  [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
-
-
-
-
-
+> [!EXAMPLE] article: [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 
 > [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
-> Give away everything you know, and more will come back to you. – If you give away everything, you are left with nothing. This forces you to look, to be aware, to replenish. -paul arden
+#### barriers to information sharing
 
-#### shared information bias
-Whether all the participants have the same information available or not has a dramatic effect on decision making quality:
-> Teams systematically over-discuss information that everyone already knows and underweight information that is unique, privately held, or uncomfortable. Decades of research show that this effect is so strong that it routinely defeats the very purpose of teamwork: combining diverse knowledge into better decisions. ([source](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f))
+Information doesn't necessarily flow freely just because channels for sharing it exist.
+
+**Lack of psychological safety**  
+Sharing information may mean exposing mistakes, raising uncomfortable issues or challenging someone's judgment.
+
+**Not knowing what's relevant to others**  
+We can't always anticipate who might benefit from something we know.
+
+**The curse of knowledge**  
+We assume others already know what we know.
+
+**Organizational silos**  
+People lack natural points of contact outside their immediate team.
+
+**Permission and ownership**  
+People feel they need approval to share information, or that it's someone else's responsibility.
+
+**The cost of sharing**  
+Information goes unshared if it takes too much effort to document or present.
+
+**Power and status**  
+Sharing information can come at a perceived personal cost when exclusive knowledge is a source of influence or job security.
+
+**Local incentives**  
+Helping others can feel like a distraction when people are rewarded primarily for their own team's output.
+
+**Loss of context through filtering**  
+Details, uncertainty and conflicting perspectives can disappear as information travels through layers of hierarchy.
+
+Rather than asking people to communicate more, it can be useful to ask what makes communicating difficult, costly or risky in the first place.
+
+#### the common information effect
+
+Bringing people with different knowledge together doesn't guarantee that their knowledge will be combined.
+
+> Teams systematically over-discuss information that everyone already knows and underweight information that is unique, privately held, or uncomfortable. Decades of research show that this effect is so strong that it routinely defeats the very purpose of teamwork: combining diverse knowledge into better decisions.
+
+The information that is most valuable to share may be the least likely to enter the conversation.
+
+How discussions are facilitated and how safe people feel contributing unfamiliar or contradictory information influence how effectively the group makes use of its collective knowledge.
 
 <img src="pasted%20images/Pasted%20image%2020260910163235.png" alt="Pasted image 20260910163235.png" width="421">
 
+The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
+
+> [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
+
+#### the UX of information sharing
+
+The design of our information sharing platforms shapes our information sharing behaviour.
+
+Platforms like Confluence may technically make information accessible to everyone, but their structure and use often mirror traditional organizational hierarchies rather than the information needs of cross-functional teams.
+
+This relates to Conway's Law:
+
+> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.
+
+If a knowledge base is organized around teams, finding information may require knowing which team owns it, rather than simply knowing what we're looking for.
+
+This creates a feedback loop: organizational silos shape the information architecture, and the information architecture in turn reinforces those silos.
+
+What if we organized information around people's needs, shared problems and domains of knowledge instead?
+
+##### accessibility vs discoverability
+
+Making information available doesn't guarantee that it reaches the people who could benefit from it.
+
+*People don't know what they don't know*. Search is useful when we know what we're looking for, but much of the value of cross-team information sharing comes from unexpected discoveries.
+
+Poor discoverability, complicated page hierarchies and fragmented team spaces can create functional silos even without access restrictions.
+
+Small inconveniences in sharing and finding information, multiplied across an organization and over time, can significantly influence collaboration and duplicated work.
+
+##### cross-pollination of ideas
+
+> We never throw an idea away since you never know if someone else might need it.
+
+An abandoned prototype, failed experiment or seemingly irrelevant idea may be exactly what someone else needs.
+
+Not every idea needs to receive attention today, but it can be worth making it discoverable tomorrow.
+
+#### attention is a limited resource
+
+> Information is abundant, but attention is scarce.
+
+When evaluating a communication process or information system, it's worth considering its collective attentional cost.
+
+A reporting process might save one person's time while requiring twenty others to spend time compiling information.
+
+> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
+
+**Attention is also about what we choose to ignore.**
+Being selective about information becomes increasingly important as its abundance grows. This can be difficult if we're accustomed to treating information as a scarce resource.
+
+##### voluntary vs involuntary attention
+
+There's a difference between choosing where to direct our attention and having our attention directed for us.
+
+**Making information accessible doesn't mean demanding everyone's attention.**
+An open document that people can explore at their convenience places very different attentional demands on an organization than a mandatory meeting covering the same information.
+
+We can make more information available while reducing the amount people are expected to consume.
+
+However, making information available to everyone doesn't guarantee that anyone will act on it. Broadcasting a problem without clear ownership can lead to a diffusion of responsibility.
+
+##### who decides what's relevant?
+
+Filtering information involves making assumptions about what other people need to know.
+
+In interdisciplinary environments, the relevance of a piece of information may only be apparent to someone with a different area of expertise.
+
+Access to information also has implications for the distribution of power. Those who determine what information others receive influence what questions can be asked, what problems can be identified and what conclusions can be reached.
+
+*There is a difference between making information easy to ignore and making it impossible to discover.*
+
+##### leveraging collective intelligence
+
+> No matter how quickly computers can process information, human attention remains a limiting factor.
+
+Part of what made Google's original search engine effective was that it incorporated existing human judgments about relevance and importance through the links people created between websites.
+
+Could we similarly leverage collective intelligence within organizations?
+
+Rather than everyone independently navigating the same abundance of information, we can make use of each other's discoveries, recommendations and connections between ideas.
+
+#### shared attention shapes culture
+
+> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
+
+Shared context creates a sense of connection. Just as personalized social media feeds expose people to different realities, organizational silos can create increasingly separate informational worlds.
+
+While the division of labour enables specialization, it can also disconnect us from each other's work, the bigger picture and the impact of our contributions.
+
+Understanding what others are working on, struggling with and excited about helps create a sense of being part of something larger, even when it isn't immediately relevant to our own work.
+
+What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
+
+*Culture is shaped not only by what an organization says it values, but by what consistently receives its collective attention.*
+
+#### designing for information flow
+
+> If you can't be heard, it doesn't matter what you say.
+
+When information isn't reaching the people who could benefit from it, where does the process break down?
+
+- Is it never shared in the first place?
+- Is it inaccessible or difficult to discover?
+- Does it get lost in the noise?
+- Is there insufficient context to understand it?
+- Are people unable to act on it?
+
+Different problems require different interventions.
+
+**Default to openness**  
+Where confidentiality isn't necessary, make information accessible without requiring people to justify why they need it.
+
+**Reduce the cost of sharing**  
+Make it easy to share observations, unfinished ideas and learnings within existing workflows.
+
+**Design around information needs**  
+Organize knowledge around how people use it, not just who produces it.
+
+**Preserve context**  
+Document the reasoning, assumptions and uncertainties behind decisions. Link summaries to underlying information.
+
+**Design for accidental discovery**  
+Create opportunities to encounter unexpected knowledge through cross-team demos, browsable resources and informal conversations.
+
+**Make use of each other's discoveries**  
+Make it easy to recommend resources, highlight learnings and connect related information.
+
+**Create shared context**  
+Make room for knowledge sharing that isn't solely focused on immediate deliverables.
+
+**Protect people's attention**  
+Consider the collective attentional cost of communication. Distinguish between information that is available and information that requires attention.
+
+**Make responsibility explicit**  
+Where something requires action, make ownership clear.
+
+**Design for maintenance**  
+Make information easy to update, not just create.
+
+**Observe actual behaviour**  
+Watch how people share and find information, where they encounter friction and where they rely on personal connections to compensate for shortcomings in the system.
+
+Rather than expecting people to adapt their behaviour to our information systems, we can design information systems around the behaviours we want to enable.
+
+The goal isn't to maximize information consumption, but to help the right information receive the right attention.
 
 
 quote sources:
-reinventing organizations
-stanley mcchrystal - team of teams
-amy edmondson, the fearless organization
+Frederic Laloux – Reinventing Organizations
+Stanley McChrystal et al. – Team of Teams
+Amy Edmondson – The Fearless Organization
+Chris Hayes – The Sirens' Call
+Ed Catmull – Creativity, Inc.
+Melvin Conway – How Do Committees Invent?
+Art Fry – 3M, A Century of Innovation
 
 ---
 
@@ -2085,7 +2285,7 @@ my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b2
 > - [Say What You Mean](https://www.orenjaysofer.com/book)
 > - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/)
 >
-> **[free flow of information](#free-flow-of-information)**
+> **blalbadesigning for information flow old**
 > - [team of teams - book summary](https://readingraphics.com/book-summary-team-of-teams/)
 > - [team of teams - key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 > - [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)

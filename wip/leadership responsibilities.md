@@ -72,7 +72,7 @@ Leaders give people a clear sense of where they are going and why. With directio
 The strongest leaders do not make themselves indispensable. They develop the confidence, judgment, and leadership capacity of the people around them.
 > The goal of leadership is to produce more leaders, not followers.
 
-.. for one simple reason: the alternative simply doesn't scale very well (more about this here: [[free flow of information]])
+.. for one simple reason: the alternative simply doesn't scale very well (more about this here: [[blalbadesigning for information flow old]])
 
 ---
 

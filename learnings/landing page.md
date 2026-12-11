@@ -12,7 +12,7 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > → [[feeling safe and trusted]]
 > 
 > **Shared understanding:** why autonomy needs context.
-> → [[free flow of information]]
+> → [[blalbadesigning for information flow old]]
 >
 > **Workflow design:** ways of working have a user experience.
 > → [[developer user experience]]

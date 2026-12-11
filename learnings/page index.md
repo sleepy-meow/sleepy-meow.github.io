@@ -37,7 +37,7 @@
 [[conflict avoidance]] !!
 
 # breaking down silos
-[[free flow of information]] !!
+[[designing for  information flow]] !!
 [[rigid teams vs teaming]] !!
 
 # other things

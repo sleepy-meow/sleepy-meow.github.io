@@ -462,18 +462,42 @@
       "name": "breaking down silos",
       "files": [
         {
-          "name": "free flow of information",
-          "path": "learnings/free flow of information.md",
+          "name": "designing for  information flow",
+          "path": "learnings/designing for  information flow.md",
           "tags": [],
           "headings": [
             {
-              "title": "A team of teams"
+              "title": "a team of teams"
             },
             {
               "title": "shared consciousness: autonomy requires context"
             },
             {
-              "title": "shared information bias"
+              "title": "barriers to information sharing"
+            },
+            {
+              "title": "the common information effect"
+            },
+            {
+              "title": "the UX of information sharing",
+              "sub": [
+                "accessibility vs discoverability",
+                "cross-pollination of ideas"
+              ]
+            },
+            {
+              "title": "attention is a limited resource",
+              "sub": [
+                "voluntary vs involuntary attention",
+                "who decides what's relevant?",
+                "leveraging collective intelligence"
+              ]
+            },
+            {
+              "title": "shared attention shapes culture"
+            },
+            {
+              "title": "designing for information flow"
             }
           ],
           "done": true

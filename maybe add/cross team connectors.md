@@ -14,7 +14,7 @@ In an environment that doesn't support them, they may be seen as unfocused, or a
 
 McChrystal's Task Force rebuilt itself on two things, and connectors are the second:
 
-- **transparency** - everyone can see the whole picture (their daily O&I brief, the open floor). See [[free flow of information]].
+- **transparency** - everyone can see the whole picture (their daily O&I brief, the open floor). See [[blalbadesigning for information flow old]].
 - **strong lateral ties** - relationships *between* teams, built deliberately through embedding and liaison programs.
 
 > What on the surface seemed like an inefficient use of time in fact laid the foundation for our adaptability.

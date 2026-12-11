@@ -31,6 +31,8 @@ This also matters when designing products for diverse audiences. The more divers
 
 This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
 
+> [!EXAMPLE] [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
+
 A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
 
 > story

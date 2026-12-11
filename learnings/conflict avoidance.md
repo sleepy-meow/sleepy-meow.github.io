@@ -61,6 +61,7 @@ Owning a mistake and repairing it can give people evidence that a difficult mome
 
 > [!TIP] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) (many useful things about tough conversations at work)
 
+> [!EXAMPLE] [conflict resolution - reinventing organizations wiki](https://reinventingorganizationswiki.com/en/theory/conflict-resolution/)
 # footer
 quote sources:
 brene brown, dare to lead

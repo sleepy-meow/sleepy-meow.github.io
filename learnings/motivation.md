@@ -43,17 +43,31 @@ Sometimes processes introduced to help people get things done end up removing th
 ![[Pasted image 20260827141138.png|315]]
 
 Someone may enjoy solving difficult problems but spend much of their day waiting for approvals, switching between tasks, or trying to establish what they're supposed to be solving.
+## group flow
 
-From this perspective, motivation is also a [developer user experience](#developer-user-experience) problem.
-%%
-Some conditions that make flow more likely:
+Flow can also emerge through collaboration. Think of a conversation where ideas build on each other almost effortlessly, or a collaborative problem-solving session where people lose track of time and arrive somewhere none of them could have anticipated individually.
 
-- a clear enough goal to work toward
-- being able to tell how we're doing
-- a challenge that engages our skills without overwhelming us
-- uninterrupted time
-- room to experiment and adjust
-%%
+Group flow isn't simply several people experiencing individual flow at the same time. It emerges through their interactions. Some conditions:
+
+**Shared horizon**
+a clear, team-level common goal, which is internalized by all members of the team
+
+**Ownership**
+ability to take meaningful responsibility for a piece of the whole 
+
+**Autonomy**
+the absence of coercion (move, adapt, improvise without needing permission)
+
+**Constant communication**
+when everyone is fully engaged and deep listening, when focused on the natural progress emerging from members’ work, not on meeting a deadline set by management.
+
+**Equal participation**
+when all participants play an equal role in the collective creation of the final performance.
+
+Many of these conditions are also conditions for psychological safety and effective collaboration.
+
+> [!EXAMPLE] [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
+
 # seeing that our work makes a difference
 
 > Our bosses telling us how important our work is, is nowhere near as powerful as us getting to see it ourselves. 
@@ -116,6 +130,8 @@ We won't always be able to make work interesting or meaningful for everyone. But
 > [!TIP] mihaly csikszentmihalyi - flow
 
 > [!TIP] simon sinek - leaders eat last
+
+> [!TIP] daniel coyle - flourish
 
 > [!TIP] peter block & peter koestenbaum - confronting our freedom
 

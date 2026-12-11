@@ -111,6 +111,8 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 > We can't ask the people we're protecting to be braver than we're willing to be.
 
+> [!EXAMPLE] [psychological bravery](https://psychsafety.com/psychological-bravery/)
+
 ![[Pasted image 20261203211720.png]]
 
 

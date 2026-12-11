@@ -1233,8 +1233,10 @@ Anonymous upwards feedback can be useful as a signal that would otherwise never 
 
 When the person giving feedback holds more power than the recipient, the balance of risks is different. Anonymity may offer less necessary protection while making it harder for the recipient to understand and discuss the assessment.
 
+%%
 > good leaders should aspire to have their fingerprints all over hard decisions
 
+%%
 
 
 

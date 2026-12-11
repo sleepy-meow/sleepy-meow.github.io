@@ -499,6 +499,12 @@
     color: color-mix(in srgb, var(--faint) 60%, var(--muted));
   }
   .md .dim-line a:hover { color: var(--muted); }
+  /* …but on the landing page its links stand out: heading-bright, and full
+     link colour on hover. */
+  .md .welcome .dim-line a,
+  .md .welcome .dim-line a :is(strong, em) { color: var(--heading); }
+  .md .welcome .dim-line a:hover,
+  .md .welcome .dim-line a:hover :is(strong, em) { color: var(--accent); }
   /* "&&": smaller too. */
   .md .small-line { font-size: .85em; }
   .md code {

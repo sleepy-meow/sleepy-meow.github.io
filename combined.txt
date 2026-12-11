@@ -15,8 +15,8 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > **Psychological safety:** the hidden cost of a quiet room.
 > → [feeling safe and trusted](#feeling-safe-and-trusted)
 > 
-> **Shared understanding:** why autonomy needs context.
-> → blalbadesigning for information flow old
+> **Collective intelligence:** making use of what we collectively know.
+> → [designing for  information flow](#designing-for-information-flow)
 >
 > **Workflow design:** ways of working have a user experience.
 > → [developer user experience](#developer-user-experience)
@@ -1594,11 +1594,8 @@ Information doesn't necessarily flow freely just because channels for sharing it
 **Lack of psychological safety**  
 Sharing information may mean exposing mistakes, raising uncomfortable issues or challenging someone's judgment.
 
-**Not knowing what's relevant to others**  
-We can't always anticipate who might benefit from something we know.
-
-**The curse of knowledge**  
-We assume others already know what we know.
+**Assumptions about relevance**  
+We assume others already know what we know, or fail to recognize who might benefit from it.
 
 **Organizational silos**  
 People lack natural points of contact outside their immediate team.
@@ -1609,14 +1606,8 @@ People feel they need approval to share information, or that it's someone else's
 **The cost of sharing**  
 Information goes unshared if it takes too much effort to document or present.
 
-**Power and status**  
-Sharing information can come at a perceived personal cost when exclusive knowledge is a source of influence or job security.
-
-**Local incentives**  
-Helping others can feel like a distraction when people are rewarded primarily for their own team's output.
-
-**Loss of context through filtering**  
-Details, uncertainty and conflicting perspectives can disappear as information travels through layers of hierarchy.
+**Misaligned incentives**  
+Sharing knowledge may come at a personal cost if people are rewarded for individual or team performance, or if exclusive knowledge is a source of influence.
 
 Rather than asking people to communicate more, it can be useful to ask what makes communicating difficult, costly or risky in the first place.
 
@@ -1746,31 +1737,19 @@ Different problems require different interventions.
 Where confidentiality isn't necessary, make information accessible without requiring people to justify why they need it.
 
 **Reduce the cost of sharing**  
-Make it easy to share observations, unfinished ideas and learnings within existing workflows.
+Make information easy to share, create and maintain within existing workflows, without requiring excessive polish.
 
 **Design around information needs**  
 Organize knowledge around how people use it, not just who produces it.
 
 **Preserve context**  
-Document the reasoning, assumptions and uncertainties behind decisions. Link summaries to underlying information.
+Capture the reasoning, assumptions and uncertainties behind decisions. Link summaries to underlying information.
 
-**Design for accidental discovery**  
-Create opportunities to encounter unexpected knowledge through cross-team demos, browsable resources and informal conversations.
-
-**Make use of each other's discoveries**  
-Make it easy to recommend resources, highlight learnings and connect related information.
-
-**Create shared context**  
-Make room for knowledge sharing that isn't solely focused on immediate deliverables.
+**Design for cross-pollination**  
+Create opportunities for accidental discovery, shared learning and connections across teams, through browsable resources, informal conversations and cross-team demos.
 
 **Protect people's attention**  
-Consider the collective attentional cost of communication. Distinguish between information that is available and information that requires attention.
-
-**Make responsibility explicit**  
-Where something requires action, make ownership clear.
-
-**Design for maintenance**  
-Make information easy to update, not just create.
+Consider the collective attentional cost of communication. Distinguish between information that is available and information that requires attention or action. Make responsibility explicit where action is needed.
 
 **Observe actual behaviour**  
 Watch how people share and find information, where they encounter friction and where they rely on personal connections to compensate for shortcomings in the system.

@@ -11,8 +11,8 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > **Psychological safety:** the hidden cost of a quiet room.
 > → [[feeling safe and trusted]]
 > 
-> **Shared understanding:** why autonomy needs context.
-> → [[blalbadesigning for information flow old]]
+> **Collective intelligence:** making use of what we collectively know.
+> → [[designing for  information flow]]
 >
 > **Workflow design:** ways of working have a user experience.
 > → [[developer user experience]]

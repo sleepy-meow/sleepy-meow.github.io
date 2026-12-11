@@ -1,12 +1,11 @@
 > *"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."*
 
-A collection of learnings about *culture, collaboration, and what creative environments need to thrive*. 
-
-Many of these ideas and practical tools are useful for anyone who wants to make their environment a little clearer, safer, and easier to work in. 
+A collection of ideas, learnings, and practical tools about *culture, collaboration, and what creative environments need to thrive*. 
 .
 
 > [!QUOTE] who is this page for?
-> small teams and people who may not necessarily be leads themselves
+> Anyone who wants to make their environment a little clearer, safer, and easier to work in, regardless of their job title.
+
 
 > [!tip|wand] Some favourites to start with
 > **Psychological safety:** the hidden cost of a quiet room.

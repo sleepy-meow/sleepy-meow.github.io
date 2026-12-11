@@ -60,7 +60,6 @@ Helping them communicate better may improve their relationship without resolving
 
 Being responsible for improving an outcome is different from being in control of that outcome. Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
 
-
 # what would make this behaviour make sense?
 
 Rather than starting with what's wrong with someone, it can be useful to ask:

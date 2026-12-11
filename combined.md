@@ -322,15 +322,13 @@ People often carry assumptions about when it is and isn't safe to speak up at wo
 - Don't challenge the boss publicly without discussing it privately first.
 - Speaking up has career consequences.
 
-_Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work._
-
-Simply telling people that their input is welcome may not be enough. People need experiences that demonstrate that these rules no longer apply.
+&&*Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work.*
 
 A good starting point is to make sure we're not inadvertently reinforcing these assumptions. Every response to someone speaking up is an opportunity to either reinforce or challenge these unwritten rules.
 
 #### simple everyday behaviours
 
-**Model openness**
+**Modeling openness**
 Acknowledging that you are a fallible human being gives others permission to do the same:
 
 _"I don't know."_
@@ -338,24 +336,24 @@ _"I need help."_
 _"I made a mistake."_
 _"I'm sorry."_
 
-**Show curiosity**
-Ask questions with a genuine interest in the answer:
+**Showing curiosity**
+Asking questions with a genuine interest in the answer:
 
 _"What am I missing?"_
 _"What are you up against?"_
 _"What can I do to help?"_
 
-**Be the second voice**
-When someone raises a concern you share, say so. A simple "I noticed that too" can break the impression that they are alone.
+**Being the second voice**
+Saying so when someone raises a concern you share. A simple "I noticed that too" can break the impression that they are alone.
 
-**Share unfinished thinking**
+**Sharing unfinished thinking**
 Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
 
-**Build connections and share context**
-Maintain relationships across teams and make important discussions and decisions accessible to the people affected.
+**Building connections and sharing context**
+Maintaining relationships across teams and making important discussions and decisions accessible to the people affected.
 
-**Make disagreement ordinary**
-Demonstrate that people can disagree about ideas without it affecting their relationships, or require special courage or preparation. (see [conflict avoidance](#conflict-avoidance))
+**Making disagreement ordinary**
+Demonstrating that people can disagree about ideas without it affecting their relationships or requiring special courage or preparation. (see [conflict avoidance](#conflict-avoidance))
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
@@ -365,44 +363,44 @@ Everyone can contribute to psychological safety, but not everyone has the same p
 
 ##### making it safe to speak up
 
-**Respond well**
-Thank the person, stay curious, and understand what they are seeing before evaluating whether they are right.
+**Responding well**
+Thanking the person, staying curious, and understanding what they are seeing before evaluating whether they are right.
 
-**Protect the messenger**
-Make sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
+**Protecting the messenger**
+Making sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
 
-**Treat mistakes and bad news as information first**
-Understand what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
+**Treating mistakes and bad news as information first**
+Understanding what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
 
-**Apply standards consistently**
-Address contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
+**Applying standards consistently**
+Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
 
-**Own your mistakes**
-Acknowledge when you were wrong or handled something badly, and repair what can be repaired.
+**Owning your mistakes**
+Acknowledging when you were wrong or handled something badly, and repairing what can be repaired.
 
 ##### making it easy to participate
 
-**Invite input before decisions are final**
-Ask specific questions and make space for less senior and less outspoken people before the most powerful voices shape the discussion.
+**Inviting input before decisions are final**
+Asking specific questions and making space for less senior and less outspoken people before the most powerful voices shape the discussion.
 
-**Lower the bar for participation**
-Welcome rough ideas, incomplete questions, and concerns without ready-made solutions.
+**Lowering the bar for participation**
+Welcoming rough ideas, incomplete questions, and concerns without ready-made solutions.
 
-**Build regular opportunities for input**
-Don't rely on people finding the courage or the right moment to raise something. Make participation a routine part of the work.
+**Building regular opportunities for input**
+Not relying on people finding the courage or the right moment to raise something, but making participation a routine part of the work.
 
-**Reduce ambiguity**
-Clarify expectations, priorities, constraints, and decision rights. Explain what is open for discussion and what isn't.
+**Reducing ambiguity**
+Clarifying expectations, priorities, constraints, and decision rights, and explaining what is open for discussion and what isn't.
 
 ##### making participation worthwhile
 
-**Follow up**
-Let people know what happened to their input. Even when no action is taken, explain the reasoning.
+**Following up**
+Letting people know what happened to their input, and explaining the reasoning even when no action is taken.
 
-**Be willing to change your mind**
+**Being willing to change your mind**
 Inviting input is more meaningful when people can see that it sometimes changes decisions.
 
-**Explain the purpose and nature of the work**
+**Explaining the purpose and nature of the work**
 What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
 
 #### making safety predictable
@@ -453,40 +451,40 @@ People often set the bar too high for how polished, certain, senior, or importan
 
 #### things that help
 
-**lower the bar on polish and certainty**
-Explicitly welcome half-formed ideas, rough drafts, and observations without ready-made solutions.
-Model unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
+**lowering the bar on polish and certainty**
+Explicitly welcoming half-formed ideas, rough drafts, and observations without ready-made solutions.
+Modeling unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
 
-**lower the bar on standing**
-Explicitly invite perspectives from people whose voices might otherwise go unheard.
+**lowering the bar on standing**
+Explicitly inviting perspectives from people whose voices might otherwise go unheard.
 "I'd especially like to hear from the people closest to the problem."
 
-**lower the bar on bravery**
-Don't make people fight for airtime.
-- Round-robin: give everyone an opportunity to speak, with permission to pass.
-- Think-pair-share: discuss in pairs or small groups before sharing with everyone.
-- Write before speaking: use silent brainstorming or shared documents to reduce performance pressure and the influence of whoever speaks first.
+**lowering the bar on bravery**
+Not making people fight for airtime.
+- Round-robin: giving everyone an opportunity to speak, with permission to pass.
+- Think-pair-share: discussing in pairs or small groups before sharing with everyone.
+- Writing before speaking: using silent brainstorming or shared documents to reduce performance pressure and the influence of whoever speaks first.
 
-**lower the bar on exposure**
-Offer anonymous channels where appropriate.
-Accept input asynchronously through chat, DMs, or document comments, not just live in meetings.
+**lowering the bar on exposure**
+Offering anonymous channels where appropriate.
+Accepting input asynchronously through chat, DMs, or document comments, not just live in meetings.
 
-**lower the bar on the question itself**
+**lowering the bar on the question itself**
 "What's one thing that didn't work this sprint?" is easier to answer than "Any feedback?"
 "What would have to be true for this to fail?" makes identifying risks part of the task rather than an act of disloyalty.
 
 See also [how to ask the right questions](#how-to-ask-the-right-questions).
 
-**lower the bar on understanding**
-Use plain language and concrete examples. Don't make people demonstrate mastery of the vocabulary before they're allowed to question the idea.
+**lowering the bar on understanding**
+Using plain language and concrete examples, and not making people demonstrate mastery of the vocabulary before they're allowed to question the idea.
 
-**make participation routine, not exceptional**
-Create recurring opportunities for input, such as retrospectives and Q&As. Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
+**making participation routine, not exceptional**
+Creating recurring opportunities for input, such as retrospectives and Q&As. Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
 
 #### keeping it worth participating
-- Separate idea generation from evaluation.
-- Listen without interrupting, multitasking, or immediately picking apart someone's contribution.
-- Follow up on input, even when the decision is not to act on it.
+- Separating idea generation from evaluation.
+- Listening without interrupting, multitasking, or immediately picking apart someone's contribution.
+- Following up on input, even when the decision is not to act on it.
 
 Inviting input and repeatedly ignoring it teaches people that participation is pointless.
 
@@ -925,20 +923,20 @@ Advice must be taken seriously, but it's only advice. Advice does not give someo
 
 #### how to do it
 
-1. **Define the decision.**  
-   Explain the problem, what you’re considering, and the constraints. Be clear about what is within your authority.
+1. **Defining the decision.**  
+   Explaining the problem, what you’re considering, and the constraints, and being clear about what is within your authority.
 
-2. **Seek advice while it can still change your thinking.**  
-   Ask affected people and people with relevant expertise. Include perspectives that could reveal something you’ve missed.
+2. **Seeking advice while it can still change your thinking.**  
+   Asking affected people and people with relevant expertise, and including perspectives that could reveal something you’ve missed.
 
-3. **Weigh the advice and decide.**  
-   When advice conflicts, understand the different concerns and trade-offs. You don’t need everyone to agree, but you should be able to explain why you chose one option over another.
+3. **Weighing the advice and deciding.**  
+   Understanding the different concerns and trade-offs when advice conflicts. You don’t need everyone to agree, but you should be able to explain why you chose one option over another.
 
-4. **Communicate the decision and its reasoning.**  
-   Tell affected people what will happen and why. Explain how significant concerns were considered, especially when you chose against the advice given. Preserve useful context in a [decision log](#logging-decisions).
+4. **Communicating the decision and its reasoning.**  
+   Telling affected people what will happen and why, and explaining how significant concerns were considered, especially when you chose against the advice given. Preserving useful context in a [decision log](#logging-decisions).
 
-5. **Follow through and revisit when needed.**  
-   Check the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
+5. **Following through and revisiting when needed.**  
+   Checking the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
 
 ###### further reading
 > [!EXAMPLE] [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)

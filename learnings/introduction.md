@@ -10,6 +10,8 @@ It's not always obvious where to look for help in developing these skills. The i
 
 Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
 
+Of course, much of this can't be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give us a better starting point for learning through experience.
+
 %%
 > story
 > Take *The Fearless Organization* by Amy Edmondson. 
@@ -20,15 +22,15 @@ Most of these skills aren’t exclusive to any job title, or even limited to the
 
 %%
 
-%%
+
 > story
-> A lot of the tech art job is about understanding what's getting in the way of people doing their best work, and figuring out how to make things a little easier for them.
+> A lot of the tech art job is about understanding what's getting in the way of people doing their best work.
 > 
 > Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
 > 
-> That's what got me curious about culture in the first place.
+> it also turned out that culture is a fascinating topic in itself
 
-%%
+
 # footer
 quote sources:
 simon sinek, leaders eat last

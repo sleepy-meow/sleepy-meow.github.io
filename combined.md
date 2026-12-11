@@ -4,21 +4,26 @@
 
 > *"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."*
 
-A ~~small~~ collection of learnings about *culture, collaboration, and about what creative environments need to thrive*. 
+A collection of learnings about *culture, collaboration, and what creative environments need to thrive*. 
 
 Many of these ideas and practical tools are useful for anyone who wants to make their environment a little clearer, safer, and easier to work in. 
+.
 
-Pick one from the sidebar to start reading!
+> [!QUOTE] who is this page for?
+> small teams and people who may not necessarily be leads themselves
 
+> [!tip|wand] Some favourites to start with
+> **Psychological safety:** creating conditions for people to contribute.
+> → [feeling safe and trusted](#feeling-safe-and-trusted)
+>
+> **Ways of working:** making collaboration and processes work better.
+> → [developer user experience](#developer-user-experience)
+>
+> **Understanding behaviour:** looking beyond our initial interpretations.
+> → [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
 
-
-
-
-
-*i read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make the useful bits easier to find.
--- laura*
-
-disclaimer: it's a work in progress, and probably always will be. different perspectives, missing pieces, and reading recommendations are always welcome
+.
+&i read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make the useful bits easier to find. It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome --laura
 
 ---
 
@@ -66,30 +71,20 @@ disclaimer: it's a work in progress, and probably always will be. different pers
 
 ### introduction
 
-*"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable, practiceable skills.
+*"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
 
 
 It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to put them into practice.
 
 > There's an entire section in the bookstore called self-help, but there's no section called help others.
 
-Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring-looking book covers.
+Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
 
-One good example would be *The Fearless Organization* by Amy Edmondson. 
 
-I'd bet that many people who aren't actively interested in organizational psychology wouldn't see much reason to pick it up. Yet it's helped me make sense of how the world works in ways few other books have.
 
-It makes me wonder how much useful knowledge we miss simply because we don't think of it as belonging to our field.
 
-> story
-> A lot of the tech art job is about understanding what's getting in the way of people doing their best work, and figuring out how to make things a little easier for them.
-> 
-> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
-> 
-> Somehow, I've found culture to be an endlessly fascinating topic, especially how seemingly small things in our everyday interactions can shape what we're collectively capable of.
 quote sources:
 simon sinek, leaders eat last
-brene brown, dare to lead
 
 ---
 
@@ -686,8 +681,6 @@ Learning about cognitive biases can help identify where our own reasoning might 
 > [!quote|anchor]+ anchoring bias
 > a psychological phenomenon in which an individual's judgments or decisions are influenced by a reference point or "anchor" which can be completely irrelevant.
 >
-> > [!example]- examples
-> > the first opinion stated in a meeting influences others' perception
 
 > [!quote|escalator-up]+ escalation of commitment
 > an individual or group facing increasingly negative outcomes from a decision, action, or investment nevertheless continue the behavior instead of altering course.
@@ -698,9 +691,6 @@ Learning about cognitive biases can help identify where our own reasoning might 
 > [!quote|hierarchy]+ authority bias
 > An individual is more influenced by the opinion of an authority figure, believing their views to be more credible, and hence place greater emphasis on the authority figure's viewpoint and are more likely to obey them.
 
-> [!quote|sun]+ halo effect
-> ..affects the way people interpret the information about someone with whom they have formed a positive perception.
-
 > [!quote|bed]+ status quo bias
 > a preference for the maintenance of one's existing state of affairs / inaction
 
@@ -710,12 +700,8 @@ Learning about cognitive biases can help identify where our own reasoning might 
 > relevant symptom: lack of dissent/diversity of perspectives
 >
 
-
 > [!quote|run]+ action bias
 > favoring action over inaction, even when there is no indication that doing so would point towards a better result.
-
-> [!quote|click]+ default effect
-> the tendency to generally accept the default option
 
 > [!quote|users]+ social proof
 > Social proof is used in ambiguous social situations where people are unable to determine the appropriate mode of behavior, and is driven by the assumption that the surrounding people possess more knowledge about the current situation.
@@ -726,23 +712,14 @@ Learning about cognitive biases can help identify where our own reasoning might 
 > [!quote|wand]+ illusory truth effect
 > the tendency to believe false information to be correct after repeated exposure.
 
-> [!quote|clock]+ availability heuristic
-> a bias toward recently acquired information - i.e. the notion that, if something can be recalled, it must be important, or at least more important than alternative solutions not as readily recalled
-
 > [!quote|mountain]+ construal level theory (psychological distance)
 > the relation between psychological distance and the extent to which people's thinking is abstract or concrete
 
 > [!quote|edit]+ response bias
 > a wide range of tendencies for participants to respond inaccurately or falsely to questions, and can have a large impact on the validity of questionnaires or surveys.
 
-> [!quote|chart-line]+ negativity bias
-> we tend to pay more attention to negative than positive things
-
 > [!quote|mist]+ diffusion of responsibility
 > (bystander effect)
-
-> [!quote|arrow-forward-up]+ shared information bias
-> when individuals make decisions as part of a group, there is a tendency to exhibit a bias towards discussing shared information, as opposed to unshared information.
 
 #### cognitive biases & AI
 LLMs tend to tell us what we want to hear, and can construct convincing explanations around our assumptions, creating a feedback loop that reinforces our existing biases.

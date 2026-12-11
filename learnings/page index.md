@@ -43,7 +43,7 @@
 # other things
 [[people are doing the best they can with what they have]] !! <3
 [[hope is not an emotion]] !! ?
-[[leadership approaches]] !! ?
+%%[[leadership approaches]] !! ? %%
 [[motivation]] !!
 [[some pitfalls]] !!
 

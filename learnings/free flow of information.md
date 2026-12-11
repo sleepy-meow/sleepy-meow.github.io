@@ -1,22 +1,17 @@
 > Free flow of information is a fundamental prerequisite for self-managing organizations.
 
 
-Freely sharing information helps to build and maintain trust. It signals that people are treated as capable, trusted adults, which increases psychological safety. This boosts engagement, ownership, and intrinsic motivation.
+Freely sharing information helps to build and maintain trust. It signals that people are treated as capable, trusted adults, which increases psychological safety, boosts engagement, ownership and intrinsic motivation, reduces single points of failure and reinventing the wheel etc.
 
-Some other benefits include:
+Some other benefits:
 - **decision quality** - pooling information across members leads to more optimal decisions
 - **decision speed** - raw data is useful, curated data is slow and loses context
 - **innovation through unexpected connections** - Ideas often emerge when information from one domain meets a person working in another. 
 - **accountability** - Transparency makes it easier for people to hold themselves and each other accountable, because actions and reasoning are visible.
 
-Helps avoid
-- single points of failure
-- reinventing the wheel
-
 %%
-> story
-> "i know this solution i'm working on must exist somewhere in the company, i just don't know who to ask"
-
+todo add chapter
+# "barriers to information sharing"
 %%
 # A team of teams
 In the book Team of Teams, stanley mcchrystal argues how one of the limiting factors of hierarchical communication and decision making structures is individual brain capacity.

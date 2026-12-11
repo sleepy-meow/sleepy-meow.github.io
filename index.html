@@ -58,7 +58,6 @@
     --story:          #a9a0d6;  /* "> story" quotes            */
     --emph:           #cbad8b;  /* **bold** and *italic*      */
     --orange:         #e0ab7c;  /* **bold** inside a fence    */
-    --pink:           #e08fb4;  /* "!!!" pages in the nav     */
     --highlight:      rgba(232, 190, 106, .30);
 
     /* sidebar chrome */
@@ -108,7 +107,6 @@
       --story:          #6a5aa8;
       --emph:           #9a5d24;
       --orange:         #9a5d24;
-      --pink:           #b04a78;
       --highlight:      rgba(232, 190, 106, .50);
 
       --nav:            #4c4460;
@@ -229,16 +227,8 @@
     overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   }
   nav a:hover { background: var(--panel); color: var(--text); }
-  /* Pages marked "!!!" in the page index - highlights, called out in pink. */
-  nav a.star { color: var(--pink); }
-  nav a.star:hover { color: var(--pink); }
-  /* Pages marked "<3" in the page index - a little brighter than the rest.
-     Before .draft and .active, so a "?" or the selected page still wins. */
-  nav a.fav { color: color-mix(in srgb, var(--nav) 25%, var(--heading)); }
-  nav a.fav:hover { color: var(--heading); }
   /* Pages marked "?" in the page index - grey, whatever else they're marked.
-     Listed after .star so the "?" wins, and before .active so a selected
-     draft still highlights normally. */
+     Listed before .active so a selected draft still highlights normally. */
   nav a.draft { color: var(--nav-draft); }
   nav a.draft:hover { color: var(--muted); }
   nav a.active {
@@ -277,8 +267,7 @@
   .welcome p:has(a[href$="combined.txt"]) { font-size: .85em; margin-top: 3em; }
   .welcome p:has(a[href$="combined.txt"]) a:hover { color: var(--muted); }
 
-  /* Landing page table of contents - built from the manifest, collapsed by
-     default. Follows the sidebar's WIP switch. */
+  /* The landing page's collapsible page-summaries box. */
   .toc {
     margin-top: 2.5em;
     border: 1px solid var(--border); border-radius: var(--radius);
@@ -296,7 +285,7 @@
     -webkit-mask: var(--tri); mask: var(--tri);
     opacity: .7; transition: transform .14s;
   }
-  .toc[open] > summary::before, .toc-sec[open] > summary::before {
+  .toc[open] > summary::before {
     transform: rotate(90deg);
   }
   .toc > summary:hover { background: var(--panel); }
@@ -308,11 +297,8 @@
     display: block; padding: 3px 0; text-decoration: none; color: var(--text);
   }
   .toc li a:hover { color: var(--accent-hover); }
-  .toc li a.star { color: var(--pink); }
-  .toc li a.draft { color: var(--nav-draft); }
-  /* The annotated table of contents - a rendered note in a second box. Its
+  /* The annotated table of contents - a rendered note in the box. Its
      headings are category labels (sidebar style), not page headings. */
-  .toc + .toc { margin-top: 10px; }
   /* Landing-note content after its "# below tables" marker. */
   .welcome-after { margin-top: 2.5em; }
   /* …in a darker, quieter tone - text, quote bar and links alike. */
@@ -356,31 +342,15 @@
      screen, as the note's own headings are. */
   .toc-annotated .toc-title { display: inline-block; }
   .toc-annotated .toc-title::first-letter { text-transform: uppercase; }
+  /* The heading font's line box has uneven room above and below the letters,
+     so equal padding still reads off-centre. Trim the title to its cap height and baseline, then pad the
+     box back to its old height - the letters land in the true middle. */
+  @supports (text-box: trim-both cap alphabetic) {
+    .toc-annotated .toc-title { text-box: trim-both cap alphabetic; }
+    .toc-annotated > summary { padding-block: .8em; }
+  }
   .md .toc-annotated strong a { color: var(--heading); text-decoration: none; }
   .md .toc-annotated strong a:hover { color: var(--accent-hover); }
-  /* A page's own sections, indented beneath it. */
-  .toc .toc-sections {
-    margin: 0 0 6px 2px; padding-left: 12px;
-    border-left: 1px solid var(--border);
-  }
-  .toc .toc-sections a { padding: 1px 0; font-size: .85em; color: var(--muted); }
-  .toc .toc-sections a:hover { color: var(--accent-hover); }
-  /* A section with sub-headings is a collapsed <details>: the arrow toggles
-     them, the title is still a link. Sections without any are indented to
-     line up with the titles beside an arrow. */
-  .toc-sec > summary {
-    list-style: none; display: flex; align-items: center; gap: 6px;
-    cursor: pointer; user-select: none; color: var(--faint); font-size: .85em;
-  }
-  .toc-sec > summary::-webkit-details-marker { display: none; }
-  .toc-sec > summary::before { width: .45em; height: .65em; }
-  .toc-sec > summary:hover { color: var(--muted); }
-  .toc-sec > summary:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--ring); border-radius: var(--radius-s); }
-  .toc .toc-sec > summary a { flex: 1 1 auto; font-size: 1em; }
-  .toc .toc-sections li.toc-leaf > a { padding-left: calc(.45em + 6px); }
-  /* The sub-headings, one step further in and quieter. */
-  .toc .toc-sub { margin: 0 0 4px calc(.85em * .45 + 6px); padding-left: 12px; }
-  .toc .toc-sub a { font-size: .8em; color: var(--faint); }
 
   /* ---------- Rendered markdown ---------- */
   /* Note headings, the page title and callout titles share the heading face.
@@ -524,6 +494,11 @@
   /* A quote whose first line is "story" (see markStories): its own colour. */
   .md blockquote.story { border-left-color: var(--story); }
   .md blockquote.story :is(p, li, strong, em) { color: var(--story); }
+  /* A line starting with "&" (see the preprocess hook): darker, quieter text. */
+  .md .dim-line, .md .dim-line :is(strong, em, a) {
+    color: color-mix(in srgb, var(--faint) 60%, var(--muted));
+  }
+  .md .dim-line a:hover { color: var(--muted); }
   .md code {
     background: var(--code-bg); padding: .15em .4em;
     border-radius: var(--radius-s); font-size: .88em;
@@ -787,8 +762,7 @@
       ['--accent-hover',  'Links (hover)'],
       ['--quote',         'Quotes'],
       ['--emph',          'Bold / italic'],
-      ['--orange',        'Bold in code'],
-      ['--pink',          '"!!!" pages']
+      ['--orange',        'Bold in code']
     ]],
     ['Sidebar', [
       ['--nav',                'Link'],
@@ -1481,12 +1455,6 @@ function slugify(text) {
     .replace(/^-+|-+$/g, '');
 }
 
-// A section of a note is routed as "#note:heading" - both parts slugified.
-// Note slugs never contain ":", so the first one splits them.
-function headingRoute(path, heading) {
-  return '#' + encodeURIComponent(slugFor(path)) + ':' + encodeURIComponent(slugify(heading));
-}
-
 // The reverse: find the note a hash route points at. Slugifying the route too
 // means the old links ("#learnings/some note.md") still resolve.
 function pathForSlug(slug) {
@@ -1501,6 +1469,28 @@ marked.setOptions({
   breaks: true,   /* Obsidian treats a single newline as a line break */
   gfm: true
 });
+
+// A line starting with "&" is a quieter aside: the "&" is dropped and the rest
+// of the line is shown in darker text. A line that is just "." becomes an
+// empty line - a gap markdown wouldn't otherwise keep. Both work inside quotes
+// and callouts too ("> & …", "> ."). Lines in code fences and HTML entities
+// ("&nbsp;") are left alone.
+marked.use({ hooks: { preprocess(md) {
+  let fence = null;
+  return md.split('\n').map(ln => {
+    const f = /^\s*(```|~~~)/.exec(ln);
+    if (f) {
+      if (!fence) fence = f[1];
+      else if (f[1] === fence) fence = null;
+      return ln;
+    }
+    if (fence) return ln;
+    const dot = /^([ \t]*(?:>[ \t]*)*)\.[ \t]*$/.exec(ln);
+    if (dot) return dot[1] + '&nbsp;';
+    return ln.replace(/^([ \t]*(?:>[ \t]*)*)&(?![#\w]+;)[ \t]*(\S.*)$/,
+      '$1<span class="dim-line">$2</span>');
+  }).join('\n');
+} } });
 
 // Obsidian callout types → { hue, lucide-style icon path(s), default label }.
 // Icons are 24×24 lucide paths drawn inside a shared <svg>.
@@ -1744,11 +1734,8 @@ function buildNav(folders) {
       const a = document.createElement('a');
       a.href = '#' + encodeURIComponent(slugFor(file.path));
       a.textContent = file.name;
-      // Pages marked "<3" in the page index - shown a little brighter.
-      if (file.heart) a.classList.add('fav');
       a.dataset.path = file.path;
       if (file.draft) a.classList.add('draft');
-      if (file.star) a.classList.add('star');
       a.dataset.tags = (file.tags || []).join(' ');
       a.dataset.search = (folder.name + ' ' + file.name + ' ' + a.dataset.tags).toLowerCase();
       wrap.appendChild(a);
@@ -1773,7 +1760,9 @@ function titleFor(path) {
   return base.replace(/[-_]/g, ' ').trim();
 }
 
-// Scroll to a heading of the loaded note by its slug (see headingRoute).
+// Scroll to a heading of the loaded note by its slug. A section of a note is
+// routed as "#note:heading" - both parts slugified. Note slugs never contain
+// ":", so the first one splits them (see route).
 function scrollToHeading(anchor) {
   const el = anchor && document.getElementById('h-' + anchor);
   if (el) el.scrollIntoView();
@@ -1860,55 +1849,8 @@ function markStories(root) {
   });
 }
 
-// Expandable table of contents for the landing page, mirroring the sidebar's
-// categories. Drafts are left out unless the WIP switch is on. The open state
-// is kept when it's rebuilt (e.g. after flipping the switch).
-function renderToc() {
-  // (Not the page-summaries box, which also has .toc and sits above this one.)
-  const old = content.querySelector('.toc:not(.toc-annotated)');
-  const toc = document.createElement('details');
-  toc.className = 'toc';
-  toc.open = !!(old && old.open);
-  // Sections whose sub-headings were expanded stay expanded across a rebuild.
-  const openSecs = new Set(old ? [...old.querySelectorAll('.toc-sec[open] > summary a')]
-    .map(a => a.getAttribute('href')) : []);
-  // One flat list in sidebar order - a page listed under two categories
-  // appears once.
-  const seen = new Set();
-  const files = manifest.folders.flatMap(folder => folder.files)
-    .filter(f => (showWip || !f.draft) && !seen.has(f.path) && seen.add(f.path));
-  const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
-
-  toc.innerHTML = '<summary>Table of contents</summary>' +
-    '<div class="toc-body"><ul>' + files.map(f => {
-        const cls = [f.draft && 'draft', f.star && 'star'].filter(Boolean).join(' ');
-        const link = (href, text) => '<a href="' + href + '">' + esc(text) + '</a>';
-        // A section with sub-headings is a collapsed <details>: the arrow
-        // toggles them, the title is still a link to the section.
-        const sections = (f.headings || []).map(s => {
-          const href = headingRoute(f.path, s.title);
-          if (!s.sub) return '<li class="toc-leaf">' + link(href, s.title) + '</li>';
-          return '<li><details class="toc-sec"' + (openSecs.has(href) ? ' open' : '') +
-            '><summary>' + link(href, s.title) + '</summary><ul class="toc-sub">' +
-            s.sub.map(h => '<li>' + link(headingRoute(f.path, h), h) + '</li>').join('') +
-            '</ul></details></li>';
-        }).join('');
-        return '<li><a href="#' + encodeURIComponent(slugFor(f.path)) + '"' +
-          (cls ? ' class="' + cls + '"' : '') + '>' + esc(f.name) + '</a>' +
-          (sections ? '<ul class="toc-sections">' + sections + '</ul>' : '') + '</li>';
-      }).join('') + '</ul></div>';
-
-  if (old) old.replaceWith(toc);
-  else {
-    // Above anything the landing note put "below tables" (see showWelcome).
-    const after = content.querySelector('.welcome-after');
-    if (after) after.before(toc);
-    else (content.querySelector('.welcome') || content).appendChild(toc);
-  }
-}
-
-// A second box, above the table of contents: the "annotated table of contents"
-// note, rendered as-is. Its bold page names become links to those pages.
+// A box on the landing page: the "annotated table of contents" note,
+// rendered as-is. Its bold page names become links to those pages.
 const ANNOTATED_NOTE = 'annotated table of contents';
 
 async function renderAnnotated() {
@@ -1955,9 +1897,9 @@ async function renderAnnotated() {
 
   if (old) old.replaceWith(box);
   else {
-    // Above the table of contents.
-    const toc = content.querySelector('.toc:not(.toc-annotated)');
-    if (toc) toc.before(box);
+    // Above anything the landing note put "below tables" (see showWelcome).
+    const after = content.querySelector('.welcome-after');
+    if (after) after.before(box);
     else (content.querySelector('.welcome') || content).appendChild(box);
   }
 }
@@ -1999,7 +1941,6 @@ async function showWelcome() {
         }
         wrapFooter(wel);
         markStories(wel);
-        renderToc();
         renderAnnotated();
         return;
       }
@@ -2012,7 +1953,6 @@ async function showWelcome() {
     '<div class="welcome">' + titleHtml +
     '<p>A small collection of ' + count + ' note' + (count === 1 ? '' : 's') +
     '. Pick one from the sidebar to start reading.</p></div>';
-  renderToc();
   renderAnnotated();
 }
 
@@ -2087,7 +2027,6 @@ wipCheck.addEventListener('change', () => {
   showWip = wipCheck.checked;
   try { localStorage.setItem(WIP_KEY, showWip ? '1' : '0'); } catch {}
   applyFilter();
-  if (body.classList.contains('is-welcome')) renderToc();
 });
 
 function route() {
@@ -2238,7 +2177,7 @@ async function refreshManifest() {
     applyFilter();
     const slug = decodeURIComponent(location.hash.slice(1)).split(':')[0];
     setActive(slug ? pathForSlug(slug) : null);
-    if (body.classList.contains('is-welcome')) { renderToc(); renderAnnotated(); }
+    if (body.classList.contains('is-welcome')) renderAnnotated();
   } catch {}
 }
 window.addEventListener('focus', refreshManifest);

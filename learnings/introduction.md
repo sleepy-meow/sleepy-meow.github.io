@@ -8,14 +8,17 @@ It's not always obvious where to look for help in developing these skills. The i
 
 > There's an entire section in the bookstore called self-help, but there's no section called help others.
 
-Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring-looking book covers.
+Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
 
+%%
 > story
 > Take *The Fearless Organization* by Amy Edmondson. 
 > 
 > Most people outside organizational psychology would probably never pick it up. Yet it's helped me make sense of how the world works in ways few other books have.
 > 
 > It makes me wonder how much useful knowledge we miss simply because we don't think of it as belonging to our field.
+
+%%
 
 %%
 > story
@@ -29,4 +32,3 @@ Most of these skills aren’t exclusive to any job title, or even limited to the
 # footer
 quote sources:
 simon sinek, leaders eat last
-brene brown, dare to lead

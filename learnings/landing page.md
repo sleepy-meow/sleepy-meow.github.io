@@ -1,23 +1,32 @@
 > *"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."*
 
-A ~~small~~ collection of learnings about *culture, collaboration, and about what creative environments need to thrive*. 
+A collection of learnings about *culture, collaboration, and what creative environments need to thrive*. 
 
 Many of these ideas and practical tools are useful for anyone who wants to make their environment a little clearer, safer, and easier to work in. 
+.
 
-Pick one from the sidebar to start reading!
+> [!QUOTE] who is this page for?
+> small teams and people who may not necessarily be leads themselves
+
+> [!tip|wand] Some favourites to start with
+> **Psychological safety:** creating conditions for people to contribute.
+> → [[feeling safe and trusted]]
+>
+> **Ways of working:** making collaboration and processes work better.
+> → [[developer user experience]]
+>
+> **Understanding behaviour:** looking beyond our initial interpretations.
+> → [[people are doing the best they can with what they have]]
+
+.
+&i read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make the useful bits easier to find. It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome --laura
 
 # below tables
 
 
-%%
-*No time to read? paste the [entire collection (.txt)](https://learnings.team/combined.txt) to some AI assistant and ask questions about the content.*%%
-
 # footer
 
-*i read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make the useful bits easier to find.
--- laura*
 
-work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
 
 
 %%

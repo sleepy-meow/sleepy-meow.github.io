@@ -1,4 +1,4 @@
-# what's inside
+# every page, in one sentence
 
 **how to come up with big ideas**
 

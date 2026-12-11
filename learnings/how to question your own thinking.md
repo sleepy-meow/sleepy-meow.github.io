@@ -39,8 +39,6 @@ Learning about cognitive biases can help identify where our own reasoning might 
 > [!quote|anchor]+ anchoring bias
 > a psychological phenomenon in which an individual's judgments or decisions are influenced by a reference point or "anchor" which can be completely irrelevant.
 >
-> > [!example]- examples
-> > the first opinion stated in a meeting influences others' perception
 
 > [!quote|escalator-up]+ escalation of commitment
 > an individual or group facing increasingly negative outcomes from a decision, action, or investment nevertheless continue the behavior instead of altering course.
@@ -51,9 +49,6 @@ Learning about cognitive biases can help identify where our own reasoning might 
 > [!quote|hierarchy]+ authority bias
 > An individual is more influenced by the opinion of an authority figure, believing their views to be more credible, and hence place greater emphasis on the authority figure's viewpoint and are more likely to obey them.
 
-> [!quote|sun]+ halo effect
-> ..affects the way people interpret the information about someone with whom they have formed a positive perception.
-
 > [!quote|bed]+ status quo bias
 > a preference for the maintenance of one's existing state of affairs / inaction
 
@@ -63,12 +58,8 @@ Learning about cognitive biases can help identify where our own reasoning might 
 > relevant symptom: lack of dissent/diversity of perspectives
 >
 
-
 > [!quote|run]+ action bias
 > favoring action over inaction, even when there is no indication that doing so would point towards a better result.
-
-> [!quote|click]+ default effect
-> the tendency to generally accept the default option
 
 > [!quote|users]+ social proof
 > Social proof is used in ambiguous social situations where people are unable to determine the appropriate mode of behavior, and is driven by the assumption that the surrounding people possess more knowledge about the current situation.
@@ -79,23 +70,14 @@ Learning about cognitive biases can help identify where our own reasoning might 
 > [!quote|wand]+ illusory truth effect
 > the tendency to believe false information to be correct after repeated exposure.
 
-> [!quote|clock]+ availability heuristic
-> a bias toward recently acquired information - i.e. the notion that, if something can be recalled, it must be important, or at least more important than alternative solutions not as readily recalled
-
 > [!quote|mountain]+ construal level theory (psychological distance)
 > the relation between psychological distance and the extent to which people's thinking is abstract or concrete
 
 > [!quote|edit]+ response bias
 > a wide range of tendencies for participants to respond inaccurately or falsely to questions, and can have a large impact on the validity of questionnaires or surveys.
 
-> [!quote|chart-line]+ negativity bias
-> we tend to pay more attention to negative than positive things
-
 > [!quote|mist]+ diffusion of responsibility
 > (bystander effect)
-
-> [!quote|arrow-forward-up]+ shared information bias
-> when individuals make decisions as part of a group, there is a tendency to exhibit a bias towards discussing shared information, as opposed to unshared information.
 
 # cognitive biases & AI
 LLMs tend to tell us what we want to hear, and can construct convincing explanations around our assumptions, creating a feedback loop that reinforces our existing biases.

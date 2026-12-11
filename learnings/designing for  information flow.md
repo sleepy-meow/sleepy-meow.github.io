@@ -232,6 +232,10 @@ Rather than expecting people to adapt their behaviour to our information systems
 
 The goal isn't to maximize information consumption, but to help the right information receive the right attention.
 
+### links & resources
+> [!TIP] stanley mcchrystal - a team of teams: New Rules of Engagement in a Complex World
+
+> [!TIP] chris hayes - a sirens' call: How Attention Became the World's Most Endangered Resource
 # footer
 
 quote sources:

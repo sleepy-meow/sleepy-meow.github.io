@@ -95,6 +95,9 @@
               "title": "judging vs enabling performance"
             }
           ],
+          "links": [
+            "learnings/conflict avoidance.md"
+          ],
           "done": true
         },
         {
@@ -108,6 +111,9 @@
             {
               "title": "keeping it worth participating"
             }
+          ],
+          "links": [
+            "learnings/how to ask the right questions.md"
           ],
           "done": true
         },
@@ -154,6 +160,12 @@
             },
             {
               "title": "Making it safer to experiment"
+            },
+            {
+              "title": "learning from failures"
+            },
+            {
+              "title": "identifying patterns over time"
             }
           ],
           "done": true
@@ -267,6 +279,9 @@
               "title": "how to do it"
             }
           ],
+          "links": [
+            "learnings/logging decisions.md"
+          ],
           "done": true
         },
         {
@@ -287,6 +302,9 @@
               "title": "how to do it"
             }
           ],
+          "links": [
+            "learnings/feedback without ownership.md"
+          ],
           "done": true
         },
         {
@@ -295,6 +313,17 @@
           "tags": [],
           "headings": [],
           "draft": true,
+          "done": true
+        },
+        {
+          "name": "understanding the problem",
+          "path": "learnings/understanding the problem.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "useful tools & methods"
+            }
+          ],
           "done": true
         }
       ]
@@ -366,6 +395,9 @@
               "title": "how responsibility disappears as feedback travels"
             }
           ],
+          "links": [
+            "learnings/feedback checklists.md"
+          ],
           "done": true
         }
       ]
@@ -373,6 +405,13 @@
     {
       "name": "other conversations",
       "files": [
+        {
+          "name": "how to listen",
+          "path": "learnings/how to listen.md",
+          "tags": [],
+          "headings": [],
+          "done": true
+        },
         {
           "name": "how to ask the right questions",
           "path": "learnings/how to ask the right questions.md",
@@ -453,6 +492,10 @@
             {
               "title": "screwing up and trying again"
             }
+          ],
+          "links": [
+            "learnings/clear is kind.md",
+            "learnings/feeling safe and trusted.md"
           ],
           "done": true
         }
@@ -574,7 +617,10 @@
               "title": "autonomy and ownership of the work"
             },
             {
-              "title": "creating the conditions for flow"
+              "title": "creating the conditions for flow",
+              "sub": [
+                "group flow"
+              ]
             },
             {
               "title": "seeing that our work makes a difference"
@@ -644,5 +690,6 @@
     }
   ],
   "landing": "learnings/landing page.md",
-  "summaries": "learnings/annotated table of contents.md"
+  "summaries": "learnings/annotated table of contents.md",
+  "network": "learnings/network.md"
 }

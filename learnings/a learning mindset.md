@@ -23,27 +23,7 @@ Questions cry out for answers; they create a vacuum that serves as a voice oppor
 > [!EXAMPLE] article: [george leowenstein - the psychology of curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
 
 
-%%
-# organizational knowledge
 
-
-Learnings only become organizational when they are shared. Without this step you have a lot of learning individuals and an organization that learns nothing.
-
-%%
-
-%%
-# Learning together
-> “Give away everything you know, and more will come back to you. – If you give away everything, you are left with nothing. This forces you to look, to be aware, to replenish.” (paul arden)
-
-A learning mindset shows up in how we work: asking questions, testing assumptions, seeking feedback, and changing our minds when we discover something new.
-
-But individual learning doesn’t automatically become organizational learning. We need to share what surprised us, what didn’t work, and what we would do differently, so others can build on it.
-
-The question then becomes not just _“what did we learn?”_, but _“what will we do differently, and who else could benefit from knowing?”_
-
-> [!EXAMPLE] article: [amy edmondson - todays leaders must think like scientists](https://amycedmondson.com/todays-leaders-must-learn-to-think-like-scientists/)
-
-%%
 # organizing to execute vs organizing to learn
 (from amy edmondson: teaming)
 

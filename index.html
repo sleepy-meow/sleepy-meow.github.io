@@ -60,6 +60,7 @@
     --orange:         #e0ab7c;  /* **bold** inside a fence    */
     --highlight:      rgba(232, 190, 106, .30);
 
+
     /* sidebar chrome */
     --nav:            #7d7870;  /* idle nav link              */
     --nav-heading:    #dbbe9e;  /* folder titles, WIP toggle  */
@@ -108,6 +109,7 @@
       --emph:           #9a5d24;
       --orange:         #9a5d24;
       --highlight:      rgba(232, 190, 106, .50);
+
 
       --nav:            #4c4460;
       --nav-heading:    #7a7290;
@@ -240,6 +242,30 @@
     background: var(--nav-active-dim);
     color: var(--nav-active-tx-dim);
   }
+  /* Sidebar link to the network page, under the brand. */
+  .side-link {
+    display: block; text-decoration: none; color: var(--nav);
+    padding: 5px 10px; margin: -8px 0 12px; border-radius: var(--radius-s);
+    font-size: .9rem; transition: background .12s, color .12s;
+  }
+  .side-link:hover { background: var(--panel); color: var(--text); }
+  .side-link.active { background: var(--nav-active); color: var(--nav-active-tx); font-weight: 500; }
+
+  /* ---------- Network page ("#network") ---------- */
+  /* The page itself doesn't scroll: the diagram fills the window below the
+     top of the page, and zooms and pans inside its own frame instead. */
+  body.is-network { overflow: hidden; }
+  body.is-network main { height: 100vh; height: 100dvh; padding-bottom: 24px; }
+  body.is-network #content {
+    max-width: 68rem; height: 100%; display: flex; flex-direction: column;
+  }
+  .network-wrap {
+    position: relative; flex: 1 1 auto; min-height: 0;
+    border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+  }
+  #network-cy { width: 100%; height: 100%; }
+  .network-error { margin: 1em; color: var(--muted); }
+
   /* ---------- Main ---------- */
 
   main {
@@ -395,6 +421,14 @@
   .md .wikilink-missing { color: var(--muted); border-bottom: 1px dashed var(--faint); }
 
   /* ---------- Link preview (Wikipedia-style hover card) ---------- */
+  /* No image on the network page - just the text, kept small. */
+  body.is-network #link-preview .lp-thumb { display: none; }
+  /* …and see-through there, so the diagram shows behind it (blurred, so
+     the text stays readable). */
+  body.is-network #link-preview {
+    background: color-mix(in srgb, var(--panel) 40%, transparent);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  }
   #link-preview {
     position: fixed; z-index: 50;
     width: min(360px, calc(100vw - 32px));
@@ -427,6 +461,11 @@
   #link-preview .lp-text p { margin: 0 0 .5em; color: var(--text); }
   #link-preview .lp-text em, #link-preview .lp-text strong { color: var(--emph); }
   #link-preview .lp-empty { color: var(--muted); font-style: italic; }
+  #link-preview .lp-open {
+    display: inline-block; margin-top: .2em; font-size: .85rem; font-weight: 600;
+    color: var(--accent); text-decoration: none;
+  }
+  #link-preview .lp-open:hover { color: var(--accent-hover); }
 
   /* ---------- Callouts (Obsidian-style) ---------- */
   .md .callout {
@@ -1400,6 +1439,7 @@
 
   <aside id="sidebar">
     <a class="brand" href="#"><img class="brand-icon" src="icon.png" alt="" /><span id="brand-title">learnings.team</span></a>
+    <!-- Hidden for now: <a class="side-link" id="network-link" href="#network">network of topics</a> -->
     <div id="sidebar-scroll">
       <nav id="nav"></nav>
       <div id="tags"></div>
@@ -1789,6 +1829,7 @@ async function loadFile(path, anchor) {
   setActive(path);
   closeNav();
   body.classList.remove('is-welcome');
+  leaveNetwork();
   content.innerHTML = '<div class="welcome"><h1>Loading…</h1></div>';
   try {
     const res = await fetch(encodeURI(path), { cache: 'no-cache' });
@@ -1918,6 +1959,7 @@ async function showWelcome() {
   currentPath = null;
   document.title = manifest.title || 'Notes';
   setActive(null);
+  leaveNetwork();
   body.classList.add('is-welcome');
   const titleHtml = '<h1>' +
     (manifest.title || 'Notes').replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</h1>';
@@ -1964,6 +2006,336 @@ async function showWelcome() {
     '<p>A small collection of ' + count + ' note' + (count === 1 ? '' : 's') +
     '. Pick one from the sidebar to start reading.</p></div>';
   renderAnnotated();
+}
+
+// ---------- Network page ("#network") ----------
+// Ideas from across the site and how they connect, read from the network
+// note (learnings/network.md - it explains its own format). Each "# heading"
+// there is a group of ideas, kept together on the diagram; links pages make
+// to each other (see add_note_links in build-index.py) are added between
+// their ideas. Without the note, the sidebar's categories and their pages
+// are drawn instead.
+// Drawn with Cytoscape.js and its fCoSE layout, loaded only when this page
+// is first opened. Each group starts from its own spot, so the picture is
+// the same on every visit.
+const NETWORK_ROUTE = 'network';
+const NETWORK_LIBS = [
+  'https://cdn.jsdelivr.net/npm/cytoscape@3.28.1/dist/cytoscape.min.js',
+  'https://cdn.jsdelivr.net/npm/layout-base@2.0.1/layout-base.js',
+  'https://cdn.jsdelivr.net/npm/cose-base@2.2.0/cose-base.js',
+  'https://cdn.jsdelivr.net/npm/cytoscape-fcose@2.2.0/cytoscape-fcose.js',
+];
+let networkCy = null;          // the live Cytoscape instance, if any
+const networkPreview = {};     // pin / hide - filled in by the link preview
+
+function setNetworkLinkActive(on) {
+  document.getElementById('network-link')?.classList.toggle('active', on);
+}
+
+function leaveNetwork() {
+  body.classList.remove('is-network');
+  setNetworkLinkActive(false);
+  if (networkCy) { networkCy.destroy(); networkCy = null; }
+}
+
+// The scripts, in order (fCoSE needs the two before it), loaded once.
+let networkLibs = null;
+function loadNetworkLibs() {
+  networkLibs = networkLibs || NETWORK_LIBS.reduce((ready, src) => ready.then(() =>
+    new Promise((ok, fail) => {
+      const el = document.createElement('script');
+      el.src = src; el.onload = ok; el.onerror = fail;
+      document.head.appendChild(el);
+    })), Promise.resolve())
+    .then(() => cytoscape.use(cytoscapeFcose))
+    .catch(err => { networkLibs = null; throw err; });
+  return networkLibs;
+}
+
+// Drafts are only linked while the WIP switch is on - otherwise their idea
+// still shows, just without a page behind it.
+function isDraft(path) {
+  return manifest.folders.some(f => f.files.some(x => x.path === path && x.draft));
+}
+
+function parseNetworkNote(raw) {
+  const groups = [], byKey = new Map(), edges = new Map();
+  let group = -1;
+  const node = token => {
+    const m = /^\[\[([^\]|#]+)(?:\|([^\]]+))?\]\]$/.exec(token.trim());
+    const label = (m ? (m[2] || m[1]) : token).trim();
+    if (!label) return null;
+    const key = label.toLowerCase();
+    let n = byKey.get(key);
+    if (!n) {
+      if (group < 0) group = groups.push('ideas') - 1;
+      n = { label, group };
+      byKey.set(key, n);
+    }
+    if (m && !n.path) n.path = resolveNote(m[1]);
+    return n;
+  };
+  const connect = (a, b) => {
+    if (!a || !b || a === b) return;
+    const key = [a.label, b.label].map(l => l.toLowerCase()).sort().join('\n');
+    if (!edges.has(key)) edges.set(key, { a, b });
+  };
+  stripComments(raw).split('\n').forEach(line => {
+    const t = line.trim();
+    const h = /^#{1,6}\s+(.+)$/.exec(t);
+    if (h) { group = groups.push(h[1].trim()) - 1; return; }
+    const m = /^(?:[-*+]\s+)?(.+?):\s+(.+)$/.exec(t);
+    if (!m) return;
+    const from = node(m[1]);
+    if (!from) return;
+    // An idea belongs to the group of the first line it starts.
+    if (!from.led) { from.led = true; from.group = Math.max(group, 0); }
+    m[2].split(',').forEach(tok => connect(from, node(tok)));
+  });
+  const nodes = [...byKey.values()];
+  // Page-to-page links, between ideas that have those pages.
+  const byPath = new Map(nodes.filter(n => n.path).map(n => [n.path, n]));
+  manifest.folders.forEach(f => f.files.forEach(file =>
+    (file.links || []).forEach(p => connect(byPath.get(file.path), byPath.get(p)))));
+  nodes.forEach(n => { if (n.path && !showWip && isDraft(n.path)) delete n.path; });
+  return { nodes, edges: [...edges.values()], groups };
+}
+
+// Fallback without the network note: each category and the pages in it.
+function categoryNetwork() {
+  const nodes = [], edges = [], byPath = new Map(), groups = [];
+  manifest.folders.forEach(folder => {
+    const files = folder.files.filter(x => showWip || !x.draft);
+    if (!files.length) return;
+    const group = groups.push(folder.name) - 1;
+    const cat = { label: folder.name, group };
+    nodes.push(cat);
+    files.forEach(file => {
+      let page = byPath.get(file.path);
+      if (!page) {
+        page = { label: file.name, path: file.path, group, links: file.links || [] };
+        byPath.set(file.path, page);
+        nodes.push(page);
+      }
+      edges.push({ a: cat, b: page });
+    });
+  });
+  byPath.forEach(page => page.links.forEach(p => {
+    const other = byPath.get(p);
+    if (other && other !== page && !edges.some(e =>
+        (e.a === page && e.b === other) || (e.a === other && e.b === page)))
+      edges.push({ a: page, b: other });
+  }));
+  return { nodes, edges, groups };
+}
+
+// Sizes: dots grow with their number of connections; the best-connected
+// ideas (about the top twelfth) are hubs with bigger, bolder labels.
+function sizeNetwork({ nodes, edges }) {
+  nodes.forEach((n, i) => { n.i = i; n.deg = 0; });
+  edges.forEach(({ a, b }) => { a.deg++; b.deg++; });
+  const degs = nodes.map(n => n.deg).sort((x, y) => y - x);
+  const hubAt = Math.max(degs[Math.floor(nodes.length / 12)] || 0, 4);
+  nodes.forEach(n => {
+    n.hub = n.deg >= hubAt;
+    n.r = Math.min(3 + 1.9 * Math.sqrt(n.deg), 12);
+    // Ideas without a page are drawn smaller (see networkStyle).
+    if (!n.path) n.r *= .5;
+  });
+}
+
+// The page's colours, as Cytoscape needs them (it can't read CSS variables).
+// A canvas normalises any CSS colour to "#rrggbb", so they can be mixed.
+function networkColours() {
+  const css = getComputedStyle(document.documentElement);
+  const ctx = document.createElement('canvas').getContext('2d');
+  const tok = name => { ctx.fillStyle = '#000'; ctx.fillStyle = css.getPropertyValue(name).trim(); return ctx.fillStyle; };
+  const rgb = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16) || 0);
+  // `t` of a, the rest b.
+  const mix = (a, b, t) => 'rgb(' + rgb(a).map((v, i) => Math.round(v * t + rgb(b)[i] * (1 - t))).join(',') + ')';
+  const c = { text: tok('--text'), heading: tok('--heading'), bg: tok('--bg'), nav: tok('--nav') };
+  c.quiet = mix(c.text, c.bg, .7);
+  // Monochrome: ideas with a page in the heading colour, the rest a darker
+  // grey.
+  c.page = c.heading;
+  c.concept = mix(c.nav, c.bg, .75);
+  return c;
+}
+
+function networkStyle(c) {
+  const font = getComputedStyle(body).fontFamily;
+  return [
+    { selector: 'node[colour]', style: {
+      width: 'data(size)', height: 'data(size)', 'background-color': 'data(colour)',
+      // A soft ring in the same colour.
+      'border-width': 5, 'border-color': 'data(colour)', 'border-opacity': .2,
+      label: 'data(label)', 'font-family': font, 'font-size': 12.5, color: c.text,
+      'text-valign': 'bottom', 'text-margin-y': 4, 'text-wrap': 'wrap', 'text-max-width': 150,
+      // A halo in the page colour keeps labels readable over lines.
+      'text-outline-color': c.bg, 'text-outline-width': 3,
+      // Zoomed far out, labels too small to read are left out.
+      'min-zoomed-font-size': 7,
+      'overlay-opacity': 0, 'transition-property': 'opacity', 'transition-duration': 120,
+    } },
+    // The best-connected ideas: bold, brighter labels - pages all keep the
+    // same size.
+    { selector: 'node[?hub]', style: { 'font-weight': 700, color: c.heading } },
+    // Ideas without a page: smaller, quieter labels and a fainter ring.
+    { selector: 'node[!path]', style: { 'font-size': 9.5, color: c.quiet, 'border-opacity': .1 } },
+    { selector: 'node[!path][?hub]', style: { 'font-size': 11 } },
+    { selector: 'edge[bend]', style: {
+      width: 1, 'line-color': c.text, 'line-opacity': .2,
+      // Gently curved, each by its own amount and to its own side (see bend
+      // in networkElements), so lines read as threads rather than a grid.
+      'curve-style': 'unbundled-bezier', 'control-point-distances': 'data(bend)',
+      'control-point-weights': .5,
+      'transition-property': 'opacity, line-opacity', 'transition-duration': 120,
+    } },
+    // Hovering an idea fades everything it isn't connected to.
+    { selector: '.faded', style: { opacity: .15 } },
+    { selector: 'edge.lit', style: { 'line-opacity': .7 } },
+    // The invisible anchors that hold each group together (networkElements).
+    { selector: '[?anchor]', style: { opacity: 0, events: 'no', label: '' } },
+    { selector: 'node[?anchor]', style: { width: 1, height: 1 } },
+  ];
+}
+
+// Nodes and edges for Cytoscape. Each idea starts near its group's spot on
+// an ellipse the shape of the frame, and is loosely tied to an invisible
+// anchor there, so groups stay together.
+function networkElements({ nodes, edges, groups }, c, aspect) {
+  const G = Math.max(groups.length, 1), R = 300, sx = Math.sqrt(aspect), fan = {};
+  const spot = g => {
+    const a = g / G * 2 * Math.PI - Math.PI / 2;
+    return { x: Math.cos(a) * R * sx, y: Math.sin(a) * R / sx };
+  };
+  return [
+    ...groups.map((_, g) => ({ group: 'nodes', data: { id: 'g' + g, anchor: true }, position: spot(g) })),
+    ...nodes.map(n => ({ group: 'edges', data: { id: 'a' + n.i, source: 'n' + n.i, target: 'g' + n.group, anchor: true } })),
+    ...nodes.map(n => {
+      const { x, y } = spot(n.group);
+      const k = fan[n.group] = (fan[n.group] || 0) + 1;
+      return { group: 'nodes', data: {
+        id: 'n' + n.i, label: n.label, path: n.path, hub: n.hub, size: 2 * n.r,
+        colour: n.path ? c.page : c.concept, group: n.group,
+      }, position: { x: x + Math.cos(k * 2.4) * 12 * k, y: y + Math.sin(k * 2.4) * 12 * k } };
+    }),
+    ...edges.map(({ a, b }, j) =>
+      ({ group: 'edges', data: { id: 'e' + j, source: 'n' + a.i, target: 'n' + b.i,
+        // A fixed curve per line: alternating sides, 12-28px out.
+        bend: (j % 2 ? 1 : -1) * (12 + (j * 7) % 17) } })),
+  ];
+}
+
+// Re-colour the graph after a theme change (the toggle or the "<" panel).
+new MutationObserver(() => {
+  if (!networkCy) return;
+  const c = networkColours();
+  networkCy.nodes().forEach(n => n.data('colour',
+    n.data('path') ? c.page : c.concept));
+  networkCy.style(networkStyle(c));
+}).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme', 'class', 'style'] });
+
+async function showNetwork() {
+  currentPath = null;
+  document.title = 'network of topics · ' + (manifest.title || 'Notes');
+  setActive(null);
+  setNetworkLinkActive(true);
+  closeNav();
+  body.classList.remove('is-welcome');
+  body.classList.add('is-network');
+  if (networkCy) { networkCy.destroy(); networkCy = null; }
+  let raw = null;
+  if (manifest.network) {
+    try {
+      const res = await fetch(encodeURI(manifest.network), { cache: 'no-cache' });
+      if (res.ok) raw = await res.text();
+    } catch {}
+  }
+  if (!body.classList.contains('is-network')) return;   // navigated away
+  let graph = raw === null ? null : parseNetworkNote(raw);
+  if (!graph || !graph.nodes.length) graph = categoryNetwork();
+  sizeNetwork(graph);
+  content.innerHTML =
+    '<div class="network-wrap"><div id="network-cy" role="img" ' +
+    'aria-label="Network of the ideas on this site and how they connect"></div>' +
+    '</div>';
+  window.scrollTo(0, 0);
+  try {
+    await Promise.all([loadNetworkLibs(), document.fonts.ready]);
+  } catch {
+    content.querySelector('.network-wrap').innerHTML =
+      '<p class="network-error">Couldn’t load the network diagram. Check your connection and reload.</p>';
+    return;
+  }
+  if (!body.classList.contains('is-network')) return;   // navigated away
+  drawNetwork(content.querySelector('.network-wrap'), graph);
+}
+
+// Lay out and draw the graph, with zoom (wheel or trackpad, pinch) and pan
+// (drag). Hovering an idea highlights its connections; clicking one keeps
+// them highlighted until the background or another idea is clicked, and for
+// an idea with a page pins its preview along the bottom of the window.
+function drawNetwork(wrap, graph) {
+  const box = wrap.querySelector('#network-cy');
+  const c = networkColours();
+  const cy = networkCy = cytoscape({
+    container: box,
+    elements: networkElements(graph, c, box.clientWidth / Math.max(box.clientHeight, 1) || 1.4),
+    style: networkStyle(c),
+    autoungrabify: true, boxSelectionEnabled: false,
+  });
+  // fCoSE, with each idea loosely tied to its group's invisible anchor so
+  // groups stay together.
+  cy.layout({
+    name: 'fcose', quality: 'proof', randomize: false, animate: false, fit: false,
+    // Labels count as part of each idea, so they don't end up overlapping.
+    nodeDimensionsIncludeLabels: true,
+    nodeRepulsion: n => n.data('anchor') ? 0 : 30000,
+    idealEdgeLength: e => e.data('anchor') ? 60 : 180,
+    edgeElasticity: e => e.data('anchor') ? .9 : .2,
+    nodeSeparation: 160, gravity: .2, numIter: 4000,
+  }).run();
+  const fit = () => cy.fit(cy.elements('[!anchor]'), 24);
+  fit();
+  cy.minZoom(cy.zoom() * .5);
+  cy.maxZoom(cy.zoom() * 6);
+
+  // Light up an idea and its connections, fading the rest (none: clear).
+  let picked = null;
+  const highlight = node => {
+    cy.elements().removeClass('faded lit');
+    if (!node) return;
+    const hood = node.closedNeighborhood().not('[?anchor]');
+    cy.elements().not(hood).addClass('faded');
+    hood.edges().addClass('lit');
+  };
+  cy.on('mouseover', 'node', e => {
+    if (e.target.data('anchor')) return;
+    highlight(e.target);
+    box.style.cursor = e.target.data('path') ? 'pointer' : '';
+  });
+  cy.on('mouseout', 'node', () => {
+    highlight(picked);   // back to the clicked idea, if there is one
+    box.style.cursor = '';
+  });
+  cy.on('tap', e => {
+    picked = e.target !== cy && e.target.isNode() ? e.target : null;
+    highlight(picked);
+    const path = picked && picked.data('path');
+    if (path) networkPreview.pin(path, '#' + encodeURIComponent(slugFor(path)));
+    else networkPreview.hide();
+  });
+
+  // Fitted to the frame, and refitted when it changes size - until you zoom
+  // or pan yourself.
+  let touched = false;
+  ['wheel', 'pointerdown'].forEach(t => box.addEventListener(t, () => { touched = true; }));
+  new ResizeObserver(() => {
+    if (!networkCy) return;
+    cy.resize();
+    if (!touched) fit();
+  }).observe(wrap);
 }
 
 const tagsPane = document.getElementById('tags');
@@ -2037,11 +2409,13 @@ wipCheck.addEventListener('change', () => {
   showWip = wipCheck.checked;
   try { localStorage.setItem(WIP_KEY, showWip ? '1' : '0'); } catch {}
   applyFilter();
+  if (body.classList.contains('is-network')) showNetwork();
 });
 
 function route() {
   const hash = decodeURIComponent(location.hash.slice(1));
   if (!hash) { showWelcome(); return; }
+  if (hash === NETWORK_ROUTE) { showNetwork(); return; }
   const cut = hash.indexOf(':');
   const slug = cut < 0 ? hash : hash.slice(0, cut);
   const anchor = cut < 0 ? '' : slugify(hash.slice(cut + 1));
@@ -2056,7 +2430,9 @@ window.addEventListener('hashchange', route);
 
 // Wikipedia-style preview: hovering (or focusing) a link to another note
 // shows a card with its title, first image and opening paragraphs. Only on
-// devices that can hover - on touch, a tap just follows the link.
+// devices that can hover - on touch, a tap just follows the link. On the
+// network page it works differently: clicking (or tapping) a page's idea
+// pins its preview along the bottom of the window, with a "view page" link.
 (() => {
   const card = document.createElement('div');
   card.id = 'link-preview';
@@ -2065,6 +2441,7 @@ window.addEventListener('hashchange', route);
 
   const cache = new Map();   // path → Promise<html>
   let anchor = null, showTimer = 0, hideTimer = 0;
+  let pinned = false;   // opened by a click on the network page
 
   // The note's opening: paragraphs before anything else, up to ~400 chars.
   // Links are flattened to text so the card holds no clickable targets.
@@ -2108,7 +2485,18 @@ window.addEventListener('hashchange', route);
   }
 
   // Below the link if it fits, otherwise above; kept inside the viewport.
+  // On the network page it goes along the bottom of the window instead, as
+  // wide as the diagram's frame (so it stays low), out of the way of the
+  // ideas around the one being traced.
   function place() {
+    if (body.classList.contains('is-network')) {
+      const frame = document.querySelector('.network-wrap').getBoundingClientRect();
+      card.style.width = frame.width + 'px';
+      card.style.left = frame.left + 'px';
+      card.style.top = innerHeight - card.offsetHeight - 16 + 'px';
+      return;
+    }
+    card.style.width = '';
     const r = anchor.getBoundingClientRect();
     const w = card.offsetWidth, h = card.offsetHeight, gap = 8, edge = 16;
     const left = Math.max(edge, Math.min(r.left, innerWidth - w - edge));
@@ -2117,11 +2505,14 @@ window.addEventListener('hashchange', route);
     card.style.top = (below ? r.bottom + gap : r.top - gap - h) + 'px';
   }
 
-  function show(a, path) {
+  // `open` (a "#note" route) adds a link to the page under the text.
+  function show(a, path, open) {
     load(path).then(html => {
       if (anchor !== a) return;          // moved on while it was loading
       card.innerHTML = html;
       card.querySelector('.lp-title').textContent = titleFor(path);
+      if (open) card.querySelector('.lp-body').insertAdjacentHTML('beforeend',
+        '<a class="lp-open" href="' + open + '">view page →</a>');
       const img = card.querySelector('.lp-thumb');
       if (img) img.onerror = () => { img.remove(); place(); };
       place();
@@ -2131,7 +2522,7 @@ window.addEventListener('hashchange', route);
 
   function hide() {
     clearTimeout(showTimer);
-    anchor = null;
+    anchor = null; pinned = false;
     card.classList.remove('open');
   }
 
@@ -2147,6 +2538,7 @@ window.addEventListener('hashchange', route);
   }
 
   function leave() {
+    if (pinned) return;
     clearTimeout(showTimer);
     hideTimer = setTimeout(hide, 200);
   }
@@ -2166,7 +2558,17 @@ window.addEventListener('hashchange', route);
   }
   content.addEventListener('focusin', e => { const a = e.target.closest('a'); if (a) enter(a); });
   content.addEventListener('focusout', leave);
-  content.addEventListener('click', hide);
+  // Clicks inside the network diagram are its own business (see drawNetwork);
+  // any other click closes the card.
+  content.addEventListener('click', e => { if (!e.target.closest('#network-cy')) hide(); });
+  // The network pins a page's preview instead of opening the page.
+  networkPreview.pin = (path, href) => {
+    const token = {};   // stands in for the link the card belongs to
+    clearTimeout(hideTimer); clearTimeout(showTimer);
+    anchor = token; pinned = true;
+    show(token, path, href);
+  };
+  networkPreview.hide = hide;
   addEventListener('scroll', hide, { passive: true });
   addEventListener('hashchange', hide);
   addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
@@ -2188,6 +2590,7 @@ async function refreshManifest() {
     const slug = decodeURIComponent(location.hash.slice(1)).split(':')[0];
     setActive(slug ? pathForSlug(slug) : null);
     if (body.classList.contains('is-welcome')) renderAnnotated();
+    if (body.classList.contains('is-network')) showNetwork();
   } catch {}
 }
 window.addEventListener('focus', refreshManifest);

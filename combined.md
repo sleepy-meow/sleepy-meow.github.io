@@ -48,11 +48,13 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
   - [developer user experience](#developer-user-experience)
   - [distributed decision-making](#distributed-decision-making)
   - [logging decisions](#logging-decisions)
+  - [understanding the problem](#understanding-the-problem)
 - **feedback**
   - [feedback checklists](#feedback-checklists)
   - [clear is kind](#clear-is-kind)
   - [feedback without ownership](#feedback-without-ownership)
 - **other conversations**
+  - [how to listen](#how-to-listen)
   - [how to ask the right questions](#how-to-ask-the-right-questions)
   - [emergent facilitation](#emergent-facilitation)
   - [universal human needs](#universal-human-needs)
@@ -138,6 +140,8 @@ This also matters when designing products for diverse audiences. The more divers
 
 This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
 
+> [!EXAMPLE] [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
+
 A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
 
 > story
@@ -222,7 +226,7 @@ The more influence someone has over our work, reputation, or livelihood, the mor
 
 Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
 
-Power can also make its own effects less visible: the more fear a leader creates, the less likely people are to tell them about it.
+
 #### Ambiguity and predictability
 Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
 
@@ -254,7 +258,7 @@ Every organization faces two sets of dangers:
 - **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 - **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
 
-Knowing where the pressure is coming from also matters. Pressure from the outside generally makes people pull together, but without context, it can feel like the danger is coming from inside the house.
+
 
 #### Laziness vs. anxiety
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
@@ -282,6 +286,8 @@ Even within the same team, differences in power, status, employment security and
 Although there's nothing inherently wrong with encouraging people to be braver, the goal should be to make speaking up require less courage in the first place.
 
 > We can't ask the people we're protecting to be braver than we're willing to be.
+
+> [!EXAMPLE] [psychological bravery](https://psychsafety.com/psychological-bravery/)
 
 ![Pasted image 20261203211720.png](pasted%20images/Pasted%20image%2020261203211720.png)
 
@@ -563,8 +569,6 @@ Questions cry out for answers; they create a vacuum that serves as a voice oppor
 
 
 
-
-
 #### organizing to execute vs organizing to learn
 (from amy edmondson: teaming)
 
@@ -635,7 +639,102 @@ The aim is to provide enough protection for people to explore, without making ex
 
 Failing well means being thoughtful about what we try, limiting the potential downside, and using what we learn to decide what to do next.
 
-###### links and resources
+#### learning from failures
+
+When something goes wrong, it's tempting to work backwards from the outcome to identify what someone should have done differently. But knowing the outcome changes how we interpret the events leading up to it.
+
+A more useful approach is to reconstruct the situation from the perspectives of the people involved, based on what they knew at the time.
+
+Some useful questions:
+- What did people know at different points in time?
+- What made their decisions seem reasonable at the time?
+- What assumptions were people working from?
+- What information was missing or difficult to access?
+- What conditions contributed to the outcome?
+- What went well and prevented things from becoming worse?
+- What could we change to make a better outcome more likely in the future?
+
+The aim is not just to understand why something went wrong, but to understand how the system normally works, including the ways people adapt to its shortcomings.
+
+**Making learning a regular practice**
+
+We don't need to wait for something to go seriously wrong to learn from it. Near misses, everyday friction, unexpected successes and things that turned out differently than anticipated can all reveal something useful about the way we work.
+
+**Closing the learning loop**
+
+A retrospective that produces a list of action items isn't necessarily a successful retrospective. The value comes from what we learn, what changes as a result, and whether those changes actually help.
+
+Make the learnings accessible beyond the people who participated, so that other teams don't necessarily have to have the shit hit the fan separately.
+
+**Blameless postmortems**
+learning from incidents without making individuals the explanation for systemic failures.
+
+**After-action reviews**
+comparing what we expected to happen with what actually happened.
+
+**Learning reviews**
+exploring how work unfolds through the perspectives of those involved.
+
+**Safety-II**
+learning from how things go right, not just how they go wrong.
+
+**Near-miss reporting**
+learning from failures before they have significant consequences.
+
+> [!QUOTE]- postmortem short
+> # What happened  
+> - Why did it happen (digging for the root cause) 
+> - How did you fix it?  
+> - Was it a permanent fix or a temporary one
+> *making it obvious that a fix is temporary *
+> - How can we detect this earlier in the future if it happens again  
+> - How can we prevent this from ever happening again
+> - links and resources
+
+> [!QUOTE]- postmortem template long
+> **leadup**
+> list sequence of events that led to the incident
+> 
+> **fault**
+> describe how the change was implemented didn't work as expected. if possible, include relevant data visualizations
+> 
+>**impact**
+>describe how internal and external users were impacted during the incident. include how many support cases were raised
+>
+>**detection**
+>report when the team detected the incident and how they knew it was happening. describe how the team could've improved the time to detection
+>
+>**response**
+>report who responded to the incident and describe what they did at what times. include any delays or obstacles to responding
+>
+>**recovery**
+>report how the user impact was mitigated and when the incident was deemed resolved. describe how the team could've improved time to mitigation
+>
+>**timeline**
+>detail the incident timeline (using utc) include lead-up events, post-impact event, and any decisions or changes made
+>
+>**five whys root cause identification**
+>run a 5 whys analysis https://en.wikipedia.org/wiki/Five_whys to understand the true causes of the incident
+>
+>**blameless root cause**
+>note the final root cause and describe what needs to change without placing blame to prevent this class of incident recurring
+>
+>**backlog check**
+>review the engineering backlog to find out if there was unplanned work that could've prevented the incident or reduced its impact
+>
+>**related incidents**
+>check if any past incidents could've had the same root cause. note what mitigation was attempted in those incidents and ask why this incident occurred again
+>
+>**lessons learned**
+>describe what you learned, what went well, and how you can improve
+>
+>**follow-up tasks**
+>list the jira issues created to prevent this class of incident in the future. note who is responsible, when they have to complete the work, and where that work is being tracked.
+
+#### identifying patterns over time
+An individual incident may seem like an isolated event, but looking at several incidents together can help idenfify recurring patterns that aren't obvious when examining them separately.
+
+###### links & resources
 
 > [!TIP] amy edmondson - the right kind of wrong: the science of failing well
 
@@ -817,7 +916,8 @@ If this work is something we only do when we have spare time, a sufficiently bus
 
 
 #### a culture of busyness
-> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
+
+> We are very good at being busy, on task, going to meetings, following process and protocol… but less good at asking: Should we be doing this at all?
 
 Attention is a finite organizational resource. What we ask people to attend to determines what they have the capacity to notice, understand, and improve.
 
@@ -1029,6 +1129,35 @@ simon sinek
 
 ---
 
+<!-- learnings/understanding the problem.md -->
+
+### understanding the problem
+
+#### useful tools & methods
+
+**Lean UX Canvas**  
+A tool for building shared understanding around a problem, making assumptions explicit and identifying what we need to learn before committing to a solution.
+
+**5 Whys**  
+A way to explore what lies beneath an observable problem by repeatedly asking why. In complex systems, it's worth exploring multiple branches rather than assuming there is a single root cause.
+
+**Fishbone diagram**  
+A way to explore multiple contributing factors to a problem rather than settling on the first plausible explanation.
+
+**Contextual inquiry**  
+Observing and talking to people in the context in which they experience the problem. Particularly useful for discovering friction that people have become accustomed to and no longer think to mention.
+
+**Systems mapping**  
+Making relationships, dependencies and feedback loops visible. Useful when addressing a problem in one part of a system may create unintended consequences elsewhere.
+
+**Problem reframing**  
+Exploring different ways of defining the same problem. How we frame a problem determines which solutions we are likely to consider.
+
+**Assumption mapping**  
+Identifying what we believe to be true and prioritizing what to investigate based on uncertainty and the consequences of being wrong.
+
+---
+
 ## feedback
 
 <!-- learnings/feedback checklists.md -->
@@ -1233,10 +1362,7 @@ Anonymous upwards feedback can be useful as a signal that would otherwise never 
 
 When the person giving feedback holds more power than the recipient, the balance of risks is different. Anonymity may offer less necessary protection while making it harder for the recipient to understand and discuss the assessment.
 
-%%
-> good leaders should aspire to have their fingerprints all over hard decisions
 
-%%
 
 
 
@@ -1267,6 +1393,28 @@ mike monteiro, ruined by design
 ---
 
 ## other conversations
+
+<!-- learnings/how to listen.md -->
+
+### how to listen
+
+Listening, being truly present in a conversation, is a skill, and not necessarily one we develop simply by spending a lot of time in conversations.
+
+Learning to listen better is as much about noticing our own habits as it is about learning new techniques. Here are some resources I've found useful from different angles.
+
+> [!TIP] say what you mean (oren jay sofer)
+> a guide on mindful active listening, lots of exercises that i tend to procrastinate and then regret not doing when ending up in a train wreck of a conversation
+
+> [!TIP] you're not listening (kate murphy)
+> what gets in the way of listening and what to do about it
+
+> [!TIP]  how to know a person (david brooks)
+> more focused on the why - from a relationship perspective
+
+> [!TIP]  dare to lead (brene brown)
+> how to difficult conversations at work - how to choose courage over comfort
+
+---
 
 <!-- learnings/how to ask the right questions.md -->
 
@@ -1515,6 +1663,7 @@ Owning a mistake and repairing it can give people evidence that a difficult mome
 
 > [!TIP] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) (many useful things about tough conversations at work)
 
+> [!EXAMPLE] [conflict resolution - reinventing organizations wiki](https://reinventingorganizationswiki.com/en/theory/conflict-resolution/)
 quote sources:
 brene brown, dare to lead
 
@@ -1553,14 +1702,12 @@ The challenge is to enable information to travel across organizational boundarie
 In *Team of Teams*, Stanley McChrystal explores how individual brain capacity limits hierarchical communication and decision-making structures.
 
 > Complex environments are, by definition, too complicated for any one person to grasp fully.
-
+> 
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
 
 Past a certain size, no single team can hold the whole problem, so you split into many. Individually excellent teams can still add up to a dysfunctional whole.
 
 Great teams that don't talk to each other aren't a great organization; they're silos with good morale.
-
-> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.
 
 An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
 
@@ -1602,14 +1749,16 @@ We assume others already know what we know, or fail to recognize who might benef
 **Organizational silos**  
 People lack natural points of contact outside their immediate team.
 
-**Permission and ownership**  
-People feel they need approval to share information, or that it's someone else's responsibility.
-
 **The cost of sharing**  
 Information goes unshared if it takes too much effort to document or present.
 
 **Misaligned incentives**  
 Sharing knowledge may come at a personal cost if people are rewarded for individual or team performance, or if exclusive knowledge is a source of influence.
+
+**Permission and ownership**  
+People feel they need approval to share information, or that it's someone else's responsibility.
+
+> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody. (ed catmull, creativity inc)
 
 Rather than asking people to communicate more, it can be useful to ask what makes communicating difficult, costly or risky in the first place.
 
@@ -1941,8 +2090,30 @@ Sometimes processes introduced to help people get things done end up removing th
 <img src="pasted%20images/Pasted%20image%2020260827141138.png" alt="Pasted image 20260827141138.png" width="315">
 
 Someone may enjoy solving difficult problems but spend much of their day waiting for approvals, switching between tasks, or trying to establish what they're supposed to be solving.
+##### group flow
 
-From this perspective, motivation is also a [developer user experience](#developer-user-experience) problem.
+Flow can also emerge through collaboration. Think of a conversation where ideas build on each other almost effortlessly, or a collaborative problem-solving session where people lose track of time and arrive somewhere none of them could have anticipated individually.
+
+Group flow isn't simply several people experiencing individual flow at the same time. It emerges through their interactions. Some conditions:
+
+**Shared horizon**
+a clear, team-level common goal, which is internalized by all members of the team
+
+**Ownership**
+ability to take meaningful responsibility for a piece of the whole 
+
+**Autonomy**
+the absence of coercion (move, adapt, improvise without needing permission)
+
+**Constant communication**
+when everyone is fully engaged and deep listening, when focused on the natural progress emerging from members’ work, not on meeting a deadline set by management.
+
+**Equal participation**
+when all participants play an equal role in the collective creation of the final performance.
+
+Many of these conditions are also conditions for psychological safety and effective collaboration.
+
+> [!EXAMPLE] [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
 
 #### seeing that our work makes a difference
 
@@ -2006,6 +2177,8 @@ We won't always be able to make work interesting or meaningful for everyone. But
 > [!TIP] mihaly csikszentmihalyi - flow
 
 > [!TIP] simon sinek - leaders eat last
+
+> [!TIP] daniel coyle - flourish
 
 > [!TIP] peter block & peter koestenbaum - confronting our freedom
 

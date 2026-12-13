@@ -21,6 +21,7 @@
 [[distributed decision-making]] !!
 [[logging decisions]] !!
 [[start with the users]] !! ?
+[[understanding the problem]] !!
 
 # feedback
 [[feedback checklists]] !!
@@ -29,6 +30,7 @@
 %%[[empathy misses]] !! %%
 
 # other conversations
+[[how to listen]] !!
 [[how to ask the right questions]] !!
 [[empathy misses]] !! ?
 

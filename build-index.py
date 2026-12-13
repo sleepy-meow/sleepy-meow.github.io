@@ -8,6 +8,7 @@ notes:  python3 build-index.py
 import json
 import os
 import re
+from urllib.parse import unquote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 
@@ -20,6 +21,9 @@ LANDING_FILE = "landing page.md"
 # This note fills the "page summaries" box on the landing page. Its path goes
 # in the manifest even when the page index doesn't list it.
 SUMMARIES_FILE = "annotated table of contents.md"
+# This note defines the site's network page: groups of ideas and how they
+# connect (the note itself explains the format).
+NETWORK_FILE = "network.md"
 # If present, this note defines the whole sidebar: each "# heading" is a
 # category and the [[wikilinks]] under it are that category's pages, in order.
 INDEX_FILE = "page index.md"
@@ -232,6 +236,44 @@ def find_note_index():
     return notes
 
 
+def slugify(text: str) -> str:
+    """Match the site's slugify(): lowercase, runs of anything but letters and
+    digits become one "-", trimmed."""
+    return re.sub(r"[\W_]+", "-", text.lower()).strip("-")
+
+
+def add_note_links(notes: dict) -> None:
+    """Give each note "links": the other notes it links to, as paths, from
+    [[wikilinks]] and "#note" hash links in its visible text (not %%comments%%
+    or fenced code). The site's network page draws them. The links page is
+    left out - it links to everything, so it says nothing about how topics
+    connect."""
+    by_slug = {slugify(n["name"]): n["path"] for n in notes.values()}
+    links_page = find_special(LINKS_FILE)
+    for note in notes.values():
+        if note["path"] == links_page:
+            continue
+        try:
+            with open(os.path.join(ROOT, note["path"]), encoding="utf-8") as fh:
+                text = strip_comments(fh.read())
+        except (OSError, UnicodeDecodeError):
+            continue
+        text = re.sub(r"^\s*(```|~~~)[\s\S]*?^\s*\1", "", text, flags=re.M)
+        found = [notes[t.strip().lower()]["path"]
+                 for t in re.findall(r"(?<!!)\[\[([^\]|#]+)", text)
+                 if t.strip().lower() in notes]
+        found += [by_slug[s] for s in
+                  (slugify(unquote(h).split(":")[0])
+                   for h in re.findall(r"\]\(#([^)\s]+)\)", text))
+                  if s in by_slug]
+        links = []
+        for path in found:
+            if path != note["path"] and path not in links:
+                links.append(path)
+        if links:
+            note["links"] = links
+
+
 def folders_from_index(index_path: str, notes: dict):
     """Parse the page-index note into ordered categories.
 
@@ -368,7 +410,9 @@ def main() -> None:
     # Preferred: build the sidebar from the page-index note, if present.
     index_path = find_special(INDEX_FILE)
     if index_path:
-        folders = folders_from_index(os.path.join(ROOT, index_path), find_note_index())
+        notes = find_note_index()
+        add_note_links(notes)
+        folders = folders_from_index(os.path.join(ROOT, index_path), notes)
         write_links_section(folders)
         write_manifest(folders, landing)
         return
@@ -447,6 +491,9 @@ def write_manifest(folders, landing) -> None:
     summaries = find_special(SUMMARIES_FILE)
     if summaries:
         manifest["summaries"] = summaries
+    network = find_special(NETWORK_FILE)
+    if network:
+        manifest["network"] = network
     with open(os.path.join(ROOT, "files.json"), "w") as f:
         json.dump(manifest, f, indent=2, ensure_ascii=False)
         f.write("\n")

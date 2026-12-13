@@ -641,9 +641,7 @@ Failing well means being thoughtful about what we try, limiting the potential do
 
 #### learning from failures
 
-When something goes wrong, it's tempting to work backwards from the outcome to identify what someone should have done differently. But knowing the outcome changes how we interpret the events leading up to it.
-
-A more useful approach is to reconstruct the situation from the perspectives of the people involved, based on what they knew at the time.
+A useful approach to learn from failures is to reconstruct the situation from the perspectives of the people involved, based on what they knew at the time.
 
 Some useful questions:
 - What did people know at different points in time?
@@ -664,7 +662,7 @@ We don't need to wait for something to go seriously wrong to learn from it. Near
 
 A retrospective that produces a list of action items isn't necessarily a successful retrospective. The value comes from what we learn, what changes as a result, and whether those changes actually help.
 
-Make the learnings accessible beyond the people who participated, so that other teams don't necessarily have to have the shit hit the fan separately.
+Making learnings accessible beyond the people who participated, helps avoid other teams have shit hit the fan separately.
 
 **Blameless postmortems**
 learning from incidents without making individuals the explanation for systemic failures.
@@ -1133,7 +1131,11 @@ simon sinek
 
 ### understanding the problem
 
-#### useful tools & methods
+In complex work, different people may experience different parts of the same problem, and have quite different ideas about what needs solving.
+
+Before trying to agree on a solution, it can be useful to explore whether we even have a shared understanding of the problem.
+
+Here are some tools that can help make our different perspectives, assumptions and observations visible.
 
 **Lean UX Canvas**  
 A tool for building shared understanding around a problem, making assumptions explicit and identifying what we need to learn before committing to a solution.

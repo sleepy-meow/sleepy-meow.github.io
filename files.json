@@ -186,42 +186,6 @@
             }
           ],
           "done": true
-        },
-        {
-          "name": "group flow",
-          "path": "learnings/group flow.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "Examples:"
-            },
-            {
-              "title": "conditions of group flow"
-            }
-          ],
-          "draft": true,
-          "done": true
-        },
-        {
-          "name": "diversity of thought",
-          "path": "learnings/diversity of thought.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "why to hire people who think differently"
-            },
-            {
-              "title": "groupthink"
-            },
-            {
-              "title": "designing for diverse audiences"
-            },
-            {
-              "title": "culture fit"
-            }
-          ],
-          "draft": true,
-          "done": true
         }
       ]
     },
@@ -319,11 +283,7 @@
           "name": "understanding the problem",
           "path": "learnings/understanding the problem.md",
           "tags": [],
-          "headings": [
-            {
-              "title": "useful tools & methods"
-            }
-          ],
+          "headings": [],
           "done": true
         }
       ]
@@ -430,21 +390,6 @@
               "title": "socratic questions"
             }
           ],
-          "done": true
-        },
-        {
-          "name": "empathy misses",
-          "path": "learnings/empathy misses.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "Empathy"
-            },
-            {
-              "title": "Empathy misses"
-            }
-          ],
-          "draft": true,
           "done": true
         },
         {
@@ -591,18 +536,6 @@
             }
           ],
           "heart": true,
-          "done": true
-        },
-        {
-          "name": "hope is not an emotion",
-          "path": "learnings/hope is not an emotion.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "why it matters"
-            }
-          ],
-          "draft": true,
           "done": true
         },
         {

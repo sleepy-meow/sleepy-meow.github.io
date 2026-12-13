@@ -14,8 +14,7 @@
 [[a learning mindset]] !!
 [[how to fail]] !!
 [[how to question your own thinking]] !!
-[[group flow]] !! ?
-[[diversity of thought]] !! ?
+
 # ways of working
 [[developer user experience]] !! <3
 [[distributed decision-making]] !!
@@ -32,7 +31,7 @@
 # other conversations
 [[how to listen]] !!
 [[how to ask the right questions]] !!
-[[empathy misses]] !! ?
+%%[[empathy misses]] !! ?%%
 
 [[emergent facilitation]] !!
 [[universal human needs]] !!
@@ -44,7 +43,7 @@
 
 # other things
 [[people are doing the best they can with what they have]] !! <3
-[[hope is not an emotion]] !! ?
+%%[[hope is not an emotion]] !! ?%%
 %%[[leadership approaches]] !! ? %%
 [[motivation]] !!
 [[some pitfalls]] !!

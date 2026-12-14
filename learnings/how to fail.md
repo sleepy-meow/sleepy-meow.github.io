@@ -10,7 +10,14 @@ Before deciding how to respond to a failure, we need to understand what kind it 
 
 1. **Preventable:** deviation from a known good procedure in routine work. Never good news. Fix with training and system design.
 2. **Complex:**  a novel confluence of factors in a familiar system, but not preventable in the conventional sense. Respond by analyzing the system, not the person.
-3. **Intelligent:**  Useful when it tests a worthwhile idea and gives us information we can act on
+3. **Intelligent:** an undesired result of a thoughtful step into new territory. Good news, as long as we learn from it. Edmondson's four criteria:
+	- It's in new territory
+	- it pursues a worthwhile opportunity
+	- it's informed by what we already know (a hypothesis, not a gamble)
+	- it's as small as possible while still teaching us something
+%%
+4. **Intelligent:**  Useful when it tests a worthwhile idea and gives us information we can act on
+%%
 
 ## Framing the work as learning experiments
 

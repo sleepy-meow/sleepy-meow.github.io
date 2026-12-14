@@ -605,7 +605,12 @@ Before deciding how to respond to a failure, we need to understand what kind it 
 
 1. **Preventable:** deviation from a known good procedure in routine work. Never good news. Fix with training and system design.
 2. **Complex:**  a novel confluence of factors in a familiar system, but not preventable in the conventional sense. Respond by analyzing the system, not the person.
-3. **Intelligent:**  Useful when it tests a worthwhile idea and gives us information we can act on
+3. **Intelligent:** an undesired result of a thoughtful step into new territory. Good news, as long as we learn from it. Edmondson's four criteria:
+	- It's in new territory
+	- it pursues a worthwhile opportunity
+	- it's informed by what we already know (a hypothesis, not a gamble)
+	- it's as small as possible while still teaching us something
+
 
 ##### Framing the work as learning experiments
 
@@ -1128,9 +1133,18 @@ simon sinek
 
 ### understanding the problem
 
+> To make things hard is easy. To make things easy is hard.
+
 In complex work, different people may experience different parts of the same problem, and have quite different ideas about what needs solving.
 
 Before trying to agree on a solution, it can be useful to explore whether we even have a shared understanding of the problem.
+
+> story
+> In my experience, the better we understand the problem we're solving, the simpler the solution usually becomes.
+> 
+> Jumping the gun and implementing a complicated solution can be quite appealing, especially when the simpler answer isn't all that interesting from a technical perspective.
+> 
+> The fastest way to unlearn this is to end up in maintenance hell supporting those complicated systems yourself.
 
 Here are some tools that can help make our different perspectives, assumptions and observations visible.
 
@@ -1303,11 +1317,8 @@ Interpretations are not forbidden. They simply need to be presented as interpret
 
 This makes the interpretation visible while leaving room for it to be corrected. The further feedback moves from observable behaviour toward inferred motives, personality, or character, the easier it becomes to mistake an explanation for a fact.
 
-Someone missing meetings might be disengaged. They might also be overloaded, unclear about which priority takes precedence, dealing with conflicting responsibilities, or operating under constraints you do not know about. The behaviour may still need to change, but understanding why it happened helps identify what change or support is actually needed.
+see also [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
 
-Difficulty can reflect a gap in skill or commitment. It can also reflect unclear expectations, competing priorities, missing information, inadequate support, or adversity outside the observer’s view. Good feedback therefore anchors itself in what can be observed, explains the impact, and stays curious about the explanation.
-
-> [!EXAMPLE] [local rationality](https://psychsafety.com/local-rationality/)
 
 
 

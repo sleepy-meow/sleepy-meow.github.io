@@ -75,11 +75,17 @@ Interpretations are not forbidden. They simply need to be presented as interpret
 
 This makes the interpretation visible while leaving room for it to be corrected. The further feedback moves from observable behaviour toward inferred motives, personality, or character, the easier it becomes to mistake an explanation for a fact.
 
+Understanding the circumstances behind a behaviour helps us determine what actually needs to change, and whether feedback, support, or a change to the environment would be most useful.
+
+See also: [people are doing the best they can with what they have](https://learnings.team/?utm_source=chatgpt.com#people-are-doing-the-best-they-can-with-what-they-have).
+%%
 Someone missing meetings might be disengaged. They might also be overloaded, unclear about which priority takes precedence, dealing with conflicting responsibilities, or operating under constraints you do not know about. The behaviour may still need to change, but understanding why it happened helps identify what change or support is actually needed.
 
 Difficulty can reflect a gap in skill or commitment. It can also reflect unclear expectations, competing priorities, missing information, inadequate support, or adversity outside the observer’s view. Good feedback therefore anchors itself in what can be observed, explains the impact, and stays curious about the explanation.
 
 > [!EXAMPLE] [local rationality](https://psychsafety.com/local-rationality/)
+
+%%
 
 %%
 # expectations need to be established before evaluation

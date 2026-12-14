@@ -1,20 +1,21 @@
 > We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
-# how fear affects thinking and creativity
-> No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
-
-It's hard for anyone to do their best work when they're afraid.
-
-![[Pasted image 20260908202819.png|426]]
-
-
+# why it matters
 > _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult.
 
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
 
+![[Pasted image 20260908202819.png|426]]
+
+> No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
+
+It's hard for anyone to do their best work when they're afraid.
+
+%%
 > Bad news doesn't travel up the hierarchy. But what we found is that people err so far on the side of caution at work that they routinely hold back great ideas.
 
+%%
 # what low psychological safety feels like
 
 > The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common.

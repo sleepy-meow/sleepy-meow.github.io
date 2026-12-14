@@ -87,9 +87,8 @@ learning from failures before they have significant consequences.
 > - Why did it happen (digging for the root cause) 
 > - How did you fix it?  
 > - Was it a permanent fix or a temporary one
-> *making it obvious that a fix is temporary *
 > - How can we detect this earlier in the future if it happens again  
-> - How can we prevent this from ever happening again
+> - How can we prevent this from happening again
 > - links and resources
 
 > [!QUOTE]- postmortem template long

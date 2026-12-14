@@ -1951,17 +1951,15 @@ amy edmondson, teaming
 
 We see what someone produced, but rarely everything they had to navigate to produce it. Differences in performance don't necessarily reflect differences in ability or motivation.
 
-Someone may be working with less information, less support, conflicting expectations, difficult personal circumstances, or an unsafe environment that is taking up much of their brain capacity.
+Someone may be working with less information, less support, conflicting expectations, difficult personal circumstances, or an unsafe environment that is taking up their brain capacity.
 
 #### fundamental attribution error
-
-> In the absence of data we will always make up stories.
 
 We tend to explain other people's behaviour in terms of who they are, while underestimating the influence of their circumstances.
 
 When we're struggling, we have much more visibility into the circumstances surrounding our struggle. When someone else is struggling, we often only see the outcome.
 
-Someone who seems disengaged may be exhausted. Someone who seems indecisive may be navigating conflicting expectations. Someone who doesn't take initiative may have learned from experience that doing so comes with consequences.
+Someone who seems disengaged may be exhausted. Someone who seems indecisive may be navigating conflicting expectations. Someone who doesn't take initiative may have learned that doing so comes with consequences.
 
 #### local rationality
 
@@ -1997,17 +1995,11 @@ Blame tends to end the inquiry once we've found someone to hold responsible. Acc
 
 A leader may be under considerable pressure themselves, making their decisions understandable while still causing harm to others.
 
-Understanding the pressures helps us identify what needs to change. Accountability helps us ensure that something actually does.
 
-#### treating systemic problems as individual failures
 
-Organizational problems often become visible through friction between individuals.
+Being responsible for improving an outcome is different from being in control of it. Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
 
-Two people may struggle to collaborate because of conflicting responsibilities, unrealistic expectations, incompatible incentives, or pressure coming from elsewhere in the organization.
 
-Helping them communicate better may improve their relationship without resolving the conditions that caused the friction.
-
-Being responsible for improving an outcome is different from being in control of that outcome. Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
 
 #### what would make this behaviour make sense?
 
@@ -2020,7 +2012,7 @@ Rather than starting with what's wrong with someone, it can be useful to ask:
 - What would I need if I were in their position?
 - How might I or the organization have contributed to these circumstances?
 
-Understanding the circumstances helps us distinguish between what needs to change in someone's behaviour and what needs to change in the environment around them. Sometimes it's both.
+Understanding the circumstances helps distinguish between what needs to change in someone's behaviour and what needs to change in the environment around them.
 
 If we misdiagnose a problem of circumstances as a problem of character, we may end up putting pressure on someone to overcome the very obstacles we could be helping to remove.
 
@@ -2030,7 +2022,7 @@ How someone performs under their current circumstances tells us something about 
 
 Rather than asking only how well someone is performing, we can also ask how far they've come, what they've had to overcome, and what they might be capable of with the right conditions.
 
-Sometimes developing someone's potential is less about adding something to the person and more about removing something that stands in their way.
+Sometimes developing someone's potential is less about adding something to the person and more about removing something that stands in the way.
 
 quote sources:
 adam grant, hidden potential

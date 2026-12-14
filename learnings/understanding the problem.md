@@ -1,7 +1,15 @@
+> To make things hard is easy. To make things easy is hard.
 
 In complex work, different people may experience different parts of the same problem, and have quite different ideas about what needs solving.
 
 Before trying to agree on a solution, it can be useful to explore whether we even have a shared understanding of the problem.
+
+> story
+> In my experience, the better we understand the problem we're solving, the simpler the solution usually becomes.
+> 
+> Jumping the gun and implementing a complicated solution can be quite appealing, especially when the simpler answer isn't all that interesting from a technical perspective.
+> 
+> The fastest way to unlearn this is to end up in maintenance hell supporting those complicated systems yourself.
 
 Here are some tools that can help make our different perspectives, assumptions and observations visible.
 

@@ -1141,6 +1141,7 @@ In complex work, different people may experience different parts of the same pro
 Before trying to agree on a solution, it can be useful to explore whether we even have a shared understanding of the problem.
 
 > story
+> 
 > In my experience, the better we understand the problem we're solving, the simpler the solution usually becomes.
 > 
 > Jumping the gun and implementing a complicated solution can be quite appealing, especially when the simpler answer isn't all that interesting from a technical perspective.
@@ -1149,26 +1150,61 @@ Before trying to agree on a solution, it can be useful to explore whether we eve
 
 Here are some tools that can help make our different perspectives, assumptions and observations visible.
 
-**Lean UX Canvas**  
-A tool for building shared understanding around a problem, making assumptions explicit and identifying what we need to learn before committing to a solution.
-
-**5 Whys**  
-A way to explore what lies beneath an observable problem by repeatedly asking why. In complex systems, it's worth exploring multiple branches rather than assuming there is a single root cause.
-
-**Fishbone diagram**  
-A way to explore multiple contributing factors to a problem rather than settling on the first plausible explanation.
+#### understanding people's experiences
 
 **Contextual inquiry**  
-Observing and talking to people in the context in which they experience the problem. Particularly useful for discovering friction that people have become accustomed to and no longer think to mention.
+Observing and talking to people in the context in which they experience the problem. Particularly useful for discovering friction that people have become accustomed to and no longer think to mention.  
+[Contextual inquiry – Nielsen Norman Group](https://www.nngroup.com/articles/contextual-inquiry/)
+
+**Journey mapping**  
+Mapping someone's experience over time to reveal friction, dependencies, and gaps that are difficult to see when looking at individual steps in isolation.  
+[Journey mapping 101 – Nielsen Norman Group](https://www.nngroup.com/articles/journey-mapping-101/)
+
+**Stakeholder mapping**  
+Identifying who is affected by a situation, who has relevant knowledge, and whose perspective might be missing from the conversation.  
+[Stakeholder mapping – Canada School of Public Service](https://www.csps-efpc.gc.ca/tools/jobaids/stakeholder-mapping-eng.aspx)
+
+#### understanding what's contributing to the problem
+
+**5 Whys**  
+A way to explore what lies beneath an observable problem by repeatedly asking why. In complex systems, it's worth exploring multiple branches rather than assuming there is a single root cause.  
+[5 Whys](https://en.wikipedia.org/wiki/Five_whys)
+
+> story
+> In my experience, when going well beyond 5x whys, you eventually arrive at either "nobody knows anything" or "capitalism", which aren't very actionable. The point is to get somewhere that we can meaningfully change.
 
 **Systems mapping**  
-Making relationships, dependencies and feedback loops visible. Useful when addressing a problem in one part of a system may create unintended consequences elsewhere.
+Making relationships, dependencies and feedback loops visible. Useful when addressing a problem in one part of a system may create unintended consequences elsewhere.  
+[Systems mapping – Systems Practice Toolkit](https://www.thinknpc.org/resource-hub/systems-practice-toolkit/systems-mapping/)  
+[Systems thinking toolkit – GOV.UK](https://www.gov.uk/government/publications/systems-thinking-for-civil-servants/toolkit)
+
+#### questioning our understanding
 
 **Problem reframing**  
-Exploring different ways of defining the same problem. How we frame a problem determines which solutions we are likely to consider.
+Exploring different ways of defining the same problem. This can involve looking beyond a requested solution and asking what it would enable someone to do. How we frame a problem determines which solutions we are likely to consider.  
+[Reframing – Human-Centered Design Guide](https://digital.gov/guides/hcd/discovery-operations/reframing)  
+[Problem framing – MITRE Innovation Toolkit](https://itk.mitre.org/toolkit-tools/problem-framing/)
 
-**Assumption mapping**  
-Identifying what we believe to be true and prioritizing what to investigate based on uncertainty and the consequences of being wrong.
+**Appreciative inquiry**  
+Exploring when things already work well and understanding the conditions that make those experiences possible. Not every improvement needs to start with a problem.  
+[Appreciative inquiry – SessionLab](https://www.sessionlab.com/methods/appreciative-inquiry)  
+[Appreciative inquiry: root causes of success – SessionLab](https://www.sessionlab.com/methods/appreciative-inquiry-root-causes-of-success)
+
+#### developing a shared understanding
+
+**Lean Product Canvas (formerly Lean UX Canvas)**  
+A tool for bringing together different perspectives, making assumptions explicit and identifying what we need to learn before committing to a solution.  
+[The Lean Product Canvas – Jeff Gothelf](https://jeffgothelf.com/blog/the-lean-product-canvas/)
+
+#### understanding enough to move forward
+
+Understanding a problem doesn't mean we need to understand everything about it before doing something.
+
+In complex systems, some things only become apparent when we try to change them. A small experiment can sometimes teach us more about the problem than another week of analysing it.
+
+The aim is to understand enough to take a thoughtful next step, while remaining open to discovering that we were solving the wrong problem.
+
+See also [framing the work as learning experiments](#how-to-fail).
 
 ---
 
@@ -1382,20 +1418,25 @@ When the person giving feedback holds more power than the recipient, the balance
 #### passing on feedback is not a neutral act
 Just passing anonymous feedback on may feel neutral, but choosing to repeat a judgment gives it an audience and, depending on your role, authority.
 
-Before passing feedback on, ask what the recipient can reasonably do with it. See how many boxes it checks in [the effective feedback model](#feedback-checklists). If it doesn't, consider whether it needs to be said at all.
+There's a difference between communicating that a concern has been raised and endorsing someone else's interpretation as an accurate assessment. Before passing feedback on, ask what the recipient can reasonably do with it. Is there enough context to understand it, question it, and learn from it?
+
+Protecting the identity of the person giving feedback doesn't remove our responsibility for how we use that information.
 
 #### how responsibility disappears as feedback travels
 When several people share a concern, each [tends to assume someone else will raise it](https://en.wikipedia.org/wiki/Diffusion_of_responsibility), or already has. Anonymity makes this more likely: feedback without a name has no owner, so nobody explains it, follows up, or checks whether anything changed.  
 Responsibility also thins out as feedback travels. One person writes it, another collects it, a third passes it on. Each step feels neutral, but at the end nobody owns the judgment, and the feedback received is the result of a telephone game.
 
+#### anonymity as a symptom
 
+Maybe the real question is: what makes anonymity the preferred option in the first place?
 
+Rather than removing the option of anonymity, the more interesting challenge is to understand and address what makes it necessary.
 
 ###### links and resources
 
 > [!EXAMPLE] [anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
 
-> [!EXAMPLE] article: [Ditch Annual Performance Reviews. Here's How Netflix Did It.](https://www.corporate-rebels.com/blog/annual-performance-reviews)
+
 
 > [!TIP] Peter Block, Peter Koestenbaum - Confronting Our Freedom (A good take on 360 reviews, anonymous surveys, and accountability)
 
@@ -1413,25 +1454,18 @@ mike monteiro, ruined by design
 
 Much of the advice about feedback focuses on how to give it. But how we receive it shapes both what we're able to learn and whether people will bother telling us things in the future.
 
-Receiving feedback well doesn't mean agreeing with everything. It means being willing to understand someone else's perspective before deciding what to do with it.
+Receiving feedback well doesn't mean agreeing with everything.
 
 #### noticing defensiveness
 
-It's surprisingly difficult to stay curious when someone is questioning something we care about.
+It's surprisingly difficult to stay curious when someone is questioning something we care about. Noticing defensiveness gives us a little more room to choose how we respond.
 
-Some things worth learning to notice in ourselves:
-- **physically:** folded arms, dry mouth, tension
-- **in our thinking:** looking for flaws in what the person is saying, rehearsing our response, thinking about all the context they're missing
-- **emotionally:** feeling anxious, frustrated, misunderstood or overwhelmed
-
-Being aware of these reactions doesn't necessarily make them go away, but it gives us a little more room to choose how we respond.
-
-In *Dare to Lead*, Brené Brown describes a few things she reminds herself of when receiving difficult feedback:
+In _Dare to Lead_, Brené Brown describes a few things she reminds herself of when receiving difficult feedback:
 
 > "I'm brave enough to listen. I don't have to take it all in or add it to my load, but I'm brave enough to listen."
->
+> 
 > "There's something valuable here. Take what works and leave the rest."
->
+> 
 > "These people care about this as much as I do."
 
 #### understanding before evaluating
@@ -1441,10 +1475,8 @@ It's easy to spend a conversation evaluating what someone is saying rather than 
 Some useful things to practise:
 - Asking for examples or inviting the person to elaborate.
 - Checking whether we've understood what they meant.
-- Separating their observations from their interpretations.
+- Separating observations from interpretations.
 - Getting curious about what they might be seeing that we're not.
-
-Understanding someone's perspective doesn't oblige us to adopt it. But it's difficult to evaluate feedback we haven't properly understood in the first place.
 
 (see [how to listen](#how-to-listen) and [how to ask the right questions](#how-to-ask-the-right-questions))
 
@@ -1452,71 +1484,53 @@ Understanding someone's perspective doesn't oblige us to adopt it. But it's diff
 
 Sometimes the amount of information, the emotional stakes, or the way something is communicated makes it difficult to take in.
 
-> "I'm overloaded right now. If we can pick one of these and dig into it, and then make time to come back and talk through the other issues, I'm willing to do that, but I can only hear so much right now."
-
-And sometimes the way the feedback is delivered becomes an obstacle in itself:
-
 > "The way you're acting is keeping me from hearing what you're saying."
 
-Asking for some time to process things can be more useful to both people than continuing a conversation in which we're no longer really listening.
+Asking for time to process things can be more useful to both people than continuing a conversation in which we're no longer really listening.
 
 The important bit is actually coming back to it.
 
 #### making sense of the feedback
 
-Feedback gives us access to someone else's experience or interpretation of something. That can be incredibly valuable, but their perspective is also inevitably limited by what they know, what they've experienced and what they're able to see.
+Feedback gives us access to someone else's perspective, which is inevitably shaped by their experiences, expectations and the context available to them.
 
 Some useful questions:
-- What has the person observed, and what have they inferred from it?
+- What have they observed, and what have they inferred?
 - What context do they have, and what might they be missing?
-- What expectations or preferences are shaping their feedback?
 - Is there a recurring pattern in what different people are noticing?
-- Is there something useful here, even if I disagree with their conclusions?
+- What's useful here, even if I disagree with their conclusions?
 
-Even poorly delivered feedback can contain useful observations. Equally, something communicated very confidently and eloquently can turn out to be little more than a personal preference.
+Even poorly delivered feedback can contain useful observations, and confidently delivered feedback can be little more than a personal preference.
 
-It's worth getting better at distinguishing between feedback that's uncomfortable because it's inaccurate, and feedback that's uncomfortable because there's something to it.
+It's worth asking ourselves whether we're dismissing something because it's inaccurate or because it's uncomfortable.
 
 #### whose feedback counts
 
 > If you are not in the arena getting your ass kicked on occasion, I'm not interested in or open to your feedback.
 
-Brené Brown's distinction isn't between experts and outsiders, but between people who are invested in the work and willing to take risks themselves, and criticism from the cheap seats: judgment offered without any stake in the outcome, often anonymously or second-hand (see [feedback without ownership](#feedback-without-ownership)).
+Brené Brown distinguishes between people willing to put themselves out there and criticism from the cheap seats: judgment offered without much personal stake or accountability. (see [feedback without ownership](#feedback-without-ownership))
 
-She suggests writing down, on a one-inch square piece of paper, the names of the people whose opinions of you really matter. Not necessarily the people who agree with you, but the people who care enough to tell you when you've got something wrong.
+She suggests writing down, on a one-inch square piece of paper, the names of the people whose opinions really matter to us. Not the people who always agree with us, but those who care enough to tell us when we've got something wrong.
 
-Not all opinions need to carry the same weight. Someone who understands the work, knows the context and is genuinely invested in helping us improve may be worth listening to a little more closely.
-
-That doesn't mean only listening to people who share our expertise. Someone with very little knowledge of our work may notice something we've become completely oblivious to (see [how to question your own thinking](#how-to-question-your-own-thinking)). What matters is less who they are, and more whether they're genuinely trying to help, rather than judging from the sidelines.
+This doesn't mean only listening to people who share our expertise. Someone unfamiliar with our work may notice things we've become completely oblivious to.
 
 #### making it easier to give us feedback
 
-If we want people to tell us useful things, it's worth looking at how much effort it takes for them to do so.
+_"Any feedback?"_ leaves quite a lot of work to the person answering.
 
-*"Any feedback?"* leaves quite a lot of work to the person answering. They have to figure out what kind of feedback we're looking for, how critical they're allowed to be, and whether we're actually interested in changing anything.
+_"What's the weakest part of this?"_ or _"What was unnecessarily difficult about using this?"_ gives people a much easier starting point.
 
-*"What's the weakest part of this?"* or *"What was unnecessarily difficult about using this?"* gives people a much easier starting point.
-
-It also helps to ask for input while things are still sufficiently unfinished that the feedback can make a difference.
-
-The more ordinary it becomes to ask for feedback, the less of an event it needs to be when someone has something difficult to say.
+Ask regularly, and while things are still sufficiently unfinished that the feedback can make a difference.
 
 (see [how to lower the bar for participation](#how-to-lower-the-bar-for-participation))
 
 #### what we teach people about giving us feedback
 
-Every time someone gives us feedback, they learn something about whether it's safe and worthwhile to do it again.
+Every time someone gives us feedback, they learn something about whether it's safe and worthwhile to do it again. This is particularly consequential when we have more power than they do.
 
-This becomes particularly consequential when we have more power than the person giving the feedback.
-
-Some relatively simple things that help:
-
-- Thanking people for telling us things, regardless of whether we agree.
-- Following up on what we learned or decided to do differently.
-- Explaining our reasoning when we decide not to act on something.
-- Circling back when we realise we handled the conversation badly.
-
-*"You told me something difficult and I don't think I listened very well. Could we try that again?"*
+- Thank people for telling us things, regardless of whether we agree.
+- Follow up on what we learned or decided, including when we chose not to act.
+- Circle back when we realise we handled the conversation badly.
 
 (see [why to thank the messenger](#why-to-thank-the-messenger) and [conflict avoidance](#conflict-avoidance))
 
@@ -1524,22 +1538,18 @@ Some relatively simple things that help:
 
 Giving feedback is itself a skill that requires feedback to develop.
 
-If we want to get better at helping people learn, it makes sense to get curious about how they experience these conversations too.
-
-*"Was that useful?"*
-*"Was there a better way I could have brought this up?"*
+_"Was that useful?"_
+_"Was there a better way I could have brought this up?"_
 
 And, somewhat inconveniently, we need to be prepared to hear the answers.
 
 ###### links and resources
 
-**douglas stone & sheila heen - thanks for the feedback**
+> [!TIP] douglas stone & sheila heen - thanks for the feedback (a whole book dedicated to the receiving side of feedback)
 
-(a whole book dedicated to the receiving side of feedback)
+> [!TIP] brene brown - dare to lead
 
-**brené brown - dare to lead**
-
-[all feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)
+> [!EXAMPLE] [all feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)
 
 quote sources:  
 brené brown, dare to lead  

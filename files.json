@@ -283,7 +283,26 @@
           "name": "understanding the problem",
           "path": "learnings/understanding the problem.md",
           "tags": [],
-          "headings": [],
+          "headings": [
+            {
+              "title": "understanding people's experiences"
+            },
+            {
+              "title": "understanding what's contributing to the problem"
+            },
+            {
+              "title": "questioning our understanding"
+            },
+            {
+              "title": "developing a shared understanding"
+            },
+            {
+              "title": "understanding enough to move forward"
+            }
+          ],
+          "links": [
+            "learnings/how to fail.md"
+          ],
           "done": true
         }
       ]
@@ -353,10 +372,10 @@
             },
             {
               "title": "how responsibility disappears as feedback travels"
+            },
+            {
+              "title": "anonymity as a symptom"
             }
-          ],
-          "links": [
-            "learnings/feedback checklists.md"
           ],
           "done": true
         },
@@ -394,7 +413,6 @@
             "learnings/how to listen.md",
             "learnings/how to ask the right questions.md",
             "learnings/feedback without ownership.md",
-            "learnings/how to question your own thinking.md",
             "learnings/how to lower the bar for participation.md",
             "learnings/why to thank the messenger.md",
             "learnings/conflict avoidance.md"

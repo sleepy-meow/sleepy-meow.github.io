@@ -5,6 +5,7 @@ In complex work, different people may experience different parts of the same pro
 Before trying to agree on a solution, it can be useful to explore whether we even have a shared understanding of the problem.
 
 > story
+> 
 > In my experience, the better we understand the problem we're solving, the simpler the solution usually becomes.
 > 
 > Jumping the gun and implementing a complicated solution can be quite appealing, especially when the simpler answer isn't all that interesting from a technical perspective.
@@ -13,23 +14,63 @@ Before trying to agree on a solution, it can be useful to explore whether we eve
 
 Here are some tools that can help make our different perspectives, assumptions and observations visible.
 
-**Lean UX Canvas**  
-A tool for building shared understanding around a problem, making assumptions explicit and identifying what we need to learn before committing to a solution.
-
-**5 Whys**  
-A way to explore what lies beneath an observable problem by repeatedly asking why. In complex systems, it's worth exploring multiple branches rather than assuming there is a single root cause.
-
-**Fishbone diagram**  
-A way to explore multiple contributing factors to a problem rather than settling on the first plausible explanation.
+# understanding people's experiences
 
 **Contextual inquiry**  
-Observing and talking to people in the context in which they experience the problem. Particularly useful for discovering friction that people have become accustomed to and no longer think to mention.
+Observing and talking to people in the context in which they experience the problem. Particularly useful for discovering friction that people have become accustomed to and no longer think to mention.  
+> [!EXAMPLE] [Contextual inquiry](https://www.nngroup.com/articles/contextual-inquiry/)
+
+**Journey mapping**  
+Mapping someone's experience over time to reveal friction, dependencies, and gaps that are difficult to see when looking at individual steps in isolation.  
+> [!EXAMPLE] [Journey mapping 101](https://www.nngroup.com/articles/journey-mapping-101/)
+
+**Stakeholder mapping**  
+Identifying who is affected by a situation, who has relevant knowledge, and whose perspective might be missing from the conversation.  
+> [!EXAMPLE] [Stakeholder mapping](https://www.csps-efpc.gc.ca/tools/jobaids/stakeholder-mapping-eng.aspx)
+
+# understanding what's contributing to the problem
+
+**5 Whys**  
+A way to explore what lies beneath an observable problem by repeatedly asking why. In complex systems, it's worth exploring multiple branches rather than assuming there is a single root cause.  
+> [!EXAMPLE] [5 Whys](https://en.wikipedia.org/wiki/Five_whys)
+
+> story
+> In my experience, when going well beyond 5x whys, you eventually arrive at either "nobody knows anything" or "capitalism", which aren't very actionable. The point is to get somewhere that we can meaningfully change.
 
 **Systems mapping**  
-Making relationships, dependencies and feedback loops visible. Useful when addressing a problem in one part of a system may create unintended consequences elsewhere.
+Making relationships, dependencies and feedback loops visible. Useful when addressing a problem in one part of a system may create unintended consequences elsewhere.  
+> [!EXAMPLE] [Systems Practice Toolkit](https://www.thinknpc.org/resource-hub/systems-practice-toolkit/systems-mapping/)  
+
+# questioning our understanding
 
 **Problem reframing**  
-Exploring different ways of defining the same problem. How we frame a problem determines which solutions we are likely to consider.
+Exploring different ways of defining the same problem. This can involve looking beyond a requested solution and asking what it would enable someone to do. How we frame a problem determines which solutions we are likely to consider.  
+> [!EXAMPLE]  [Reframing – Human-Centered Design Guide](https://digital.gov/guides/hcd/discovery-operations/reframing)  
 
-**Assumption mapping**  
-Identifying what we believe to be true and prioritizing what to investigate based on uncertainty and the consequences of being wrong.
+
+%%
+[Problem framing – MITRE Innovation Toolkit](https://itk.mitre.org/toolkit-tools/problem-framing/)
+%%
+
+**Appreciative inquiry**  
+Exploring when things already work well and understanding the conditions that make those experiences possible. Not every improvement needs to start with a problem.  
+%%
+[Appreciative inquiry – SessionLab](https://www.sessionlab.com/methods/appreciative-inquiry)
+%%
+> [!EXAMPLE] [Appreciative inquiry: root causes of success](https://www.sessionlab.com/methods/appreciative-inquiry-root-causes-of-success)
+
+# developing a shared understanding
+
+**Lean Product Canvas (formerly Lean UX Canvas)**  
+A tool for bringing together different perspectives, making assumptions explicit and identifying what we need to learn before committing to a solution.  
+> [!EXAMPLE] [The Lean Product Canvas](https://jeffgothelf.com/blog/the-lean-product-canvas/)
+
+# understanding enough to move forward
+
+Understanding a problem doesn't mean we need to understand everything about it before doing something.
+
+In complex systems, some things only become apparent when we try to change them. A small experiment can sometimes teach us more about the problem than another week of analysing it.
+
+The aim is to understand enough to take a thoughtful next step, while remaining open to discovering that we were solving the wrong problem.
+
+See also [framing the work as learning experiments](#how-to-fail).

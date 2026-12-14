@@ -359,6 +359,47 @@
             "learnings/feedback checklists.md"
           ],
           "done": true
+        },
+        {
+          "name": "receiving feedback",
+          "path": "learnings/receiving feedback.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "noticing defensiveness"
+            },
+            {
+              "title": "understanding before evaluating"
+            },
+            {
+              "title": "it's ok to ask for time"
+            },
+            {
+              "title": "making sense of the feedback"
+            },
+            {
+              "title": "whose feedback counts"
+            },
+            {
+              "title": "making it easier to give us feedback"
+            },
+            {
+              "title": "what we teach people about giving us feedback"
+            },
+            {
+              "title": "feedback on giving feedback"
+            }
+          ],
+          "links": [
+            "learnings/how to listen.md",
+            "learnings/how to ask the right questions.md",
+            "learnings/feedback without ownership.md",
+            "learnings/how to question your own thinking.md",
+            "learnings/how to lower the bar for participation.md",
+            "learnings/why to thank the messenger.md",
+            "learnings/conflict avoidance.md"
+          ],
+          "done": true
         }
       ]
     },
@@ -433,6 +474,9 @@
             },
             {
               "title": "different ways of expressing disagreement"
+            },
+            {
+              "title": "cultural differences"
             },
             {
               "title": "screwing up and trying again"
@@ -524,9 +568,6 @@
             },
             {
               "title": "accountability without blame"
-            },
-            {
-              "title": "treating systemic problems as individual failures"
             },
             {
               "title": "what would make this behaviour make sense?"

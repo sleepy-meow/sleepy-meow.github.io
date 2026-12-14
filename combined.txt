@@ -53,6 +53,7 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
   - [feedback checklists](#feedback-checklists)
   - [clear is kind](#clear-is-kind)
   - [feedback without ownership](#feedback-without-ownership)
+  - [receiving feedback](#receiving-feedback)
 - **other conversations**
   - [how to listen](#how-to-listen)
   - [how to ask the right questions](#how-to-ask-the-right-questions)
@@ -193,6 +194,8 @@ brene brown, braving the wilderness
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
 #### why it matters
+It's hard for anyone to do their best work when they're afraid.
+
 > _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult.
 
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
@@ -200,8 +203,6 @@ In other words, low psychological safety can get in the way of nearly every aspe
 <img src="pasted%20images/Pasted%20image%2020260908202819.png" alt="Pasted image 20260908202819.png" width="426">
 
 > No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
-
-It's hard for anyone to do their best work when they're afraid.
 
 
 #### what low psychological safety feels like
@@ -1317,7 +1318,9 @@ Interpretations are not forbidden. They simply need to be presented as interpret
 
 This makes the interpretation visible while leaving room for it to be corrected. The further feedback moves from observable behaviour toward inferred motives, personality, or character, the easier it becomes to mistake an explanation for a fact.
 
-see also [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
+Understanding the circumstances behind a behaviour helps us determine what actually needs to change, and whether feedback, support, or a change to the environment would be most useful.
+
+See also: [people are doing the best they can with what they have](https://learnings.team/?utm_source=chatgpt.com#people-are-doing-the-best-they-can-with-what-they-have).
 
 
 
@@ -1402,6 +1405,148 @@ mike monteiro, ruined by design
 
 ---
 
+<!-- learnings/receiving feedback.md -->
+
+### receiving feedback
+
+> Mastery requires feedback.
+
+Much of the advice about feedback focuses on how to give it. But how we receive it shapes both what we're able to learn and whether people will bother telling us things in the future.
+
+Receiving feedback well doesn't mean agreeing with everything. It means being willing to understand someone else's perspective before deciding what to do with it.
+
+#### noticing defensiveness
+
+It's surprisingly difficult to stay curious when someone is questioning something we care about.
+
+Some things worth learning to notice in ourselves:
+- **physically:** folded arms, dry mouth, tension
+- **in our thinking:** looking for flaws in what the person is saying, rehearsing our response, thinking about all the context they're missing
+- **emotionally:** feeling anxious, frustrated, misunderstood or overwhelmed
+
+Being aware of these reactions doesn't necessarily make them go away, but it gives us a little more room to choose how we respond.
+
+In *Dare to Lead*, Brené Brown describes a few things she reminds herself of when receiving difficult feedback:
+
+> "I'm brave enough to listen. I don't have to take it all in or add it to my load, but I'm brave enough to listen."
+>
+> "There's something valuable here. Take what works and leave the rest."
+>
+> "These people care about this as much as I do."
+
+#### understanding before evaluating
+
+It's easy to spend a conversation evaluating what someone is saying rather than trying to understand it. Especially when we already have a fairly convincing explanation for why they're wrong.
+
+Some useful things to practise:
+- Asking for examples or inviting the person to elaborate.
+- Checking whether we've understood what they meant.
+- Separating their observations from their interpretations.
+- Getting curious about what they might be seeing that we're not.
+
+Understanding someone's perspective doesn't oblige us to adopt it. But it's difficult to evaluate feedback we haven't properly understood in the first place.
+
+(see [how to listen](#how-to-listen) and [how to ask the right questions](#how-to-ask-the-right-questions))
+
+#### it's ok to ask for time
+
+Sometimes the amount of information, the emotional stakes, or the way something is communicated makes it difficult to take in.
+
+> "I'm overloaded right now. If we can pick one of these and dig into it, and then make time to come back and talk through the other issues, I'm willing to do that, but I can only hear so much right now."
+
+And sometimes the way the feedback is delivered becomes an obstacle in itself:
+
+> "The way you're acting is keeping me from hearing what you're saying."
+
+Asking for some time to process things can be more useful to both people than continuing a conversation in which we're no longer really listening.
+
+The important bit is actually coming back to it.
+
+#### making sense of the feedback
+
+Feedback gives us access to someone else's experience or interpretation of something. That can be incredibly valuable, but their perspective is also inevitably limited by what they know, what they've experienced and what they're able to see.
+
+Some useful questions:
+- What has the person observed, and what have they inferred from it?
+- What context do they have, and what might they be missing?
+- What expectations or preferences are shaping their feedback?
+- Is there a recurring pattern in what different people are noticing?
+- Is there something useful here, even if I disagree with their conclusions?
+
+Even poorly delivered feedback can contain useful observations. Equally, something communicated very confidently and eloquently can turn out to be little more than a personal preference.
+
+It's worth getting better at distinguishing between feedback that's uncomfortable because it's inaccurate, and feedback that's uncomfortable because there's something to it.
+
+#### whose feedback counts
+
+> If you are not in the arena getting your ass kicked on occasion, I'm not interested in or open to your feedback.
+
+Brené Brown's distinction isn't between experts and outsiders, but between people who are invested in the work and willing to take risks themselves, and criticism from the cheap seats: judgment offered without any stake in the outcome, often anonymously or second-hand (see [feedback without ownership](#feedback-without-ownership)).
+
+She suggests writing down, on a one-inch square piece of paper, the names of the people whose opinions of you really matter. Not necessarily the people who agree with you, but the people who care enough to tell you when you've got something wrong.
+
+Not all opinions need to carry the same weight. Someone who understands the work, knows the context and is genuinely invested in helping us improve may be worth listening to a little more closely.
+
+That doesn't mean only listening to people who share our expertise. Someone with very little knowledge of our work may notice something we've become completely oblivious to (see [how to question your own thinking](#how-to-question-your-own-thinking)). What matters is less who they are, and more whether they're genuinely trying to help, rather than judging from the sidelines.
+
+#### making it easier to give us feedback
+
+If we want people to tell us useful things, it's worth looking at how much effort it takes for them to do so.
+
+*"Any feedback?"* leaves quite a lot of work to the person answering. They have to figure out what kind of feedback we're looking for, how critical they're allowed to be, and whether we're actually interested in changing anything.
+
+*"What's the weakest part of this?"* or *"What was unnecessarily difficult about using this?"* gives people a much easier starting point.
+
+It also helps to ask for input while things are still sufficiently unfinished that the feedback can make a difference.
+
+The more ordinary it becomes to ask for feedback, the less of an event it needs to be when someone has something difficult to say.
+
+(see [how to lower the bar for participation](#how-to-lower-the-bar-for-participation))
+
+#### what we teach people about giving us feedback
+
+Every time someone gives us feedback, they learn something about whether it's safe and worthwhile to do it again.
+
+This becomes particularly consequential when we have more power than the person giving the feedback.
+
+Some relatively simple things that help:
+
+- Thanking people for telling us things, regardless of whether we agree.
+- Following up on what we learned or decided to do differently.
+- Explaining our reasoning when we decide not to act on something.
+- Circling back when we realise we handled the conversation badly.
+
+*"You told me something difficult and I don't think I listened very well. Could we try that again?"*
+
+(see [why to thank the messenger](#why-to-thank-the-messenger) and [conflict avoidance](#conflict-avoidance))
+
+#### feedback on giving feedback
+
+Giving feedback is itself a skill that requires feedback to develop.
+
+If we want to get better at helping people learn, it makes sense to get curious about how they experience these conversations too.
+
+*"Was that useful?"*
+*"Was there a better way I could have brought this up?"*
+
+And, somewhat inconveniently, we need to be prepared to hear the answers.
+
+###### links and resources
+
+**douglas stone & sheila heen - thanks for the feedback**
+
+(a whole book dedicated to the receiving side of feedback)
+
+**brené brown - dare to lead**
+
+[all feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)
+
+quote sources:  
+brené brown, dare to lead  
+amy edmondson, the fearless organization
+
+---
+
 ## other conversations
 
 <!-- learnings/how to listen.md -->
@@ -1410,10 +1555,15 @@ mike monteiro, ruined by design
 
 Listening, being truly present in a conversation, is a skill, and not necessarily one we develop simply by spending a lot of time in conversations.
 
+It's surprisingly easy to spend a conversation preparing our response, interpreting what someone is saying through our own experiences, or trying to solve a problem before we've understood it.
+
 Learning to listen better is as much about noticing our own habits as it is about learning new techniques. Here are some resources I've found useful from different angles.
 
 > [!TIP] say what you mean (oren jay sofer)
-> a guide on mindful active listening, lots of exercises that i tend to procrastinate and then regret not doing when ending up in a train wreck of a conversation
+> a guide on mindful active listening, lots of useful exercises..
+
+> story
+> ..that i tend to procrastinate and then regret not doing when ending up in a train wreck of a conversation
 
 > [!TIP] you're not listening (kate murphy)
 > what gets in the way of listening and what to do about it
@@ -1422,7 +1572,12 @@ Learning to listen better is as much about noticing our own habits as it is abou
 > more focused on the why - from a relationship perspective
 
 > [!TIP]  dare to lead (brene brown)
-> how to difficult conversations at work - how to choose courage over comfort
+> how to difficult conversations at work and courage building
+
+> story
+> Courage is contagious.
+> 
+> Seeing someone else have an uncomfortable conversation, admit a mistake, or express uncertainty can make it a little easier for the rest of us to do the same.
 
 ---
 
@@ -1610,8 +1765,6 @@ _Not a complete list, but a map of what matters to us as human beings._
 
 ### conflict avoidance
 
-*Most of us aren't taught how to disagree well.*
-
 Avoiding conflict can feel comfortable in the moment. Sometimes we call this being kind. Sometimes we're afraid of damaging the relationship, looking difficult, or making things worse.
 
 The concern doesn't go away, though; it just changes form. Other people may read our silence as agreement, while frustration builds around something they haven't had a chance to understand or address. 
@@ -1619,7 +1772,6 @@ The concern doesn't go away, though; it just changes form. Other people may read
 Avoiding an uncomfortable conversation may feel kind in the moment, but it can leave someone dealing with consequences they were never given a chance to prevent. (see [clear is kind](#clear-is-kind))
 
 This also depends on how people respond. Making conflict easier requires both practice and repeated evidence that honesty will be treated with care. 
-
 #### practising disagreement before the stakes are high
 
 Low-stakes disagreements gives an easier way to practise: making a case, hearing objections, changing our minds, and continuing to get along afterwards.
@@ -1628,30 +1780,45 @@ They can also give us evidence that it's safe to disagree. _I challenged an idea
 
 This connects to [predictability and psychological safety](#feeling-safe-and-trusted). Each disagreement is an opportunity to demonstrate that honesty is welcome. How people respond shapes what others will feel able to say next.
 
+The evidence in low stakes situations has its limits, but over time, constructive responses can support a useful cycle: feeling safer makes it easier to disagree, and handling disagreement well gives people more reason to feel safe.
 
-The evidence has limits, though. Being able to argue about pineapple on pizza tells you something about the group, but it doesn't establish that questioning a leader's decision is safe. Small, real disagreements about everyday work provide opportunities to build that confidence: suggesting a different approach, questioning an estimate, or pointing out a concern.
-
-Over time, constructive responses can support a useful cycle: feeling safer makes it easier to disagree, and handling disagreement well gives people more reason to feel safe.
+> [!INFO] Can conflict actually make our relationships stronger? (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/0iBQFU9NuiYOYa5s3ByZXR?si=6e54f47b478f4cc6)
 #### different ways of expressing disagreement
 
-People can have different ideas about what respectful disagreement looks like. For one person, openly challenging an idea signals interest and engagement. For another, the same exchange can feel embarrassing or damaging to the relationship. Erin Meyer explores this in the culture map.
+People can have different ideas about what respectful disagreement looks like. For one person, openly challenging an idea signals interest and engagement. For another, the same exchange can feel embarrassing or damaging to the relationship. 
 
 A few differences are worth paying attention to:
 
-- **How directly disagreement is expressed.** “I'm not sure that will be easy” may carry a much stronger objection than the listener realises. Equally, “I disagree” may be intended as an ordinary contribution to the discussion.
+**How directly disagreement is expressed**
+“I'm not sure that will be easy” may carry a much stronger objection than the listener realises. Equally, “I disagree” may be intended as an ordinary contribution to the discussion.
     
-- **Where and with whom disagreement happens.** Someone may be comfortable challenging a peer privately but reluctant to question a senior person in front of the team.
+**Where and with whom disagreement happens**
+Someone may be comfortable challenging a peer privately but reluctant to question a senior person in front of the team.
     
-- **How emotion is expressed.** An animated exchange can feel energising to one person and confrontational to another. Volume and expressiveness are imperfect guides to someone's intentions. 
-
+**How emotion is expressed**
+An animated exchange can feel energising to one person and confrontational to another. Volume and expressiveness are imperfect guides to someone's intentions. 
 
 It helps to make the team's expectations explicit: how we raise objections, how we invite quieter perspectives, and how we respond when someone challenges a decision. Give people several ways to contribute, including time to think, written input, and smaller conversations.
 
 The level of directness also depends on individual preferences, and on the existing relationship. 
 
-#### screwing up and trying again
-Sometimes a conversation just ends up being a train wreck. Even when we know what a good conversation looks like, we get defensive, interrupt, make assumptions, or say something sharper than we intended. This is totally normal. What people remember is usually the repair, not the mistake.
+#### cultural differences
 
+> [!TIP] Erin Meyer - the culture map (practical advice for global teamwork, with real-life stories from around the world)
+
+> story
+> for some reason these types of books often use dutch people as a bad example for being too direct...  ...they might have a point, but it goes both ways
+
+Being too direct can unintentionally hurt someone, but being too indirect can leave someone unaware that there's a problem in the first place, or sensing that something is left unsaid but not knowing what to ask about.
+
+What's particularly tricky is that both people may interpret the other's behaviour through their own cultural expectations, without realising they're working from different assumptions about what considerate communication looks like.
+
+One piece of advice in the book for multicultural environments is to err on the side of clarity (since the cost of making a fool of yourself can be less than risking a horrible misunderstanding), while being mindful of how the message might be received.
+
+It's also somewhat inevitable that we're all going to screw these things up sometimes.
+
+#### screwing up and trying again
+Sometimes a conversation just ends up being a train wreck. Even when we know what a good conversation looks like, we get defensive, interrupt, make assumptions, or say something sharper than we intended. This is totally normal. Getting it wrong doesn't necessarily damage the relationship beyond repair. How we respond afterwards can make a considerable difference.
 
 > I agree to practice empathy, screw it up, circle back, clean it up, and try again. 
 
@@ -1662,7 +1829,7 @@ Be specific about what you did, make room for how it affected the other person, 
 Owning a mistake and repairing it can give people evidence that a difficult moment doesn't have to end the conversation. That evidence becomes stronger when your behaviour changes. 
 ###### links and resources
 
-> [!INFO] Can conflict actually make our relationships stronger? (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/0iBQFU9NuiYOYa5s3ByZXR?si=6e54f47b478f4cc6)
+
 
 > [!TIP] Priya Parker - The Art of Fighting: The Transformative Power of Conflict
 

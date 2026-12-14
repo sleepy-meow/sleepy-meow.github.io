@@ -26,6 +26,7 @@
 [[feedback checklists]] !!
 [[clear is kind]] !!
 [[feedback without ownership]] !!
+[[receiving feedback]] !!
 %%[[empathy misses]] !! %%
 
 # other conversations

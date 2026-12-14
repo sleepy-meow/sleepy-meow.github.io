@@ -2,6 +2,8 @@
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
 # why it matters
+It's hard for anyone to do their best work when they're afraid.
+
 > _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult.
 
 In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
@@ -9,8 +11,6 @@ In other words, low psychological safety can get in the way of nearly every aspe
 ![[Pasted image 20260908202819.png|426]]
 
 > No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
-
-It's hard for anyone to do their best work when they're afraid.
 
 %%
 > Bad news doesn't travel up the hierarchy. But what we found is that people err so far on the side of caution at work that they routinely hold back great ideas.

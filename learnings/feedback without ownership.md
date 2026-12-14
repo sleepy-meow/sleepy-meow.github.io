@@ -34,22 +34,19 @@ Giving downward feedback comes with a greater duty to be specific, evidence-base
 # passing on feedback is not a neutral act
 Just passing anonymous feedback on may feel neutral, but choosing to repeat a judgment gives it an audience and, depending on your role, authority.
 
-Before passing feedback on, ask what the recipient can reasonably do with it. See how many boxes it checks in [[feedback checklists|the effective feedback model]]. If it doesn't, consider whether it needs to be said at all.
+There's a difference between communicating that a concern has been raised and endorsing someone else's interpretation as an accurate assessment. Before passing feedback on, ask what the recipient can reasonably do with it. Is there enough context to understand it, question it, and learn from it?
+
+Protecting the identity of the person giving feedback doesn't remove our responsibility for how we use that information.
 
 # how responsibility disappears as feedback travels
 When several people share a concern, each [tends to assume someone else will raise it](https://en.wikipedia.org/wiki/Diffusion_of_responsibility), or already has. Anonymity makes this more likely: feedback without a name has no owner, so nobody explains it, follows up, or checks whether anything changed.  
 Responsibility also thins out as feedback travels. One person writes it, another collects it, a third passes it on. Each step feels neutral, but at the end nobody owns the judgment, and the feedback received is the result of a telephone game.
 
+# anonymity as a symptom
 
-%%
-# the illusion of consensus
+Maybe the real question is: what makes anonymity the preferred option in the first place?
 
-Hearing the same assessment from several people can create an impression of consensus. But several people repeating the same account is not the same as several people independently observing the same thing.
-
-As information travels, interpretations can become detached from their original observations and eventually be treated as established facts.
-
-When an assessment has significant consequences for someone, it's worth understanding where the information originated and which parts have actually been independently corroborated.
-%%
+Rather than removing the option of anonymity, the more interesting challenge is to understand and address what makes it necessary.
 
 ### links and resources
 

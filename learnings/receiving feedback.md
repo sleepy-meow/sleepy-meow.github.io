@@ -6,13 +6,7 @@ Receiving feedback well doesn't mean agreeing with everything.
 
 # noticing defensiveness
 
-It's surprisingly difficult to stay curious when someone is questioning something we care about. Some things worth learning to notice in ourselves:
-
-- **physically:** folded arms, dry mouth, tension
-- **in our thinking:** rehearsing our response, looking for flaws in what the person is saying, thinking about all the context they're missing
-- **emotionally:** feeling anxious, frustrated, misunderstood or overwhelmed
-
-Noticing these reactions gives us a little more room to choose how we respond.
+It's surprisingly difficult to stay curious when someone is questioning something we care about. Noticing defensiveness gives us a little more room to choose how we respond.
 
 In _Dare to Lead_, Brené Brown describes a few things she reminds herself of when receiving difficult feedback:
 
@@ -93,12 +87,11 @@ Every time someone gives us feedback, they learn something about whether it's sa
 Giving feedback is itself a skill that requires feedback to develop.
 
 _"Was that useful?"_
-
 _"Was there a better way I could have brought this up?"_
 
 And, somewhat inconveniently, we need to be prepared to hear the answers.
 
-###### links and resources
+### links and resources
 
 > [!TIP] douglas stone & sheila heen - thanks for the feedback (a whole book dedicated to the receiving side of feedback)
 

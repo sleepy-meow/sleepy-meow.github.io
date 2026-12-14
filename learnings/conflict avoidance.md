@@ -1,5 +1,3 @@
-*Most of us aren't taught how to disagree well.*
-
 Avoiding conflict can feel comfortable in the moment. Sometimes we call this being kind. Sometimes we're afraid of damaging the relationship, looking difficult, or making things worse.
 
 The concern doesn't go away, though; it just changes form. Other people may read our silence as agreement, while frustration builds around something they haven't had a chance to understand or address. 
@@ -7,7 +5,6 @@ The concern doesn't go away, though; it just changes form. Other people may read
 Avoiding an uncomfortable conversation may feel kind in the moment, but it can leave someone dealing with consequences they were never given a chance to prevent. (see [[clear is kind]])
 
 This also depends on how people respond. Making conflict easier requires both practice and repeated evidence that honesty will be treated with care. 
-
 # practising disagreement before the stakes are high
 
 Low-stakes disagreements gives an easier way to practise: making a case, hearing objections, changing our minds, and continuing to get along afterwards.
@@ -16,30 +13,45 @@ They can also give us evidence that it's safe to disagree. _I challenged an idea
 
 This connects to [[feeling safe and trusted#Predictability|predictability and psychological safety]]. Each disagreement is an opportunity to demonstrate that honesty is welcome. How people respond shapes what others will feel able to say next.
 
+The evidence in low stakes situations has its limits, but over time, constructive responses can support a useful cycle: feeling safer makes it easier to disagree, and handling disagreement well gives people more reason to feel safe.
 
-The evidence has limits, though. Being able to argue about pineapple on pizza tells you something about the group, but it doesn't establish that questioning a leader's decision is safe. Small, real disagreements about everyday work provide opportunities to build that confidence: suggesting a different approach, questioning an estimate, or pointing out a concern.
-
-Over time, constructive responses can support a useful cycle: feeling safer makes it easier to disagree, and handling disagreement well gives people more reason to feel safe.
+> [!INFO] Can conflict actually make our relationships stronger? (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/0iBQFU9NuiYOYa5s3ByZXR?si=6e54f47b478f4cc6)
 # different ways of expressing disagreement
 
-People can have different ideas about what respectful disagreement looks like. For one person, openly challenging an idea signals interest and engagement. For another, the same exchange can feel embarrassing or damaging to the relationship. Erin Meyer explores this in the culture map.
+People can have different ideas about what respectful disagreement looks like. For one person, openly challenging an idea signals interest and engagement. For another, the same exchange can feel embarrassing or damaging to the relationship. 
 
 A few differences are worth paying attention to:
 
-- **How directly disagreement is expressed.** “I'm not sure that will be easy” may carry a much stronger objection than the listener realises. Equally, “I disagree” may be intended as an ordinary contribution to the discussion.
+**How directly disagreement is expressed**
+“I'm not sure that will be easy” may carry a much stronger objection than the listener realises. Equally, “I disagree” may be intended as an ordinary contribution to the discussion.
     
-- **Where and with whom disagreement happens.** Someone may be comfortable challenging a peer privately but reluctant to question a senior person in front of the team.
+**Where and with whom disagreement happens**
+Someone may be comfortable challenging a peer privately but reluctant to question a senior person in front of the team.
     
-- **How emotion is expressed.** An animated exchange can feel energising to one person and confrontational to another. Volume and expressiveness are imperfect guides to someone's intentions. 
-
+**How emotion is expressed**
+An animated exchange can feel energising to one person and confrontational to another. Volume and expressiveness are imperfect guides to someone's intentions. 
 
 It helps to make the team's expectations explicit: how we raise objections, how we invite quieter perspectives, and how we respond when someone challenges a decision. Give people several ways to contribute, including time to think, written input, and smaller conversations.
 
 The level of directness also depends on individual preferences, and on the existing relationship. 
 
-# screwing up and trying again
-Sometimes a conversation just ends up being a train wreck. Even when we know what a good conversation looks like, we get defensive, interrupt, make assumptions, or say something sharper than we intended. This is totally normal. What people remember is usually the repair, not the mistake.
+# cultural differences
 
+> [!TIP] Erin Meyer - the culture map (practical advice for global teamwork, with real-life stories from around the world)
+
+> story
+> for some reason these types of books often use dutch people as a bad example for being too direct...  ...they might have a point, but it goes both ways
+
+Being too direct can unintentionally hurt someone, but being too indirect can leave someone unaware that there's a problem in the first place, or sensing that something is left unsaid but not knowing what to ask about.
+
+What's particularly tricky is that both people may interpret the other's behaviour through their own cultural expectations, without realising they're working from different assumptions about what considerate communication looks like.
+
+One piece of advice in the book for multicultural environments is to err on the side of clarity (since the cost of making a fool of yourself can be less than risking a horrible misunderstanding), while being mindful of how the message might be received.
+
+It's also somewhat inevitable that we're all going to screw these things up sometimes.
+
+# screwing up and trying again
+Sometimes a conversation just ends up being a train wreck. Even when we know what a good conversation looks like, we get defensive, interrupt, make assumptions, or say something sharper than we intended. This is totally normal. Getting it wrong doesn't necessarily damage the relationship beyond repair. How we respond afterwards can make a considerable difference.
 
 > I agree to practice empathy, screw it up, circle back, clean it up, and try again. 
 
@@ -50,7 +62,7 @@ Be specific about what you did, make room for how it affected the other person, 
 Owning a mistake and repairing it can give people evidence that a difficult moment doesn't have to end the conversation. That evidence becomes stronger when your behaviour changes. 
 ### links and resources
 
-> [!INFO] Can conflict actually make our relationships stronger? (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/0iBQFU9NuiYOYa5s3ByZXR?si=6e54f47b478f4cc6)
+
 
 > [!TIP] Priya Parker - The Art of Fighting: The Transformative Power of Conflict
 

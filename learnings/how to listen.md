@@ -20,8 +20,6 @@ Learning to listen better is as much about noticing our own habits as it is abou
 > how to difficult conversations at work and courage building
 
 > story
-> While I mentioned earlier that the goal should be to make speaking up require less courage in the first place, there's also a flip side: 
-> 
 > Courage is contagious.
 > 
 > Seeing someone else have an uncomfortable conversation, admit a mistake, or express uncertainty can make it a little easier for the rest of us to do the same.

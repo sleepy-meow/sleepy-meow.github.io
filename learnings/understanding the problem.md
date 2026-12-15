@@ -5,9 +5,9 @@ In complex work, different people may experience different parts of the same pro
 Before trying to agree on a solution, it can be useful to explore whether we even have a shared understanding of the problem.
 
 > story
-> In my experience, the better we understand the problem we're solving, the simpler the solution usually becomes.
+> The better we understand the problem we're solving, the simpler the solution usually becomes.
 > 
-> Jumping the gun and implementing a complicated solution can be quite appealing, especially when the simpler answer isn't as interesting from a technical perspective.
+> Jumping the gun and implementing a complicated solution can often be quite appealing, especially when the simpler answer isn't as interesting from a technical perspective.
 > 
 > The fastest way to unlearn this is to end up in maintenance hell supporting those complicated systems yourself.
 

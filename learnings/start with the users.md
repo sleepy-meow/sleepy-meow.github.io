@@ -32,6 +32,8 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > - it’s difficult to find / navigate to
 > - it’s hard to understand
 > - it contains a lot of irrelevant information to the user
+> 
+> > “if the user can’t find it, it doesn’t exist”
 
 > [!SUCCESS]  lowering the barrier to contribute
 > the lower the barrier is to extend a tool, the more people can help improve & customize it
@@ -87,8 +89,6 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > 
 > Reviewing ensures clarity for others.
 
-> “if the user can’t find it, it doesn’t exist”
-
 > [!SUCCESS] prototypes
 > validating early without writing complex code or setting a new workflow into stone.
 > 
@@ -110,8 +110,6 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > Skipping this step leaves room for missing big fundamental problems in the design. There’s also often lots of stuff that people won’t mention / don’t realize could be easily fixed or automated entirely.
 > 
 > When replacing existing tools, using older tools provides a baseline for comparison.
-
-> _“No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.” ([blog post from ubisoft](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development))_
 
 > [!SUCCESS] digging for the root cause
 > Initial feedback may represent symptoms rather than underlying causes.
@@ -144,7 +142,10 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > 
 > The goal isn't to build better tools for their own sake, but to make the work easier.
 
+%%
 > "the minute you encourage someone to use a piece of technology, you are inherently responsible for it" (reid hoffman, masters of scale)
+
+%%
 ### Resources
 > [!TIP] Reid Hoffman - Masters of Scale
 

@@ -272,18 +272,13 @@
           "done": true
         },
         {
-          "name": "start with the users",
-          "path": "learnings/start with the users.md",
-          "tags": [],
-          "headings": [],
-          "draft": true,
-          "done": true
-        },
-        {
           "name": "understanding the problem",
           "path": "learnings/understanding the problem.md",
           "tags": [],
           "headings": [
+            {
+              "title": "building a shared understanding"
+            },
             {
               "title": "understanding people's experiences"
             },
@@ -294,15 +289,19 @@
               "title": "questioning our understanding"
             },
             {
-              "title": "developing a shared understanding"
-            },
-            {
               "title": "understanding enough to move forward"
             }
           ],
           "links": [
             "learnings/how to fail.md"
           ],
+          "done": true
+        },
+        {
+          "name": "start with the users",
+          "path": "learnings/start with the users.md",
+          "tags": [],
+          "headings": [],
           "done": true
         }
       ]

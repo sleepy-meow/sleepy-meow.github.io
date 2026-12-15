@@ -19,8 +19,8 @@
 [[developer user experience]] !! <3
 [[distributed decision-making]] !!
 [[logging decisions]] !!
-[[start with the users]] !! ?
 [[understanding the problem]] !!
+[[start with the users]] !!
 
 # feedback
 [[feedback checklists]] !!

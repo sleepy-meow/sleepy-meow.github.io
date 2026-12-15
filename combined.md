@@ -49,6 +49,7 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
   - [distributed decision-making](#distributed-decision-making)
   - [logging decisions](#logging-decisions)
   - [understanding the problem](#understanding-the-problem)
+  - [start with the users](#start-with-the-users)
 - **feedback**
   - [feedback checklists](#feedback-checklists)
   - [clear is kind](#clear-is-kind)
@@ -954,7 +955,7 @@ On average, 9-23 minutes is lost each time context switching. Our brains cannot 
 
 Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
 
-The distance between contexts matters as well. An artist solving a technical issue will expend more energy than a programmer who is already in a technical problem solving mindset.
+*The distance between contexts matters* as well. An artist solving a technical issue will expend more energy than a programmer who is already in a technical problem solving mindset.
 
 #### UX maturity helps make better decisions
 
@@ -965,7 +966,9 @@ This is where [UX maturity](https://www.nngroup.com/articles/ux-maturity-model/)
 The principles don’t tell us which option is always best. They help us notice the trade-offs, test our assumptions, and make more informed decisions.
 
 #### processes != bureaucracy
-A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose. To tell them apart, keep asking what problem each step solves, and delete any step where no one has an answer.
+A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose.
+
+To tell them apart, keep asking what problem each step solves, and delete any step where no one has an answer.
 <img src="pasted%20images/Pasted%20image%2020261203185119.png" alt="Pasted image 20261203185119.png" width="445">
 
 Processes also differ in what they do to autonomy. Some support it, set the goal and the boundaries, then get out of the way. Others dictate the steps and the approvals, moving judgment from the person doing the work to the person signing off. The first kind makes it easier for people to use their judgment. The second can gradually move judgment away from the people closest to the work.
@@ -975,7 +978,7 @@ Not all friction is unnecessary. Some processes exist to manage meaningful risks
 Put simply, bureaucracy is just bad UX applied to processes.
 
 #### understanding how work actually gets done
-High-level task flows reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.
+High-level task flows can reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.
 
 This is particularly useful when a workflow crosses multiple tools, disciplines, or teams. Each individual step may seem reasonable in isolation, while the overall experience is unnecessarily complicated.
 
@@ -983,7 +986,8 @@ It's worth looking at where people spend their time and mental energy: searching
 
 The goal isn't necessarily to optimize individual steps, but to reduce the effort required by the group as a whole. An improvement that makes one person's work easier may simply move the friction somewhere else.
 
-> Privilege and personal circumstances can obscure the value of a solution to other people.
+
+
 
 Rather than mapping how a workflow is supposed to work, start by observing how people actually work.
 
@@ -1141,60 +1145,65 @@ In complex work, different people may experience different parts of the same pro
 Before trying to agree on a solution, it can be useful to explore whether we even have a shared understanding of the problem.
 
 > story
+> The better we understand the problem we're solving, the simpler the solution usually becomes.
 > 
-> In my experience, the better we understand the problem we're solving, the simpler the solution usually becomes.
-> 
-> Jumping the gun and implementing a complicated solution can be quite appealing, especially when the simpler answer isn't all that interesting from a technical perspective.
+> Jumping the gun and implementing a complicated solution can often be quite appealing, especially when the simpler answer isn't as interesting from a technical perspective.
 > 
 > The fastest way to unlearn this is to end up in maintenance hell supporting those complicated systems yourself.
 
 Here are some tools that can help make our different perspectives, assumptions and observations visible.
 
+#### building a shared understanding
+
+**Lean Product Canvas (formerly Lean UX Canvas)**  
+A tool for bringing together different perspectives, making assumptions explicit and identifying what we need to learn before committing to a solution.  
+> [!EXAMPLE] [The Lean Product Canvas](https://jeffgothelf.com/blog/the-lean-product-canvas/)
+
+> story
+> the biggest benefit from this canvas has been to explicitly spend some time thinking of each topic separately, and trying to restrain ourselves from jumping straight to suggesting solutions before understanding the problem. 
+> 
+> The questions on the board can be adjusted to the use case, and you don't need to go through every category to gain useful insight from it.
+
 #### understanding people's experiences
 
 **Contextual inquiry**  
 Observing and talking to people in the context in which they experience the problem. Particularly useful for discovering friction that people have become accustomed to and no longer think to mention.  
-[Contextual inquiry – Nielsen Norman Group](https://www.nngroup.com/articles/contextual-inquiry/)
+> [!EXAMPLE] [Contextual inquiry](https://www.nngroup.com/articles/contextual-inquiry/)
 
 **Journey mapping**  
 Mapping someone's experience over time to reveal friction, dependencies, and gaps that are difficult to see when looking at individual steps in isolation.  
-[Journey mapping 101 – Nielsen Norman Group](https://www.nngroup.com/articles/journey-mapping-101/)
+> [!EXAMPLE] [Journey mapping 101](https://www.nngroup.com/articles/journey-mapping-101/)
 
 **Stakeholder mapping**  
 Identifying who is affected by a situation, who has relevant knowledge, and whose perspective might be missing from the conversation.  
-[Stakeholder mapping – Canada School of Public Service](https://www.csps-efpc.gc.ca/tools/jobaids/stakeholder-mapping-eng.aspx)
+> [!EXAMPLE] [Stakeholder mapping](https://www.csps-efpc.gc.ca/tools/jobaids/stakeholder-mapping-eng.aspx)
 
 #### understanding what's contributing to the problem
 
 **5 Whys**  
 A way to explore what lies beneath an observable problem by repeatedly asking why. In complex systems, it's worth exploring multiple branches rather than assuming there is a single root cause.  
-[5 Whys](https://en.wikipedia.org/wiki/Five_whys)
+> [!EXAMPLE] [5 Whys](https://en.wikipedia.org/wiki/Five_whys)
 
 > story
 > In my experience, when going well beyond 5x whys, you eventually arrive at either "nobody knows anything" or "capitalism", which aren't very actionable. The point is to get somewhere that we can meaningfully change.
 
 **Systems mapping**  
 Making relationships, dependencies and feedback loops visible. Useful when addressing a problem in one part of a system may create unintended consequences elsewhere.  
-[Systems mapping – Systems Practice Toolkit](https://www.thinknpc.org/resource-hub/systems-practice-toolkit/systems-mapping/)  
-[Systems thinking toolkit – GOV.UK](https://www.gov.uk/government/publications/systems-thinking-for-civil-servants/toolkit)
+> [!EXAMPLE] [Systems Practice Toolkit](https://www.thinknpc.org/resource-hub/systems-practice-toolkit/systems-mapping/)  
 
 #### questioning our understanding
 
 **Problem reframing**  
 Exploring different ways of defining the same problem. This can involve looking beyond a requested solution and asking what it would enable someone to do. How we frame a problem determines which solutions we are likely to consider.  
-[Reframing – Human-Centered Design Guide](https://digital.gov/guides/hcd/discovery-operations/reframing)  
-[Problem framing – MITRE Innovation Toolkit](https://itk.mitre.org/toolkit-tools/problem-framing/)
+> [!EXAMPLE]  [Reframing – Human-Centered Design Guide](https://digital.gov/guides/hcd/discovery-operations/reframing)  
+
+
+
 
 **Appreciative inquiry**  
 Exploring when things already work well and understanding the conditions that make those experiences possible. Not every improvement needs to start with a problem.  
-[Appreciative inquiry – SessionLab](https://www.sessionlab.com/methods/appreciative-inquiry)  
-[Appreciative inquiry: root causes of success – SessionLab](https://www.sessionlab.com/methods/appreciative-inquiry-root-causes-of-success)
 
-#### developing a shared understanding
-
-**Lean Product Canvas (formerly Lean UX Canvas)**  
-A tool for bringing together different perspectives, making assumptions explicit and identifying what we need to learn before committing to a solution.  
-[The Lean Product Canvas – Jeff Gothelf](https://jeffgothelf.com/blog/the-lean-product-canvas/)
+> [!EXAMPLE] [Appreciative inquiry: root causes of success](https://www.sessionlab.com/methods/appreciative-inquiry-root-causes-of-success)
 
 #### understanding enough to move forward
 
@@ -1205,6 +1214,163 @@ In complex systems, some things only become apparent when we try to change them.
 The aim is to understand enough to take a thoughtful next step, while remaining open to discovering that we were solving the wrong problem.
 
 See also [framing the work as learning experiments](#how-to-fail).
+
+---
+
+<!-- learnings/start with the users.md -->
+
+### start with the users
+
+*a collection of bite sized tech art learnings*
+
+> “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
+
+> [!SUCCESS] Defining user experience
+> User experience refers to how a user interacts with and operates a product, system, or service, including perceptions of utility, ease of use, and efficiency.
+> <img src="pasted%20images/Pasted%20image%2020260827141054.png" alt="Pasted image 20260827141054.png" width="314">
+
+
+> [!SUCCESS] reducing the cognitive load
+> A good rule of thumb is to ask yourself: does this change reduce the cognitive load for the whole group as a whole (in the long run). 
+
+> [!SUCCESS] iterative design
+> Frequent, small iterations reduce the need for significant course corrections.
+> 
+> analyze the situation → design 1+ focused improvements → evaluate impact on user experience
+> 
+> the goal of one iteration is to learn something out of it.![Pasted image 20260827141154.png](pasted%20images/Pasted%20image%2020260827141154.png)
+> 
+> The typical steps of iterative design in user interfaces:
+ >    1. Create an initial interface design
+ >    2. Present the design to several test users
+ >    3. Note any problems had by the test user
+ >    4. Refine interface to account for/fix the problems
+>     1. Repeat steps 2-4 until user interface problems are resolved
+
+> [!SUCCESS]  learning from mistakes
+> postmortems, decision logs, etc. help identify repeating patterns over time.
+
+> "the minute you encourage someone to use a piece of technology, you are inherently responsible for it" (reid hoffman, masters of scale)
+
+> [!SUCCESS] common reasons why users didn’t read the manual
+> - not knowing know it exists
+> - it doesn’t exist
+> - it’s difficult to find / navigate to
+> - it’s hard to understand
+> - it contains a lot of irrelevant information to the user
+
+> [!SUCCESS]  lowering the barrier to contribute
+> the lower the barrier is to extend a tool, the more people can help improve & customize it
+
+> [!SUCCESS]  estimating return on investment
+> basic version: Time/energy saved each occurrence *x* Number of users *x* Frequency *x* Future benefits
+> Vs
+> Development time (including the time that users don’t have the fix) *+* Future maintenance & support time *+* time it takes to adopt & learn 
+> 
+> example: 5 minutes saved *x* 4 times a day *x* 35 users
+>   = 11.7 hours / day, or 29 days / month, or *350 days / year*
+> 
+> (Other factors like cognitive load and context switching are harder to quantify but relevant)
+> 
+> these calculations often end up looking like this:
+> 
+>  <img src="pasted%20images/Pasted%20image%2020260827141326.png" alt="Pasted image 20260827141326.png" width="296">
+> Caveat: creative work of artists / human cognition can not be reduced to a single number, and oversimplifying any complex topic can have unintended consequences
+
+> [!SUCCESS] the hierarchy of mental loads
+> - High: cognitive tasks (thinking, remembering)
+> - Medium: visual processing
+> - Low: physical actions (clicking, typing)
+> 
+> More interactions are not inherently negative if they lower cognitive load.
+
+> [!SUCCESS] reducing distractions
+> context switching - around 9-23 minutes (or more) can be lost each time you switch your attention from one topic to another before regaining full focus.
+> 
+> it’s often possible to still “feel” like you’re doing something useful, but in the end get nothing done.
+> 
+> severity depends on the type of distraction (and [contexts you’re switching between](https://ics.uci.edu/~gmark/chi08-mark.pdf)), for example making art → figuring out why a tool doesn’t work is quite high.
+
+
+> [!SUCCESS] Features vs goals
+> More features do not always make a better tool, adding more features increases complexity exponentially.
+> 
+> ![Pasted image 20260827141400.png](pasted%20images/Pasted%20image%2020260827141400.png)
+> every additional feature needs to be developed & maintained, and istime away from other things
+
+> [!SUCCESS] Finding the right balance
+> maintaining balance between user, developer, and stakeholder requirements.
+> ![Pasted image 20260827141415.png](pasted%20images/Pasted%20image%2020260827141415.png)
+
+> [!SUCCESS] user testing
+> Testing early and frequently reduces the likelihood of developing unused or irrelevant features.
+
+> [!SUCCESS] “we’re evaluating the tool, not the user”
+> ^ important to say out loud before user testing  
+> users often blame themselves for not understanding how to use a tool.
+
+> [!SUCCESS] user testing & analogy to code reviews
+> Without review, user interfaces and documentation can become difficult to understand.
+> 
+> Reviewing ensures clarity for others.
+
+> “if the user can’t find it, it doesn’t exist”
+
+> [!SUCCESS] prototypes
+> validating early without writing complex code or setting a new workflow into stone.
+> 
+> vibe coding can be great for building scrappy prototypes simply to answer the question "would this idea be useful?"
+
+> [!SUCCESS] the importance of watching users work
+> _**what people say they do vs what they actually do is often quite different**_
+> 
+> metrics and focus groups don’t replace actually sitting down with the users watching them work.
+> 
+> it’s totally normal that during development of a tool we become blind to our own design in some way.
+> 
+> <img src="pasted%20images/Pasted%20image%2020260827141517.png" alt="Pasted image 20260827141517.png" width="464">
+> this is also totally normal, the reason to sit next to the user when they are testing the tool is to have the chance to ask them to explain why.
+
+> [!SUCCESS] Dogfooding
+> There's value in getting personally annoyed by annoying workflows.
+> 
+> Skipping this step leaves room for missing big fundamental problems in the design. There’s also often lots of stuff that people won’t mention / don’t realize could be easily fixed or automated entirely.
+> 
+> When replacing existing tools, using older tools provides a baseline for comparison.
+
+> _“No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.” ([blog post from ubisoft](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development))_
+
+> [!SUCCESS] digging for the root cause
+> Initial feedback may represent symptoms rather than underlying causes.
+> - 5 whys
+
+> [!SUCCESS] prioritization
+> sometimes need to choose to let some fires burn - it’s easy to get caught up with lots of small things and miss the one thing that really matters.
+
+> [!SUCCESS] Enabling people to make informed decisions
+> a guide that enables people to make informed decisions will often outlive any tool or complex process. a good guide can also complement and reduce the overall complexity needed.
+> 
+> a guide can also be about a generic topic that isn’t explained well enough elsewhere (like this page i guess)
+
+> [!SUCCESS] do one thing really well
+> a simple tool is easier to maintain
+
+
+> [!SUCCESS] getting buy-in
+> We end up adopting inefficient workflows or forget to update them when they stop serving their purpose. In the land of tech art the technology side of things is often easy, it's getting everyone onboard to change the way they're used to working that's the real challenge.
+>
+> One approach would be to spend months behind the scenes developing a tool or planning a change, and then presenting it to the team as "here you have it, we're going to use this whether you want it or not".
+> 
+> The other approach, which has worked quite well for tech art improvements, is to present ideas as deliberately scrappy looking prototypes. Most of them will be discarded, but when you find something valuable to improve, people will tell you about it. 
+
+###### Resources
+> [!TIP] Reid Hoffman - Masters of Scale
+
+> [!TIP]  Designing the User Experience of Game Development Tools - David Lightbown. (A practical approach to observing how people work, understanding their goals, and testing improvements to their tools.)
+
+> [!EXAMPLE] [10 usability heuristics for user interface design](https://www.nngroup.com/articles/ten-usability-heuristics/)  
+
+> [!EXAMPLE] [https://growth.design/psychology](https://growth.design/psychology)
 
 ---
 
@@ -2568,7 +2734,7 @@ my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b2
 > - [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
 > - [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
 >
-> **start with the users**
+> **[start with the users](#start-with-the-users)**
 > - [the cost of interrupted work (gloria mark)](https://ics.uci.edu/~gmark/chi08-mark.pdf)
 > - [what are wizard of oz prototypes?](https://www.interaction-design.org/literature/topics/wizard-of-oz-prototypes)
 > - [using paper prototyping as a tool for participatory design](https://www.paulolyslager.com/paper-prototyping-tool-participatory-design-research/)

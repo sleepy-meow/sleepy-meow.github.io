@@ -1,4 +1,7 @@
+%%
 > “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
+
+%%
 
 Most of us understand the value of ux in the products we build. But an often overlooked aspect is how those same principles can be applied to finding optimal ways of working and internal tooling.
 
@@ -84,7 +87,7 @@ On average, 9-23 minutes is lost each time context switching. Our brains cannot 
 
 Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
 
-The distance between contexts matters as well. An artist solving a technical issue will expend more energy than a programmer who is already in a technical problem solving mindset.
+*The distance between contexts matters* as well. An artist solving a technical issue will expend more energy than a programmer who is already in a technical problem solving mindset.
 
 # UX maturity helps make better decisions
 
@@ -95,7 +98,9 @@ This is where [UX maturity](https://www.nngroup.com/articles/ux-maturity-model/)
 The principles don’t tell us which option is always best. They help us notice the trade-offs, test our assumptions, and make more informed decisions.
 
 # processes != bureaucracy
-A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose. To tell them apart, keep asking what problem each step solves, and delete any step where no one has an answer.
+A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose.
+
+To tell them apart, keep asking what problem each step solves, and delete any step where no one has an answer.
 ![[Pasted image 20261203185119.png|445]]
 
 Processes also differ in what they do to autonomy. Some support it, set the goal and the boundaries, then get out of the way. Others dictate the steps and the approvals, moving judgment from the person doing the work to the person signing off. The first kind makes it easier for people to use their judgment. The second can gradually move judgment away from the people closest to the work.
@@ -105,7 +110,7 @@ Not all friction is unnecessary. Some processes exist to manage meaningful risks
 Put simply, bureaucracy is just bad UX applied to processes.
 
 # understanding how work actually gets done
-High-level task flows reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.
+High-level task flows can reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.
 
 This is particularly useful when a workflow crosses multiple tools, disciplines, or teams. Each individual step may seem reasonable in isolation, while the overall experience is unnecessarily complicated.
 
@@ -113,7 +118,11 @@ It's worth looking at where people spend their time and mental energy: searching
 
 The goal isn't necessarily to optimize individual steps, but to reduce the effort required by the group as a whole. An improvement that makes one person's work easier may simply move the friction somewhere else.
 
+%%
 > Privilege and personal circumstances can obscure the value of a solution to other people.
+
+%%
+
 
 Rather than mapping how a workflow is supposed to work, start by observing how people actually work.
 

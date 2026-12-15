@@ -1,11 +1,10 @@
-*a collection of bite sized tech art learnings*
+_Bite-sized learnings from designing tools and workflows for game developers._
 
 > “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
 
 > [!SUCCESS] Defining user experience
 > User experience refers to how a user interacts with and operates a product, system, or service, including perceptions of utility, ease of use, and efficiency.
 > ![[Pasted image 20260827141054.png|314]]
-
 
 > [!SUCCESS] reducing the cognitive load
 > A good rule of thumb is to ask yourself: does this change reduce the cognitive load for the whole group as a whole (in the long run). 
@@ -26,8 +25,6 @@
 
 > [!SUCCESS]  learning from mistakes
 > postmortems, decision logs, etc. help identify repeating patterns over time.
-
-> "the minute you encourage someone to use a piece of technology, you are inherently responsible for it" (reid hoffman, masters of scale)
 
 > [!SUCCESS] common reasons why users didn’t read the manual
 > - not knowing know it exists
@@ -68,7 +65,6 @@
 > 
 > severity depends on the type of distraction (and [contexts you’re switching between](https://ics.uci.edu/~gmark/chi08-mark.pdf)), for example making art → figuring out why a tool doesn’t work is quite high.
 
-
 > [!SUCCESS] Features vs goals
 > More features do not always make a better tool, adding more features increases complexity exponentially.
 > 
@@ -96,13 +92,7 @@
 > [!SUCCESS] prototypes
 > validating early without writing complex code or setting a new workflow into stone.
 > 
-> - paper prototypes
-	> - [what are wizard of oz prototypes?](https://www.interaction-design.org/literature/topics/wizard-of-oz-prototypes)
-	> - [using paper prototyping as a tool for participatory design](https://www.paulolyslager.com/paper-prototyping-tool-participatory-design-research/)
-> - interactive prototypes
-> 	- [protopie](https://www.protopie.io/download)
-> - vibe coding
-> 	- great for building scrappy prototypes simply to answer the question "would this idea be useful?"
+> vibe coding can be great for building scrappy prototypes simply to answer the question "would this idea be useful?"
 
 > [!SUCCESS] the importance of watching users work
 > _**what people say they do vs what they actually do is often quite different**_
@@ -138,7 +128,6 @@
 > [!SUCCESS] do one thing really well
 > a simple tool is easier to maintain
 
-
 > [!SUCCESS] getting buy-in
 > We end up adopting inefficient workflows or forget to update them when they stop serving their purpose. In the land of tech art the technology side of things is often easy, it's getting everyone onboard to change the way they're used to working that's the real challenge.
 >
@@ -146,6 +135,16 @@
 > 
 > The other approach, which has worked quite well for tech art improvements, is to present ideas as deliberately scrappy looking prototypes. Most of them will be discarded, but when you find something valuable to improve, people will tell you about it. 
 
+> [!SUCCESS] sometimes the best tool is no tool
+> A problem that initially looks like it needs a technical solution may turn out to be a problem with how information is shared, how responsibilities are divided, or how the work is organized.
+> 
+> Sometimes a conversation, a useful guide, or a small change to a workflow accomplishes more than a new piece of technology.
+> 
+> Every tool we introduce also becomes something that people need to learn, maintain, and work around when it doesn't quite fit their needs.
+> 
+> The goal isn't to build better tools for their own sake, but to make the work easier.
+
+> "the minute you encourage someone to use a piece of technology, you are inherently responsible for it" (reid hoffman, masters of scale)
 ### Resources
 > [!TIP] Reid Hoffman - Masters of Scale
 

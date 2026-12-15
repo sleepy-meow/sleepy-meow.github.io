@@ -2,18 +2,17 @@
 
 People often set the bar too high for how polished, certain, senior, or important a contribution needs to be before it's worth saying out loud.
 
-**Lowering the bar for participation is not lowering the bar for standards.** The bar we want to keep high is the standard of the work. The bar we want to keep low is what it costs someone to speak.
+*Lowering the bar for participation is not lowering the bar for standards.* The bar we want to keep high is the standard of the work. The bar we want to keep low is what it costs someone to speak.
 
 
 # things that help
 
 **lowering the bar on polish and certainty**
 Explicitly welcoming half-formed ideas, rough drafts, and observations without ready-made solutions.
-Modeling unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
+Modeling unfinished thinking yourself, leaving things a bit rough around the edges.
 
 **lowering the bar on standing**
 Explicitly inviting perspectives from people whose voices might otherwise go unheard.
-"I'd especially like to hear from the people closest to the problem."
 
 **lowering the bar on bravery**
 Not making people fight for airtime.
@@ -37,14 +36,10 @@ Using plain language and concrete examples, and not making people demonstrate ma
 **making participation routine, not exceptional**
 Creating recurring opportunities for input, such as retrospectives and Q&As. Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
 
-# keeping it worth participating
+**keeping it worth participating**
 - Separating idea generation from evaluation.
 - Listening without interrupting, multitasking, or immediately picking apart someone's contribution.
 - Following up on input, even when the decision is not to act on it.
-
-Inviting input and repeatedly ignoring it teaches people that participation is pointless.
-
-Ultimately, what happens when someone speaks up determines how likely they are to do it again.
 
 
 

@@ -43,10 +43,6 @@ Psychological safety is shaped by organizational structures, incentives, pressur
 The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become. This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
 
 Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
-
-%%
-Power can also make its own effects less visible: the more fear a leader creates, the less likely people are to tell them about it.
-%%
 # Ambiguity and predictability
 Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
 
@@ -75,6 +71,15 @@ A gap between stated values and everyday behaviour can also affect this. When pe
 
 The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
 
+When people feel comfortable sharing uncertainties, mistakes and concerns, we have a better chance of noticing problems while they're still relatively easy to solve.
+
+> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
+
+A useful indicator of a healthy learning culture isn't necessarily how rarely we hear about problems, but how early we get to hear about them.
+
+> ﻿﻿Early information about shortcomings can nearly always mitigate the size and impact of future, large-scale failure.
+# the things we can control
+
 > When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
 
 ![[Pasted image 20260908202757.png|356]]
@@ -83,9 +88,7 @@ Every organization faces two sets of dangers:
 - **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 - **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
 
-%%
-Knowing where the pressure is coming from also matters. Pressure from the outside generally makes people pull together, but without context, it can feel like the danger is coming from inside the house.
-%%
+Fear doesn't vanish when there's nothing to fear inside, it just gets turned somewhere useful.
 
 # Laziness vs. anxiety
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.

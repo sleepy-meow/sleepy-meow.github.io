@@ -10,7 +10,6 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > [!QUOTE] who is this page for?
 > Anyone who wants to make their environment a little clearer, safer, and easier to work in, regardless of their job title.
 
-.
 > [!tip|wand] Some favourites to start with
 > **Psychological safety:** the hidden cost of a quiet room.
 > → [feeling safe and trusted](#feeling-safe-and-trusted)
@@ -25,7 +24,9 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > → [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
 
 .
-&i read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make the useful bits easier to find. It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome --laura
+I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make some useful bits easier to find. -laura
+
+&It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
 .
 
 ---
@@ -193,6 +194,8 @@ brene brown, braving the wilderness
 > We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
+
+> [!EXAMPLE] [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0) (the basics explained in 3 minutes)
 #### why it matters
 It's hard for anyone to do their best work when they're afraid.
 
@@ -224,8 +227,6 @@ Psychological safety is shaped by organizational structures, incentives, pressur
 The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become. This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
 
 Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
-
-
 #### Ambiguity and predictability
 Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
 
@@ -249,6 +250,15 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
 
+When people feel comfortable sharing uncertainties, mistakes and concerns, we have a better chance of noticing problems while they're still relatively easy to solve.
+
+> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
+
+A useful indicator of a healthy learning culture isn't necessarily how rarely we hear about problems, but how early we get to hear about them.
+
+> ﻿﻿Early information about shortcomings can nearly always mitigate the size and impact of future, large-scale failure.
+#### the things we can control
+
 > When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
 
 <img src="pasted%20images/Pasted%20image%2020260908202757.png" alt="Pasted image 20260908202757.png" width="356">
@@ -257,7 +267,7 @@ Every organization faces two sets of dangers:
 - **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 - **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
 
-
+Fear doesn't vanish when there's nothing to fear inside, it just gets turned somewhere useful.
 
 #### Laziness vs. anxiety
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
@@ -294,9 +304,6 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 
 ###### links and resources
-> [!EXAMPLE] [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0) (the basics explained in 3 minutes)
-
-
 
 > [!EXAMPLE] [explore.psychsafety.com](https://explore.psychsafety.com/) (a cool network diagram to demonstrate the actual complexity of the topic) 
 
@@ -509,22 +516,24 @@ Creating recurring opportunities for input, such as retrospectives and Q&As. Spe
 
 ### why to thank the messenger
 
-> the primary result of responding to failures in a negative way is that you don't hear about them.
+When someone brings a concern to our attention, they're giving us an opportunity to discover something we might otherwise have missed.
 
-When a teammate raises a concern but finds themselves in a situation like this..
+How we respond shapes not only whether that person will speak up again, but also the expectations of everyone witnessing the interaction.
 ![Pasted image 20260813060053.png](pasted%20images/Pasted%20image%2020260813060053.png)
 
-..it mainly teaches everyone who witnesses it that it's not safe to disagree with the boss, causing self-censoring and making presentations paint a pretty picture of things while below deck the engine room is flooding.
+If disagreeing with the boss becomes an unpleasant experience, people may gradually learn to paint a pretty picture of things while below deck the engine room is flooding.
 
-> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
+> the primary result of responding to failures in a negative way is that you don't hear about them.
 
-#### what to do instead
+#### making it worthwhile to speak up
 When someone comes to you with a concern, thank them for bringing it up, it doesn't matter whether they are right or wrong (you can figure this out later) - followed by understanding, action where appropriate, and follow-up.
 
 > this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
 
 <img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="327">
 The more difficult of a topic, the more thank yous may be needed. 
+
+Ideally, people walk away not only feeling that it was safe to speak up, but that it was worth it.
 
 quote sources:
 amy edmondson, the fearless organization

@@ -1,19 +1,21 @@
-> the primary result of responding to failures in a negative way is that you don't hear about them.
+When someone brings a concern to our attention, they're giving us an opportunity to discover something we might otherwise have missed.
 
-When a teammate raises a concern but finds themselves in a situation like this..
+How we respond shapes not only whether that person will speak up again, but also the expectations of everyone witnessing the interaction.
 ![[Pasted image 20260813060053.png]]
 
-..it mainly teaches everyone who witnesses it that it's not safe to disagree with the boss, causing self-censoring and making presentations paint a pretty picture of things while below deck the engine room is flooding.
+If disagreeing with the boss becomes an unpleasant experience, people may gradually learn to paint a pretty picture of things while below deck the engine room is flooding.
 
-> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
+> the primary result of responding to failures in a negative way is that you don't hear about them.
 
-# what to do instead
+# making it worthwhile to speak up
 When someone comes to you with a concern, thank them for bringing it up, it doesn't matter whether they are right or wrong (you can figure this out later) - followed by understanding, action where appropriate, and follow-up.
 
 > this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
 
 ![[Pasted image 20261203224909.png|327]]
 The more difficult of a topic, the more thank yous may be needed. 
+
+Ideally, people walk away not only feeling that it was safe to speak up, but that it was worth it.
 
 # footer
 quote sources:

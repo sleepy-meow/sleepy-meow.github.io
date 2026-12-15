@@ -36,47 +36,47 @@ Learning about cognitive biases can help identify where our own reasoning might 
 
 ---
 
-> [!quote|anchor]+ anchoring bias
+> [!quote|anchor]- anchoring bias
 > a psychological phenomenon in which an individual's judgments or decisions are influenced by a reference point or "anchor" which can be completely irrelevant.
 >
 
-> [!quote|escalator-up]+ escalation of commitment
+> [!quote|escalator-up]- escalation of commitment
 > an individual or group facing increasingly negative outcomes from a decision, action, or investment nevertheless continue the behavior instead of altering course.
 
-> [!quote|info-circle]+ information overload
+> [!quote|info-circle]- information overload
 > the difficulty in understanding an issue and effectively making decisions when one has too much information about it, and is generally associated with the excessive quantity of daily information.
 
-> [!quote|hierarchy]+ authority bias
+> [!quote|hierarchy]- authority bias
 > An individual is more influenced by the opinion of an authority figure, believing their views to be more credible, and hence place greater emphasis on the authority figure's viewpoint and are more likely to obey them.
 
-> [!quote|bed]+ status quo bias
+> [!quote|bed]- status quo bias
 > a preference for the maintenance of one's existing state of affairs / inaction
 
-> [!quote|cloud]+ groupthink
+> [!quote|cloud]- groupthink
 > ..occurs within a group of people in which the desire for harmony or conformity in the group results in an irrational or dysfunctional decision-making outcome.
 >
 > relevant symptom: lack of dissent/diversity of perspectives
 >
 
-> [!quote|run]+ action bias
+> [!quote|run]- action bias
 > favoring action over inaction, even when there is no indication that doing so would point towards a better result.
 
-> [!quote|users]+ social proof
+> [!quote|users]- social proof
 > Social proof is used in ambiguous social situations where people are unable to determine the appropriate mode of behavior, and is driven by the assumption that the surrounding people possess more knowledge about the current situation.
 
-> [!quote|circle-check]+ confirmation bias
+> [!quote|circle-check]- confirmation bias
 > the tendency to search for, interpret, favor and recall information in a way that confirms or supports one's prior beliefs or values.
 
-> [!quote|wand]+ illusory truth effect
+> [!quote|wand]- illusory truth effect
 > the tendency to believe false information to be correct after repeated exposure.
 
-> [!quote|mountain]+ construal level theory (psychological distance)
+> [!quote|mountain]- construal level theory (psychological distance)
 > the relation between psychological distance and the extent to which people's thinking is abstract or concrete
 
-> [!quote|edit]+ response bias
+> [!quote|edit]- response bias
 > a wide range of tendencies for participants to respond inaccurately or falsely to questions, and can have a large impact on the validity of questionnaires or surveys.
 
-> [!quote|mist]+ diffusion of responsibility
+> [!quote|mist]- diffusion of responsibility
 > (bystander effect)
 
 # cognitive biases & AI

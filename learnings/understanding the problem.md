@@ -5,14 +5,24 @@ In complex work, different people may experience different parts of the same pro
 Before trying to agree on a solution, it can be useful to explore whether we even have a shared understanding of the problem.
 
 > story
-> 
 > In my experience, the better we understand the problem we're solving, the simpler the solution usually becomes.
 > 
-> Jumping the gun and implementing a complicated solution can be quite appealing, especially when the simpler answer isn't all that interesting from a technical perspective.
+> Jumping the gun and implementing a complicated solution can be quite appealing, especially when the simpler answer isn't as interesting from a technical perspective.
 > 
 > The fastest way to unlearn this is to end up in maintenance hell supporting those complicated systems yourself.
 
 Here are some tools that can help make our different perspectives, assumptions and observations visible.
+
+# building a shared understanding
+
+**Lean Product Canvas (formerly Lean UX Canvas)**  
+A tool for bringing together different perspectives, making assumptions explicit and identifying what we need to learn before committing to a solution.  
+> [!EXAMPLE] [The Lean Product Canvas](https://jeffgothelf.com/blog/the-lean-product-canvas/)
+
+> story
+> the biggest benefit from this canvas has been to explicitly spend some time thinking of each topic separately, and trying to restrain ourselves from jumping straight to suggesting solutions before understanding the problem. 
+> 
+> The questions on the board can be adjusted to the use case, and you don't need to go through every category to gain useful insight from it.
 
 # understanding people's experiences
 
@@ -58,12 +68,6 @@ Exploring when things already work well and understanding the conditions that ma
 [Appreciative inquiry – SessionLab](https://www.sessionlab.com/methods/appreciative-inquiry)
 %%
 > [!EXAMPLE] [Appreciative inquiry: root causes of success](https://www.sessionlab.com/methods/appreciative-inquiry-root-causes-of-success)
-
-# developing a shared understanding
-
-**Lean Product Canvas (formerly Lean UX Canvas)**  
-A tool for bringing together different perspectives, making assumptions explicit and identifying what we need to learn before committing to a solution.  
-> [!EXAMPLE] [The Lean Product Canvas](https://jeffgothelf.com/blog/the-lean-product-canvas/)
 
 # understanding enough to move forward
 

@@ -49,7 +49,6 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
   - [distributed decision-making](#distributed-decision-making)
   - [logging decisions](#logging-decisions)
   - [understanding the problem](#understanding-the-problem)
-  - [start with the users](#start-with-the-users)
 - **feedback**
   - [feedback checklists](#feedback-checklists)
   - [clear is kind](#clear-is-kind)
@@ -465,18 +464,17 @@ amy edmondson - the fearless organization
 
 People often set the bar too high for how polished, certain, senior, or important a contribution needs to be before it's worth saying out loud.
 
-**Lowering the bar for participation is not lowering the bar for standards.** The bar we want to keep high is the standard of the work. The bar we want to keep low is what it costs someone to speak.
+*Lowering the bar for participation is not lowering the bar for standards.* The bar we want to keep high is the standard of the work. The bar we want to keep low is what it costs someone to speak.
 
 
 #### things that help
 
 **lowering the bar on polish and certainty**
 Explicitly welcoming half-formed ideas, rough drafts, and observations without ready-made solutions.
-Modeling unfinished thinking yourself. Even overly polished presentations can unintentionally raise the bar for others.
+Modeling unfinished thinking yourself, leaving things a bit rough around the edges.
 
 **lowering the bar on standing**
 Explicitly inviting perspectives from people whose voices might otherwise go unheard.
-"I'd especially like to hear from the people closest to the problem."
 
 **lowering the bar on bravery**
 Not making people fight for airtime.
@@ -500,14 +498,10 @@ Using plain language and concrete examples, and not making people demonstrate ma
 **making participation routine, not exceptional**
 Creating recurring opportunities for input, such as retrospectives and Q&As. Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
 
-#### keeping it worth participating
+**keeping it worth participating**
 - Separating idea generation from evaluation.
 - Listening without interrupting, multitasking, or immediately picking apart someone's contribution.
 - Following up on input, even when the decision is not to act on it.
-
-Inviting input and repeatedly ignoring it teaches people that participation is pointless.
-
-Ultimately, what happens when someone speaks up determines how likely they are to do it again.
 
 ---
 
@@ -790,47 +784,47 @@ Learning about cognitive biases can help identify where our own reasoning might 
 
 ---
 
-> [!quote|anchor]+ anchoring bias
+> [!quote|anchor]- anchoring bias
 > a psychological phenomenon in which an individual's judgments or decisions are influenced by a reference point or "anchor" which can be completely irrelevant.
 >
 
-> [!quote|escalator-up]+ escalation of commitment
+> [!quote|escalator-up]- escalation of commitment
 > an individual or group facing increasingly negative outcomes from a decision, action, or investment nevertheless continue the behavior instead of altering course.
 
-> [!quote|info-circle]+ information overload
+> [!quote|info-circle]- information overload
 > the difficulty in understanding an issue and effectively making decisions when one has too much information about it, and is generally associated with the excessive quantity of daily information.
 
-> [!quote|hierarchy]+ authority bias
+> [!quote|hierarchy]- authority bias
 > An individual is more influenced by the opinion of an authority figure, believing their views to be more credible, and hence place greater emphasis on the authority figure's viewpoint and are more likely to obey them.
 
-> [!quote|bed]+ status quo bias
+> [!quote|bed]- status quo bias
 > a preference for the maintenance of one's existing state of affairs / inaction
 
-> [!quote|cloud]+ groupthink
+> [!quote|cloud]- groupthink
 > ..occurs within a group of people in which the desire for harmony or conformity in the group results in an irrational or dysfunctional decision-making outcome.
 >
 > relevant symptom: lack of dissent/diversity of perspectives
 >
 
-> [!quote|run]+ action bias
+> [!quote|run]- action bias
 > favoring action over inaction, even when there is no indication that doing so would point towards a better result.
 
-> [!quote|users]+ social proof
+> [!quote|users]- social proof
 > Social proof is used in ambiguous social situations where people are unable to determine the appropriate mode of behavior, and is driven by the assumption that the surrounding people possess more knowledge about the current situation.
 
-> [!quote|circle-check]+ confirmation bias
+> [!quote|circle-check]- confirmation bias
 > the tendency to search for, interpret, favor and recall information in a way that confirms or supports one's prior beliefs or values.
 
-> [!quote|wand]+ illusory truth effect
+> [!quote|wand]- illusory truth effect
 > the tendency to believe false information to be correct after repeated exposure.
 
-> [!quote|mountain]+ construal level theory (psychological distance)
+> [!quote|mountain]- construal level theory (psychological distance)
 > the relation between psychological distance and the extent to which people's thinking is abstract or concrete
 
-> [!quote|edit]+ response bias
+> [!quote|edit]- response bias
 > a wide range of tendencies for participants to respond inaccurately or falsely to questions, and can have a large impact on the validity of questionnaires or surveys.
 
-> [!quote|mist]+ diffusion of responsibility
+> [!quote|mist]- diffusion of responsibility
 > (bystander effect)
 
 #### cognitive biases & AI
@@ -875,8 +869,6 @@ reid hoffman, masters of scale
 <!-- learnings/developer user experience.md -->
 
 ### developer user experience
-
-> “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
 
 Most of us understand the value of ux in the products we build. But an often overlooked aspect is how those same principles can be applied to finding optimal ways of working and internal tooling.
 
@@ -1214,163 +1206,6 @@ In complex systems, some things only become apparent when we try to change them.
 The aim is to understand enough to take a thoughtful next step, while remaining open to discovering that we were solving the wrong problem.
 
 See also [framing the work as learning experiments](#how-to-fail).
-
----
-
-<!-- learnings/start with the users.md -->
-
-### start with the users
-
-*a collection of bite sized tech art learnings*
-
-> “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
-
-> [!SUCCESS] Defining user experience
-> User experience refers to how a user interacts with and operates a product, system, or service, including perceptions of utility, ease of use, and efficiency.
-> <img src="pasted%20images/Pasted%20image%2020260827141054.png" alt="Pasted image 20260827141054.png" width="314">
-
-
-> [!SUCCESS] reducing the cognitive load
-> A good rule of thumb is to ask yourself: does this change reduce the cognitive load for the whole group as a whole (in the long run). 
-
-> [!SUCCESS] iterative design
-> Frequent, small iterations reduce the need for significant course corrections.
-> 
-> analyze the situation → design 1+ focused improvements → evaluate impact on user experience
-> 
-> the goal of one iteration is to learn something out of it.![Pasted image 20260827141154.png](pasted%20images/Pasted%20image%2020260827141154.png)
-> 
-> The typical steps of iterative design in user interfaces:
- >    1. Create an initial interface design
- >    2. Present the design to several test users
- >    3. Note any problems had by the test user
- >    4. Refine interface to account for/fix the problems
->     1. Repeat steps 2-4 until user interface problems are resolved
-
-> [!SUCCESS]  learning from mistakes
-> postmortems, decision logs, etc. help identify repeating patterns over time.
-
-> "the minute you encourage someone to use a piece of technology, you are inherently responsible for it" (reid hoffman, masters of scale)
-
-> [!SUCCESS] common reasons why users didn’t read the manual
-> - not knowing know it exists
-> - it doesn’t exist
-> - it’s difficult to find / navigate to
-> - it’s hard to understand
-> - it contains a lot of irrelevant information to the user
-
-> [!SUCCESS]  lowering the barrier to contribute
-> the lower the barrier is to extend a tool, the more people can help improve & customize it
-
-> [!SUCCESS]  estimating return on investment
-> basic version: Time/energy saved each occurrence *x* Number of users *x* Frequency *x* Future benefits
-> Vs
-> Development time (including the time that users don’t have the fix) *+* Future maintenance & support time *+* time it takes to adopt & learn 
-> 
-> example: 5 minutes saved *x* 4 times a day *x* 35 users
->   = 11.7 hours / day, or 29 days / month, or *350 days / year*
-> 
-> (Other factors like cognitive load and context switching are harder to quantify but relevant)
-> 
-> these calculations often end up looking like this:
-> 
->  <img src="pasted%20images/Pasted%20image%2020260827141326.png" alt="Pasted image 20260827141326.png" width="296">
-> Caveat: creative work of artists / human cognition can not be reduced to a single number, and oversimplifying any complex topic can have unintended consequences
-
-> [!SUCCESS] the hierarchy of mental loads
-> - High: cognitive tasks (thinking, remembering)
-> - Medium: visual processing
-> - Low: physical actions (clicking, typing)
-> 
-> More interactions are not inherently negative if they lower cognitive load.
-
-> [!SUCCESS] reducing distractions
-> context switching - around 9-23 minutes (or more) can be lost each time you switch your attention from one topic to another before regaining full focus.
-> 
-> it’s often possible to still “feel” like you’re doing something useful, but in the end get nothing done.
-> 
-> severity depends on the type of distraction (and [contexts you’re switching between](https://ics.uci.edu/~gmark/chi08-mark.pdf)), for example making art → figuring out why a tool doesn’t work is quite high.
-
-
-> [!SUCCESS] Features vs goals
-> More features do not always make a better tool, adding more features increases complexity exponentially.
-> 
-> ![Pasted image 20260827141400.png](pasted%20images/Pasted%20image%2020260827141400.png)
-> every additional feature needs to be developed & maintained, and istime away from other things
-
-> [!SUCCESS] Finding the right balance
-> maintaining balance between user, developer, and stakeholder requirements.
-> ![Pasted image 20260827141415.png](pasted%20images/Pasted%20image%2020260827141415.png)
-
-> [!SUCCESS] user testing
-> Testing early and frequently reduces the likelihood of developing unused or irrelevant features.
-
-> [!SUCCESS] “we’re evaluating the tool, not the user”
-> ^ important to say out loud before user testing  
-> users often blame themselves for not understanding how to use a tool.
-
-> [!SUCCESS] user testing & analogy to code reviews
-> Without review, user interfaces and documentation can become difficult to understand.
-> 
-> Reviewing ensures clarity for others.
-
-> “if the user can’t find it, it doesn’t exist”
-
-> [!SUCCESS] prototypes
-> validating early without writing complex code or setting a new workflow into stone.
-> 
-> vibe coding can be great for building scrappy prototypes simply to answer the question "would this idea be useful?"
-
-> [!SUCCESS] the importance of watching users work
-> _**what people say they do vs what they actually do is often quite different**_
-> 
-> metrics and focus groups don’t replace actually sitting down with the users watching them work.
-> 
-> it’s totally normal that during development of a tool we become blind to our own design in some way.
-> 
-> <img src="pasted%20images/Pasted%20image%2020260827141517.png" alt="Pasted image 20260827141517.png" width="464">
-> this is also totally normal, the reason to sit next to the user when they are testing the tool is to have the chance to ask them to explain why.
-
-> [!SUCCESS] Dogfooding
-> There's value in getting personally annoyed by annoying workflows.
-> 
-> Skipping this step leaves room for missing big fundamental problems in the design. There’s also often lots of stuff that people won’t mention / don’t realize could be easily fixed or automated entirely.
-> 
-> When replacing existing tools, using older tools provides a baseline for comparison.
-
-> _“No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.” ([blog post from ubisoft](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development))_
-
-> [!SUCCESS] digging for the root cause
-> Initial feedback may represent symptoms rather than underlying causes.
-> - 5 whys
-
-> [!SUCCESS] prioritization
-> sometimes need to choose to let some fires burn - it’s easy to get caught up with lots of small things and miss the one thing that really matters.
-
-> [!SUCCESS] Enabling people to make informed decisions
-> a guide that enables people to make informed decisions will often outlive any tool or complex process. a good guide can also complement and reduce the overall complexity needed.
-> 
-> a guide can also be about a generic topic that isn’t explained well enough elsewhere (like this page i guess)
-
-> [!SUCCESS] do one thing really well
-> a simple tool is easier to maintain
-
-
-> [!SUCCESS] getting buy-in
-> We end up adopting inefficient workflows or forget to update them when they stop serving their purpose. In the land of tech art the technology side of things is often easy, it's getting everyone onboard to change the way they're used to working that's the real challenge.
->
-> One approach would be to spend months behind the scenes developing a tool or planning a change, and then presenting it to the team as "here you have it, we're going to use this whether you want it or not".
-> 
-> The other approach, which has worked quite well for tech art improvements, is to present ideas as deliberately scrappy looking prototypes. Most of them will be discarded, but when you find something valuable to improve, people will tell you about it. 
-
-###### Resources
-> [!TIP] Reid Hoffman - Masters of Scale
-
-> [!TIP]  Designing the User Experience of Game Development Tools - David Lightbown. (A practical approach to observing how people work, understanding their goals, and testing improvements to their tools.)
-
-> [!EXAMPLE] [10 usability heuristics for user interface design](https://www.nngroup.com/articles/ten-usability-heuristics/)  
-
-> [!EXAMPLE] [https://growth.design/psychology](https://growth.design/psychology)
 
 ---
 
@@ -2734,7 +2569,7 @@ my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b2
 > - [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
 > - [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
 >
-> **[start with the users](#start-with-the-users)**
+> **start with the users**
 > - [the cost of interrupted work (gloria mark)](https://ics.uci.edu/~gmark/chi08-mark.pdf)
 > - [what are wizard of oz prototypes?](https://www.interaction-design.org/literature/topics/wizard-of-oz-prototypes)
 > - [using paper prototyping as a tool for participatory design](https://www.paulolyslager.com/paper-prototyping-tool-participatory-design-research/)

@@ -107,9 +107,6 @@
           "headings": [
             {
               "title": "things that help"
-            },
-            {
-              "title": "keeping it worth participating"
             }
           ],
           "links": [
@@ -302,6 +299,7 @@
           "path": "learnings/start with the users.md",
           "tags": [],
           "headings": [],
+          "draft": true,
           "done": true
         }
       ]

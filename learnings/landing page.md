@@ -12,15 +12,15 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > 
 > **Collective intelligence:** making use of what we collectively know.
 > → [[designing for  information flow]]
-> 
-> **Connecting teams:** the value of working across boundaries.
-> → [[cross team connectors]]
 >
 > **Workflow design:** ways of working have a user experience.
 > → [[developer user experience]]
 >
 > **Behind behaviour:** we see what people do, not what they're up against.
 > → [[people are doing the best they can with what they have]]
+> 
+> **Connecting teams:** the value of working across boundaries.
+> → [[cross team connectors]]
 
 
 .

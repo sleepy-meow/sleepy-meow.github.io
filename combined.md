@@ -2166,13 +2166,15 @@ Connectors help turn distributed knowledge into collective intelligence by:
 > 
 > One of the most interesting things about technical art is the exposure to many different parts of the development process.
 > 
-> When investigating friction in artists' workflows, I've often found that the underlying problems aren't specific to artists at all, but related to communication, information findability or decision-making.
+> When investigating friction in artists' workflows, the problem that on the surface looks like a tooling issue, can often be related to communication or information findability.
 > 
 > Trying to solve a communication problem by introducing another tool can easily add complexity without addressing the underlying problem.
 > 
-> Sometimes, people elsewhere in the organization are already investigating similar problems. Recognizing these connections and sharing findings can help address a whole class of problems rather than solving them independently within each team.
+> Sometimes, combining a small technical improvement with a change in how people work together makes the overall solution simpler than addressing either in isolation.
+>
+> People elsewhere in the organization may already be investigating similar problems. Recognizing these connections and sharing findings can help address a whole class of problems rather than solving them independently within each team.
 > 
-> The value of technical art isn't just in the tools we build, but also in what we enable others to accomplish through a better shared understanding of the problem.
+> The value of technical art isn't just in the tools we build, but enabling others through a better shared understanding of the problem.
 
 #### the difficulty of recognizing the value
 
@@ -2201,6 +2203,7 @@ Some things that help:
 
 Not every exploratory conversation will lead to something useful. But requiring its value to be demonstrated in advance limits the possibility of discovering unexpected opportunities.
 
+Part of the skill of connecting is recognizing which connections are worth pursuing, when a simple introduction is enough, and when a shared problem calls for deeper involvement.
 #### connecting rather than becoming the connection
 
 When collaboration consistently depends on a particular person, that person can become a bottleneck.

@@ -123,6 +123,7 @@
               "title": "making it worthwhile to speak up"
             }
           ],
+          "draft": true,
           "done": true
         }
       ]
@@ -299,7 +300,6 @@
           "path": "learnings/start with the users.md",
           "tags": [],
           "headings": [],
-          "draft": true,
           "done": true
         }
       ]
@@ -577,7 +577,7 @@
               "title": "creating the conditions for connectors"
             },
             {
-              "title": "connecting rather than becoming the connection"
+              "title": "connecting without becoming a bottleneck"
             }
           ],
           "done": true

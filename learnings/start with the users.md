@@ -7,7 +7,7 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > ![[Pasted image 20260827141054.png|314]]
 
 > [!SUCCESS] reducing the cognitive load
-> A good rule of thumb is to ask yourself: does this change reduce the cognitive load for the whole group as a whole (in the long run). 
+> A good rule of thumb is to ask yourself: does this change reduce the cognitive load for the group as a whole (in the long run). 
 
 > [!SUCCESS] iterative design
 > Frequent, small iterations reduce the need for significant course corrections.
@@ -68,7 +68,7 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > severity depends on the type of distraction (and [contexts you’re switching between](https://ics.uci.edu/~gmark/chi08-mark.pdf)), for example making art → figuring out why a tool doesn’t work is quite high.
 
 > [!SUCCESS] Features vs goals
-> More features do not always make a better tool, adding more features increases complexity exponentially.
+> More features do not always make a better tool, adding more features can introduce disproportionate complexity
 > 
 > ![[Pasted image 20260827141400.png]]
 > every additional feature needs to be developed & maintained, and istime away from other things
@@ -126,7 +126,7 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > [!SUCCESS] do one thing really well
 > a simple tool is easier to maintain
 
-> [!SUCCESS] getting buy-in
+> [!SUCCESS] building ownership through participation
 > We end up adopting inefficient workflows or forget to update them when they stop serving their purpose. In the land of tech art the technology side of things is often easy, it's getting everyone onboard to change the way they're used to working that's the real challenge.
 >
 > One approach would be to spend months behind the scenes developing a tool or planning a change, and then presenting it to the team as "here you have it, we're going to use this whether you want it or not".

@@ -73,9 +73,11 @@ The less psychologically safe an organization is, the less accurate a picture it
 
 When people feel comfortable sharing uncertainties, mistakes and concerns, we have a better chance of noticing problems while they're still relatively easy to solve.
 
+> The primary result of responding to failures in a negative way is that you don't hear about them.
+> 
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
 
-A useful indicator of a healthy learning culture isn't necessarily how rarely we hear about problems, but how early we get to hear about them.
+A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan.
 
 > ﻿﻿Early information about shortcomings can nearly always mitigate the size and impact of future, large-scale failure.
 # the things we can control

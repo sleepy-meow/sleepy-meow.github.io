@@ -58,6 +58,12 @@ Everyone can contribute to psychological safety, but not everyone has the same p
 
 > The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
 
+Thanking someone for bringing up a concern acknowledges the effort it took to share it, regardless of whether their interpretation turns out to be correct (we can figure that out later). Understanding, action where appropriate, and follow-up help make it worthwhile to speak up.
+
+> this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
+
+![[Pasted image 20261203224909.png|327]]
+The more difficult of a topic, the more thank yous may be needed. 
 ## what makes it safe to speak up
 
 **Responding well**
@@ -131,6 +137,7 @@ The more creativity and innovation the work requires, the more useful this refra
 | result                   | interpersonal fear is rational → silence                             | psychological safety becomes necessary → voice                                                               |
 
 (source: amy edmondson – the fearless organization)
+
 
 # footer
 quote sources:

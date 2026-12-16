@@ -8,7 +8,7 @@
 [[feeling safe and trusted]] !! <3
 [[how to psychological safety]] !!
 [[lowering the bar for participation]] !!
-[[why to thank the messenger]] !!
+[[why to thank the messenger]] !! ?
 
 # learning & thinking
 [[a learning mindset]] !!
@@ -20,7 +20,7 @@
 [[distributed decision-making]] !!
 [[logging decisions]] !!
 [[understanding the problem]] !!
-[[start with the users]] !! ?
+[[start with the users]] !!
 
 # feedback
 [[feedback checklists]] !!

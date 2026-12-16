@@ -41,7 +41,7 @@ Creating recurring opportunities for input, such as retrospectives and Q&As. Spe
 - Listening without interrupting, multitasking, or immediately picking apart someone's contribution.
 - Following up on input, even when the decision is not to act on it.
 
-
+_Inviting input and repeatedly ignoring it teaches people that participation is pointless._
 
 
 %%

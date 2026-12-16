@@ -23,7 +23,7 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > **Behind behaviour:** we see what people do, not what they're up against.
 > → [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
 > 
-> **Connecting teams:** the value of working across boundaries.
+> **Cross-team collaboration:** the invisible glue between teams.
 > → [cross team connectors](#cross-team-connectors)
 
 
@@ -44,7 +44,6 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
   - [feeling safe and trusted](#feeling-safe-and-trusted)
   - [how to psychological safety](#how-to-psychological-safety)
   - [lowering the bar for participation](#lowering-the-bar-for-participation)
-  - [why to thank the messenger](#why-to-thank-the-messenger)
 - **learning & thinking**
   - [a learning mindset](#a-learning-mindset)
   - [how to fail](#how-to-fail)
@@ -54,6 +53,7 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
   - [distributed decision-making](#distributed-decision-making)
   - [logging decisions](#logging-decisions)
   - [understanding the problem](#understanding-the-problem)
+  - [start with the users](#start-with-the-users)
 - **feedback**
   - [feedback checklists](#feedback-checklists)
   - [clear is kind](#clear-is-kind)
@@ -257,9 +257,11 @@ The less psychologically safe an organization is, the less accurate a picture it
 
 When people feel comfortable sharing uncertainties, mistakes and concerns, we have a better chance of noticing problems while they're still relatively easy to solve.
 
+> The primary result of responding to failures in a negative way is that you don't hear about them.
+> 
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
 
-A useful indicator of a healthy learning culture isn't necessarily how rarely we hear about problems, but how early we get to hear about them.
+A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan.
 
 > ﻿﻿Early information about shortcomings can nearly always mitigate the size and impact of future, large-scale failure.
 #### the things we can control
@@ -391,6 +393,12 @@ Everyone can contribute to psychological safety, but not everyone has the same p
 
 > The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
 
+Thanking someone for bringing up a concern acknowledges the effort it took to share it, regardless of whether their interpretation turns out to be correct (we can figure that out later). Understanding, action where appropriate, and follow-up help make it worthwhile to speak up.
+
+> this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
+
+<img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="327">
+The more difficult of a topic, the more thank yous may be needed. 
 ##### what makes it safe to speak up
 
 **Responding well**
@@ -465,6 +473,7 @@ The more creativity and innovation the work requires, the more useful this refra
 
 (source: amy edmondson – the fearless organization)
 
+
 quote sources:
 amy edmondson - the fearless organization
 
@@ -515,33 +524,7 @@ Creating recurring opportunities for input, such as retrospectives and Q&As. Spe
 - Listening without interrupting, multitasking, or immediately picking apart someone's contribution.
 - Following up on input, even when the decision is not to act on it.
 
----
-
-<!-- learnings/why to thank the messenger.md -->
-
-### why to thank the messenger
-
-When someone brings a concern to our attention, they're giving us an opportunity to discover something we might otherwise have missed.
-
-How we respond shapes not only whether that person will speak up again, but also the expectations of everyone witnessing the interaction.
-![Pasted image 20260813060053.png](pasted%20images/Pasted%20image%2020260813060053.png)
-
-If disagreeing with the boss becomes an unpleasant experience, people may gradually learn to paint a pretty picture of things while below deck the engine room is flooding.
-
-> the primary result of responding to failures in a negative way is that you don't hear about them.
-
-#### making it worthwhile to speak up
-Thanking someone for bringing up a concern acknowledges the effort it took to share it, regardless of whether their interpretation turns out to be correct (we can figure that out later). Understanding, action where appropriate, and follow-up help make it worthwhile to speak up.
-
-> this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
-
-<img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="327">
-The more difficult of a topic, the more thank yous may be needed. 
-
-Ideally, people walk away not only feeling that it was safe to speak up, but that it was worth it.
-
-quote sources:
-amy edmondson, the fearless organization
+_Inviting input and repeatedly ignoring it teaches people that participation is pointless._
 
 ---
 
@@ -1223,6 +1206,166 @@ See also [framing the work as learning experiments](#how-to-fail).
 
 ---
 
+<!-- learnings/start with the users.md -->
+
+### start with the users
+
+_Bite-sized learnings from designing tools and workflows for game developers._
+
+> “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
+
+> [!SUCCESS] Defining user experience
+> User experience refers to how a user interacts with and operates a product, system, or service, including perceptions of utility, ease of use, and efficiency.
+> <img src="pasted%20images/Pasted%20image%2020260827141054.png" alt="Pasted image 20260827141054.png" width="314">
+
+> [!SUCCESS] reducing the cognitive load
+> A good rule of thumb is to ask yourself: does this change reduce the cognitive load for the group as a whole (in the long run). 
+
+> [!SUCCESS] iterative design
+> Frequent, small iterations reduce the need for significant course corrections.
+> 
+> analyze the situation → design 1+ focused improvements → evaluate impact on user experience
+> 
+> the goal of one iteration is to learn something out of it.![Pasted image 20260827141154.png](pasted%20images/Pasted%20image%2020260827141154.png)
+> 
+> The typical steps of iterative design in user interfaces:
+ >    1. Create an initial interface design
+ >    2. Present the design to several test users
+ >    3. Note any problems had by the test user
+ >    4. Refine interface to account for/fix the problems
+>     1. Repeat steps 2-4 until user interface problems are resolved
+
+> [!SUCCESS]  learning from mistakes
+> postmortems, decision logs, etc. help identify repeating patterns over time.
+
+> [!SUCCESS] common reasons why users didn’t read the manual
+> - not knowing know it exists
+> - it doesn’t exist
+> - it’s difficult to find / navigate to
+> - it’s hard to understand
+> - it contains a lot of irrelevant information to the user
+> 
+> > “if the user can’t find it, it doesn’t exist”
+
+> [!SUCCESS]  lowering the barrier to contribute
+> the lower the barrier is to extend a tool, the more people can help improve & customize it
+
+> [!SUCCESS]  estimating return on investment
+> basic version: Time/energy saved each occurrence *x* Number of users *x* Frequency *x* Future benefits
+> Vs
+> Development time (including the time that users don’t have the fix) *+* Future maintenance & support time *+* time it takes to adopt & learn 
+> 
+> example: 5 minutes saved *x* 4 times a day *x* 35 users
+>   = 11.7 hours / day, or 29 days / month, or *350 days / year*
+> 
+> (Other factors like cognitive load and context switching are harder to quantify but relevant)
+> 
+> these calculations often end up looking like this:
+> 
+>  <img src="pasted%20images/Pasted%20image%2020260827141326.png" alt="Pasted image 20260827141326.png" width="296">
+> Caveat: creative work of artists / human cognition can not be reduced to a single number, and oversimplifying any complex topic can have unintended consequences
+
+> [!SUCCESS] the hierarchy of mental loads
+> - High: cognitive tasks (thinking, remembering)
+> - Medium: visual processing
+> - Low: physical actions (clicking, typing)
+> 
+> More interactions are not inherently negative if they lower cognitive load.
+
+> [!SUCCESS] reducing distractions
+> context switching - around 9-23 minutes (or more) can be lost each time you switch your attention from one topic to another before regaining full focus.
+> 
+> it’s often possible to still “feel” like you’re doing something useful, but in the end get nothing done.
+> 
+> severity depends on the type of distraction (and [contexts you’re switching between](https://ics.uci.edu/~gmark/chi08-mark.pdf)), for example making art → figuring out why a tool doesn’t work is quite high.
+
+> [!SUCCESS] Features vs goals
+> More features do not always make a better tool, adding more features can introduce disproportionate complexity
+> 
+> ![Pasted image 20260827141400.png](pasted%20images/Pasted%20image%2020260827141400.png)
+> every additional feature needs to be developed & maintained, and istime away from other things
+
+> [!SUCCESS] Finding the right balance
+> maintaining balance between user, developer, and stakeholder requirements.
+> ![Pasted image 20260827141415.png](pasted%20images/Pasted%20image%2020260827141415.png)
+
+> [!SUCCESS] user testing
+> Testing early and frequently reduces the likelihood of developing unused or irrelevant features.
+
+> [!SUCCESS] “we’re evaluating the tool, not the user”
+> ^ important to say out loud before user testing  
+> users often blame themselves for not understanding how to use a tool.
+
+> [!SUCCESS] user testing & analogy to code reviews
+> Without review, user interfaces and documentation can become difficult to understand.
+> 
+> Reviewing ensures clarity for others.
+
+> [!SUCCESS] prototypes
+> validating early without writing complex code or setting a new workflow into stone.
+> 
+> vibe coding can be great for building scrappy prototypes simply to answer the question "would this idea be useful?"
+
+> [!SUCCESS] the importance of watching users work
+> _**what people say they do vs what they actually do is often quite different**_
+> 
+> metrics and focus groups don’t replace actually sitting down with the users watching them work.
+> 
+> it’s totally normal that during development of a tool we become blind to our own design in some way.
+> 
+> <img src="pasted%20images/Pasted%20image%2020260827141517.png" alt="Pasted image 20260827141517.png" width="464">
+> this is also totally normal, the reason to sit next to the user when they are testing the tool is to have the chance to ask them to explain why.
+
+> [!SUCCESS] Dogfooding
+> There's value in getting personally annoyed by annoying workflows.
+> 
+> Skipping this step leaves room for missing big fundamental problems in the design. There’s also often lots of stuff that people won’t mention / don’t realize could be easily fixed or automated entirely.
+> 
+> When replacing existing tools, using older tools provides a baseline for comparison.
+
+> [!SUCCESS] digging for the root cause
+> Initial feedback may represent symptoms rather than underlying causes.
+> - 5 whys
+
+> [!SUCCESS] prioritization
+> sometimes need to choose to let some fires burn - it’s easy to get caught up with lots of small things and miss the one thing that really matters.
+
+> [!SUCCESS] Enabling people to make informed decisions
+> a guide that enables people to make informed decisions will often outlive any tool or complex process. a good guide can also complement and reduce the overall complexity needed.
+> 
+> a guide can also be about a generic topic that isn’t explained well enough elsewhere (like this page i guess)
+
+> [!SUCCESS] do one thing really well
+> a simple tool is easier to maintain
+
+> [!SUCCESS] building ownership through participation
+> We end up adopting inefficient workflows or forget to update them when they stop serving their purpose. In the land of tech art the technology side of things is often easy, it's getting everyone onboard to change the way they're used to working that's the real challenge.
+>
+> One approach would be to spend months behind the scenes developing a tool or planning a change, and then presenting it to the team as "here you have it, we're going to use this whether you want it or not".
+> 
+> The other approach, which has worked quite well for tech art improvements, is to present ideas as deliberately scrappy looking prototypes. Most of them will be discarded, but when you find something valuable to improve, people will tell you about it. 
+
+> [!SUCCESS] sometimes the best tool is no tool
+> A problem that initially looks like it needs a technical solution may turn out to be a problem with how information is shared, how responsibilities are divided, or how the work is organized.
+> 
+> Sometimes a conversation, a useful guide, or a small change to a workflow accomplishes more than a new piece of technology.
+> 
+> Every tool we introduce also becomes something that people need to learn, maintain, and work around when it doesn't quite fit their needs.
+> 
+> The goal isn't to build better tools for their own sake, but to make the work easier.
+
+
+###### Resources
+> [!TIP] Reid Hoffman - Masters of Scale
+
+> [!TIP]  Designing the User Experience of Game Development Tools - David Lightbown. (A practical approach to observing how people work, understanding their goals, and testing improvements to their tools.)
+
+> [!EXAMPLE] [10 usability heuristics for user interface design](https://www.nngroup.com/articles/ten-usability-heuristics/)  
+
+> [!EXAMPLE] [https://growth.design/psychology](https://growth.design/psychology)
+
+---
+
 ## feedback
 
 <!-- learnings/feedback checklists.md -->
@@ -1547,7 +1690,7 @@ Every time someone gives us feedback, they learn something about whether it's sa
 - Follow up on what we learned or decided, including when we chose not to act.
 - Circle back when we realise we handled the conversation badly.
 
-(see [why to thank the messenger](#why-to-thank-the-messenger) and [conflict avoidance](#conflict-avoidance))
+(see why to thank the messenger and [conflict avoidance](#conflict-avoidance))
 
 #### feedback on giving feedback
 
@@ -2151,7 +2294,7 @@ amy edmondson, teaming
 
 In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
 
-Some people develop a breadth of knowledge and relationships across different domains, enabling them to recognize connections and bring together people with complementary knowledge.
+People differ in how they explore problems and make connections. Some approach problems through associations rather than linear sequences, following threads across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
 
 > I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
 #### what connectors make possible
@@ -2162,10 +2305,12 @@ Connectors help turn distributed knowledge into collective intelligence by:
 - Transferring discoveries between different contexts.
 - Translating between disciplines with different terminology and assumptions.
 - Identifying systemic problems and opportunities that aren't visible from within individual teams.
-- Building relationships that make future collaboration easier.
+- Building trust and relationships across teams, lowering the threshold for future collaboration.
 - *Picking up oddly shaped problems that would otherwise fall between the cracks because they don't fit neatly within a single team's responsibilities or area of expertise.*
 
 Organizational boundaries shape not only how we solve problems, but which problems we notice in the first place. Different teams may experience different symptoms of the same underlying problem, without anyone seeing the whole.
+
+These boundaries also shape what we consider possible. People working together tend to develop shared assumptions about what's normal or worth doing. Something one team takes for granted may be something another team has never considered. Exposure to different contexts gives us a wider range of possibilities to draw from.
 
 
 
@@ -2178,6 +2323,7 @@ Organizational boundaries shape not only how we solve problems, but which proble
 > 
 > The value isn't just in building tools, but also in enabling others through a better shared understanding.
 
+Connecting doesn't necessarily need to be a separate job. Being involved in the actual work gives people the context to recognize which connections might be useful in the first place.
 #### making room for different ways of thinking
 
 Some people naturally approach problems through associations rather than linear sequences, following connections across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
@@ -2200,25 +2346,35 @@ Recognizing these contributions requires looking at their impact beyond the imme
 
 #### creating the conditions for connectors
 
-Much of this work emerges organically through curiosity, relationships and exposure to different contexts.
+Much of this work emerges organically through curiosity, relationships and exposure to different contexts. Some things that help:
 
-Some things that help:
-- Autonomy to explore beyond immediate responsibilities.
-- Exposure to other teams' work and broader organizational context.
-- Freedom to reach out across team boundaries.
-- Capacity for exploration without predetermined outcomes.
-- Flexibility in how people think, work and solve problems.
-- Evaluating contributions from the perspective of those benefiting from them.
+**Exposure to different contexts**  
+opportunities to encounter knowledge, problems and perspectives we wouldn't have known to look for, through cross-team demos, shared work, informal conversations and discoverable information.
+
+**Room for exploration**  
+capacity to follow connections without knowing in advance where they might lead, rather than expecting this work to happen in people's spare time.
+
+**Leadership support**  
+working across team boundaries is not just permitted, but encouraged and recognized as valuable work.
+
+**Time to build relationships**  
+developing trust, understanding different disciplines and learning who knows what.
+
+**Flexibility in what productive work looks like**  
+allowing different approaches to problem-solving and recognizing contributions through what they enable others to accomplish.
 
 Requiring exploratory work to demonstrate its value in advance limits the possibility of discovering unexpected opportunities.
 
+#### connecting without becoming a bottleneck
+
 Part of the skill of connecting is recognizing which connections are worth pursuing, when an introduction is enough, and when a problem calls for deeper involvement.
 
-#### connecting rather than becoming the connection
+Sometimes the most valuable thing a connector can do is create a connection that no longer needs them.
 
-When collaboration consistently depends on a particular person, that person can quickly become a bottleneck.
-
-One measure of successful connecting is whether people become better able to find each other and collaborate without the connector's involvement.
+> story
+> In my experience, becoming a bottleneck can happen surprisingly easily, to the point that it's shaped my approach to this kind of work: actively trying to make myself redundant wherever it makes sense, by leaving behind connections, knowledge and capabilities that no longer depend on me.
+> 
+> The same philosophy applies to creating tools: maximizing what others are able to do independently while minimizing the need for maintenance and tech support.
 
 ---
 
@@ -2661,7 +2817,7 @@ my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b2
 > - [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
 > - [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
 >
-> **start with the users**
+> **[start with the users](#start-with-the-users)**
 > - [the cost of interrupted work (gloria mark)](https://ics.uci.edu/~gmark/chi08-mark.pdf)
 > - [what are wizard of oz prototypes?](https://www.interaction-design.org/literature/topics/wizard-of-oz-prototypes)
 > - [using paper prototyping as a tool for participatory design](https://www.paulolyslager.com/paper-prototyping-tool-participatory-design-research/)

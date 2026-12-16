@@ -564,6 +564,20 @@
             }
           ],
           "done": true
+        },
+        {
+          "name": "cross team connectors",
+          "path": "learnings/cross team connectors.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "the two halves of shared consciousness"
+            },
+            {
+              "title": "what this asks of a lead"
+            }
+          ],
+          "done": true
         }
       ]
     },

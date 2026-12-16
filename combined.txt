@@ -64,6 +64,7 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
 - **breaking down silos**
   - [designing for  information flow](#designing-for-information-flow)
   - [rigid teams vs teaming](#rigid-teams-vs-teaming)
+  - [cross team connectors](#cross-team-connectors)
 - **other things**
   - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
   - [motivation](#motivation)
@@ -2136,6 +2137,41 @@ Stable teams can provide continuity and established relationships. Teaming lets 
 
 quote sources:
 amy edmondson, teaming
+
+---
+
+<!-- learnings/cross team connectors.md -->
+
+### cross team connectors
+
+These are often individuals whose knowledge spans across many different domains. This breadth of knowledge can be used to connect the right people with more depth in a single topic.
+
+They're often the ones who don't fit into a narrowly shaped box, and whose job descriptions may be hard to define. (it's hard to reduce "glue between teams" to a single measurable number)
+
+> I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points
+
+In an environment that doesn't support them, they may be seen as unfocused, or as spending too much time on exploratory topics - because the cost of the role is obvious immediately and the payoff isn't.
+
+##### the two halves of shared consciousness
+
+McChrystal's Task Force rebuilt itself on two things, and connectors are the second:
+
+- **transparency** - everyone can see the whole picture (their daily O&I brief, the open floor). See blalbadesigning for information flow old.
+- **strong lateral ties** - relationships *between* teams, built deliberately through embedding and liaison programs.
+
+> What on the surface seemed like an inefficient use of time in fact laid the foundation for our adaptability.
+
+You can't attribute the outcome to the connector, because the whole point is that the outcome emerged from a network rather than a person. The measurable thing is the cost; the value shows up as things that didn't go wrong and decisions that didn't take three weeks.
+
+##### what this asks of a lead
+
+- Staff it deliberately, with someone who has standing - not with whoever is between things.
+- Protect the slack. A connector with no unstructured time is just a person in two backlogs.
+- Judge the role on the seams, not on individual output. Ask the *other* teams whether it's working.
+- Expect a lag, and say so up front, so the delay doesn't get read as failure.
+
+
+> [!EXAMPLE] [the "wired differently" problem: why adhd and polymathy are the same cognitive gift](https://medium.com/@matthewbunce/the-wired-differently-problem-why-adhd-and-polymathy-are-the-same-cognitive-gift-224dc107eee7)
 
 ---
 

@@ -41,6 +41,7 @@
 # breaking down silos
 [[designing for  information flow]] !!
 [[rigid teams vs teaming]] !!
+[[cross team connectors]] !!
 
 # other things
 [[people are doing the best they can with what they have]] !! <3

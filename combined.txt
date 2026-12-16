@@ -22,6 +22,10 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 >
 > **Behind behaviour:** we see what people do, not what they're up against.
 > → [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
+> 
+> **Connecting teams:** the value of working across boundaries.
+> → [cross team connectors](#cross-team-connectors)
+
 
 .
 I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make some useful bits easier to find. -laura
@@ -2147,10 +2151,9 @@ amy edmondson, teaming
 
 In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
 
-> I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points
+Some people develop a breadth of knowledge and relationships across different domains, enabling them to recognize connections and bring together people with complementary knowledge.
 
-Some people develop a breadth of knowledge and relationships across different domains, enabling them to recognize connections and bring together people with complementary knowledge. Part of their expertise is knowing where expertise resides within the organization.
-
+> I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
 #### what connectors make possible
 
 Connectors help turn distributed knowledge into collective intelligence by:
@@ -2160,53 +2163,60 @@ Connectors help turn distributed knowledge into collective intelligence by:
 - Translating between disciplines with different terminology and assumptions.
 - Identifying systemic problems and opportunities that aren't visible from within individual teams.
 - Building relationships that make future collaboration easier.
+- *Picking up oddly shaped problems that would otherwise fall between the cracks because they don't fit neatly within a single team's responsibilities or area of expertise.*
+
+Organizational boundaries shape not only how we solve problems, but which problems we notice in the first place. Different teams may experience different symptoms of the same underlying problem, without anyone seeing the whole.
+
+
 
 > story
-> an example from tech art
-> 
-> One of the most interesting things about technical art is the exposure to many different parts of the development process.
-> 
-> When investigating friction in artists' workflows, the problem that on the surface looks like a tooling issue, can often be related to communication or information findability.
-> 
-> Trying to solve a communication problem by introducing another tool can easily add complexity without addressing the underlying problem.
-> 
-> Sometimes, combining a small technical improvement with a change in how people work together makes the overall solution simpler than addressing either in isolation.
+> One of the most interesting things about technical art is that working at the intersection of different disciplines gives you exposure to many parts of the development process.
 >
-> People elsewhere in the organization may already be investigating similar problems. Recognizing these connections and sharing findings can help address a whole class of problems rather than solving them independently within each team.
+> What initially looks like a tooling issue may have its roots in communication or information findability. Understanding both can lead to simpler solutions than addressing either in isolation.
+>
+> People elsewhere in the organization may already be investigating similar problems. Connecting these efforts can help address a whole class of problems rather than reinventing the wheel within each team.
 > 
-> The value of technical art isn't just in the tools we build, but enabling others through a better shared understanding of the problem.
+> The value isn't just in building tools, but also in enabling others through a better shared understanding.
+
+#### making room for different ways of thinking
+
+Some people naturally approach problems through associations rather than linear sequences, following connections across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
+
+When we have a narrow definition of what productive work looks like, we may inadvertently discourage the very behaviors that make these discoveries possible.
+
+Accommodating neurodiversity is not only about helping people meet existing expectations. It can also be about questioning whether those expectations allow us to benefit from the diversity of thinking we already have.
 
 #### the difficulty of recognizing the value
 
-The benefits of being the "glue between teams" are often distributed across the organization, emerge with some delay, and are difficult to attribute to any single person.
+The benefits of being the "glue between teams" are often distributed, delayed, and difficult to attribute to any single person.
 
 > We know true collaboration happened when the idea can no longer be traced to one person.
 
 A seemingly unproductive conversation today may provide the missing piece of context for solving a problem six months from now.
 
-There can also be a mismatch between where the value is created and where someone's performance is evaluated. The cost of this work may be visible to one team, while its benefits are distributed across many others.
+The cost of connecting may be visible to one team, while its benefits are distributed across many others. When performance is evaluated through local deliverables, people may learn to prioritize work that's easier to demonstrate over work that's more valuable to the organization as a whole.
 
-When success is primarily defined through local deliverables, people may learn to prioritize work whose impact is easier to demonstrate, even when other activities could create more collective value.
-
-Understanding this kind of contribution may require looking beyond individual deliverables: at problems avoided, duplicated work reduced, relationships established and what others have been enabled to accomplish.
+Recognizing these contributions requires looking at their impact beyond the immediate team: at problems avoided, duplicated work reduced, and what others have been enabled to accomplish.
 
 #### creating the conditions for connectors
 
 Much of this work emerges organically through curiosity, relationships and exposure to different contexts.
 
 Some things that help:
-- Allowing autonomy to explore beyond immediate responsibilities.
-- Creating opportunities to become familiar with other teams' work.
-- Making it socially acceptable to reach out across team boundaries.
-- Leaving capacity for exploration and conversations without predetermined outcomes.
-- Seeking to understand people's contributions from the perspective of those benefiting from their work.
+- Autonomy to explore beyond immediate responsibilities.
+- Exposure to other teams' work and broader organizational context.
+- Freedom to reach out across team boundaries.
+- Capacity for exploration without predetermined outcomes.
+- Flexibility in how people think, work and solve problems.
+- Evaluating contributions from the perspective of those benefiting from them.
 
-Not every exploratory conversation will lead to something useful. But requiring its value to be demonstrated in advance limits the possibility of discovering unexpected opportunities.
+Requiring exploratory work to demonstrate its value in advance limits the possibility of discovering unexpected opportunities.
 
-Part of the skill of connecting is recognizing which connections are worth pursuing, when a simple introduction is enough, and when a shared problem calls for deeper involvement.
+Part of the skill of connecting is recognizing which connections are worth pursuing, when an introduction is enough, and when a problem calls for deeper involvement.
+
 #### connecting rather than becoming the connection
 
-When collaboration consistently depends on a particular person, that person can become a bottleneck.
+When collaboration consistently depends on a particular person, that person can quickly become a bottleneck.
 
 One measure of successful connecting is whether people become better able to find each other and collaborate without the connector's involvement.
 

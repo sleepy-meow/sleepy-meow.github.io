@@ -78,6 +78,6 @@ Part of the skill of connecting is recognizing which connections are worth pursu
 
 # connecting rather than becoming the connection
 
-When collaboration consistently depends on a particular person, that person can become a bottleneck.
+When collaboration consistently depends on a particular person, that person can quickly become a bottleneck.
 
 One measure of successful connecting is whether people become better able to find each other and collaborate without the connector's involvement.

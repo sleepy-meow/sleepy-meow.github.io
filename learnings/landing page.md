@@ -19,7 +19,7 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > **Behind behaviour:** we see what people do, not what they're up against.
 > → [[people are doing the best they can with what they have]]
 > 
-> **Connecting teams:** the value of working across boundaries.
+> **Cross-team collaboration:** the invisible glue between teams.
 > → [[cross team connectors]]
 
 

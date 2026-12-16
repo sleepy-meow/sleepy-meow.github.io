@@ -12,12 +12,16 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > 
 > **Collective intelligence:** making use of what we collectively know.
 > → [[designing for  information flow]]
+> 
+> **Connecting teams:** the value of working across boundaries.
+> → [[cross team connectors]]
 >
 > **Workflow design:** ways of working have a user experience.
 > → [[developer user experience]]
 >
 > **Behind behaviour:** we see what people do, not what they're up against.
 > → [[people are doing the best they can with what they have]]
+
 
 .
 I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make some useful bits easier to find. -laura

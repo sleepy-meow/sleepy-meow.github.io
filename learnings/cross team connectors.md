@@ -15,19 +15,13 @@ Connectors help turn distributed knowledge into collective intelligence by:
 - Building relationships that make future collaboration easier.
 
 > story
-> an example from tech art
-> 
 > One of the most interesting things about technical art is the exposure to many different parts of the development process.
-> 
-> When investigating friction in artists' workflows, the problem that on the surface looks like a tooling issue, can often be related to communication or information findability.
-> 
-> Trying to solve a communication problem by introducing another tool can easily add complexity without addressing the underlying problem.
-> 
-> Sometimes, combining a small technical improvement with a change in how people work together makes the overall solution simpler than addressing either in isolation.
 >
-> People elsewhere in the organization may already be investigating similar problems. Recognizing these connections and sharing findings can help address a whole class of problems rather than reinventing the wheel within each team.
+> What initially looks like a tooling issue may have its roots in communication or information findability. Understanding both can lead to simpler solutions than addressing either in isolation.
+>
+> People elsewhere in the organization may already be investigating similar problems. Connecting these efforts can help address a whole class of problems rather than reinventing the wheel within each team.
 > 
-> The value of technical art isn't just in the tools we build, but enabling others through a better shared understanding.
+> The value isn't just in building tools, but also in enabling others through a better shared understanding.
 
 # the difficulty of recognizing the value
 

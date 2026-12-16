@@ -1,6 +1,6 @@
 In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
 
-Some people develop a breadth of knowledge and relationships across different domains, enabling them to recognize connections and bring together people with complementary knowledge.
+People differ in how they explore problems and make connections. Some approach problems through associations rather than linear sequences, following threads across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
 
 > I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
 # what connectors make possible
@@ -11,10 +11,12 @@ Connectors help turn distributed knowledge into collective intelligence by:
 - Transferring discoveries between different contexts.
 - Translating between disciplines with different terminology and assumptions.
 - Identifying systemic problems and opportunities that aren't visible from within individual teams.
-- Building relationships that make future collaboration easier.
+- Building trust and relationships across teams, lowering the threshold for future collaboration.
 - *Picking up oddly shaped problems that would otherwise fall between the cracks because they don't fit neatly within a single team's responsibilities or area of expertise.*
 
 Organizational boundaries shape not only how we solve problems, but which problems we notice in the first place. Different teams may experience different symptoms of the same underlying problem, without anyone seeing the whole.
+
+These boundaries also shape what we consider possible. People working together tend to develop shared assumptions about what's normal or worth doing. Something one team takes for granted may be something another team has never considered. Exposure to different contexts gives us a wider range of possibilities to draw from.
 
 %%
 # oddly shaped problems
@@ -40,6 +42,7 @@ Connectors can help both in making these problems visible and in bringing togeth
 > 
 > The value isn't just in building tools, but also in enabling others through a better shared understanding.
 
+Connecting doesn't necessarily need to be a separate job. Being involved in the actual work gives people the context to recognize which connections might be useful in the first place.
 # making room for different ways of thinking
 
 Some people naturally approach problems through associations rather than linear sequences, following connections across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
@@ -62,22 +65,32 @@ Recognizing these contributions requires looking at their impact beyond the imme
 
 # creating the conditions for connectors
 
-Much of this work emerges organically through curiosity, relationships and exposure to different contexts.
+Much of this work emerges organically through curiosity, relationships and exposure to different contexts. Some things that help:
 
-Some things that help:
-- Autonomy to explore beyond immediate responsibilities.
-- Exposure to other teams' work and broader organizational context.
-- Freedom to reach out across team boundaries.
-- Capacity for exploration without predetermined outcomes.
-- Flexibility in how people think, work and solve problems.
-- Evaluating contributions from the perspective of those benefiting from them.
+**Exposure to different contexts**  
+opportunities to encounter knowledge, problems and perspectives we wouldn't have known to look for, through cross-team demos, shared work, informal conversations and discoverable information.
+
+**Room for exploration**  
+capacity to follow connections without knowing in advance where they might lead, rather than expecting this work to happen in people's spare time.
+
+**Leadership support**  
+working across team boundaries is not just permitted, but encouraged and recognized as valuable work.
+
+**Time to build relationships**  
+developing trust, understanding different disciplines and learning who knows what.
+
+**Flexibility in what productive work looks like**  
+allowing different approaches to problem-solving and recognizing contributions through what they enable others to accomplish.
 
 Requiring exploratory work to demonstrate its value in advance limits the possibility of discovering unexpected opportunities.
 
+# connecting without becoming a bottleneck
+
 Part of the skill of connecting is recognizing which connections are worth pursuing, when an introduction is enough, and when a problem calls for deeper involvement.
 
-# connecting rather than becoming the connection
+Sometimes the most valuable thing a connector can do is create a connection that no longer needs them.
 
-When collaboration consistently depends on a particular person, that person can quickly become a bottleneck.
-
-One measure of successful connecting is whether people become better able to find each other and collaborate without the connector's involvement.
+> story
+> In my experience, becoming a bottleneck can happen surprisingly easily, to the point that it's shaped my approach to this kind of work: actively trying to make myself redundant wherever it makes sense, by leaving behind connections, knowledge and capabilities that no longer depend on me.
+> 
+> The same philosophy applies to creating tools: maximizing what others are able to do independently while minimizing the need for maintenance and tech support.

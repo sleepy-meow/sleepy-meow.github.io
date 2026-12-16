@@ -54,11 +54,11 @@ Demonstrating that people can disagree about ideas without it affecting their re
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
-# what leaders can do differently
+# conditions leaders can help create
 
 > The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
 
-## making it safe to speak up
+## what makes it safe to speak up
 
 **Responding well**
 Thanking the person, staying curious, and understanding what they are seeing before evaluating whether they are right.
@@ -70,12 +70,12 @@ Making sure raising a concern doesn't lead to retaliation, exclusion, or damage 
 Understanding what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
 
 **Applying standards consistently**
-Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
+Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued. 
 
 **Owning your mistakes**
 Acknowledging when you were wrong or handled something badly, and repairing what can be repaired.
 
-## making it easy to participate
+## what makes it easy to participate
 
 **Inviting input before decisions are final**
 Asking specific questions and making space for less senior and less outspoken people before the most powerful voices shape the discussion.
@@ -89,7 +89,7 @@ Not relying on people finding the courage or the right moment to raise something
 **Reducing ambiguity**
 Clarifying expectations, priorities, constraints, and decision rights, and explaining what is open for discussion and what isn't.
 
-## making participation worthwhile
+## what makes participation worthwhile
 
 **Following up**
 Letting people know what happened to their input, and explaining the reasoning even when no action is taken.
@@ -100,7 +100,7 @@ Inviting input is more meaningful when people can see that it sometimes changes 
 **Explaining the purpose and nature of the work**
 What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
 
-# making safety predictable
+# what makes safety predictable
 
 A single good response cannot outweigh a long pattern of defensiveness or punishment.
 
@@ -204,7 +204,7 @@ Small acts like these make openness easier for everyone else.
     Address bullying, interruption, contempt, and retaliation even when the person responsible is senior or highly valued. Distinguish good-faith mistakes from clear violations of agreed standards. People judge the real culture by what influential people are allowed to do. 
     
 9. **Lowering the bar for participation.**  
-    Welcome rough ideas, incomplete questions, early drafts, and concerns without ready-made solutions. ([[how to lower the bar for participation|more tips here]])
+    Welcome rough ideas, incomplete questions, early drafts, and concerns without ready-made solutions. ([[lowering the bar for participation|more tips here]])
 
 10. **Explaining the nature and purpose of the work.**
 	What’s uncertain, why learning will involve small failures, who benefits, and what’s at stake.

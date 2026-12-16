@@ -28,7 +28,7 @@ In *Team of Teams*, Stanley McChrystal explores how individual brain capacity li
 > 
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
 
-Past a certain size, no single team can hold the whole problem, so you split into many. Individually excellent teams can still add up to a dysfunctional whole.
+Past a certain size, no single team can hold the whole problem, and specialization across multiple teams becomes necessary. Individually excellent teams can still add up to a dysfunctional whole.
 
 Great teams that don't talk to each other aren't a great organization; they're silos with good morale.
 
@@ -38,7 +38,7 @@ An organization's ability to adapt depends not only on its individual teams, but
 
 # shared consciousness: autonomy requires context
 
-Instead of pushing decisions up, you push *understanding* down and out.
+Rather than pushing decisions up the hierarchy, the idea is to distribute _understanding_ throughout the organization.
 
 **Shared consciousness**  
 People understand enough of the broader organizational context, goals and interdependencies to make informed decisions.
@@ -202,26 +202,26 @@ When information isn't reaching the people who could benefit from it, where does
 
 Different problems require different interventions.
 
-**Default to openness**  
-Where confidentiality isn't necessary, make information accessible without requiring people to justify why they need it.
+**Defaulting to openness**  
+Where confidentiality isn't necessary, making information accessible without requiring people to justify why they need it.
 
-**Reduce the cost of sharing**  
-Make information easy to share, create and maintain within existing workflows, without requiring excessive polish.
+**Reducing the cost of sharing**  
+Making information easy to create, share and maintain within existing workflows, without requiring excessive polish.
 
-**Design around information needs**  
-Organize knowledge around how people use it, not just who produces it.
+**Designing around information needs**  
+Organizing knowledge around how people use it, not just who produces it.
 
-**Preserve context**  
-Capture the reasoning, assumptions and uncertainties behind decisions. Link summaries to underlying information.
+**Preserving context**  
+Capturing the reasoning, assumptions and uncertainties behind decisions. Linking summaries to underlying information.
 
-**Design for cross-pollination**  
-Create opportunities for accidental discovery, shared learning and connections across teams, through browsable resources, informal conversations and cross-team demos.
+**Designing for cross-pollination**  
+Creating opportunities for accidental discovery, shared learning and connections across teams, through browsable resources, informal conversations and cross-team demos.
 
-**Protect people's attention**  
-Consider the collective attentional cost of communication. Distinguish between information that is available and information that requires attention or action. Make responsibility explicit where action is needed.
+**Protecting people's attention**  
+Considering the collective attentional cost of communication. Distinguishing between information that is available and information that requires attention or action. Making responsibility explicit where action is needed.
 
-**Observe actual behaviour**  
-Watch how people share and find information, where they encounter friction and where they rely on personal connections to compensate for shortcomings in the system.
+**Observing actual behaviour**  
+Watching how people share and find information, where they encounter friction and where they rely on personal connections to compensate for shortcomings in the system.
 
 Rather than expecting people to adapt their behaviour to our information systems, we can design information systems around the behaviours we want to enable.
 

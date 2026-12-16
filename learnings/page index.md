@@ -7,7 +7,7 @@
 # psychological safety
 [[feeling safe and trusted]] !! <3
 [[how to psychological safety]] !!
-[[how to lower the bar for participation]] !!
+[[lowering the bar for participation]] !!
 [[why to thank the messenger]] !!
 
 # learning & thinking
@@ -31,7 +31,7 @@
 
 # other conversations
 [[how to listen]] !!
-[[how to ask the right questions]] !!
+[[what makes a good question]] !!
 %%[[empathy misses]] !! ?%%
 
 [[emergent facilitation]] !!

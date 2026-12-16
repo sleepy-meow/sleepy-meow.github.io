@@ -26,7 +26,7 @@ Some useful things to practise:
 - Separating observations from interpretations.
 - Getting curious about what they might be seeing that we're not.
 
-(see [[how to listen]] and [[how to ask the right questions]])
+(see [[how to listen]] and [[what makes a good question]])
 
 # it's ok to ask for time
 
@@ -70,7 +70,7 @@ _"What's the weakest part of this?"_ or _"What was unnecessarily difficult about
 
 Ask regularly, and while things are still sufficiently unfinished that the feedback can make a difference.
 
-(see [[how to lower the bar for participation]])
+(see [[lowering the bar for participation]])
 
 # what we teach people about giving us feedback
 

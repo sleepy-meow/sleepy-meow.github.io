@@ -100,7 +100,7 @@ The principles don’t tell us which option is always best. They help us notice 
 # processes != bureaucracy
 A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose.
 
-To tell them apart, keep asking what problem each step solves, and delete any step where no one has an answer.
+One way to tell them apart is to ask what problem each step solves, and whether steps whose purpose is no longer clear are still needed.
 ![[Pasted image 20261203185119.png|445]]
 
 Processes also differ in what they do to autonomy. Some support it, set the goal and the boundaries, then get out of the way. Others dictate the steps and the approvals, moving judgment from the person doing the work to the person signing off. The first kind makes it easier for people to use their judgment. The second can gradually move judgment away from the people closest to the work.
@@ -124,7 +124,7 @@ The goal isn't necessarily to optimize individual steps, but to reduce the effor
 %%
 
 
-Rather than mapping how a workflow is supposed to work, start by observing how people actually work.
+Observing how people actually work, rather than mapping how a workflow is supposed to work, can reveal friction that would otherwise go unnoticed.
 
 Once we understand the problem, we can explore possible improvements through small learning experiments.
 

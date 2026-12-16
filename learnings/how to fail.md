@@ -26,13 +26,13 @@ Rather than treating every decision as a commitment to a solution, we can often 
 The same iterative, user-centered approach we use to design products can be applied to how we work together.
 
 It's basically _a continuous learning cycle_:
-1. Understand people's goals, context, and difficulties.
-2. Form a hypothesis about what might help.
-3. Try a small, preferably reversible change with the people affected.
-4. Observe what happens, including unintended consequences.
-5. Refine, keep, or discard the change based on what we learned.
+1. Understanding people's goals, context, and difficulties.
+2. Forming a hypothesis about what might help.
+3. Trying a small, preferably reversible change with the people affected.
+4. Observing what happens, including unintended consequences.
+5. Refining, keeping, or discarding the change based on what we learned.
 
-Involve the people doing the work throughout the experiment, rather than just asking them to evaluate the result.
+Involving the people doing the work throughout the experiment, rather than just asking them to evaluate the result, makes it possible to draw on their understanding as the solution evolves.
 
 The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
 # Making it safer to experiment

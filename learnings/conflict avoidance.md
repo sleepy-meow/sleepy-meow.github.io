@@ -143,7 +143,7 @@ The invitation only works if you're willing to hear a different explanation.
 # what not to do
 
 - **Turn a specific disagreement into a verdict on someone's character.** “You always…” or “You just don't care…” makes it harder to examine what happened.
-- **Ask questions with a preferred answer hidden inside them.** “Don't you think that's unreasonable?” is an argument dressed as a question. See [[how to ask the right questions]].
+- **Ask questions with a preferred answer hidden inside them.** “Don't you think that's unreasonable?” is an argument dressed as a question. See [[what makes a good question]].
 - **Use “calm down” to dismiss the concern.** Address specific behaviour, such as interrupting or insults, while still making room to hear the issue.
 - **Treat silence as agreement.** Ask what concerns remain, and give people time or another way to respond.
 - **Rush to a compromise before understanding the problem.** Splitting the difference may leave the underlying concern untouched.

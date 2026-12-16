@@ -39,7 +39,7 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
 - **psychological safety**
   - [feeling safe and trusted](#feeling-safe-and-trusted)
   - [how to psychological safety](#how-to-psychological-safety)
-  - [how to lower the bar for participation](#how-to-lower-the-bar-for-participation)
+  - [lowering the bar for participation](#lowering-the-bar-for-participation)
   - [why to thank the messenger](#why-to-thank-the-messenger)
 - **learning & thinking**
   - [a learning mindset](#a-learning-mindset)
@@ -57,7 +57,7 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
   - [receiving feedback](#receiving-feedback)
 - **other conversations**
   - [how to listen](#how-to-listen)
-  - [how to ask the right questions](#how-to-ask-the-right-questions)
+  - [what makes a good question](#what-makes-a-good-question)
   - [emergent facilitation](#emergent-facilitation)
   - [universal human needs](#universal-human-needs)
   - [conflict avoidance](#conflict-avoidance)
@@ -383,11 +383,11 @@ Demonstrating that people can disagree about ideas without it affecting their re
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
-#### what leaders can do differently
+#### conditions leaders can help create
 
 > The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
 
-##### making it safe to speak up
+##### what makes it safe to speak up
 
 **Responding well**
 Thanking the person, staying curious, and understanding what they are seeing before evaluating whether they are right.
@@ -399,12 +399,12 @@ Making sure raising a concern doesn't lead to retaliation, exclusion, or damage 
 Understanding what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
 
 **Applying standards consistently**
-Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued. People judge the real culture by what influential people are allowed to do.
+Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued. 
 
 **Owning your mistakes**
 Acknowledging when you were wrong or handled something badly, and repairing what can be repaired.
 
-##### making it easy to participate
+##### what makes it easy to participate
 
 **Inviting input before decisions are final**
 Asking specific questions and making space for less senior and less outspoken people before the most powerful voices shape the discussion.
@@ -418,7 +418,7 @@ Not relying on people finding the courage or the right moment to raise something
 **Reducing ambiguity**
 Clarifying expectations, priorities, constraints, and decision rights, and explaining what is open for discussion and what isn't.
 
-##### making participation worthwhile
+##### what makes participation worthwhile
 
 **Following up**
 Letting people know what happened to their input, and explaining the reasoning even when no action is taken.
@@ -429,7 +429,7 @@ Inviting input is more meaningful when people can see that it sometimes changes 
 **Explaining the purpose and nature of the work**
 What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
 
-#### making safety predictable
+#### what makes safety predictable
 
 A single good response cannot outweigh a long pattern of defensiveness or punishment.
 
@@ -466,9 +466,9 @@ amy edmondson - the fearless organization
 
 ---
 
-<!-- learnings/how to lower the bar for participation.md -->
+<!-- learnings/lowering the bar for participation.md -->
 
-### how to lower the bar for participation
+### lowering the bar for participation
 
 People often set the bar too high for how polished, certain, senior, or important a contribution needs to be before it's worth saying out loud.
 
@@ -527,7 +527,7 @@ If disagreeing with the boss becomes an unpleasant experience, people may gradua
 > the primary result of responding to failures in a negative way is that you don't hear about them.
 
 #### making it worthwhile to speak up
-When someone comes to you with a concern, thank them for bringing it up, it doesn't matter whether they are right or wrong (you can figure this out later) - followed by understanding, action where appropriate, and follow-up.
+Thanking someone for bringing up a concern acknowledges the effort it took to share it, regardless of whether their interpretation turns out to be correct (we can figure that out later). Understanding, action where appropriate, and follow-up help make it worthwhile to speak up.
 
 > this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
 
@@ -625,13 +625,13 @@ Rather than treating every decision as a commitment to a solution, we can often 
 The same iterative, user-centered approach we use to design products can be applied to how we work together.
 
 It's basically _a continuous learning cycle_:
-1. Understand people's goals, context, and difficulties.
-2. Form a hypothesis about what might help.
-3. Try a small, preferably reversible change with the people affected.
-4. Observe what happens, including unintended consequences.
-5. Refine, keep, or discard the change based on what we learned.
+1. Understanding people's goals, context, and difficulties.
+2. Forming a hypothesis about what might help.
+3. Trying a small, preferably reversible change with the people affected.
+4. Observing what happens, including unintended consequences.
+5. Refining, keeping, or discarding the change based on what we learned.
 
-Involve the people doing the work throughout the experiment, rather than just asking them to evaluate the result.
+Involving the people doing the work throughout the experiment, rather than just asking them to evaluate the result, makes it possible to draw on their understanding as the solution evolves.
 
 The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
 #### Making it safer to experiment
@@ -970,7 +970,7 @@ The principles don’t tell us which option is always best. They help us notice 
 #### processes != bureaucracy
 A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose.
 
-To tell them apart, keep asking what problem each step solves, and delete any step where no one has an answer.
+One way to tell them apart is to ask what problem each step solves, and whether steps whose purpose is no longer clear are still needed.
 <img src="pasted%20images/Pasted%20image%2020261203185119.png" alt="Pasted image 20261203185119.png" width="445">
 
 Processes also differ in what they do to autonomy. Some support it, set the goal and the boundaries, then get out of the way. Others dictate the steps and the approvals, moving judgment from the person doing the work to the person signing off. The first kind makes it easier for people to use their judgment. The second can gradually move judgment away from the people closest to the work.
@@ -991,7 +991,7 @@ The goal isn't necessarily to optimize individual steps, but to reduce the effor
 
 
 
-Rather than mapping how a workflow is supposed to work, start by observing how people actually work.
+Observing how people actually work, rather than mapping how a workflow is supposed to work, can reveal friction that would otherwise go unnoticed.
 
 Once we understand the problem, we can explore possible improvements through small learning experiments.
 
@@ -1489,7 +1489,7 @@ Some useful things to practise:
 - Separating observations from interpretations.
 - Getting curious about what they might be seeing that we're not.
 
-(see [how to listen](#how-to-listen) and [how to ask the right questions](#how-to-ask-the-right-questions))
+(see [how to listen](#how-to-listen) and [what makes a good question](#what-makes-a-good-question))
 
 #### it's ok to ask for time
 
@@ -1533,7 +1533,7 @@ _"What's the weakest part of this?"_ or _"What was unnecessarily difficult about
 
 Ask regularly, and while things are still sufficiently unfinished that the feedback can make a difference.
 
-(see [how to lower the bar for participation](#how-to-lower-the-bar-for-participation))
+(see [lowering the bar for participation](#lowering-the-bar-for-participation))
 
 #### what we teach people about giving us feedback
 
@@ -1602,16 +1602,17 @@ Learning to listen better is as much about noticing our own habits as it is abou
 
 ---
 
-<!-- learnings/how to ask the right questions.md -->
+<!-- learnings/what makes a good question.md -->
 
-### how to ask the right questions
+### what makes a good question
 
 > They thought they needed to provide answers, when instead they needed to ask the right questions.
 
-#### what makes a good question?
-1. Ask with the intention to understand, and be willing to revise what you think.
-2. When exploring someone’s perspective, invite more than agreement or disagreement. Closed questions can still help clarify facts or ask permission.
-3. Make the question specific enough to give them a starting point, while leaving room for an unexpected answer.
+Good questions come from a genuine intention to understand, and a willingness to revise what we think.
+
+When exploring someone's perspective, questions that invite more than agreement or disagreement tend to reveal more. Closed questions can still be useful for clarifying facts or asking permission.
+
+A useful question is specific enough to give someone a starting point, while leaving room for an unexpected answer.
 
 #### questions that create psychological safety
 A genuine question can signal that someone’s perspective is wanted. Whether they feel safe answering also depends on how you have responded before, and what you do with their answer now.
@@ -1903,7 +1904,7 @@ In *Team of Teams*, Stanley McChrystal explores how individual brain capacity li
 > 
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
 
-Past a certain size, no single team can hold the whole problem, so you split into many. Individually excellent teams can still add up to a dysfunctional whole.
+Past a certain size, no single team can hold the whole problem, and specialization across multiple teams becomes necessary. Individually excellent teams can still add up to a dysfunctional whole.
 
 Great teams that don't talk to each other aren't a great organization; they're silos with good morale.
 
@@ -1913,7 +1914,7 @@ An organization's ability to adapt depends not only on its individual teams, but
 
 #### shared consciousness: autonomy requires context
 
-Instead of pushing decisions up, you push *understanding* down and out.
+Rather than pushing decisions up the hierarchy, the idea is to distribute _understanding_ throughout the organization.
 
 **Shared consciousness**  
 People understand enough of the broader organizational context, goals and interdependencies to make informed decisions.
@@ -2068,26 +2069,26 @@ When information isn't reaching the people who could benefit from it, where does
 
 Different problems require different interventions.
 
-**Default to openness**  
-Where confidentiality isn't necessary, make information accessible without requiring people to justify why they need it.
+**Defaulting to openness**  
+Where confidentiality isn't necessary, making information accessible without requiring people to justify why they need it.
 
-**Reduce the cost of sharing**  
-Make information easy to share, create and maintain within existing workflows, without requiring excessive polish.
+**Reducing the cost of sharing**  
+Making information easy to create, share and maintain within existing workflows, without requiring excessive polish.
 
-**Design around information needs**  
-Organize knowledge around how people use it, not just who produces it.
+**Designing around information needs**  
+Organizing knowledge around how people use it, not just who produces it.
 
-**Preserve context**  
-Capture the reasoning, assumptions and uncertainties behind decisions. Link summaries to underlying information.
+**Preserving context**  
+Capturing the reasoning, assumptions and uncertainties behind decisions. Linking summaries to underlying information.
 
-**Design for cross-pollination**  
-Create opportunities for accidental discovery, shared learning and connections across teams, through browsable resources, informal conversations and cross-team demos.
+**Designing for cross-pollination**  
+Creating opportunities for accidental discovery, shared learning and connections across teams, through browsable resources, informal conversations and cross-team demos.
 
-**Protect people's attention**  
-Consider the collective attentional cost of communication. Distinguish between information that is available and information that requires attention or action. Make responsibility explicit where action is needed.
+**Protecting people's attention**  
+Considering the collective attentional cost of communication. Distinguishing between information that is available and information that requires attention or action. Making responsibility explicit where action is needed.
 
-**Observe actual behaviour**  
-Watch how people share and find information, where they encounter friction and where they rely on personal connections to compensate for shortcomings in the system.
+**Observing actual behaviour**  
+Watching how people share and find information, where they encounter friction and where they rely on personal connections to compensate for shortcomings in the system.
 
 Rather than expecting people to adapt their behaviour to our information systems, we can design information systems around the behaviours we want to enable.
 
@@ -2144,34 +2145,67 @@ amy edmondson, teaming
 
 ### cross team connectors
 
-These are often individuals whose knowledge spans across many different domains. This breadth of knowledge can be used to connect the right people with more depth in a single topic.
-
-They're often the ones who don't fit into a narrowly shaped box, and whose job descriptions may be hard to define. (it's hard to reduce "glue between teams" to a single measurable number)
+In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
 
 > I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points
 
-In an environment that doesn't support them, they may be seen as unfocused, or as spending too much time on exploratory topics - because the cost of the role is obvious immediately and the payoff isn't.
+Some people develop a breadth of knowledge and relationships across different domains, enabling them to recognize connections and bring together people with complementary knowledge. Part of their expertise is knowing where expertise resides within the organization.
 
-##### the two halves of shared consciousness
+#### what connectors make possible
 
-McChrystal's Task Force rebuilt itself on two things, and connectors are the second:
+Connectors help turn distributed knowledge into collective intelligence by:
+- Recognizing when different teams are solving variations of the same problem.
+- Connecting people with complementary expertise.
+- Transferring discoveries between different contexts.
+- Translating between disciplines with different terminology and assumptions.
+- Identifying systemic problems and opportunities that aren't visible from within individual teams.
+- Building relationships that make future collaboration easier.
 
-- **transparency** - everyone can see the whole picture (their daily O&I brief, the open floor). See blalbadesigning for information flow old.
-- **strong lateral ties** - relationships *between* teams, built deliberately through embedding and liaison programs.
+> story
+> an example from tech art
+> 
+> One of the most interesting things about technical art is the exposure to many different parts of the development process.
+> 
+> When investigating friction in artists' workflows, I've often found that the underlying problems aren't specific to artists at all, but related to communication, information findability or decision-making.
+> 
+> Trying to solve a communication problem by introducing another tool can easily add complexity without addressing the underlying problem.
+> 
+> Sometimes, people elsewhere in the organization are already investigating similar problems. Recognizing these connections and sharing findings can help address a whole class of problems rather than solving them independently within each team.
+> 
+> The value of technical art isn't just in the tools we build, but also in what we enable others to accomplish through a better shared understanding of the problem.
 
-> What on the surface seemed like an inefficient use of time in fact laid the foundation for our adaptability.
+#### the difficulty of recognizing the value
 
-You can't attribute the outcome to the connector, because the whole point is that the outcome emerged from a network rather than a person. The measurable thing is the cost; the value shows up as things that didn't go wrong and decisions that didn't take three weeks.
+The benefits of being the "glue between teams" are often distributed across the organization, emerge with some delay, and are difficult to attribute to any single person.
 
-##### what this asks of a lead
+> We know true collaboration happened when the idea can no longer be traced to one person.
 
-- Staff it deliberately, with someone who has standing - not with whoever is between things.
-- Protect the slack. A connector with no unstructured time is just a person in two backlogs.
-- Judge the role on the seams, not on individual output. Ask the *other* teams whether it's working.
-- Expect a lag, and say so up front, so the delay doesn't get read as failure.
+A seemingly unproductive conversation today may provide the missing piece of context for solving a problem six months from now.
 
+There can also be a mismatch between where the value is created and where someone's performance is evaluated. The cost of this work may be visible to one team, while its benefits are distributed across many others.
 
-> [!EXAMPLE] [the "wired differently" problem: why adhd and polymathy are the same cognitive gift](https://medium.com/@matthewbunce/the-wired-differently-problem-why-adhd-and-polymathy-are-the-same-cognitive-gift-224dc107eee7)
+When success is primarily defined through local deliverables, people may learn to prioritize work whose impact is easier to demonstrate, even when other activities could create more collective value.
+
+Understanding this kind of contribution may require looking beyond individual deliverables: at problems avoided, duplicated work reduced, relationships established and what others have been enabled to accomplish.
+
+#### creating the conditions for connectors
+
+Much of this work emerges organically through curiosity, relationships and exposure to different contexts.
+
+Some things that help:
+- Allowing autonomy to explore beyond immediate responsibilities.
+- Creating opportunities to become familiar with other teams' work.
+- Making it socially acceptable to reach out across team boundaries.
+- Leaving capacity for exploration and conversations without predetermined outcomes.
+- Seeking to understand people's contributions from the perspective of those benefiting from their work.
+
+Not every exploratory conversation will lead to something useful. But requiring its value to be demonstrated in advance limits the possibility of discovering unexpected opportunities.
+
+#### connecting rather than becoming the connection
+
+When collaboration consistently depends on a particular person, that person can become a bottleneck.
+
+One measure of successful connecting is whether people become better able to find each other and collaborate without the connector's involvement.
 
 ---
 
@@ -2451,7 +2485,7 @@ Metrics are useful starting points for inquiry, but poor substitutes for underst
 
 
 #### missing structural guardrails / leaving agreements implicit
-The trick is to put them in place *before* they are actually needed. It may feel comfortable in the moment to avoid an awkward discussion, but it can be 100x more uncomfortable later down the road. 
+These agreements are generally much easier to make _before_ they are actually needed. It may feel comfortable in the moment to avoid an awkward discussion, but it can be 100x more uncomfortable later down the road. 
 
 Things like commitment level, IP ownership, exit expectations etc are cheap to talk about while everyone is aligned and nothing is at stake. Once it is needed, someone has something to lose, and you are negotiating instead of designing.
 

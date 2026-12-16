@@ -65,7 +65,7 @@ Welcome rough ideas, incomplete questions, early drafts, and concerns without re
 
 Provide regular opportunities for input, including written feedback, small-group conversations, and recurring discussions. Don't rely on people being brave enough to interrupt or challenge someone in a meeting.
 
-more tips here: [[how to lower the bar for participation]]
+more tips here: [[lowering the bar for participation]]
 
 ### 7. Apply standards consistently
 Address bullying, contempt, interruptions, and retaliation, including when the person responsible is senior or highly valued.

@@ -1,9 +1,10 @@
 > They thought they needed to provide answers, when instead they needed to ask the right questions.
 
-# what makes a good question?
-1. Ask with the intention to understand, and be willing to revise what you think.
-2. When exploring someone’s perspective, invite more than agreement or disagreement. Closed questions can still help clarify facts or ask permission.
-3. Make the question specific enough to give them a starting point, while leaving room for an unexpected answer.
+Good questions come from a genuine intention to understand, and a willingness to revise what we think.
+
+When exploring someone's perspective, questions that invite more than agreement or disagreement tend to reveal more. Closed questions can still be useful for clarifying facts or asking permission.
+
+A useful question is specific enough to give someone a starting point, while leaving room for an unexpected answer.
 
 # questions that create psychological safety
 A genuine question can signal that someone’s perspective is wanted. Whether they feel safe answering also depends on how you have responded before, and what you do with their answer now.

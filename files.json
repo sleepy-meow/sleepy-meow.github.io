@@ -81,15 +81,15 @@
               "title": "simple everyday behaviours"
             },
             {
-              "title": "what leaders can do differently",
+              "title": "conditions leaders can help create",
               "sub": [
-                "making it safe to speak up",
-                "making it easy to participate",
-                "making participation worthwhile"
+                "what makes it safe to speak up",
+                "what makes it easy to participate",
+                "what makes participation worthwhile"
               ]
             },
             {
-              "title": "making safety predictable"
+              "title": "what makes safety predictable"
             },
             {
               "title": "psychological safety across the hierarchy"
@@ -104,16 +104,13 @@
           "done": true
         },
         {
-          "name": "how to lower the bar for participation",
-          "path": "learnings/how to lower the bar for participation.md",
+          "name": "lowering the bar for participation",
+          "path": "learnings/lowering the bar for participation.md",
           "tags": [],
           "headings": [
             {
               "title": "things that help"
             }
-          ],
-          "links": [
-            "learnings/how to ask the right questions.md"
           ],
           "done": true
         },
@@ -411,9 +408,9 @@
           ],
           "links": [
             "learnings/how to listen.md",
-            "learnings/how to ask the right questions.md",
+            "learnings/what makes a good question.md",
             "learnings/feedback without ownership.md",
-            "learnings/how to lower the bar for participation.md",
+            "learnings/lowering the bar for participation.md",
             "learnings/why to thank the messenger.md",
             "learnings/conflict avoidance.md"
           ],
@@ -432,13 +429,10 @@
           "done": true
         },
         {
-          "name": "how to ask the right questions",
-          "path": "learnings/how to ask the right questions.md",
+          "name": "what makes a good question",
+          "path": "learnings/what makes a good question.md",
           "tags": [],
           "headings": [
-            {
-              "title": "what makes a good question?"
-            },
             {
               "title": "questions that create psychological safety"
             },
@@ -571,10 +565,16 @@
           "tags": [],
           "headings": [
             {
-              "title": "the two halves of shared consciousness"
+              "title": "what connectors make possible"
             },
             {
-              "title": "what this asks of a lead"
+              "title": "the difficulty of recognizing the value"
+            },
+            {
+              "title": "creating the conditions for connectors"
+            },
+            {
+              "title": "connecting rather than becoming the connection"
             }
           ],
           "done": true

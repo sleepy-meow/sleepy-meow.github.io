@@ -31,7 +31,7 @@ Metrics are useful starting points for inquiry, but poor substitutes for underst
 
 
 # missing structural guardrails / leaving agreements implicit
-The trick is to put them in place *before* they are actually needed. It may feel comfortable in the moment to avoid an awkward discussion, but it can be 100x more uncomfortable later down the road. 
+These agreements are generally much easier to make _before_ they are actually needed. It may feel comfortable in the moment to avoid an awkward discussion, but it can be 100x more uncomfortable later down the road. 
 
 Things like commitment level, IP ownership, exit expectations etc are cheap to talk about while everyone is aligned and nothing is at stake. Once it is needed, someone has something to lose, and you are negotiating instead of designing.
 

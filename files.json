@@ -299,7 +299,26 @@
           "name": "start with the users",
           "path": "learnings/start with the users.md",
           "tags": [],
-          "headings": [],
+          "headings": [
+            {
+              "title": "understanding the users"
+            },
+            {
+              "title": "choosing what to invest in"
+            },
+            {
+              "title": "designing for human cognition"
+            },
+            {
+              "title": "designing through learning"
+            },
+            {
+              "title": "enabling ownership and autonomy"
+            },
+            {
+              "title": "sometimes the best tool is no tool"
+            }
+          ],
           "done": true
         }
       ]

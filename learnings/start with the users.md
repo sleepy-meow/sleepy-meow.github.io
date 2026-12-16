@@ -2,97 +2,11 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 
 > “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
 
+# understanding the users
+
 > [!SUCCESS] Defining user experience
 > User experience refers to how a user interacts with and operates a product, system, or service, including perceptions of utility, ease of use, and efficiency.
 > ![[Pasted image 20260827141054.png|314]]
-
-> [!SUCCESS] reducing the cognitive load
-> A good rule of thumb is to ask yourself: does this change reduce the cognitive load for the group as a whole (in the long run). 
-
-> [!SUCCESS] iterative design
-> Frequent, small iterations reduce the need for significant course corrections.
-> 
-> analyze the situation → design 1+ focused improvements → evaluate impact on user experience
-> 
-> the goal of one iteration is to learn something out of it.![[Pasted image 20260827141154.png]]
-> 
-> The typical steps of iterative design in user interfaces:
- >    1. Create an initial interface design
- >    2. Present the design to several test users
- >    3. Note any problems had by the test user
- >    4. Refine interface to account for/fix the problems
->     1. Repeat steps 2-4 until user interface problems are resolved
-
-> [!SUCCESS]  learning from mistakes
-> postmortems, decision logs, etc. help identify repeating patterns over time.
-
-> [!SUCCESS] common reasons why users didn’t read the manual
-> - not knowing know it exists
-> - it doesn’t exist
-> - it’s difficult to find / navigate to
-> - it’s hard to understand
-> - it contains a lot of irrelevant information to the user
-> 
-> > “if the user can’t find it, it doesn’t exist”
-
-> [!SUCCESS]  lowering the barrier to contribute
-> the lower the barrier is to extend a tool, the more people can help improve & customize it
-
-> [!SUCCESS]  estimating return on investment
-> basic version: Time/energy saved each occurrence *x* Number of users *x* Frequency *x* Future benefits
-> Vs
-> Development time (including the time that users don’t have the fix) *+* Future maintenance & support time *+* time it takes to adopt & learn 
-> 
-> example: 5 minutes saved *x* 4 times a day *x* 35 users
->   = 11.7 hours / day, or 29 days / month, or *350 days / year*
-> 
-> (Other factors like cognitive load and context switching are harder to quantify but relevant)
-> 
-> these calculations often end up looking like this:
-> 
->  ![[Pasted image 20260827141326.png|296]]
-> Caveat: creative work of artists / human cognition can not be reduced to a single number, and oversimplifying any complex topic can have unintended consequences
-
-> [!SUCCESS] the hierarchy of mental loads
-> - High: cognitive tasks (thinking, remembering)
-> - Medium: visual processing
-> - Low: physical actions (clicking, typing)
-> 
-> More interactions are not inherently negative if they lower cognitive load.
-
-> [!SUCCESS] reducing distractions
-> context switching - around 9-23 minutes (or more) can be lost each time you switch your attention from one topic to another before regaining full focus.
-> 
-> it’s often possible to still “feel” like you’re doing something useful, but in the end get nothing done.
-> 
-> severity depends on the type of distraction (and [contexts you’re switching between](https://ics.uci.edu/~gmark/chi08-mark.pdf)), for example making art → figuring out why a tool doesn’t work is quite high.
-
-> [!SUCCESS] Features vs goals
-> More features do not always make a better tool, adding more features can introduce disproportionate complexity
-> 
-> ![[Pasted image 20260827141400.png]]
-> every additional feature needs to be developed & maintained, and istime away from other things
-
-> [!SUCCESS] Finding the right balance
-> maintaining balance between user, developer, and stakeholder requirements.
-> ![[Pasted image 20260827141415.png]]
-
-> [!SUCCESS] user testing
-> Testing early and frequently reduces the likelihood of developing unused or irrelevant features.
-
-> [!SUCCESS] “we’re evaluating the tool, not the user”
-> ^ important to say out loud before user testing  
-> users often blame themselves for not understanding how to use a tool.
-
-> [!SUCCESS] user testing & analogy to code reviews
-> Without review, user interfaces and documentation can become difficult to understand.
-> 
-> Reviewing ensures clarity for others.
-
-> [!SUCCESS] prototypes
-> validating early without writing complex code or setting a new workflow into stone.
-> 
-> vibe coding can be great for building scrappy prototypes simply to answer the question "would this idea be useful?"
 
 > [!SUCCESS] the importance of watching users work
 > _**what people say they do vs what they actually do is often quite different**_
@@ -115,16 +29,110 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > Initial feedback may represent symptoms rather than underlying causes.
 > - 5 whys
 
+# choosing what to invest in
+
+> [!SUCCESS] Finding the right balance
+> maintaining balance between user, developer, and stakeholder requirements.
+> ![[Pasted image 20260827141415.png]]
+
+> [!SUCCESS]  estimating return on investment
+> A rough estimate of the value of an improvement can help decide what's worth investing in.
+> 
+> **Potential benefits**
+> Time saved per occurrence × number of users × frequency of use × expected useful lifespan
+> 
+> **vs. the total cost**
+> Development time + future maintenance & support + time it takes to adopt & learn + opportunity cost of not working on something else.
+> 
+> **Example**
+> 5 minutes saved × 4 times a day × 35 users
+> 
+> = 11.7 hours per day, or roughly *350 days per year*
+> 
+> Other benefits, such as reducing cognitive load, avoiding context switching, reducing errors and enabling faster creative iteration, are harder to quantify but can be equally or even more valuable.
+> 
+> These calculations often end up looking like this:
+> 
+>  ![[Pasted image 20260827141326.png|296]]
+> **Caveat:** the purpose of these estimates is to support better decisions, not to create an illusion of precision. **Creative work and human cognition can't be reduced to a single number**, and optimizing for what's easily measurable can come at the expense of things that are harder to measure but ultimately more valuable.
+
 > [!SUCCESS] prioritization
 > sometimes need to choose to let some fires burn - it’s easy to get caught up with lots of small things and miss the one thing that really matters.
 
-> [!SUCCESS] Enabling people to make informed decisions
-> a guide that enables people to make informed decisions will often outlive any tool or complex process. a good guide can also complement and reduce the overall complexity needed.
+> [!SUCCESS] Features vs goals
+> More features do not always make a better tool, adding more features can introduce disproportionate complexity
 > 
-> a guide can also be about a generic topic that isn’t explained well enough elsewhere (like this page i guess)
+> ![[Pasted image 20260827141400.png]]
+> every additional feature needs to be developed & maintained, and istime away from other things
 
 > [!SUCCESS] do one thing really well
 > a simple tool is easier to maintain
+
+# designing for human cognition
+
+> [!SUCCESS] designing for cognitive load
+> A good rule of thumb is to ask: does this change reduce the cognitive load for the group as a whole, in the long run?
+> 
+> When designing interfaces, a useful heuristic is to consider the different kinds of effort involved:
+> - Cognitive: thinking, remembering, making decisions.
+> - Visual: scanning, finding, interpreting information.
+> - Physical: clicking, typing, navigating.
+> 
+> More interactions are not inherently negative if they reduce the mental effort required to accomplish something.
+
+> [!SUCCESS] reducing distractions
+> context switching - around 9-23 minutes (or more) can be lost each time you switch your attention from one topic to another before regaining full focus.
+> 
+> it’s often possible to still “feel” like you’re doing something useful, but in the end get nothing done.
+> 
+> severity depends on the type of distraction (and [contexts you’re switching between](https://ics.uci.edu/~gmark/chi08-mark.pdf)), for example making art → figuring out why a tool doesn’t work is quite high.
+
+> [!SUCCESS] common reasons why users didn’t read the manual
+> - not knowing know it exists
+> - it doesn’t exist
+> - it’s difficult to find / navigate to
+> - it’s hard to understand
+> - it contains a lot of irrelevant information to the user
+> 
+> > “if the user can’t find it, it doesn’t exist”
+
+# designing through learning
+
+> [!SUCCESS] iterative design
+> Frequent, small iterations reduce the need for significant course corrections.
+> 
+> analyze the situation → design 1+ focused improvements → evaluate impact on user experience
+> 
+> the goal of one iteration is to learn something out of it.![[Pasted image 20260827141154.png]]
+> 
+> The typical steps of iterative design in user interfaces:
+ >    1. Create an initial interface design
+ >    2. Present the design to several test users
+ >    3. Note any problems had by the test user
+ >    4. Refine interface to account for/fix the problems
+>     1. Repeat steps 2-4 until user interface problems are resolved
+
+> [!SUCCESS] prototypes
+> validating early without writing complex code or setting a new workflow into stone.
+> 
+> vibe coding can be great for building scrappy prototypes simply to answer the question "would this idea be useful?"
+
+> [!SUCCESS] user testing
+> Testing early and frequently reduces the likelihood of developing unused or irrelevant features.
+
+> [!SUCCESS] “we’re evaluating the tool, not the user”
+> ^ important to say out loud before user testing  
+> users often blame themselves for not understanding how to use a tool.
+
+> [!SUCCESS] user testing & analogy to code reviews
+> Without review, user interfaces and documentation can become difficult to understand.
+> 
+> Reviewing ensures clarity for others.
+
+> [!SUCCESS]  learning from mistakes
+> postmortems, decision logs, etc. help identify repeating patterns over time.
+
+# enabling ownership and autonomy
 
 > [!SUCCESS] building ownership through participation
 > We end up adopting inefficient workflows or forget to update them when they stop serving their purpose. In the land of tech art the technology side of things is often easy, it's getting everyone onboard to change the way they're used to working that's the real challenge.
@@ -133,14 +141,23 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > 
 > The other approach, which has worked quite well for tech art improvements, is to present ideas as deliberately scrappy looking prototypes. Most of them will be discarded, but when you find something valuable to improve, people will tell you about it. 
 
-> [!SUCCESS] sometimes the best tool is no tool
-> A problem that initially looks like it needs a technical solution may turn out to be a problem with how information is shared, how responsibilities are divided, or how the work is organized.
+> [!SUCCESS]  lowering the barrier to contribute
+> the lower the barrier is to extend a tool, the more people can help improve & customize it
+
+> [!SUCCESS] Enabling people to make informed decisions
+> a guide that enables people to make informed decisions will often outlive any tool or complex process. a good guide can also complement and reduce the overall complexity needed.
 > 
-> Sometimes a conversation, a useful guide, or a small change to a workflow accomplishes more than a new piece of technology.
-> 
-> Every tool we introduce also becomes something that people need to learn, maintain, and work around when it doesn't quite fit their needs.
-> 
-> The goal isn't to build better tools for their own sake, but to make the work easier.
+> a guide can also be about a generic topic that isn’t explained well enough elsewhere (like this page i guess)
+
+# sometimes the best tool is no tool
+
+A problem that initially looks like it needs a technical solution may turn out to be a problem with how information is shared, how responsibilities are divided, or how the work is organized.
+
+Sometimes a conversation, a useful guide, or a small change to a workflow accomplishes more than a new piece of technology.
+
+Every tool we introduce also becomes something that people need to learn, maintain, and work around when it doesn't quite fit their needs.
+
+The goal isn't to build better tools for their own sake, but to make the work easier.
 
 %%
 > "the minute you encourage someone to use a piece of technology, you are inherently responsible for it" (reid hoffman, masters of scale)

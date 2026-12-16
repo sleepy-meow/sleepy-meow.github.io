@@ -1,8 +1,6 @@
 > We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
 
  Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
-
-> [!EXAMPLE] [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0) (the basics explained in 3 minutes)
 # why it matters
 It's hard for anyone to do their best work when they're afraid.
 
@@ -134,11 +132,13 @@ A "team climate" is not an isolated bubble, but affected by the organization aro
 
 ### links and resources
 
+> [!EXAMPLE] [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0) (the basics explained in 3 minutes)
+
 > [!EXAMPLE] [explore.psychsafety.com](https://explore.psychsafety.com/) (a cool network diagram to demonstrate the actual complexity of the topic) 
 
 > [!EXAMPLE] article: [the circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
 
-> [!TIP] amy edmondson - the fearless organization (one of those books that makes you wish everyone had read it. judging by how often it comes up in other books, i'm probably not alone)
+> [!TIP] amy edmondson - the fearless organization (one of those books that makes you wish everyone had read it. based on how often it comes up in other books, i'm probably not alone)
 
 
 

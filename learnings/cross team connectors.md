@@ -25,9 +25,9 @@ Connectors help turn distributed knowledge into collective intelligence by:
 > 
 > Sometimes, combining a small technical improvement with a change in how people work together makes the overall solution simpler than addressing either in isolation.
 >
-> People elsewhere in the organization may already be investigating similar problems. Recognizing these connections and sharing findings can help address a whole class of problems rather than solving them independently within each team.
+> People elsewhere in the organization may already be investigating similar problems. Recognizing these connections and sharing findings can help address a whole class of problems rather than reinventing the wheel within each team.
 > 
-> The value of technical art isn't just in the tools we build, but enabling others through a better shared understanding of the problem.
+> The value of technical art isn't just in the tools we build, but enabling others through a better shared understanding.
 
 # the difficulty of recognizing the value
 

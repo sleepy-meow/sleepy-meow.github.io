@@ -44,7 +44,7 @@ Much of this work emerges organically through curiosity, relationships and expos
 Some things that help:
 - Allowing autonomy to explore beyond immediate responsibilities.
 - Creating opportunities to become familiar with other teams' work.
-- Making it socially acceptable to reach out across team boundaries.
+- Making it easy to reach out across team boundaries.
 - Leaving capacity for exploration and conversations without predetermined outcomes.
 - Seeking to understand people's contributions from the perspective of those benefiting from their work.
 

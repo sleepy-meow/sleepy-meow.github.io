@@ -96,26 +96,10 @@ Information that is meaningful within one discipline may be difficult to interpr
 
 When communication isn't working, it's worth investigating what's getting in the way.
 
-## shared information bias
+# how information gets lost
 
-Bringing people with different knowledge together doesn't guarantee that their knowledge will be combined.
-
-Research on group decision-making shows that groups tend to over-discuss information they already share more than information known only to individual members.
-
-_The information that is most valuable to share may be the least likely to enter the conversation._
-
-How discussions are facilitated, and how safe people feel contributing unfamiliar or contradictory information, influence how effectively the group makes use of its collective knowledge.
-
-&source: [Twenty-five years of hidden profiles in group decision making: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/21896790/)
-
-![[Pasted image 20260910163235.png|472]]
-
-The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
-
-> [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
-
-# the telephone game
-Unlike in the children's game of telephone, information isn't just unintentionally distorted. Each person passing it on makes judgments about what's relevant, important or safe to share.
+## the telephone game
+Much like in the children's game of telephone, information can gradually change as it passes from one person to another.
 
 The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
 
@@ -134,6 +118,24 @@ Summaries reduce attentional demands, but someone with a different context, expe
 This effect is amplified when information travels upwards in an organization with [[feeling safe and trusted|low psychological safety]], causing people to make judgments about what feels safe to pass on, and uncomfortable information gets watered down before it reaches the people who could act on it.
 
 Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
+
+## shared information bias
+
+Bringing people with different knowledge together doesn't guarantee that their knowledge will be combined.
+
+Research on group decision-making shows that groups tend to over-discuss information they already share more than information known only to individual members.
+
+_The information that is most valuable to share may be the least likely to enter the conversation._
+
+How discussions are facilitated, and how safe people feel contributing unfamiliar or contradictory information, influence how effectively the group makes use of its collective knowledge.
+
+&source: [Twenty-five years of hidden profiles in group decision making: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/21896790/)
+
+![[Pasted image 20260910163235.png|472]]
+
+The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
+
+> [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
 
 # the UX of information sharing

@@ -96,7 +96,7 @@ Information that is meaningful within one discipline may be difficult to interpr
 
 When communication isn't working, it's worth investigating what's getting in the way.
 
-## the common information effect
+## shared information bias
 
 Bringing people with different knowledge together doesn't guarantee that their knowledge will be combined.
 

@@ -1912,10 +1912,12 @@ function markStories(root) {
 // A box on the landing page: the "annotated table of contents" note,
 // rendered as-is. Its bold page names become links to those pages.
 const ANNOTATED_NOTE = 'annotated table of contents';
+// Hidden for now - set to true to bring the box back.
+const SHOW_ANNOTATED = false;
 
 async function renderAnnotated() {
   // The manifest names it even when the page index doesn't list it.
-  const path = manifest.summaries || resolveNote(ANNOTATED_NOTE);
+  const path = SHOW_ANNOTATED && (manifest.summaries || resolveNote(ANNOTATED_NOTE));
   let raw = null;
   if (path) {
     try {

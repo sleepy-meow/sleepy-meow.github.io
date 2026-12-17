@@ -69,17 +69,6 @@ See also: [[distributed decision-making]] & [[logging decisions]]
 > [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
 
-# reducing the distance between discovery and action
-
-The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
-
-Each step in the communication chain can introduce delays, additional work and loss of context, slowing down the organization's ability to respond.
-
-> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
-> — Ed Catmull, Creativity, Inc.
-
-It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
-
 # barriers to information flow
 
 Information doesn't necessarily flow freely just because channels for sharing it exist.
@@ -125,8 +114,18 @@ The article below explains how AI can amplify this effect, and practical ways to
 
 > [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
+# the telephone game
+Unlike in the children's game of telephone, information isn't just unintentionally distorted. Each person passing it on makes judgments about what's relevant, important or safe to share.
 
-# we don't always know what's relevant to someone else
+The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
+
+Each step in the communication chain can introduce delays, additional work and loss of context, slowing down the organization's ability to respond.
+
+> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
+> — Ed Catmull, Creativity, Inc.
+
+It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
+## we don't always know what's relevant to someone else
 
 When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
 
@@ -135,15 +134,6 @@ Summaries reduce attentional demands, but someone with a different context, expe
 This effect is amplified when information travels upwards in an organization with [[feeling safe and trusted|low psychological safety]], causing people to make judgments about what feels safe to pass on, and uncomfortable information gets watered down before it reaches the people who could act on it.
 
 Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
-
-## cross-pollination of ideas
-
-> We never throw an idea away because you never know when someone else may need it.  
-> — Art Fry, co-inventor of the Post-it Note (_3M: A Century of Innovation_)
-
-An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
-
-Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
 
 
 # the UX of information sharing
@@ -170,6 +160,14 @@ We don't always need the knowledge itself. Sometimes knowing that it exists, and
 
 Small inconveniences in sharing and finding information, multiplied across an organization and over time, can significantly influence its ability to learn and adapt.
 
+## cross-pollination of ideas
+
+> We never throw an idea away because you never know when someone else may need it.  
+> — Art Fry, co-inventor of the Post-it Note (_3M: A Century of Innovation_)
+
+An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
+
+Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
 # attention is a limited resource
 
 > Information is abundant, but attention is scarce.

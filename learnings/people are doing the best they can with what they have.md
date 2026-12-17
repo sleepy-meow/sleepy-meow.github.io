@@ -53,7 +53,6 @@ Understanding the pressures helps us identify what needs to change. Accountabili
 
 Being responsible for improving an outcome is different from being in control of it. Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
 
-%%
 # treating systemic problems as individual failures
 
 Organizational problems often become visible through friction between individuals.
@@ -62,9 +61,9 @@ Two people may struggle to collaborate because of conflicting responsibilities, 
 
 Helping them communicate better may improve their relationship without resolving the conditions that caused the friction.
 
+If we repeatedly encounter similar problems with different people, it's worth questioning whether we're dealing with individual shortcomings or something in the way the work is organized.
 
-
-%%
+Misdiagnosing systemic problems as individual failures can lead us to invest in coaching, performance management, or replacing people, while leaving the underlying problem intact.
 
 # what would make this behaviour make sense?
 

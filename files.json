@@ -112,6 +112,9 @@
               "title": "things that help"
             }
           ],
+          "links": [
+            "learnings/what makes a good question.md"
+          ],
           "done": true
         },
         {
@@ -202,26 +205,24 @@
               "title": "ways of working have a user experience"
             },
             {
+              "title": "UX as an organizational capability"
+            },
+            {
               "title": "the invisible work behind visible results"
             },
             {
               "title": "a culture of busyness"
             },
             {
-              "title": "designing for different kinds of minds"
-            },
-            {
               "title": "the cost of interrupted work"
             },
             {
-              "title": "UX maturity helps make better decisions"
-            },
-            {
-              "title": "processes != bureaucracy"
-            },
-            {
-              "title": "understanding how work actually gets done"
+              "title": "designing for different kinds of minds"
             }
+          ],
+          "links": [
+            "learnings/understanding the problem.md",
+            "learnings/start with the users.md"
           ],
           "heart": true,
           "done": true
@@ -363,6 +364,9 @@
             {
               "title": "how vague feedback creates shame"
             }
+          ],
+          "links": [
+            "learnings/people are doing the best they can with what they have.md"
           ],
           "done": true
         },
@@ -539,24 +543,21 @@
               "title": "shared consciousness: autonomy requires context"
             },
             {
-              "title": "reducing the distance between discovery and action"
+              "title": "barriers to information flow"
             },
             {
-              "title": "barriers to information flow",
+              "title": "how information gets lost",
               "sub": [
-                "the common information effect"
-              ]
-            },
-            {
-              "title": "we don't always know what's relevant to someone else",
-              "sub": [
-                "cross-pollination of ideas"
+                "the telephone game",
+                "we don't always know what's relevant to someone else",
+                "shared information bias"
               ]
             },
             {
               "title": "the UX of information sharing",
               "sub": [
-                "accessibility vs discoverability"
+                "accessibility vs discoverability",
+                "cross-pollination of ideas"
               ]
             },
             {
@@ -640,6 +641,9 @@
               "title": "accountability without blame"
             },
             {
+              "title": "treating systemic problems as individual failures"
+            },
+            {
               "title": "what would make this behaviour make sense?"
             },
             {
@@ -682,6 +686,9 @@
               "title": "what's getting in the way of motivation?"
             }
           ],
+          "links": [
+            "learnings/designing for information flow.md"
+          ],
           "done": true
         },
         {
@@ -691,6 +698,9 @@
           "headings": [
             {
               "title": "the vision getting blurry"
+            },
+            {
+              "title": "scope creep"
             },
             {
               "title": "lines of communication"

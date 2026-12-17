@@ -511,7 +511,7 @@ Accepting input asynchronously through chat, DMs, or document comments, not just
 "What's one thing that didn't work this sprint?" is easier to answer than "Any feedback?"
 "What would have to be true for this to fail?" makes identifying risks part of the task rather than an act of disloyalty.
 
-See also [how to ask the right questions](#how-to-ask-the-right-questions).
+See also [what makes a good question](#what-makes-a-good-question)
 
 **lowering the bar on understanding**
 Using plain language and concrete examples, and not making people demonstrate mastery of the vocabulary before they're allowed to question the idea.
@@ -867,14 +867,18 @@ reid hoffman, masters of scale
 
 ### developer user experience
 
-Most of us understand the value of ux in the products we build. But an often overlooked aspect is how those same principles can be applied to finding optimal ways of working and internal tooling.
-
+Most of us understand the value of UX in the products we build. An often overlooked opportunity is to apply that same knowledge to the systems through which we build them: our tools, processes, and ways of working.
 #### the accumulating cost of friction
-When a project evolves, things get more complex, more people join and iteration time slowly creeps up. It's easy to miss when you're just focused on making stuff, and to think *"we ain't got no time to look at all the time we're wasting"*.
 
-But these things add up, a lot. One person wasting 10 minutes each day does not sound like much, but when multiplied by everyone affected, over the course of a year, they can add up to somewhat unnerving numbers. 
+When a project evolves, things get more complex, more people join, and iteration time slowly creeps up. It's easy to miss when you're just focused on making stuff, and to think _"we ain't got no time to look at all the time we're wasting"_.
 
-The typical response to slow progress is to add more and more people to the teams (or more bureaucracy), which in turn creates additional overhead. *Optimizing workflows makes it easier for teams to stay smaller.* 
+But even seemingly minor inefficiencies add up, a lot. One person wasting 10 minutes each day doesn't sound like much. Across 50 people, however, that adds up to roughly the equivalent of one person's entire annual working time.
+
+And that's without accounting for the additional costs of interrupted focus, cognitive load, or frustration.
+
+A common response to slow progress is to hire more people, which in turn introduces additional communication and coordination overhead. This can create a self-reinforcing cycle where increasing production capacity also increases the friction that limits it.
+
+_Optimizing how work gets done allows us to increase development capacity without necessarily increasing the size or complexity of the organization._
 #### ways of working have a user experience
 
 A tool, a meeting, a handoff, or a process can either make that work easier, or require people to remember unwritten rules, search for information, repeat themselves, and work around obstacles.
@@ -891,10 +895,20 @@ The same questions we ask about a user interface apply here: Is it clear what to
 | User control                   | Having discretion over how to solve a problem |
 | Consistency                    | Predictable expectations across teams         |
 
-Some useful questions
--*How does this impact the cognitive load of individuals and the team overall, in the long run?*
--*How does this scale? (or does it need to)*
--*What are we actually trying to solve here?*
+#### UX as an organizational capability
+
+Organizations may already possess considerable expertise in how people process information, learn, make decisions, and interact with systems, without necessarily making use of it when designing their own working environments.
+
+The opportunity is not just to improve individual tools or workflows, but to make UX knowledge part of how the organization identifies problems, evaluates trade-offs, and makes decisions about its own development.
+
+This relates to the concept of [UX maturity](https://www.nngroup.com/articles/ux-maturity-model/): it's not just about the expertise an organization has, but its ability to consistently put that expertise to use.
+
+Applying this in practice starts with understanding how work actually gets done, involving the people doing it, and evaluating improvements against their intended outcomes.
+
+Related: [understanding the problem](#understanding-the-problem), [start with the users](#start-with-the-users)
+
+
+
 
 #### the invisible work behind visible results
 
@@ -903,6 +917,8 @@ Documentation, onboarding, planning, knowledge sharing and research rarely produ
 When we consistently prioritize visible output over these activities, we accumulate organizational debt. People spend increasing amounts of time rediscovering information, navigating complexity, and fixing problems that could have been prevented.
 
 If this work is something we only do when we have spare time, a sufficiently busy organization will never do it.
+
+As friction accumulates, it consumes the very time and attention needed to address it, gradually reducing the organization's capacity to improve and adapt.
 
 
 
@@ -919,9 +935,23 @@ When designing tools and ways of working, it's worth asking whether we're reduci
 > [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
 
 
+#### the cost of interrupted work
+_Spending 50% on one project and 50% on another does not necessarily add up to 100%._
+
+When allocating people's time across projects, it's easy to account for the hours without accounting for the cognitive cost of switching between them.
+
+The distance between contexts matters as well. An artist interrupted by a technical problem needs to switch not only between tasks, but between different modes of thinking.
+
+The way we allocate people's time affects how effectively they can use it.
+
+<img src="pasted%20images/Pasted%20image%2020260831150953.png" alt="Pasted image 20260831150953.png" width="425">
+
+> [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
+
+Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
 #### designing for different kinds of minds
 
-Just as there is no single user, there is no single developer. People differ in how they process information, communicate, concentrate, and solve problems.
+Just as there is no single user, there is no single developer.
 
 > “No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.”
 
@@ -931,56 +961,13 @@ The goal is not necessarily to standardize how people work, but to make it easie
 
 > [!EXAMPLE] [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 
-#### the cost of interrupted work
-*Spending 50% on one project and 50% on another does not add up to 100%.*
-
-We often vastly underestimate the scale of recurring interruptions that affect many people. 
-
-On average, 9-23 minutes is lost each time context switching. Our brains cannot actually focus on two things at the same time, but rapidly switch between the two.
-
-<img src="pasted%20images/Pasted%20image%2020260831150953.png" alt="Pasted image 20260831150953.png" width="425">
-
-> [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
-
-Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
-
-*The distance between contexts matters* as well. An artist solving a technical issue will expend more energy than a programmer who is already in a technical problem solving mindset.
-
-#### UX maturity helps make better decisions
-
-Understanding UX gives us a better basis for choosing tools and ways of working. It can help us ask better questions before committing to a solution, and can really be applied to almost any kind of work. 
-
-This is where [UX maturity](https://www.nngroup.com/articles/ux-maturity-model/) becomes relevant. An organization can have people who understand these issues, yet make decisions without using their knowledge. Greater maturity means giving that understanding (and evidence from the people doing the work) a consistent role in priorities, design choices, and evaluation.
-
-The principles don’t tell us which option is always best. They help us notice the trade-offs, test our assumptions, and make more informed decisions.
-
-#### processes != bureaucracy
-A common misconception is that processes and bureaucracy are the same thing, but they are closer to opposites. A process is a decision made once so it doesn’t have to be made again. Bureaucracy is what remains when the steps outlive their purpose.
-
-One way to tell them apart is to ask what problem each step solves, and whether steps whose purpose is no longer clear are still needed.
-<img src="pasted%20images/Pasted%20image%2020261203185119.png" alt="Pasted image 20261203185119.png" width="445">
-
-Processes also differ in what they do to autonomy. Some support it, set the goal and the boundaries, then get out of the way. Others dictate the steps and the approvals, moving judgment from the person doing the work to the person signing off. The first kind makes it easier for people to use their judgment. The second can gradually move judgment away from the people closest to the work.
-
-Not all friction is unnecessary. Some processes exist to manage meaningful risks or coordinate decisions whose consequences extend beyond an individual team. The question is whether the friction is proportionate to the problem it solves.
-
-Put simply, bureaucracy is just bad UX applied to processes.
-
-#### understanding how work actually gets done
-High-level task flows can reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.
-
-This is particularly useful when a workflow crosses multiple tools, disciplines, or teams. Each individual step may seem reasonable in isolation, while the overall experience is unnecessarily complicated.
-
-It's worth looking at where people spend their time and mental energy: searching for information, waiting for others, switching contexts, repeating work, or figuring out what to do next.
-
-The goal isn't necessarily to optimize individual steps, but to reduce the effort required by the group as a whole. An improvement that makes one person's work easier may simply move the friction somewhere else.
 
 
 
 
-Observing how people actually work, rather than mapping how a workflow is supposed to work, can reveal friction that would otherwise go unnoticed.
 
-Once we understand the problem, we can explore possible improvements through small learning experiments.
+
+
 
 ###### links and resources
 
@@ -1531,7 +1518,7 @@ This makes the interpretation visible while leaving room for it to be corrected.
 
 Understanding the circumstances behind a behaviour helps us determine what actually needs to change, and whether feedback, support, or a change to the environment would be most useful.
 
-See also: [people are doing the best they can with what they have](https://learnings.team/?utm_source=chatgpt.com#people-are-doing-the-best-they-can-with-what-they-have).
+See also: [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
 
 
 
@@ -2106,17 +2093,6 @@ See also: [distributed decision-making](#distributed-decision-making) & [logging
 > [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
 
-#### reducing the distance between discovery and action
-
-The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
-
-Each step in the communication chain can introduce delays, additional work and loss of context, slowing down the organization's ability to respond.
-
-> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
-> — Ed Catmull, Creativity, Inc.
-
-It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
-
 #### barriers to information flow
 
 Information doesn't necessarily flow freely just because channels for sharing it exist.
@@ -2144,7 +2120,30 @@ Information that is meaningful within one discipline may be difficult to interpr
 
 When communication isn't working, it's worth investigating what's getting in the way.
 
-##### the common information effect
+#### how information gets lost
+
+##### the telephone game
+Much like in the children's game of telephone, information can gradually change as it passes from one person to another.
+
+The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
+
+Each step in the communication chain can introduce delays, additional work and loss of context, slowing down the organization's ability to respond.
+
+> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
+> — Ed Catmull, Creativity, Inc.
+
+It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
+##### we don't always know what's relevant to someone else
+
+When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
+
+Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
+
+This effect is amplified when information travels upwards in an organization with [low psychological safety](#feeling-safe-and-trusted), causing people to make judgments about what feels safe to pass on, and uncomfortable information gets watered down before it reaches the people who could act on it.
+
+Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
+
+##### shared information bias
 
 Bringing people with different knowledge together doesn't guarantee that their knowledge will be combined.
 
@@ -2161,26 +2160,6 @@ How discussions are facilitated, and how safe people feel contributing unfamilia
 The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
 
 > [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
-
-
-#### we don't always know what's relevant to someone else
-
-When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
-
-Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
-
-This effect is amplified when information travels upwards in an organization with [low psychological safety](#feeling-safe-and-trusted), causing people to make judgments about what feels safe to pass on, and uncomfortable information gets watered down before it reaches the people who could act on it.
-
-Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
-
-##### cross-pollination of ideas
-
-> We never throw an idea away because you never know when someone else may need it.  
-> — Art Fry, co-inventor of the Post-it Note (_3M: A Century of Innovation_)
-
-An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
-
-Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
 
 
 #### the UX of information sharing
@@ -2207,6 +2186,14 @@ We don't always need the knowledge itself. Sometimes knowing that it exists, and
 
 Small inconveniences in sharing and finding information, multiplied across an organization and over time, can significantly influence its ability to learn and adapt.
 
+##### cross-pollination of ideas
+
+> We never throw an idea away because you never know when someone else may need it.  
+> — Art Fry, co-inventor of the Post-it Note (_3M: A Century of Innovation_)
+
+An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
+
+Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
 #### attention is a limited resource
 
 > Information is abundant, but attention is scarce.
@@ -2478,7 +2465,17 @@ A leader may be under considerable pressure themselves, making their decisions u
 
 Being responsible for improving an outcome is different from being in control of it. Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
 
+#### treating systemic problems as individual failures
 
+Organizational problems often become visible through friction between individuals.
+
+Two people may struggle to collaborate because of conflicting responsibilities, unrealistic expectations, incompatible incentives, or pressure coming from elsewhere in the organization.
+
+Helping them communicate better may improve their relationship without resolving the conditions that caused the friction.
+
+If we repeatedly encounter similar problems with different people, it's worth questioning whether we're dealing with individual shortcomings or something in the way the work is organized.
+
+Misdiagnosing systemic problems as individual failures can lead us to invest in coaching, performance management, or replacing people, while leaving the underlying problem intact.
 
 #### what would make this behaviour make sense?
 
@@ -2612,7 +2609,7 @@ Being able to connect everyday decisions to a meaningful outcome is more useful 
 
 Recognition doesn't have to take the form of praise. Taking an interest in someone's thinking, asking about something they've learned, or building on their ideas also communicates that their contribution matters.
 
-This is another reason why [free flow of information](#free-flow-of-information) matters. People may be doing valuable work that others rarely get to see.
+This is another reason why [designing for information flow](#designing-for-information-flow) matters. People may be doing valuable work that others rarely get to see.
 
 Someone whose suggestions repeatedly go unanswered may gradually stop making them, without having stopped caring about the outcome.
 
@@ -2667,6 +2664,9 @@ Mihaly Csikszentmihaly - Flow: The Psychology of Optimal Experience
 Even the most crystal clear projects can get muddled over time, to the point where nobody remembers the original point anymore. Simply following a vision is also different than actually understanding it. 
 
 When things become unclear, there may be pressure to keep running without knowing whether you’re running in the right direction, but it's worth pausing an figuring out where to go.
+
+#### scope creep
+
 
 #### lines of communication
 Workflows that may be fine for a small team don't necessarily scale for a larger team. Growing a team too fast can slow everything down, and also reduces psychological safety.

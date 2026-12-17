@@ -3,6 +3,9 @@ Even the most crystal clear projects can get muddled over time, to the point whe
 
 When things become unclear, there may be pressure to keep running without knowing whether you’re running in the right direction, but it's worth pausing an figuring out where to go.
 
+# scope creep
+
+
 # lines of communication
 Workflows that may be fine for a small team don't necessarily scale for a larger team. Growing a team too fast can slow everything down, and also reduces psychological safety.
 

@@ -10,8 +10,8 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > **Psychological safety:** the hidden cost of a quiet room.
 > → [[feeling safe and trusted]]
 > 
-> **Collective intelligence:** making use of what we collectively know.
-> → [[designing for  information flow]]
+> **Collective intelligence:** how information flow enables organizational adaptability.
+> → [[designing for information flow]]
 >
 > **Workflow design:** ways of working have a user experience.
 > → [[developer user experience]]

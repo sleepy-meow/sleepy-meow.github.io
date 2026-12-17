@@ -53,7 +53,7 @@ Distributed decision-making requires both the authority to make decisions and th
 
 > **To contend with complexity, everyone in the organization must see how everything works together.** They have to understand the interdependencies and how the organization operates as a whole. When people understand these things, they make good decisions, quicker.
 
-![[Pasted image 20260627140901.png]]
+![[Pasted image 20260627140901.png|534]]
 
 > [!EXAMPLE] article: [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 

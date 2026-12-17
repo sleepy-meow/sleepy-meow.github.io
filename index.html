@@ -1738,18 +1738,27 @@ marked.use({ extensions: [
   }
 },
 {
-  // Obsidian note link: [[note]] or [[note|alias]] (heading part ignored).
+  // Obsidian note link: [[note]], [[note|alias]], [[note#heading]] or
+  // [[#heading]] (a section of the note it's in). A nested "#a#b" goes to the
+  // last heading; block refs ("#^id") just go to the note.
   name: 'wikilink',
   level: 'inline',
   start(src) { const i = src.indexOf('\[\['); return i < 0 ? undefined : i; },
   tokenizer(src) {
-    const m = /^\[\[([^\]|#]+?)(?:#[^\]|]+)?(?:\|([^\]]+))?\]\]/.exec(src);
-    if (m) return { type: 'wikilink', raw: m[0], target: m[1].trim(), alias: (m[2] || '').trim() };
+    const m = /^\[\[([^\]|#]*?)(?:#([^\]|]+))?(?:\|([^\]]+))?\]\]/.exec(src);
+    if (!m || !(m[1].trim() || m[2])) return;
+    const section = (m[2] || '').startsWith('^') ? '' :
+      (m[2] || '').split('#').map(s => s.trim()).filter(Boolean).pop() || '';
+    return { type: 'wikilink', raw: m[0], target: m[1].trim(), section, alias: (m[3] || '').trim() };
   },
   renderer(token) {
-    const text = (token.alias || token.target).replace(/&/g, '&amp;').replace(/</g, '&lt;');
-    const path = resolveNote(token.target);
-    if (path) return '<a href="#' + encodeURIComponent(slugFor(path)) + '">' + text + '</a>';
+    const { target, section } = token;
+    // Obsidian shows an unaliased section link as "note > heading".
+    const label = token.alias || (target && section ? target + ' > ' + section : target || section);
+    const text = label.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const path = target ? resolveNote(target) : currentPath;
+    if (path) return '<a href="#' + encodeURIComponent(slugFor(path)) +
+      (section ? ':' + encodeURIComponent(slugify(section)) : '') + '">' + text + '</a>';
     return '<span class="wikilink-missing">' + text + '</span>';
   }
 }
@@ -2427,6 +2436,12 @@ function route() {
   loadFile(path, anchor);
 }
 window.addEventListener('hashchange', route);
+// A link to the section already in the address bar changes no hash - scroll
+// back to it anyway.
+content.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"]');
+  if (a && a.getAttribute('href') === location.hash && location.hash.includes(':')) route();
+});
 
 // Wikipedia-style preview: hovering (or focusing) a link to another note
 // shows a card with its title, first image and opening paragraphs. Only on
@@ -2480,7 +2495,7 @@ window.addEventListener('hashchange', route);
   function targetOf(a) {
     const href = a.getAttribute('href') || '';
     if (!href.startsWith('#') || href.length < 2 || a.classList.contains('tag')) return null;
-    const path = pathForSlug(decodeURIComponent(href.slice(1)));
+    const path = pathForSlug(decodeURIComponent(href.slice(1)).split(':')[0]);
     return manifest.folders.some(f => f.files.some(x => x.path === path)) ? path : null;
   }
 

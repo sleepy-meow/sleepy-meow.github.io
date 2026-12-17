@@ -77,7 +77,7 @@ This makes the interpretation visible while leaving room for it to be corrected.
 
 Understanding the circumstances behind a behaviour helps us determine what actually needs to change, and whether feedback, support, or a change to the environment would be most useful.
 
-See also: [people are doing the best they can with what they have](https://learnings.team/?utm_source=chatgpt.com#people-are-doing-the-best-they-can-with-what-they-have).
+See also: [[people are doing the best they can with what they have]]
 %%
 Someone missing meetings might be disengaged. They might also be overloaded, unclear about which priority takes precedence, dealing with conflicting responsibilities, or operating under constraints you do not know about. The behaviour may still need to change, but understanding why it happened helps identify what change or support is actually needed.
 

@@ -15,7 +15,7 @@ The site's "network of topics" page is drawn from this note.
 
 # psychological safety
 
-[[feeling safe and trusted|Psychological safety]]: Speaking up, Fear & creativity, Trust & predictability, Power & hierarchy, [[how to psychological safety|Building psychological safety]], [[a learning mindset|Learning mindset]], [[how to come up with big ideas|Big ideas]], [[designing for  information flow|Information flow]]
+[[feeling safe and trusted|Psychological safety]]: Speaking up, Fear & creativity, Trust & predictability, Power & hierarchy, [[how to psychological safety|Building psychological safety]], [[a learning mindset|Learning mindset]], [[how to come up with big ideas|Big ideas]], [[designing for  information flow old|Information flow]]
 [[how to psychological safety|Building psychological safety]]: Unwritten rules of speaking up, [[why to thank the messenger|Thanking the messenger]], [[lowering the bar for participation|Lowering the bar]], Trust & predictability, Power & hierarchy, [[conflict avoidance|Disagreeing well]]
 Speaking up: Unwritten rules of speaking up, [[why to thank the messenger|Thanking the messenger]], [[lowering the bar for participation|Lowering the bar]], Power & hierarchy, [[what makes a good question|Good questions]]
 [[lowering the bar for participation|Lowering the bar]]: [[what makes a good question|Good questions]], [[emergent facilitation|Emergent facilitation]], Diversity of thought
@@ -34,7 +34,7 @@ Groupthink: Common information effect, Power & hierarchy
 
 # information & collaboration
 
-[[designing for  information flow|Information flow]]: Shared context, Common information effect, Collective intelligence, Silos, Attention, [[rigid teams vs teaming|Teaming]], [[logging decisions|Decision logs]]
+[[designing for  information flow old|Information flow]]: Shared context, Common information effect, Collective intelligence, Silos, Attention, [[rigid teams vs teaming|Teaming]], [[logging decisions|Decision logs]]
 Shared context: [[distributed decision-making|Distributed decisions]], Autonomy, [[logging decisions|Decision logs]], Lines of communication
 Silos: [[rigid teams vs teaming|Teaming]], Cross-pollination, Lines of communication
 [[rigid teams vs teaming|Teaming]]: Collective intelligence, Cross-pollination, Psychological safety

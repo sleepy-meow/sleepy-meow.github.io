@@ -525,42 +525,58 @@
       "name": "breaking down silos",
       "files": [
         {
-          "name": "designing for  information flow",
-          "path": "learnings/designing for  information flow.md",
+          "name": "designing for information flow",
+          "path": "learnings/designing for information flow.md",
           "tags": [],
           "headings": [
             {
               "title": "a team of teams"
             },
             {
+              "title": "efficiency vs adaptability"
+            },
+            {
               "title": "shared consciousness: autonomy requires context"
             },
             {
-              "title": "barriers to information sharing"
+              "title": "reducing the distance between discovery and action"
             },
             {
-              "title": "the common information effect"
-            },
-            {
-              "title": "the UX of information sharing",
+              "title": "barriers to information flow",
               "sub": [
-                "accessibility vs discoverability",
+                "the common information effect"
+              ]
+            },
+            {
+              "title": "we don't always know what's relevant to someone else",
+              "sub": [
                 "cross-pollination of ideas"
               ]
             },
             {
-              "title": "attention is a limited resource",
+              "title": "the UX of information sharing",
               "sub": [
-                "voluntary vs involuntary attention",
-                "leveraging collective intelligence"
+                "accessibility vs discoverability"
               ]
+            },
+            {
+              "title": "attention is a limited resource"
             },
             {
               "title": "shared attention shapes culture"
             },
             {
-              "title": "designing for information flow"
+              "title": "designing for adaptability"
             }
+          ],
+          "links": [
+            "learnings/a learning mindset.md",
+            "learnings/distributed decision-making.md",
+            "learnings/logging decisions.md",
+            "learnings/feeling safe and trusted.md",
+            "learnings/cross team connectors.md",
+            "learnings/rigid teams vs teaming.md",
+            "learnings/developer user experience.md"
           ],
           "done": true
         },

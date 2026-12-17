@@ -95,7 +95,7 @@ Being able to connect everyday decisions to a meaningful outcome is more useful 
 
 Recognition doesn't have to take the form of praise. Taking an interest in someone's thinking, asking about something they've learned, or building on their ideas also communicates that their contribution matters.
 
-This is another reason why [free flow of information](#free-flow-of-information) matters. People may be doing valuable work that others rarely get to see.
+This is another reason why [[designing for information flow]] matters. People may be doing valuable work that others rarely get to see.
 
 Someone whose suggestions repeatedly go unanswered may gradually stop making them, without having stopped caring about the outcome.
 

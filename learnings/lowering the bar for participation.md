@@ -28,7 +28,7 @@ Accepting input asynchronously through chat, DMs, or document comments, not just
 "What's one thing that didn't work this sprint?" is easier to answer than "Any feedback?"
 "What would have to be true for this to fail?" makes identifying risks part of the task rather than an act of disloyalty.
 
-See also [how to ask the right questions](#how-to-ask-the-right-questions).
+See also [[what makes a good question]]
 
 **lowering the bar on understanding**
 Using plain language and concrete examples, and not making people demonstrate mastery of the vocabulary before they're allowed to question the idea.

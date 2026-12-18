@@ -10,7 +10,7 @@ It's not always obvious where to look for help in developing these skills. The i
 
 Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
 
-Of course, not everything be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give a better starting point for learning through experience.
+Of course, not everything can be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give a better starting point for learning through experience.
 
 %%
 > story
@@ -27,6 +27,8 @@ Of course, not everything be learned from books alone. Reading about a difficult
 > A lot of the tech art job is about understanding what's getting in the way of people doing their best work.
 > 
 > Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
+>
+> It also turned out that culture is a fascinating topic in itself, so I just kept learning without thinking too much about where it might lead.
 
 
 # footer

@@ -37,6 +37,7 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
 
 ## contents
 
+- [why this exists](#why-this-exists)
 - **psychological safety**
   - [feeling safe and trusted](#feeling-safe-and-trusted)
   - [how to psychological safety](#how-to-psychological-safety)
@@ -75,13 +76,42 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
 
 ---
 
+<!-- learnings/why this exists.md -->
+
+## why this exists
+
+*"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
+
+
+It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to put them into practice.
+
+> There's an entire section in the bookstore called self-help, but there's no section called help others.
+
+Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
+
+Of course, not everything be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give a better starting point for learning through experience.
+
+
+
+
+> story
+> A lot of the tech art job is about understanding what's getting in the way of people doing their best work.
+> 
+> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
+
+
+quote sources:
+simon sinek, leaders eat last
+
+---
+
 ## psychological safety
 
 <!-- learnings/feeling safe and trusted.md -->
 
 ### feeling safe and trusted
 
-> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
+> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
 #### why it matters
 It's hard for anyone to do their best work when they're afraid.
 
@@ -149,7 +179,7 @@ When people feel comfortable sharing uncertainties, mistakes and concerns, we ha
 
 > The primary result of responding to failures in a negative way is that you don't hear about them.
 > 
-> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
+> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
 
 A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan.
 

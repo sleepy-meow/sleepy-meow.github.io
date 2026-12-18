@@ -167,7 +167,9 @@ def parse_index(index_path: str, notes: dict, keep=keep_done):
     """Read the page index into [(section, [(title, path), …]), …].
 
     "# heading" lines open a section; the [[wikilinks]] under it are its pages,
-    in order. Unresolved links and repeats are reported and skipped.
+    in order. Pages above the first heading go in a section with no name,
+    as build-index.py does. Unresolved links and repeats are reported and
+    skipped.
 
     `keep` decides which pages make it in, from an entry's trailing markers - 
     by default the finished ones, matching what the site shows before its
@@ -200,7 +202,8 @@ def parse_index(index_path: str, notes: dict, keep=keep_done):
                 missing.append(name)
                 continue
             if current is None:
-                continue
+                current = ("", [])
+                sections.append(current)
             if key in seen:
                 dupes.append(name)
                 continue
@@ -331,24 +334,30 @@ def build(sections, assets, out_dir: str, toc: bool, landing=None) -> tuple:
         add_rule()
         parts += ["## contents", ""]
         for section, pages in sections:
-            parts.append(f"- **{section}**")
+            # An unnamed section's pages are listed at the top level.
+            indent = "  " if section else ""
+            if section:
+                parts.append(f"- **{section}**")
             for title, _path in pages:
-                parts.append(f"  - [{title}](#{slug(title)})")
+                parts.append(f"{indent}- [{title}](#{slug(title)})")
         parts.append("")
 
     for section, pages in sections:
         add_rule()
-        parts += ["#" * SECTION_LEVEL + f" {section}", ""]
+        # Without a section heading, an unnamed section's pages take its place.
+        level = NOTE_LEVEL if section else SECTION_LEVEL
+        if section:
+            parts += ["#" * SECTION_LEVEL + f" {section}", ""]
         for i, (title, path) in enumerate(pages):
             # Pages inside a section are only told apart by their title, so
             # they get a rule between them; the first one already has the
             # section heading above it.
             if i:
                 parts += [RULE, ""]
-            body = render_body(path, title, NOTE_LEVEL, assets, anchors,
+            body = render_body(path, title, level, assets, anchors,
                                out_dir, warnings)
             parts += [source_comment(path), "",
-                      "#" * NOTE_LEVEL + f" {title}", "", body, ""]
+                      "#" * level + f" {title}", "", body, ""]
 
     return "\n".join(parts).rstrip() + "\n", warnings
 

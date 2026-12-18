@@ -57,12 +57,11 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
 ## how silence undermines trust
-
 Part of trusting someone is being able to rely on them to tell us when something is wrong, while we still have an opportunity to do something about it.
 
-Discovering that concerns have been accumulating without one's knowledge can damage trust, even when withholding feedback was motivated by discomfort or conflict avoidance rather than ill intent.
+This need for honest communication goes both ways, but the responsibility isn't evenly distributed. Greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
 
-Once that trust is damaged, the absence of negative feedback may no longer be reassuring. Even positive feedback may become difficult to trust.
+Discovering that concerns have been accumulating without one's knowledge can damage trust, even when withholding feedback was motivated by discomfort or conflict avoidance rather than ill intent.
 
 This makes the interpersonal consequences of our actions less predictable and can erode psychological safety. We can no longer confidently learn from how others respond to us, because their visible responses may not reflect their actual concerns.
 %%

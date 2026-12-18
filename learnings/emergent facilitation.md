@@ -51,15 +51,20 @@ If people repeatedly contribute their time, energy and ideas without seeing anyt
 Not every idea needs to be acted on, but people should be able to understand what became of their contributions.
 
 # practical facilitation methods
-**Lean Coffee:** Participants collectively create and prioritize a conversation agenda. Useful for discovering what a group considers important without assuming you already know.
+**Lean Coffee**
+Participants collectively create and prioritize a conversation agenda. Useful for discovering what a group considers important without assuming you already know.
 
-**Liberating Structures:** A collection of conversational structures designed to distribute participation, draw on collective knowledge and enable groups to work productively together.
+**Liberating Structures**
+A collection of conversational structures designed to distribute participation, draw on collective knowledge and enable groups to work productively together.
 
-**6 conversations**: a sequence of six questions (invitation, possibility, ownership, dissent, commitment, gifts) that deliberately shifts a group out of blame and problem-solving and into accountability and belonging. Useful when you want the *quality* of the conversation to change, not just its topic. 
+**6 conversations**
+a sequence of six questions (invitation, possibility, ownership, dissent, commitment, gifts) that deliberately shifts a group out of blame and problem-solving and into accountability and belonging. Useful when you want the *quality* of the conversation to change, not just its topic. 
 
-**open space**: a self-organising format where participants build the agenda around what they most care about and move freely between sessions. Useful when the issue is complex and urgent, energy and ownership matter, and you genuinely don't know the answer in advance. 
+**open space**
+a self-organising format where participants build the agenda around what they most care about and move freely between sessions. Useful when the issue is complex and urgent, energy and ownership matter, and you genuinely don't know the answer in advance. 
 
-**Future Search**: a structured large-group planning method that brings diverse stakeholders together to explore their shared past, present, and desired future, then identify common ground and agree on practical next steps. Its agenda is predefined, while the ideas and actions come from participants.
+**Future Search**
+a structured large-group planning method that brings diverse stakeholders together to explore their shared past, present, and desired future, then identify common ground and agree on practical next steps. Its agenda is predefined, while the ideas and actions come from participants.
 
 ### links and resources
 > [!TIP] peter block - community
@@ -74,12 +79,11 @@ Not every idea needs to be acted on, but people should be able to understand wha
 
 > [!EXAMPLE] [future search](https://participedia.net/method/future-search)
 
+> [!EXAMPLE] [**Facilitator School – Glossary**](https://www.facilitator.school/glossary?utm_source=chatgpt.com)
+> more of a reference guide to facilitation concepts, frameworks, and techniques. useful for learning what a method is, why it works, and when to use it.
 
-- [**Facilitator School – Glossary**](https://www.facilitator.school/glossary?utm_source=chatgpt.com) is more of a reference guide to facilitation concepts, frameworks, and techniques. It's useful for learning _what a method is, why it works, and when to use it_.
-    
-- [**SessionLab – Library**](https://www.sessionlab.com/library?utm_source=chatgpt.com) is more of a practical activity library. It's useful for finding _specific exercises to run in workshops or meetings_, often with instructions, timing, and group sizes.
-
-- http://www.allancohen.com/ *"For senior leadership teams in seemingly impossible circumstances or with seemingly impossible ambitions who want to break with the strategies of the past and create an unprecedented future"*
+> [!EXAMPLE] [**SessionLab – Library**](https://www.sessionlab.com/library?utm_source=chatgpt.com)
+> a practical activity library. It's useful for finding specific exercises to run in workshops or meetings, often with instructions, timing, and group sizes.
 
 # footer
 quote sources:

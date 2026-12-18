@@ -2,33 +2,13 @@
   "title": "learnings.team",
   "folders": [
     {
-      "name": "start here",
+      "name": "",
       "files": [
         {
-          "name": "introduction",
-          "path": "learnings/introduction.md",
+          "name": "why this exists",
+          "path": "learnings/why this exists.md",
           "tags": [],
           "headings": [],
-          "done": true
-        },
-        {
-          "name": "how to come up with big ideas",
-          "path": "learnings/how to come up with big ideas.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "ideas need room to be unfinished"
-            },
-            {
-              "title": "diversity of thought"
-            },
-            {
-              "title": "culture fit vs culture contribution"
-            },
-            {
-              "title": "creating the conditions"
-            }
-          ],
           "done": true
         }
       ]
@@ -51,7 +31,10 @@
               "title": "what causes the fear"
             },
             {
-              "title": "Ambiguity and predictability"
+              "title": "Ambiguity and predictability",
+              "sub": [
+                "the other side of speaking up"
+              ]
             },
             {
               "title": "Why it's bad for business"
@@ -132,8 +115,28 @@
       ]
     },
     {
-      "name": "learning & thinking",
+      "name": "learning & creativity",
       "files": [
+        {
+          "name": "how to come up with big ideas",
+          "path": "learnings/how to come up with big ideas.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "ideas need room to be unfinished"
+            },
+            {
+              "title": "diversity of thought"
+            },
+            {
+              "title": "culture fit vs culture contribution"
+            },
+            {
+              "title": "creating the conditions"
+            }
+          ],
+          "done": true
+        },
         {
           "name": "a learning mindset",
           "path": "learnings/a learning mindset.md",
@@ -477,10 +480,13 @@
               "title": "helping groups discover their own answers"
             },
             {
-              "title": "practical facilitation methods"
+              "title": "creating ownership vs. manufacturing consensus"
             },
             {
-              "title": "creating ownership vs. manufacturing consensus"
+              "title": "making participation worthwhile"
+            },
+            {
+              "title": "practical facilitation methods"
             }
           ],
           "done": true

@@ -284,7 +284,9 @@ def folders_from_index(index_path: str, notes: dict):
     shown by default), "!!!" → "done" plus "star": true (a highlight - done,
     and called out in colour), "<3" → "heart": true (its name a little brighter in the
     sidebar). Markers combine, so "!! ?" is a done page still marked as a
-    draft. Returns None if the file can't be read.
+    draft. Links above the first heading go in a category with no name,
+    shown in the sidebar without a title. Returns None if the file can't be
+    read.
     """
     try:
         with open(index_path, encoding="utf-8") as fh:
@@ -306,8 +308,11 @@ def folders_from_index(index_path: str, notes: dict):
         # trailing run and read each state out of it.
         for m in re.finditer(r"\[\[([^\]|#]+)[^\]]*\]\][ \t]*((?:(?:[!?]|<3)[ \t]*)*)", s):
             note = notes.get(m.group(1).strip().lower())
-            if not note or current is None:
+            if not note:
                 continue
+            if current is None:
+                current = {"name": "", "files": []}
+                folders.append(current)
             entry = dict(note)          # copy: a note may be listed twice
             marker = re.sub(r"[ \t]", "", m.group(2))
             if "<3" in marker:

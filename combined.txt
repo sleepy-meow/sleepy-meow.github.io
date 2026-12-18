@@ -4,17 +4,18 @@
 
 > *"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."*
 
+.
 A collection of ideas, learnings, and practical tools about *culture, collaboration, and what creative environments need to thrive*. 
 .
-
-> [!QUOTE] who is this page for?
-> Anyone who wants to make their environment a little clearer, safer, and easier to work in, regardless of their job title.
+The aim is to make useful knowledge easier to discover and put into practice, for anyone interested in improving how we work together.
 
 > [!tip|wand] Some favourites to start with
+> The topics are interconnected, but there's no specific reading order. Pick something that resonates with you.
+> 
 > **Psychological safety:** the hidden cost of a quiet room.
 > → [feeling safe and trusted](#feeling-safe-and-trusted)
 > 
-> **Collective intelligence:** how information flow enables organizational adaptability.
+> **Collective intelligence:** how information flow enables adaptability.
 > → [designing for information flow](#designing-for-information-flow)
 >
 > **Workflow design:** ways of working have a user experience.
@@ -26,7 +27,6 @@ A collection of ideas, learnings, and practical tools about *culture, collaborat
 > **Cross-team collaboration:** the invisible glue between teams.
 > → [cross team connectors](#cross-team-connectors)
 
-
 .
 I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make some useful bits easier to find. -laura
 
@@ -37,14 +37,12 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
 
 ## contents
 
-- **start here**
-  - [introduction](#introduction)
-  - [how to come up with big ideas](#how-to-come-up-with-big-ideas)
 - **psychological safety**
   - [feeling safe and trusted](#feeling-safe-and-trusted)
   - [how to psychological safety](#how-to-psychological-safety)
   - [lowering the bar for participation](#lowering-the-bar-for-participation)
-- **learning & thinking**
+- **learning & creativity**
+  - [how to come up with big ideas](#how-to-come-up-with-big-ideas)
   - [a learning mindset](#a-learning-mindset)
   - [how to fail](#how-to-fail)
   - [how to question your own thinking](#how-to-question-your-own-thinking)
@@ -77,137 +75,23 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
 
 ---
 
-## start here
-
-<!-- learnings/introduction.md -->
-
-### introduction
-
-*"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
-
-
-It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to put them into practice.
-
-> There's an entire section in the bookstore called self-help, but there's no section called help others.
-
-Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
-
-Of course, much of this can't be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give us a better starting point for learning through experience.
-
-
-
-
-> story
-> A lot of the tech art job is about understanding what's getting in the way of people doing their best work.
-> 
-> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
-> 
-> it also turned out that culture is a fascinating topic in itself
-
-
-quote sources:
-simon sinek, leaders eat last
-
----
-
-<!-- learnings/how to come up with big ideas.md -->
-
-### how to come up with big ideas
-
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
-
-> Creativity generally involves crossing the boundaries of domains. 
-
-Having different kinds of expertise is not the same as being able to use them together.
-
-It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
-
-> [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
-
-> *individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately*
-#### ideas need room to be unfinished
-
-_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional lawnmower._
-
-If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
-
-Expecting people to bring solutions rather than problems can also prevent us from collectively exploring what actually needs solving.
-
-> We know true collaboration happened when the idea can no longer be traced to one person.
-
-Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered, but this requires treating ideas as starting points rather than finished proposals.
-
-#### diversity of thought
-
-Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
-
-If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
-
-This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
-
-This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
-
-> [!EXAMPLE] [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
-
-A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
-
-> story
-> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
-
-> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
-
-A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
-
-
-#### culture fit vs culture contribution
-Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
-
-Sharing values can give us a foundation for working together, without requiring us to share perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
-
-> When we default to “culture fit,” we’re not just choosing teammates—we’re choosing the boundaries of belonging. And too often, those boundaries exclude people who would challenge, stretch, and _transform_ us for the better.
-
-
-> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
-
-#### creating the conditions
-
-> The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
-
-Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
-
-Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it's something that can be deliberately designed.
-
-
-    
-
-
-quote sources:
-simon sinek - start with why
-simon sinek
-stanley mcchrystal - team of teams
-adam grant, originals
-brene brown, braving the wilderness
-
----
-
 ## psychological safety
 
 <!-- learnings/feeling safe and trusted.md -->
 
 ### feeling safe and trusted
 
-> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
-
- Psychological safety: *a team climate in which people feel safe to speak their mind without fear of being thrown under the bus.*
+> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 #### why it matters
 It's hard for anyone to do their best work when they're afraid.
 
 > _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult.
 
-In other words, low psychological safety can get in the way of nearly every aspect of getting work done.
+In other words, low psychological safety *(i.e. the fear of being thrown under the bus for speaking your mind)* can get in the way of nearly every aspect of getting work done.
 
 <img src="pasted%20images/Pasted%20image%2020260908202819.png" alt="Pasted image 20260908202819.png" width="426">
 
+Fear limits both what people are capable of contributing and what they're willing to contribute, and much of that lost potential remains invisible.
 > No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
 
 
@@ -245,6 +129,14 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
+##### the other side of speaking up
+Feeling safe is not just about being able to speak up ourselves, but also being able to trust that others will speak up when something is wrong.
+
+This expectation goes both ways, but the responsibility isn't evenly distributed. Greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
+
+Discovering that concerns have been accumulating without our knowledge can undermine that trust, even when the silence was motivated by discomfort or conflict avoidance rather than ill intent.
+
+When we can no longer rely on others to communicate their concerns, it becomes harder to predict the interpersonal consequences of our actions, which can in turn erode psychological safety.
 
 
 #### Why it's bad for business
@@ -304,6 +196,7 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 > [!EXAMPLE] [psychological bravery](https://psychsafety.com/psychological-bravery/)
 
 ![Pasted image 20261203211720.png](pasted%20images/Pasted%20image%2020261203211720.png)
+
 
 
 
@@ -528,7 +421,87 @@ _Inviting input and repeatedly ignoring it teaches people that participation is 
 
 ---
 
-## learning & thinking
+## learning & creativity
+
+<!-- learnings/how to come up with big ideas.md -->
+
+### how to come up with big ideas
+
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
+
+> Creativity generally involves crossing the boundaries of domains. 
+
+Having different kinds of expertise is not the same as being able to use them together.
+
+It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
+
+> [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
+
+> *individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately*
+#### ideas need room to be unfinished
+
+_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional lawnmower._
+
+If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
+
+Expecting people to bring solutions rather than problems can also prevent us from collectively exploring what actually needs solving.
+
+> We know true collaboration happened when the idea can no longer be traced to one person.
+
+Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered, but this requires treating ideas as starting points rather than finished proposals.
+
+#### diversity of thought
+
+Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+
+If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
+
+This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
+
+This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
+
+> [!EXAMPLE] [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
+
+A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
+
+> story
+> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
+
+> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
+A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
+
+
+#### culture fit vs culture contribution
+Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
+
+Sharing values can give us a foundation for working together, without requiring us to share perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
+
+> When we default to “culture fit,” we’re not just choosing teammates—we’re choosing the boundaries of belonging. And too often, those boundaries exclude people who would challenge, stretch, and _transform_ us for the better.
+
+
+> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+
+#### creating the conditions
+
+> The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
+
+Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
+
+Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it's something that can be deliberately designed.
+
+
+    
+
+
+quote sources:
+simon sinek - start with why
+simon sinek
+stanley mcchrystal - team of teams
+adam grant, originals
+brene brown, braving the wilderness
+
+---
 
 <!-- learnings/a learning mindset.md -->
 
@@ -1849,36 +1822,75 @@ amy edmondson, teaming
 
 *change begins in a shift in narrative*
 
-Emergent facilitation sets up conditions for a group's direction to arise from participants rather than from a pre-built agenda, and let solutions emerge organically.
+Emergent facilitation is about helping a group discover its own direction, rather than guiding it towards a predetermined answer, letting solutions emerge organically.
 #### helping groups discover their own answers
-You don't change a group by handing it answers - you change it by **shifting the conversation**. The idea is to turn passive attendees into owners, surface the intelligence already in the room, and work precisely where top-down planning fails: large groups, ambiguous problems, no single right answer.
+Different people see different parts of the same problem. What someone notices depends on their experiences, what they know and where they encounter the problem.
 
-- **Participant-led, not agenda-led** - the group sets the direction, so what emerges is theirs to carry.
-- **Generate ownership and commitment, not just ideas** - engagement is a *result* of being trusted to shape the outcome, not something you can demand.
-- **Scale to large, diverse groups** and to adaptive challenges where the answer can't be pre-scripted.
-#### practical facilitation methods
-**6 conversations** (Peter Block): a sequence of six questions (invitation, possibility, ownership, dissent, commitment, gifts) that deliberately shifts a group out of blame and problem-solving and into accountability and belonging. Useful when you want the *quality* of the conversation to change, not just its topic. 
+Bringing these perspectives together allows us to discover things that none of us might have arrived at independently.
 
-**open space**: a self-organising format where participants build the agenda around what they most care about and move freely between sessions. Useful when the issue is complex and urgent, energy and ownership matter, and you genuinely don't know the answer in advance. 
+Emergent facilitation can help groups:
+- Bring up things that people know but haven't had an opportunity to share.
+- Make sense of a problem together before jumping to solutions.
+- Discover possibilities that no one had considered before.
+- Question assumptions, including whether we're asking the right questions in the first place.
+- Develop solutions that make sense to the people who will put them into practice.
+- Build a sense of shared ownership.
 
-**Future Search**: a structured large-group planning method that brings diverse stakeholders together to explore their shared past, present, and desired future, then identify common ground and agree on practical next steps. Its agenda is predefined, while the ideas and actions come from participants.
-
+This is particularly valuable when we're dealing with something unfamiliar, when people see the situation very differently, or when making something work depends on people changing their own ways of working.
 #### creating ownership vs. manufacturing consensus
 
 > People will be accountable and committed to what they have a hand in creating.
 
-The key question is how much participants can influence the outcome. A planned workshop can leave the answer open; an open discussion can still be steered toward a predetermined conclusion. Be explicit about what participants can shape, what is already decided, and who makes the final call. Destination-known methods ask _"do you agree?"_; emergent methods ask _"what should we even be asking?"_
+What matters is not necessarily how structured or open-ended a conversation is, but **how much room people have to shape what comes out of it.**
 
-|                    | **emergent**                                                       | **outcome-controlling**                                                          |
-| ------------------ | ------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| the answer         | lives in the room; surfaces through the process                    | already decided; the session delivers/ratifies it                                |
-| fixed in advance   | only the *question*                                                | the *conclusion*                                                                 |
-| facilitator's role | host - holds space                                                 | director - steers to the destination                                             |
-| what it produces   | ownership and commitment                                           | compliance and alignment                                                         |
-| best when          | the problem is *adaptive* - no known answer, needs buy-in to stick | the problem is *technical* - known answer, clear constraints, speed matters      |
-| main risk          | messy, unpredictable; no guaranteed output                         | manufactured consensus; people comply but don't commit; dissent goes underground |
+A carefully planned workshop can leave the answer open. An apparently open discussion can still be steered towards a predetermined conclusion.
+
+|                     | Genuine co-creation              | manufactured consensus            |
+| ------------------- | -------------------------------- | --------------------------------- |
+| Starting point      | Something to figure out together | An answer to get people behind    |
+| Participants' role  | Shape the outcome                | Validate the outcome              |
+| Facilitator's role  | Help the group think together    | Guide the group towards agreement |
+| Unexpected insights | Reasons to reconsider            | Deviations from the plan          |
+| Dissent             | Something to learn from          | Something to overcome             |
+| Potential result    | Shared ownership                 | Superficial agreement             |
+
+Not everything needs to be decided together. Sometimes it makes more sense to explain a decision, share the reasoning behind it and make room for questions.
+
+What undermines trust is inviting people to help shape something they have no meaningful ability to influence.
+
+#### making participation worthwhile
+
+Before inviting people into a participatory process, be explicit about:
+
+- What has already been decided.
+- What is open to influence.
+- What constraints exist.
+- Who has decision-making authority.
+- How the outcomes of the conversation will inform subsequent action.
+
+If people repeatedly contribute their time, energy and ideas without seeing anything come of it, they may eventually stop contributing.
+
+Not every idea needs to be acted on, but people should be able to understand what became of their contributions.
+
+#### practical facilitation methods
+**Lean Coffee**
+Participants collectively create and prioritize a conversation agenda. Useful for discovering what a group considers important without assuming you already know.
+
+**Liberating Structures**
+A collection of conversational structures designed to distribute participation, draw on collective knowledge and enable groups to work productively together.
+
+**6 conversations**
+a sequence of six questions (invitation, possibility, ownership, dissent, commitment, gifts) that deliberately shifts a group out of blame and problem-solving and into accountability and belonging. Useful when you want the *quality* of the conversation to change, not just its topic. 
+
+**open space**
+a self-organising format where participants build the agenda around what they most care about and move freely between sessions. Useful when the issue is complex and urgent, energy and ownership matter, and you genuinely don't know the answer in advance. 
+
+**Future Search**
+a structured large-group planning method that brings diverse stakeholders together to explore their shared past, present, and desired future, then identify common ground and agree on practical next steps. Its agenda is predefined, while the ideas and actions come from participants.
 
 ###### links and resources
+> [!TIP] peter block - community
+
 > [!EXAMPLE] [peter block - the six conversations](https://www.peterblock.com/the-six-conversations/)
 
 > [!EXAMPLE] [open space method](https://www.mind.org.uk/media/4924/open-space-method.pdf)
@@ -1889,12 +1901,11 @@ The key question is how much participants can influence the outcome. A planned w
 
 > [!EXAMPLE] [future search](https://participedia.net/method/future-search)
 
+> [!EXAMPLE] [**Facilitator School – Glossary**](https://www.facilitator.school/glossary?utm_source=chatgpt.com)
+> more of a reference guide to facilitation concepts, frameworks, and techniques. useful for learning what a method is, why it works, and when to use it.
 
-- [**Facilitator School – Glossary**](https://www.facilitator.school/glossary?utm_source=chatgpt.com) is more of a reference guide to facilitation concepts, frameworks, and techniques. It's useful for learning _what a method is, why it works, and when to use it_.
-    
-- [**SessionLab – Library**](https://www.sessionlab.com/library?utm_source=chatgpt.com) is more of a practical activity library. It's useful for finding _specific exercises to run in workshops or meetings_, often with instructions, timing, and group sizes.
-
-- http://www.allancohen.com/ *"For senior leadership teams in seemingly impossible circumstances or with seemingly impossible ambitions who want to break with the strategies of the past and create an unprecedented future"*
+> [!EXAMPLE] [**SessionLab – Library**](https://www.sessionlab.com/library?utm_source=chatgpt.com)
+> a practical activity library. It's useful for finding specific exercises to run in workshops or meetings, often with instructions, timing, and group sizes.
 
 quote sources:
 peter block - community

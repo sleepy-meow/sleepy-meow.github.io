@@ -1785,10 +1785,13 @@ function buildNav(folders) {
   folders.forEach(folder => {
     const wrap = document.createElement('div');
     wrap.className = 'folder';
-    const t = document.createElement('div');
-    t.className = 'folder-title';
-    t.textContent = folder.name;
-    wrap.appendChild(t);
+    // Pages listed above the page index's first heading have no category.
+    if (folder.name) {
+      const t = document.createElement('div');
+      t.className = 'folder-title';
+      t.textContent = folder.name;
+      wrap.appendChild(t);
+    }
     folder.files.forEach(file => {
       const a = document.createElement('a');
       a.href = '#' + encodeURIComponent(slugFor(file.path));
@@ -2119,8 +2122,8 @@ function categoryNetwork() {
     const files = folder.files.filter(x => showWip || !x.draft);
     if (!files.length) return;
     const group = groups.push(folder.name) - 1;
-    const cat = { label: folder.name, group };
-    nodes.push(cat);
+    const cat = folder.name ? { label: folder.name, group } : null;
+    if (cat) nodes.push(cat);
     files.forEach(file => {
       let page = byPath.get(file.path);
       if (!page) {
@@ -2128,7 +2131,7 @@ function categoryNetwork() {
         byPath.set(file.path, page);
         nodes.push(page);
       }
-      edges.push({ a: cat, b: page });
+      if (cat) edges.push({ a: cat, b: page });
     });
   });
   byPath.forEach(page => page.links.forEach(p => {

@@ -1,16 +1,14 @@
 #index
-# start here
-[[introduction]] !!
-[[how to come up with big ideas]] !!
 
-
+[[why this exists]] !!
 # psychological safety
 [[feeling safe and trusted]] !! <3
 [[how to psychological safety]] !!
 [[lowering the bar for participation]] !!
 [[why to thank the messenger]] !! ?
 
-# learning & thinking
+# learning & creativity
+[[how to come up with big ideas]] !!
 [[a learning mindset]] !!
 [[how to fail]] !!
 [[how to question your own thinking]] !!

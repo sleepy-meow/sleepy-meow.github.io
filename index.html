@@ -38,7 +38,7 @@
   :root {
     /* surfaces, darkest → lightest */
     --bg:             #1e1d1c;  /* page background            */
-    --sidebar:        #1a171d;  /* nav background             */
+    --sidebar:        #1a191b;  /* nav background             */
     --bg-soft:        #121014;  /* table header               */
     --code-bg:        #150e26;  /* code                       */
     --panel:          #2d2a27;  /* inputs, hover              */
@@ -191,6 +191,8 @@
     font-size: .72rem; text-transform: uppercase; letter-spacing: .08em;
     font-weight: 700; color: var(--nav-wip);
     transition: color .12s;
+    /* Grey, label and switch alike, whatever the palette's colours. */
+    filter: grayscale(1);
   }
   .wip-toggle:hover { color: var(--muted); }
   .wip-toggle input, .tp-toggle input { position: absolute; opacity: 0; width: 0; height: 0; }

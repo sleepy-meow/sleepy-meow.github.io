@@ -194,344 +194,6 @@
       ]
     },
     {
-      "name": "ways of working",
-      "files": [
-        {
-          "name": "developer user experience",
-          "path": "learnings/developer user experience.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "the accumulating cost of friction"
-            },
-            {
-              "title": "ways of working have a user experience"
-            },
-            {
-              "title": "UX as an organizational capability"
-            },
-            {
-              "title": "the invisible work behind visible results"
-            },
-            {
-              "title": "a culture of busyness"
-            },
-            {
-              "title": "the cost of interrupted work"
-            },
-            {
-              "title": "designing for different kinds of minds"
-            }
-          ],
-          "links": [
-            "learnings/understanding the problem.md",
-            "learnings/start with the users.md"
-          ],
-          "heart": true,
-          "done": true
-        },
-        {
-          "name": "distributed decision-making",
-          "path": "learnings/distributed decision-making.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "the advice process"
-            },
-            {
-              "title": "how it works"
-            },
-            {
-              "title": "how to do it"
-            }
-          ],
-          "links": [
-            "learnings/logging decisions.md"
-          ],
-          "done": true
-        },
-        {
-          "name": "logging decisions",
-          "path": "learnings/logging decisions.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "why to keep a log",
-              "sub": [
-                "decisions without ownership"
-              ]
-            },
-            {
-              "title": "what to document"
-            },
-            {
-              "title": "how to do it"
-            }
-          ],
-          "links": [
-            "learnings/feedback without ownership.md"
-          ],
-          "done": true
-        },
-        {
-          "name": "understanding the problem",
-          "path": "learnings/understanding the problem.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "building a shared understanding"
-            },
-            {
-              "title": "understanding people's experiences"
-            },
-            {
-              "title": "understanding what's contributing to the problem"
-            },
-            {
-              "title": "questioning our understanding"
-            },
-            {
-              "title": "understanding enough to move forward"
-            }
-          ],
-          "links": [
-            "learnings/how to fail.md"
-          ],
-          "done": true
-        },
-        {
-          "name": "start with the users",
-          "path": "learnings/start with the users.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "understanding the users"
-            },
-            {
-              "title": "choosing what to invest in"
-            },
-            {
-              "title": "designing for human cognition"
-            },
-            {
-              "title": "designing through learning"
-            },
-            {
-              "title": "enabling ownership and autonomy"
-            },
-            {
-              "title": "sometimes the best tool is no tool"
-            }
-          ],
-          "done": true
-        }
-      ]
-    },
-    {
-      "name": "feedback",
-      "files": [
-        {
-          "name": "feedback checklists",
-          "path": "learnings/feedback checklists.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "choosing the right moment"
-            },
-            {
-              "title": "am I ready to give feedback?"
-            },
-            {
-              "title": "is my feedback actually useful?"
-            },
-            {
-              "title": "other relevant topics"
-            }
-          ],
-          "done": true
-        },
-        {
-          "name": "clear is kind",
-          "path": "learnings/clear is kind.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "not everything we call feedback is feedback"
-            },
-            {
-              "title": "giving feedback substance"
-            },
-            {
-              "title": "Separating observation from interpretation"
-            },
-            {
-              "title": "how vague feedback creates shame"
-            }
-          ],
-          "links": [
-            "learnings/people are doing the best they can with what they have.md"
-          ],
-          "done": true
-        },
-        {
-          "name": "feedback without ownership",
-          "path": "learnings/feedback without ownership.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "the limitations of anonymous feedback"
-            },
-            {
-              "title": "the invisible army: speaking on behalf of others"
-            },
-            {
-              "title": "how anonymity can make repair harder"
-            },
-            {
-              "title": "the direction of feedback matters"
-            },
-            {
-              "title": "passing on feedback is not a neutral act"
-            },
-            {
-              "title": "how responsibility disappears as feedback travels"
-            },
-            {
-              "title": "anonymity as a symptom"
-            }
-          ],
-          "done": true
-        },
-        {
-          "name": "receiving feedback",
-          "path": "learnings/receiving feedback.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "noticing defensiveness"
-            },
-            {
-              "title": "understanding before evaluating"
-            },
-            {
-              "title": "it's ok to ask for time"
-            },
-            {
-              "title": "making sense of the feedback"
-            },
-            {
-              "title": "whose feedback counts"
-            },
-            {
-              "title": "making it easier to give us feedback"
-            },
-            {
-              "title": "what we teach people about giving us feedback"
-            },
-            {
-              "title": "feedback on giving feedback"
-            }
-          ],
-          "links": [
-            "learnings/how to listen.md",
-            "learnings/what makes a good question.md",
-            "learnings/feedback without ownership.md",
-            "learnings/lowering the bar for participation.md",
-            "learnings/why to thank the messenger.md",
-            "learnings/conflict avoidance.md"
-          ],
-          "done": true
-        }
-      ]
-    },
-    {
-      "name": "other conversations",
-      "files": [
-        {
-          "name": "how to listen",
-          "path": "learnings/how to listen.md",
-          "tags": [],
-          "headings": [],
-          "done": true
-        },
-        {
-          "name": "what makes a good question",
-          "path": "learnings/what makes a good question.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "questions that create psychological safety"
-            },
-            {
-              "title": "things to avoid"
-            },
-            {
-              "title": "socratic questions"
-            }
-          ],
-          "done": true
-        },
-        {
-          "name": "emergent facilitation",
-          "path": "learnings/emergent facilitation.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "helping groups discover their own answers"
-            },
-            {
-              "title": "creating ownership vs. manufacturing consensus"
-            },
-            {
-              "title": "making participation worthwhile"
-            },
-            {
-              "title": "practical facilitation methods"
-            }
-          ],
-          "done": true
-        },
-        {
-          "name": "universal human needs",
-          "path": "learnings/universal human needs.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "needs vs. strategies"
-            },
-            {
-              "title": "understanding the needs behind behaviour"
-            }
-          ],
-          "done": true
-        },
-        {
-          "name": "conflict avoidance",
-          "path": "learnings/conflict avoidance.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "practising disagreement before the stakes are high"
-            },
-            {
-              "title": "different ways of expressing disagreement"
-            },
-            {
-              "title": "cultural differences"
-            },
-            {
-              "title": "screwing up and trying again"
-            }
-          ],
-          "links": [
-            "learnings/clear is kind.md",
-            "learnings/feeling safe and trusted.md"
-          ],
-          "done": true
-        }
-      ]
-    },
-    {
       "name": "breaking down silos",
       "files": [
         {
@@ -627,7 +289,345 @@
       ]
     },
     {
-      "name": "other things",
+      "name": "designing ways of working",
+      "files": [
+        {
+          "name": "developer user experience",
+          "path": "learnings/developer user experience.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "the accumulating cost of friction"
+            },
+            {
+              "title": "ways of working have a user experience"
+            },
+            {
+              "title": "UX as an organizational capability"
+            },
+            {
+              "title": "the invisible work behind visible results"
+            },
+            {
+              "title": "a culture of busyness"
+            },
+            {
+              "title": "the cost of interrupted work"
+            },
+            {
+              "title": "designing for different kinds of minds"
+            }
+          ],
+          "links": [
+            "learnings/understanding the problem.md",
+            "learnings/start with the users.md"
+          ],
+          "heart": true,
+          "done": true
+        },
+        {
+          "name": "understanding the problem",
+          "path": "learnings/understanding the problem.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "building a shared understanding"
+            },
+            {
+              "title": "understanding people's experiences"
+            },
+            {
+              "title": "understanding what's contributing to the problem"
+            },
+            {
+              "title": "questioning our understanding"
+            },
+            {
+              "title": "understanding enough to move forward"
+            }
+          ],
+          "links": [
+            "learnings/how to fail.md"
+          ],
+          "done": true
+        },
+        {
+          "name": "start with the users",
+          "path": "learnings/start with the users.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "understanding the users"
+            },
+            {
+              "title": "choosing what to invest in"
+            },
+            {
+              "title": "designing for human cognition"
+            },
+            {
+              "title": "designing through learning"
+            },
+            {
+              "title": "enabling ownership and autonomy"
+            },
+            {
+              "title": "sometimes the best tool is no tool"
+            }
+          ],
+          "done": true
+        },
+        {
+          "name": "distributed decision-making",
+          "path": "learnings/distributed decision-making.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "the advice process"
+            },
+            {
+              "title": "how it works"
+            },
+            {
+              "title": "how to do it"
+            }
+          ],
+          "links": [
+            "learnings/logging decisions.md"
+          ],
+          "done": true
+        },
+        {
+          "name": "logging decisions",
+          "path": "learnings/logging decisions.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "why to keep a log",
+              "sub": [
+                "decisions without ownership"
+              ]
+            },
+            {
+              "title": "what to document"
+            },
+            {
+              "title": "how to do it"
+            }
+          ],
+          "links": [
+            "learnings/feedback without ownership.md"
+          ],
+          "done": true
+        }
+      ]
+    },
+    {
+      "name": "conversations & facilitation",
+      "files": [
+        {
+          "name": "how to listen",
+          "path": "learnings/how to listen.md",
+          "tags": [],
+          "headings": [],
+          "done": true
+        },
+        {
+          "name": "what makes a good question",
+          "path": "learnings/what makes a good question.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "questions that create psychological safety"
+            },
+            {
+              "title": "things to avoid"
+            },
+            {
+              "title": "socratic questions"
+            }
+          ],
+          "done": true
+        },
+        {
+          "name": "universal human needs",
+          "path": "learnings/universal human needs.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "needs vs. strategies"
+            },
+            {
+              "title": "understanding the needs behind behaviour"
+            }
+          ],
+          "done": true
+        },
+        {
+          "name": "emergent facilitation",
+          "path": "learnings/emergent facilitation.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "helping groups discover their own answers"
+            },
+            {
+              "title": "creating ownership vs. manufacturing consensus"
+            },
+            {
+              "title": "making participation worthwhile"
+            },
+            {
+              "title": "practical facilitation methods"
+            }
+          ],
+          "done": true
+        },
+        {
+          "name": "conflict avoidance",
+          "path": "learnings/conflict avoidance.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "practising disagreement before the stakes are high"
+            },
+            {
+              "title": "different ways of expressing disagreement"
+            },
+            {
+              "title": "cultural differences"
+            },
+            {
+              "title": "screwing up and trying again"
+            }
+          ],
+          "links": [
+            "learnings/clear is kind.md",
+            "learnings/feeling safe and trusted.md"
+          ],
+          "done": true
+        }
+      ]
+    },
+    {
+      "name": "feedback",
+      "files": [
+        {
+          "name": "clear is kind",
+          "path": "learnings/clear is kind.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "not everything we call feedback is feedback"
+            },
+            {
+              "title": "giving feedback substance"
+            },
+            {
+              "title": "Separating observation from interpretation"
+            },
+            {
+              "title": "how vague feedback creates shame"
+            }
+          ],
+          "links": [
+            "learnings/people are doing the best they can with what they have.md"
+          ],
+          "done": true
+        },
+        {
+          "name": "feedback checklists",
+          "path": "learnings/feedback checklists.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "choosing the right moment"
+            },
+            {
+              "title": "am I ready to give feedback?"
+            },
+            {
+              "title": "is my feedback actually useful?"
+            },
+            {
+              "title": "other relevant topics"
+            }
+          ],
+          "done": true
+        },
+        {
+          "name": "feedback without ownership",
+          "path": "learnings/feedback without ownership.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "the limitations of anonymous feedback"
+            },
+            {
+              "title": "the invisible army: speaking on behalf of others"
+            },
+            {
+              "title": "how anonymity can make repair harder"
+            },
+            {
+              "title": "the direction of feedback matters"
+            },
+            {
+              "title": "passing on feedback is not a neutral act"
+            },
+            {
+              "title": "how responsibility disappears as feedback travels"
+            },
+            {
+              "title": "anonymity as a symptom"
+            }
+          ],
+          "done": true
+        },
+        {
+          "name": "receiving feedback",
+          "path": "learnings/receiving feedback.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "noticing defensiveness"
+            },
+            {
+              "title": "understanding before evaluating"
+            },
+            {
+              "title": "it's ok to ask for time"
+            },
+            {
+              "title": "making sense of the feedback"
+            },
+            {
+              "title": "whose feedback counts"
+            },
+            {
+              "title": "making it easier to give us feedback"
+            },
+            {
+              "title": "what we teach people about giving us feedback"
+            },
+            {
+              "title": "feedback on giving feedback"
+            }
+          ],
+          "links": [
+            "learnings/how to listen.md",
+            "learnings/what makes a good question.md",
+            "learnings/feedback without ownership.md",
+            "learnings/lowering the bar for participation.md",
+            "learnings/why to thank the messenger.md",
+            "learnings/conflict avoidance.md"
+          ],
+          "done": true
+        }
+      ]
+    },
+    {
+      "name": "understanding behavior",
       "files": [
         {
           "name": "people are doing the best they can with what they have",
@@ -696,7 +696,12 @@
             "learnings/designing for information flow.md"
           ],
           "done": true
-        },
+        }
+      ]
+    },
+    {
+      "name": "other things",
+      "files": [
         {
           "name": "some pitfalls",
           "path": "learnings/some pitfalls.md",

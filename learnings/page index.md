@@ -13,40 +13,39 @@
 [[how to fail]] !!
 [[how to question your own thinking]] !!
 
-# ways of working
-[[developer user experience]] !! <3
-[[distributed decision-making]] !!
-[[logging decisions]] !!
-[[understanding the problem]] !!
-[[start with the users]] !!
-
-# feedback
-[[feedback checklists]] !!
-[[clear is kind]] !!
-[[feedback without ownership]] !!
-[[receiving feedback]] !!
-%%[[empathy misses]] !! %%
-
-# other conversations
-[[how to listen]] !!
-[[what makes a good question]] !!
-%%[[empathy misses]] !! ?%%
-
-[[emergent facilitation]] !!
-[[universal human needs]] !!
-[[conflict avoidance]] !!
-
 # breaking down silos
 %%[[designing for  information flow old]] !! %%
 [[designing for information flow]] !!
 [[rigid teams vs teaming]] !!
 [[cross team connectors]] !!
+# designing ways of working
+[[developer user experience]] !! <3
+[[understanding the problem]] !!
+[[start with the users]] !!
+[[distributed decision-making]] !!
+[[logging decisions]] !!
 
-# other things
+# conversations & facilitation
+[[how to listen]] !!
+[[what makes a good question]] !!
+[[universal human needs]] !!
+[[emergent facilitation]] !!
+[[conflict avoidance]] !!
+# feedback
+[[clear is kind]] !!
+[[feedback checklists]] !!
+[[feedback without ownership]] !!
+[[receiving feedback]] !!
+%%[[empathy misses]] !! %%
+
+# understanding behavior
 [[people are doing the best they can with what they have]] !! <3
+[[motivation]] !!
+# other things
+
 %%[[hope is not an emotion]] !! ?%%
 %%[[leadership approaches]] !! ? %%
-[[motivation]] !!
+
 [[some pitfalls]] !!
 
 %%[[bad advice books]] !! ? %%

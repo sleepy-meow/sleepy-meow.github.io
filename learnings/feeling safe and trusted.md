@@ -56,6 +56,17 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
+# trusting that someone will tell you
+
+Part of trusting someone is being able to rely on them to tell us when something is wrong, while we still have an opportunity to do something about it.
+
+When concerns about someone's performance or behaviour are discussed with others but not with the person concerned, they are deprived of the opportunity to understand, contextualize or address those concerns.
+
+Discovering that concerns have been accumulating without one's knowledge can damage trust, even when withholding feedback was motivated by discomfort or conflict avoidance rather than ill intent.
+
+Once that trust is damaged, the absence of negative feedback may no longer be reassuring. Even positive feedback may become difficult to trust.
+
+This makes the interpersonal consequences of our actions less predictable and can erode psychological safety. We can no longer confidently learn from how others respond to us, because their visible responses may not reflect their actual concerns.
 %%
 A gap between stated values and everyday behaviour can also affect this. When people's lived experiences contradict those principles, it becomes harder to navigate what they can safely do or say.
 
@@ -120,6 +131,7 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 > [!EXAMPLE] [psychological bravery](https://psychsafety.com/psychological-bravery/)
 
 ![[Pasted image 20261203211720.png]]
+
 
 
 %%

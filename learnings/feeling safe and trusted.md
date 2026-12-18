@@ -56,11 +56,9 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
-# trusting that someone will tell you
+# how silence undermines trust
 
 Part of trusting someone is being able to rely on them to tell us when something is wrong, while we still have an opportunity to do something about it.
-
-When concerns about someone's performance or behaviour are discussed with others but not with the person concerned, they are deprived of the opportunity to understand, contextualize or address those concerns.
 
 Discovering that concerns have been accumulating without one's knowledge can damage trust, even when withholding feedback was motivated by discomfort or conflict avoidance rather than ill intent.
 

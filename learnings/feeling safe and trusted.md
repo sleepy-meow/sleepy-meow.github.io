@@ -56,14 +56,14 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
-## how silence undermines trust
-Part of trusting someone is being able to rely on them to tell us when something is wrong, while we still have an opportunity to do something about it.
+## the other side of speaking up
+Feeling safe is not just about being able to speak up ourselves, but also being able to trust that others will speak up when something is wrong.
 
-This need for honest communication goes both ways, but the responsibility isn't evenly distributed. Greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
+This expectation goes both ways, but the responsibility isn't evenly distributed. Greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
 
-Discovering that concerns have been accumulating without one's knowledge can damage trust, even when withholding feedback was motivated by discomfort or conflict avoidance rather than ill intent.
+Discovering that concerns have been accumulating without our knowledge can undermine that trust, even when the silence was motivated by discomfort or conflict avoidance rather than ill intent.
 
-This makes the interpersonal consequences of our actions less predictable and can erode psychological safety. We can no longer confidently learn from how others respond to us, because their visible responses may not reflect their actual concerns.
+When we can no longer rely on others to communicate their concerns, it becomes harder to predict the interpersonal consequences of our actions, which can in turn erode psychological safety.
 %%
 A gap between stated values and everyday behaviour can also affect this. When people's lived experiences contradict those principles, it becomes harder to navigate what they can safely do or say.
 

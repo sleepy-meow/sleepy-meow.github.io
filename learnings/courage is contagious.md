@@ -191,8 +191,6 @@ Knowing that we can influence the people and institutions that have influence ov
 _Perhaps one of the most reassuring things we can learn about a relationship is that it has room for repair._
 
 # courage doesn't mean enduring everything
-Courage isn't always about persevering.
-
 Sometimes it means reconsidering our approach, acknowledging our limitations, asking for support or recognizing where our efforts would be better invested elsewhere.
 
 Choosing courage over comfort doesn't mean disregarding our own wellbeing.

@@ -111,6 +111,42 @@
           ],
           "draft": true,
           "done": true
+        },
+        {
+          "name": "courage is contagious",
+          "path": "learnings/courage is contagious.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "everyday acts of courage",
+              "sub": [
+                "being the second voice",
+                "how we respond to courage"
+              ]
+            },
+            {
+              "title": "institutional courage",
+              "sub": [
+                "creating the conditions",
+                "repairing trust and psychological safety",
+                "moving forward",
+                "repair as a cultural signal"
+              ]
+            },
+            {
+              "title": "when things get better, they might initially look worse"
+            },
+            {
+              "title": "the courage to reconnect"
+            },
+            {
+              "title": "courage doesn't mean enduring everything"
+            },
+            {
+              "title": "making courage easier for others"
+            }
+          ],
+          "done": true
         }
       ]
     },

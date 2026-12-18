@@ -1,4 +1,4 @@
-> Most people don’t start inventing, creating, or resisting injustice out of nowhere. They do it because someone else showed them it was possible. (Rutger Bregman, Moral Ambition)
+> The level of collective courage in an organization is the absolute best predictor of that organization's ability to be successful in terms of its culture, to develop leaders, and to meet its mission. (brene brown)
 
 Every time someone admits a mistake, asks for help, questions an assumption or says something others have been afraid to say, they create a little more room for others to do the same.
 
@@ -19,6 +19,16 @@ Courage doesn't necessarily involve doing anything particularly dramatic. Much o
 What's ordinary to one person may require considerable courage from another. The risks depend on our circumstances, previous experiences, relationships and the amount of influence we have.
 
 Courage isn't about being comfortable with the risk. It's about deciding that something matters enough to take it.
+
+# how courage spreads
+
+> Most people don’t start inventing, creating, or resisting injustice out of nowhere. They do it because someone else showed them it was possible. (Rutger Bregman, Moral Ambition)
+
+Seeing someone else take a risk can make a possibility visible that we hadn't previously considered for ourselves.
+
+When someone questions an established practice, admits uncertainty or tries something unconventional, they can expand our understanding of what's possible and acceptable within the group.
+
+We don't always realize the effect our actions have on others. Something that requires relatively little courage from us might give someone else the courage to take a much more significant step.
 
 ## being the second voice
 
@@ -73,44 +83,46 @@ An organization that encourages people to speak up also needs to develop its own
 ## creating the conditions
 
 Some things that help:
-- actively seeking perspectives that might challenge our understanding of the organization
-- protecting and appreciating the people who bring uncomfortable information to our attention
-- applying accountability consistently across different levels of the organization
-- building checks and balances into structures of power
-- providing credible ways to raise concerns outside the immediate reporting hierarchy
-- treating evidence that challenges our judgment as an opportunity to learn
+- Actively seeking perspectives that might challenge our understanding of the organization
+- Making it safe and worthwhile to share uncomfortable information
+- Making learning and accountability shared responsibilities at every level
+- Creating opportunities for decisions and assumptions to be constructively challenged
+- Providing multiple ways for concerns to reach people who can help address them
+- Treating evidence that challenges our judgment as an opportunity to learn
 
 This requires psychological safety within leadership too: the ability to challenge one another, acknowledge mistakes, ask for help and reconsider decisions.
 
-## repairing trust and psychological safety
+## rebuilding trust
 
-> In our research, we found that the only way back from betrayal is accountability, amends, and action.
+Trust develops through our experiences of what we can expect from each other.
 
-When people haven't yet developed trust, they're looking for evidence about what they can expect. When trust has been broken, they already have evidence.
+When experiences have undermined that trust, rebuilding it often takes more than explaining our intentions or expressing a commitment to doing things differently.
 
-*The goal isn't to convince people to trust us again, but to create conditions in which trusting us makes sense.*
+It requires new experiences that give people reason to update their expectations.
+
+The goal isn't to convince people to trust us again, but to create conditions in which trusting us makes sense.
 
 ### what meaningful repair can involve
 
-**stopping the harm**
+**Addressing ongoing difficulties**
 addressing the behaviours or conditions that are still contributing to the problem.
 
-**understanding what happened**
+**Understanding different experiences**
 seeking different perspectives and being willing to revisit our own interpretations.
 
-**acknowledging the harm**
+**Acknowledging the impact**
 recognizing not only how someone feels, but what contributed to their experience.
 
-**taking responsibility**
+**Taking responsibility**
 understanding people's intentions and limitations without overlooking the consequences.
 
-**repairing the consequences**
-correcting inaccurate information, revisiting decisions or restoring lost opportunities.
+**Addressing the consequences**
+Considering what can still be improved for those affected, rather than focusing exclusively on preventing similar situations in the future.
 
-**changing the conditions**
+**Learning from what happened**
 understanding what made the situation possible and what could prevent it from recurring.
 
-**communicating what's changed**
+**Making changes visible**
 reducing uncertainty about what people can expect going forward.
 
 **following up**
@@ -122,26 +134,23 @@ Acknowledgment without change leaves the future uncertain. Change without acknow
 
 People may have very different experiences of whether a situation is actually over.
 
-| organizational milestone | questions worth asking |
-| --- | --- |
-| An apology has been made. | Are there consequences that still need addressing? |
-| Action has been taken. | Do the people affected know what's changed? |
-| Nobody is raising concerns anymore. | Do people feel comfortable raising concerns? |
-| The person affected has left. | Is there anything we can still put right or learn from? |
+| organizational milestone            | questions worth asking                             |
+| ----------------------------------- | -------------------------------------------------- |
+| An apology has been made.           | Are there consequences that still need addressing? |
+| Action has been taken.              | Do the people affected know what's changed?        |
+| Nobody is raising concerns anymore. | Do people feel comfortable raising concerns?       |
 
-Making an environment safer and people knowing that it's safer are two different things. We shouldn't expect people to discover that things have changed by taking the same risk that previously got them hurt.
+*Making an environment safer and people knowing that it's safer are two different things.* Making changes visible can help people gradually update their expectations without having to discover those changes through trial and error.
 
 ## repair as a cultural signal
 
 People learn what's safe not only through their own experiences, but also by observing how others are treated.
 
-*If the harm was visible but the repair isn't, people are left to draw conclusions based on the part they saw.*
+Seeing how difficulties are addressed can help people update their expectations of each other and the organization.
 
-Where appropriate, and respecting people's privacy, making acknowledgment and changed behaviour visible helps others update their expectations too.
+Where appropriate, and respecting people's privacy, making constructive responses and changes visible can contribute to rebuilding trust beyond those directly involved.
 
-Sometimes trust cannot be fully restored. There may still be things worth putting right.
-
-*Repair is worth doing because something needs repairing, not because of what we hope to get back.*
+Sometimes trust cannot be fully restored, but meaningful repair may still be possible.
 
 # when things get better, they might initially look worse
 
@@ -171,16 +180,11 @@ Knowing that we can influence the people and institutions that have influence ov
 _Perhaps one of the most reassuring things we can learn about a relationship is that it has room for repair._
 
 # courage doesn't mean enduring everything
+Courage isn't always about persevering.
 
-There's a difference between choosing discomfort in the service of something meaningful and repeatedly exposing ourselves to harm.
+Sometimes it means reconsidering our approach, acknowledging our limitations, asking for support or recognizing where our efforts would be better invested elsewhere.
 
-Sometimes courage means trying again. Sometimes it means recognizing that we've done what we can, setting a boundary, asking for support or walking away.
-
-We can learn from difficult experiences without having to keep putting ourselves through them.
-
-Choosing courage over comfort doesn't mean choosing courage over our own wellbeing.
-
-_The amount of harm someone is willing to endure isn't a measure of their courage._
+Choosing courage over comfort doesn't mean disregarding our own wellbeing.
 
 # making courage easier for others
 
@@ -192,7 +196,7 @@ The more influence we have, the greater our opportunity to make courage less cos
 
 Sometimes this means being the one to speak up. Sometimes it means listening when someone else does. Sometimes it means using the safety we have to create safety for someone who has less of it.
 
-The goal isn't to create a culture where everyone constantly needs to be brave. It's to create one where, through each other's small acts of courage, more and more of these things become ordinary.
+*The goal isn't to create a culture where everyone constantly needs to be brave. It's to create one where, through each other's small acts of courage, more and more of these things become ordinary.*
 
 > The cave you fear to enter holds the treasure you seek. Own the fear, find the cave, and write a new ending for yourself, for the people you're meant to serve and support, and for your culture. Choose courage over comfort. Choose whole hearts over armor. And choose the great adventure of being brave and afraid at the exact same time.
 

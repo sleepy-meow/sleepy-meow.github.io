@@ -51,7 +51,7 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
   - [designing for information flow](#designing-for-information-flow)
   - [rigid teams vs teaming](#rigid-teams-vs-teaming)
   - [cross team connectors](#cross-team-connectors)
-- **ways of working**
+- **designing ways of working**
   - [developer user experience](#developer-user-experience)
   - [understanding the problem](#understanding-the-problem)
   - [start with the users](#start-with-the-users)
@@ -485,6 +485,8 @@ Someone's observation may trigger an idea in someone else, which challenges an a
 
 #### diversity of thought
 
+> In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction.
+
 Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
 
 If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
@@ -503,7 +505,6 @@ A desire for harmony or conformity can also lead to _groupthink_, where maintain
 > [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
 
 A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
-
 
 #### culture fit vs culture contribution
 Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
@@ -1255,7 +1256,7 @@ Sometimes the most valuable thing a connector can do is create a connection that
 
 ---
 
-## ways of working
+## designing ways of working
 
 <!-- learnings/developer user experience.md -->
 

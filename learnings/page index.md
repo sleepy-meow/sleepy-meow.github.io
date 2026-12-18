@@ -6,6 +6,7 @@
 [[how to psychological safety]] !!
 [[lowering the bar for participation]] !!
 [[why to thank the messenger]] !! ?
+%%[[courage is contagious]] !!%%
 
 # learning & creativity
 [[how to come up with big ideas]] !!

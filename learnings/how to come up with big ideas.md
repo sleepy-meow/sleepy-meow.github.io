@@ -23,6 +23,8 @@ Someone's observation may trigger an idea in someone else, which challenges an a
 
 # diversity of thought
 
+> In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction.
+
 Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
 
 If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
@@ -41,7 +43,6 @@ A desire for harmony or conformity can also lead to _groupthink_, where maintain
 > [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
 
 A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
-
 
 # culture fit vs culture contribution
 Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.

@@ -1,4 +1,4 @@
-> The level of collective courage in an organization is the absolute best predictor of that organization's ability to be successful in terms of its culture, to develop leaders, and to meet its mission. (brene brown)
+> The level of collective courage in an organization is the absolute best predictor of that organization's ability to be successful in terms of its culture, to develop leaders, and to meet its mission. (brene brown, dare to lead)
 
 Every time someone admits a mistake, asks for help, questions an assumption or says something others have been afraid to say, they create a little more room for others to do the same.
 
@@ -20,6 +20,17 @@ What's ordinary to one person may require considerable courage from another. The
 
 Courage isn't about being comfortable with the risk. It's about deciding that something matters enough to take it.
 
+# having a reason to be brave
+
+> Human beings have thrived for fifty thousand years not because we are driven to serve ourselves, but because we are inspired to serve others. (simon sinek, leaders eat last)
+
+Courage often comes from caring about someone, or something that affects someone, enough to risk the discomfort.
+
+That doesn't need to be a grand vision. It might be the quality of our work, the people we work with, the experiences we're creating for others, or something we believe could be better. Caring about something can also mean being willing to say where it's falling short.
+
+Seeing how our actions affect others, not just being told, can give us a reason to question an assumption, raise a concern or try something unfamiliar. A clear sense of who we're doing it for can also help us hold our ground when there's pressure to go along.
+
+*Psychological safety makes it easier to take a risk. A sense of purpose can give us a reason to take it.*
 # how courage spreads
 
 > Most people don’t start inventing, creating, or resisting injustice out of nowhere. They do it because someone else showed them it was possible. (Rutger Bregman, Moral Ambition)

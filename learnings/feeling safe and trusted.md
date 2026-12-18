@@ -1,4 +1,4 @@
-> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
+> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
 # why it matters
 It's hard for anyone to do their best work when they're afraid.
 
@@ -80,7 +80,7 @@ When people feel comfortable sharing uncertainties, mistakes and concerns, we ha
 
 > The primary result of responding to failures in a negative way is that you don't hear about them.
 > 
-> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
+> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
 
 A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan.
 

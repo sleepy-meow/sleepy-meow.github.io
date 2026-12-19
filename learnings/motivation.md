@@ -17,6 +17,8 @@ People also need to be paid fairly. Finding meaning in one's work doesn't make u
 
 Relying too heavily on external rewards and pressure can undermine people's existing interest in the work.
 
+Intrinsic motivation depends not only on the nature of the work itself, but also on whether our ways of working allow people to experience what they find rewarding about it. (see [[developer user experience#designing for flow state|designing for flow state]])
+
 # autonomy and agency
 
 > It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel.

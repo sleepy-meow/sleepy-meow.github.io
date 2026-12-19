@@ -92,16 +92,15 @@ Individual and institutional courage can reinforce one another.
 An organization that encourages people to speak up also needs to develop its own capacity to hear uncomfortable truths and act on them.
 
 ## creating the conditions
+Institutional courage requires structures that enable an organization to question its own decisions and practices, even when doing so is uncomfortable.
 
 Some things that help:
-- Actively seeking perspectives that might challenge our understanding of the organization
-- Making it safe and worthwhile to share uncomfortable information
-- Making learning and accountability shared responsibilities at every level
-- Creating opportunities for decisions and assumptions to be constructively challenged
-- Providing multiple ways for concerns to reach people who can help address them
-- Treating evidence that challenges our judgment as an opportunity to learn
-
-This requires psychological safety within leadership too: the ability to challenge one another, acknowledge mistakes, ask for help and reconsider decisions.
+- Providing ways for concerns to reach people beyond the immediate hierarchy.
+- Creating opportunities to challenge established organizational assumptions and decisions.
+- Applying accountability consistently, regardless of someone's position or status.
+- Making it possible to revisit decisions when new evidence emerges.
+- Allocating time and resources to investigate problems and address their underlying causes.
+This requires not only people who are willing to speak up, but an organization capable of acting on what they reveal.
 
 ## rebuilding trust
 

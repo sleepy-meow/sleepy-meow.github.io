@@ -71,7 +71,7 @@ A gap between stated values and everyday behaviour can also affect this. When pe
 %%
 
 # Why it's bad for business
-> "Your greatest fear as a CEO is that people aren't telling you the truth."
+> Your greatest fear as a CEO is that people aren't telling you the truth.
 > — Mark Costa
 
 The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
@@ -80,38 +80,35 @@ When people feel comfortable sharing uncertainties, mistakes and concerns, we ha
 
 > The primary result of responding to failures in a negative way is that you don't hear about them.
 
-A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan.
+A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan. Identifying shortcomings early gives us more opportunities to prevent larger failures or reduce their impact.
 
-> ﻿﻿Early information about shortcomings can nearly always mitigate the size and impact of future, large-scale failure.
+## the illusion of alignment
 
-# the illusion of alignment
+Low psychological safety is difficult to recognize because some of its symptoms can be mistaken for signs of a healthy organization.
 
-Low psychological safety can be surprisingly difficult to recognize from a leader's perspective, because it affects the very channels through which a leader learns about the state of the organization.
+| What we observe           | What might be happening                               |
+| ------------------------- | ----------------------------------------------------- |
+| Quick consensus           | People feel uncomfortable disagreeing.                |
+| Few mistakes are reported | Mistakes are quietly corrected or concealed.          |
+| Positive feedback         | People filter what they communicate upwards.          |
+| Few requests for help     | People are afraid of appearing incompetent.           |
+| Smooth meetings           | Difficult conversations happen elsewhere.             |
 
-Some of its symptoms can even be mistaken for signs of a healthy organization.
+When most people remain silent, those who do raise concerns may appear to be outliers rather than messengers of a more widely shared experience.
 
-| What we observe             | What might be happening                                                      |
-| --------------------------- | ---------------------------------------------------------------------------- |
-| Quick consensus             | People feel uncomfortable disagreeing.                                       |
-| Broad support for decisions | People with reservations keep them to themselves.                            |
-| Few concerns are raised     | People have learned that speaking up comes at a cost.                        |
-| Few mistakes are reported   | Mistakes are quietly corrected or concealed.                                 |
-| Positive feedback           | People filter what they communicate upwards.                                 |
-| Few requests for help       | People are afraid of appearing incompetent.                                  |
-| Smooth meetings             | Difficult conversations happen elsewhere.                                    |
-
-Other symptoms, such as a lack of initiative, reluctance to take ownership, excessive requests for approval, or a lack of creative ideas, may be mistaken for shortcomings of individual employees.
-
-When most people remain silent, those who do raise concerns may appear to be outliers rather than messengers of a more widely shared experience. Challenging the prevailing direction may even be interpreted as a lack of commitment or cooperation.
-
-This can become self-reinforcing: the less safe people feel speaking up, the less evidence leaders receive that something needs to change.
-
-What looks like alignment from a leader's perspective may, in practice, be people independently deciding that the cost of expressing disagreement outweighs the potential benefit.
+This becomes self-reinforcing: the less safe people feel speaking up, the less evidence leaders receive that something needs to change.
 
 _Establishing genuine alignment requires making it safe to express where we aren't aligned._
 
+## when things get better, they might initially look worse
+
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
 
+As psychological safety improves, we may initially become aware of more problems rather than fewer. More mistakes are acknowledged, disagreements become visible, and previously avoided issues are discussed.
+
+What looks like a deterioration in culture may instead be a sign that previously hidden problems are becoming visible.
+
+If we mistake increased visibility for an increase in problems, we risk undermining the very progress we've made. How we respond will help determine whether people continue bringing problems to our attention.
 # Laziness vs. anxiety
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
 

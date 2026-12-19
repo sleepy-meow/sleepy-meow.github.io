@@ -140,6 +140,8 @@ In a psychologically safe environment, much less energy goes into making these c
 > This kind of fear cannot be directly seen. Silence - when voice was possible - rarely announces itself!
 
 
+
+
 #### what causes the fear
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
@@ -164,17 +166,15 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
 ##### the other side of speaking up
-Feeling safe is not just about being able to speak up ourselves, but also being able to trust that others will speak up when something is wrong.
+Feeling safe isn't just about being able to speak up ourselves, but also trusting that others will tell us when something is wrong.
 
-This expectation goes both ways, but the responsibility isn't evenly distributed. Greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
+This goes both ways, but greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
 
-Discovering that concerns have been accumulating without our knowledge can undermine that trust, even when the silence was motivated by discomfort or conflict avoidance rather than ill intent.
-
-When we can no longer rely on others to communicate their concerns, it becomes harder to predict the interpersonal consequences of our actions, which can in turn erode psychological safety.
+Discovering that concerns have been accumulating without our knowledge can undermine that trust. Even when motivated by conflict avoidance rather than ill intent, silence can make the interpersonal consequences of our actions less predictable.
 
 
 #### Why it's bad for business
-> "Your greatest fear as a CEO is that people aren't telling you the truth."
+> Your greatest fear as a CEO is that people aren't telling you the truth.
 > — Mark Costa
 
 The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
@@ -182,24 +182,44 @@ The less psychologically safe an organization is, the less accurate a picture it
 When people feel comfortable sharing uncertainties, mistakes and concerns, we have a better chance of noticing problems while they're still relatively easy to solve.
 
 > The primary result of responding to failures in a negative way is that you don't hear about them.
-> 
+
+A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan. Identifying shortcomings early gives us more opportunities to prevent larger failures or reduce their impact.
+
+##### the illusion of alignment
+
+Low psychological safety can be surprisingly difficult to recognize from a leader's perspective, because it affects the very channels through which a leader learns about the state of the organization.
+
+Some of its symptoms can even be mistaken for signs of a healthy organization.
+
+| What we observe             | What might be happening                                                      |
+| --------------------------- | ---------------------------------------------------------------------------- |
+| Quick consensus             | People feel uncomfortable disagreeing.                                       |
+| Broad support for decisions | People with reservations keep them to themselves.                            |
+| Few concerns are raised     | People have learned that speaking up comes at a cost.                        |
+| Few mistakes are reported   | Mistakes are quietly corrected or concealed.                                 |
+| Positive feedback           | People filter what they communicate upwards.                                 |
+| Few requests for help       | People are afraid of appearing incompetent.                                  |
+| Smooth meetings             | Difficult conversations happen elsewhere.                                    |
+
+Other symptoms, such as a lack of initiative, reluctance to take ownership, excessive requests for approval, or a lack of creative ideas, may be mistaken for shortcomings of individual employees.
+
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
 
-A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan.
+When most people remain silent, those who do raise concerns may appear to be outliers rather than messengers of a more widely shared experience. Challenging the prevailing direction may even be interpreted as a lack of commitment or cooperation.
 
-> ﻿﻿Early information about shortcomings can nearly always mitigate the size and impact of future, large-scale failure.
-#### the things we can control
+This can become self-reinforcing: the less safe people feel speaking up, the less evidence leaders receive that something needs to change.
 
-> When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
+What looks like alignment from a leader's perspective may, in practice, be people independently deciding that the cost of expressing disagreement outweighs the potential benefit.
 
-<img src="pasted%20images/Pasted%20image%2020260908202757.png" alt="Pasted image 20260908202757.png" width="356">
+_Establishing genuine alignment requires making it safe to express where we aren't aligned._
 
-Every organization faces two sets of dangers:
-- **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
-- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
+##### when things get better, they might initially look worse
 
-Fear doesn't vanish when there's nothing to fear inside, it just gets turned somewhere useful.
+As psychological safety improves, we may initially become aware of more problems rather than fewer. More mistakes are acknowledged, disagreements become visible, and previously avoided issues are discussed.
 
+What looks like a deterioration in culture may instead be a sign that previously hidden problems are becoming visible.
+
+If we mistake this increased visibility for an increase in problems, we risk responding in ways that undermine the very progress we've made.
 #### Laziness vs. anxiety
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
 
@@ -213,6 +233,19 @@ Edmondson talks about four different zones:
 If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
 
 Before asking how we can get better performance out of someone, it's worth asking what is getting in the way.
+
+#### the things we can control
+
+> When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
+
+<img src="pasted%20images/Pasted%20image%2020260908202757.png" alt="Pasted image 20260908202757.png" width="356">
+
+Every organization faces two sets of dangers:
+- **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
+- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
+
+Fear doesn't vanish when there's nothing to fear inside, it just gets turned somewhere useful.
+
 #### the stakes for speaking up are not equal
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing.
@@ -624,32 +657,7 @@ Where appropriate, and respecting people's privacy, making constructive response
 
 Sometimes trust cannot be fully restored, but meaningful repair may still be possible.
 
-#### when things get better, they might initially look worse
 
-As psychological safety improves, we may initially become aware of more problems rather than fewer.
-
-| Previously                            | As psychological safety improves          |
-| ------------------------------------- | ----------------------------------------- |
-| Few complaints                        | More problems being raised                |
-| Apparent consensus                    | More visible disagreement                 |
-| Few reported mistakes                 | More mistakes being acknowledged          |
-| Predictable meetings                  | More unexpected questions                 |
-| Little visible interpersonal friction | Previously avoided issues being discussed |
-| Apparent confidence                   | More admissions of uncertainty            |
-
-What looks like a deterioration in culture may instead be a sign that previously hidden problems are becoming visible.
-
-#### the courage to reconnect
-
-Disconnection is an inevitable part of human relationships. When addressed, it can also become an opportunity for growth.
-
-> When an injured person, particularly one who has less power, can represent their experience of disconnection or pain to the more powerful person, and be responded to with interest or concern, the less powerful hurt person has a sense of mattering, of having an effect on the other. (Judith Jordan, relational-cultural theory)
-
-There's courage in telling someone they've hurt us, and in being willing to hear that we have.
-
-Knowing that we can influence the people and institutions that have influence over us strengthens our sense of agency, mattering and belonging.
-
-_Perhaps one of the most reassuring things we can learn about a relationship is that it has room for repair._
 
 #### courage doesn't mean enduring everything
 Courage isn't always about persevering.

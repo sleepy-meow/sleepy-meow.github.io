@@ -163,21 +163,7 @@ Where appropriate, and respecting people's privacy, making constructive response
 
 Sometimes trust cannot be fully restored, but meaningful repair may still be possible.
 
-# when things get better, they might initially look worse
-
-As psychological safety improves, we may initially become aware of more problems rather than fewer.
-
-| Previously                            | As psychological safety improves          |
-| ------------------------------------- | ----------------------------------------- |
-| Few complaints                        | More problems being raised                |
-| Apparent consensus                    | More visible disagreement                 |
-| Few reported mistakes                 | More mistakes being acknowledged          |
-| Predictable meetings                  | More unexpected questions                 |
-| Little visible interpersonal friction | Previously avoided issues being discussed |
-| Apparent confidence                   | More admissions of uncertainty            |
-
-What looks like a deterioration in culture may instead be a sign that previously hidden problems are becoming visible.
-
+%%
 # the courage to reconnect
 
 Disconnection is an inevitable part of human relationships. When addressed, it can also become an opportunity for growth.
@@ -189,6 +175,8 @@ There's courage in telling someone they've hurt us, and in being willing to hear
 Knowing that we can influence the people and institutions that have influence over us strengthens our sense of agency, mattering and belonging.
 
 _Perhaps one of the most reassuring things we can learn about a relationship is that it has room for repair._
+
+%%
 
 # courage doesn't mean enduring everything
 Courage isn't always about persevering.

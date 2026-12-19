@@ -548,6 +548,15 @@
   .md .welcome .dim-line a:hover :is(strong, em) { color: var(--accent); }
   /* "&&": smaller too. */
   .md .small-line { font-size: .85em; }
+  /* A line starting with "€" (see the preprocess hook): a caption for the
+     image above it - small, dim and centred, tucked up under the image. */
+  .md .img-caption {
+    display: block; text-align: center; font-size: .92em;
+    color: var(--muted);
+    margin: 0 0 1.2em;
+  }
+  .md img:has(+ br + .img-caption) { margin-bottom: .5em; }
+  .md br:has(+ .img-caption) { display: none; }
   .md code {
     background: var(--code-bg); padding: .15em .4em;
     border-radius: var(--radius-s); font-size: .88em;
@@ -1522,6 +1531,7 @@ marked.setOptions({
 
 // A line starting with "&" is a quieter aside: the "&" is dropped and the rest
 // of the line is shown in darker text; "&&" makes it smaller as well. A line
+// starting with "€" is a caption for the image on the line above it. A line
 // that is just "." becomes an
 // empty line - a gap markdown wouldn't otherwise keep. Both work inside quotes
 // and callouts too ("> & …", "> ."). Lines in code fences and HTML entities
@@ -1538,6 +1548,8 @@ marked.use({ hooks: { preprocess(md) {
     if (fence) return ln;
     const dot = /^([ \t]*(?:>[ \t]*)*)\.[ \t]*$/.exec(ln);
     if (dot) return dot[1] + '&nbsp;';
+    const cap = /^([ \t]*(?:>[ \t]*)*)€[ \t]*(\S.*)$/.exec(ln);
+    if (cap) return cap[1] + '<span class="img-caption">' + cap[2] + '</span>';
     return ln.replace(/^([ \t]*(?:>[ \t]*)*)&(&?)(?![#\w]+;)[ \t]*(\S.*)$/,
       (m, pre, small, text) =>
         pre + '<span class="dim-line' + (small ? ' small-line' : '') + '">' + text + '</span>');

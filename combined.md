@@ -293,7 +293,7 @@ Psychological safety isn't something we can declare into existence.
 
 > [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
 
-> [!TIP] Daniel Coyle - the culture playbook (a long list of practical advice)
+> [!TIP] Daniel Coyle - the culture playbook (lots of bite sized practical advice)
 
 
 #### the unwritten rules of speaking up
@@ -340,16 +340,35 @@ Demonstrating that people can disagree about ideas without it affecting their re
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
+#### judging vs enabling performance
+
+When the work is predictable and the best approach is already known, leadership can focus on execution. But when the work involves uncertainty, creativity and discovery, no single person can be expected to have all the answers.
+
+This changes what we need from leaders.
+
+|                 | Leadership as directing and judging            | Leadership as enabling and learning                             |
+| --------------- | ---------------------------------------------- | --------------------------------------------------------------- |
+| **Knowledge**   | The leader is expected to have the answers.    | Relevant knowledge is distributed across the team.              |
+| **Direction**   | Tell people what to do.                        | Set direction and invite people to help shape the path forward. |
+| **Performance** | Evaluate how well people execute instructions. | Create the conditions for people to do their best work.         |
+| **People**      | Executors of decisions.                        | Contributors to decisions and discoveries.                      |
+| **Mistakes**    | Evidence of poor execution.                    | Opportunities to understand and improve.                        |
+| **Speaking up** | A potential risk to one's reputation.          | An essential contribution to learning and decision-making.      |
+
+&source: Amy Edmondson – The Fearless Organization.
+
+The more the success of the work depends on learning, the more important it becomes to have access to what everyone knows, notices and questions.
+
 #### conditions leaders can help create
 
 > The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
 
-Thanking someone for bringing up a concern acknowledges the effort it took to share it, regardless of whether their interpretation turns out to be correct (we can figure that out later). Understanding, action where appropriate, and follow-up help make it worthwhile to speak up.
+Thanking someone for bringing up a concern acknowledges the effort it took to share it, regardless of whether their interpretation turns out to be correct (this can be figured out later). Understanding, action where appropriate, and follow-up help make it worthwhile to speak up.
+
+<img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="297">
+The more difficult of a topic, the more thank yous may be needed. 
 
 > this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
-
-<img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="327">
-The more difficult of a topic, the more thank yous may be needed. 
 ##### what makes it safe to speak up
 
 **Responding well**
@@ -392,7 +411,7 @@ Inviting input is more meaningful when people can see that it sometimes changes 
 **Explaining the purpose and nature of the work**
 What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
 
-#### what makes safety predictable
+##### what makes safety predictable
 
 A single good response cannot outweigh a long pattern of defensiveness or punishment.
 
@@ -407,22 +426,23 @@ A lead's ability to create psychological safety depends partly on how safe they 
 
 If a lead cannot safely challenge expectations, communicate bad news, or advocate for their team, they may end up passing pressure down the hierarchy rather than absorbing or challenging it.
 
-Improving psychological safety within a team may therefore require looking beyond the team itself.
+Low psychological safety can also distort information in both directions. While people may filter what they communicate upwards, leaders may feel unable to openly communicate feedback, uncertainties, or the reasoning behind decisions to their teams.
 
-#### judging vs enabling performance
+This can leave people at every level making decisions based on incomplete information.
 
-The more creativity and innovation the work requires, the more useful this reframe becomes:
+> **An example from Nokia**
+> During Nokia's struggle to compete in the smartphone market, senior managers passed pressure downwards without fully communicating the severity of the competitive threat. Meanwhile, middle managers' fear of delivering bad news contributed to an overly optimistic understanding of Nokia's technical capabilities at the top.
 
-| dimension                | default frame                                                        | reframe                                                                                                      |
-| ------------------------ | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| the boss has…            | the answers                                                          | direction to set - but not all the answers (the work is uncertain)                                           |
-| the boss's job           | to give orders / direct                                              | to set direction, then invite input to clarify and improve it, and create conditions for continuous learning |
-| stance toward the work   | to assess whether orders were executed well (judge)                  | to enable excellence through learning                                                                        |
-| others (non-bosses) are… | subordinates, expected to do as they're told                         | valued contributors - people with crucial knowledge and insight                                              |
-| why people speak up      | they don't - fear is sensible; think carefully about what you reveal | because it improves decision-making and execution                                                            |
-| result                   | interpersonal fear is rational → silence                             | psychological safety becomes necessary → voice                                                               |
+&source: [case study on Nokia by Vuori and Huy](https://doi.org/10.1177/0001839215606951?utm_source=chatgpt.com)
 
-(source: amy edmondson – the fearless organization)
+A lead who feels pressure to demonstrate competence may find it difficult to admit uncertainty, acknowledge mistakes, or ask for help, despite these being precisely the behaviours that help create psychological safety for others.
+
+> Sometimes you have to take an interpersonal risk to lower interpersonal risk.
+
+While leaders can make a difference within their own sphere of influence, we shouldn't rely on individual courage to compensate for systemic deficiencies in psychological safety.
+
+_Improving psychological safety within a team may therefore require looking beyond the team itself._
+
 
 
 quote sources:
@@ -667,7 +687,7 @@ The more influence we have, the greater our opportunity to make courage less cos
 
 Sometimes this means being the one to speak up. Sometimes it means listening when someone else does. Sometimes it means using the safety we have to create safety for someone who has less of it.
 
-*The goal isn't to create a culture where everyone constantly needs to be brave. It's to create one where, through each other's small acts of courage, more and more of these things become ordinary.*
+The goal isn't to create a culture where everyone constantly needs to be brave. It's to create one where, through each other's small acts of courage, more and more of these things become ordinary.
 
 > The cave you fear to enter holds the treasure you seek. Own the fear, find the cave, and write a new ending for yourself, for the people you're meant to serve and support, and for your culture. Choose courage over comfort. Choose whole hearts over armor. And choose the great adventure of being brave and afraid at the exact same time.
 

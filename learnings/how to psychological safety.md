@@ -2,14 +2,6 @@ Psychological safety isn't something we can declare into existence.
 
 > Speaking up is only the first step. The true test is how leaders respond when people actually do speak up.
 
-
-> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
-
-> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
-
-> [!TIP] Daniel Coyle - the culture playbook (lots of bite sized practical advice)
-
-
 # the unwritten rules of speaking up
 
 People often carry assumptions about when it is and isn't safe to speak up at work:
@@ -77,16 +69,15 @@ The more the success of the work depends on learning, the more important it beco
 
 > The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
 
-Thanking someone for bringing up a concern acknowledges the effort it took to share it, regardless of whether their interpretation turns out to be correct (this can be figured out later). Understanding, action where appropriate, and follow-up help make it worthwhile to speak up.
-
-![[Pasted image 20261203224909.png|297]]
-The more difficult of a topic, the more thank yous may be needed. 
-
-> this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
-## what makes it safe to speak up
+ ## what makes it safe to speak up
 
 **Responding well**
-Thanking the person, staying curious, and understanding what they are seeing before evaluating whether they are right.
+Thanking someone for bringing up a concern acknowledges the effort it took to share it. Stay curious and try to understand what they're seeing before evaluating whether they're right.
+
+> this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
+
+![[Pasted image 20261203224909.png|297]]
+€The more difficult of a topic, the more thank yous may be needed. 
 
 **Protecting the messenger**
 Making sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
@@ -157,6 +148,13 @@ While leaders can make a difference within their own sphere of influence, we sho
 
 _Improving psychological safety within a team may therefore require looking beyond the team itself._
 
+### links & resources
+
+> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
+
+> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
+
+> [!TIP] Daniel Coyle - the culture playbook (lots of bite sized practical advice)
 
 
 # footer

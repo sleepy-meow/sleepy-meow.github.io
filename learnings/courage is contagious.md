@@ -195,7 +195,7 @@ The more influence we have, the greater our opportunity to make courage less cos
 
 Sometimes this means being the one to speak up. Sometimes it means listening when someone else does. Sometimes it means using the safety we have to create safety for someone who has less of it.
 
-*The goal isn't to create a culture where everyone constantly needs to be brave. It's to create one where, through each other's small acts of courage, more and more of these things become ordinary.*
+The goal isn't to create a culture where everyone constantly needs to be brave. It's to create one where, through each other's small acts of courage, more and more of these things become ordinary.
 
 > The cave you fear to enter holds the treasure you seek. Own the fear, find the cave, and write a new ending for yourself, for the people you're meant to serve and support, and for your culture. Choose courage over comfort. Choose whole hearts over armor. And choose the great adventure of being brave and afraid at the exact same time.
 

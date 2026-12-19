@@ -21,9 +21,7 @@ Intrinsic motivation depends not only on the nature of the work itself, but also
 
 # autonomy and agency
 
-> It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel.
-> 
-> Put simply: less control, more stress.
+> It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel. Put simply: less control, more stress.
 
 There's a difference between being given a problem to solve and a series of instructions to follow. In creative work, figuring out the approach is often one of the most satisfying parts.
 
@@ -31,7 +29,11 @@ Autonomy doesn't mean being left alone. Clear goals, useful constraints, informa
 
 Equally important is a **sense of agency**: feeling that our actions can make a difference beyond our immediate work.
 
-When people repeatedly find that their efforts make little difference, they may learn that taking initiative isn't worthwhile (i.e. learned helplessness). What appears to be a lack of motivation may instead be a diminished sense of agency.
+> “I want people who are disgruntled because they have a better way of doing things and they are having trouble having an avenue,” Brad told me. “Racing cars that are just spinning their wheels in a garage rather than racing.” (adam grant, think again)
+
+Sometimes frustration comes not from a lack of motivation, but from having motivation and nowhere useful to direct it.
+
+When people repeatedly find that their efforts make little difference, they may gradually learn that taking initiative isn't worthwhile (i.e. learned helplessness). By the time someone appears disengaged, they may already have spent considerable energy trying to make a difference.
 
 %%
 # creating the conditions for flow
@@ -90,7 +92,7 @@ Connecting people with the effects of their work serves both learning and motiva
 Meaning doesn't require an ambitious company mission. Making a colleague's work easier, creating something beautiful, or solving an interesting problem can all be meaningful.
 
 # a sense of purpose
-
+%%
 > _"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."_
 
 Understanding *why* we're doing something helps us make decisions when instructions run out or circumstances change.
@@ -98,8 +100,17 @@ Understanding *why* we're doing something helps us make decisions when instructi
 But communicating a purpose isn't the same as giving people a sense of purpose. People may understand the vision perfectly well without seeing how their work contributes to it.
 
 Being able to connect everyday decisions to a meaningful outcome is more useful than being periodically reminded of a mission statement.
+%%
 
+> With a why clearly stated in an organization, anyone within the organization can make a decision as clearly and as accurately as the founder. (Simon Sinek, Start with Why)
 
+Understanding why we're doing something helps us make decisions when instructions run out or circumstances change. Rules and processes can't anticipate every situation, but a clear purpose gives people something to check their judgment against: *does this move us towards what we're trying to achieve?*
+
+But communicating a purpose isn't the same as giving people a sense of purpose. People may understand the vision perfectly well without seeing how their own work contributes to it.
+
+Sinek tells the story of two stonemasons building the same wall in the same heat with the same heavy stones. Asked about their work, one describes the wall. The other says, *"I'm building a cathedral."* Their work is identical; only one of them can see what it's for.
+
+A sense of purpose comes less from hearing the mission statement than from being able to connect everyday decisions to a meaningful outcome.
 # recognition is more than praise
 
 Recognition doesn't have to take the form of praise. Taking an interest in someone's thinking, asking about something they've learned, or building on their ideas also communicates that their contribution matters.

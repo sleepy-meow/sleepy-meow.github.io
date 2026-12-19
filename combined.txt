@@ -115,7 +115,7 @@ simon sinek, leaders eat last
 
 ### feeling safe and trusted
 
-> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted.
+> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 #### why it matters
 It's hard for anyone to do their best work when they're afraid.
 
@@ -286,7 +286,7 @@ mike monteiro, ruined by design
 
 Psychological safety isn't something we can declare into existence.
 
-> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up.
+> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up. (amy edmondson, the fearless organization)
 
 #### the unwritten rules of speaking up
 
@@ -858,7 +858,7 @@ ed catmull, creativity inc
 
 ### how to fail
 
-> Failure isn't a necessary evil. In fact, it isn't evil at all. It is a necessary consequence of doing something new.
+> Failure isn't a necessary evil. In fact, it isn't evil at all. It is a necessary consequence of doing something new. (amy edmondson, the right kind of wrong: the science of failing well)
 
 Finding a good idea often means trying things that don’t work. Sometimes those attempts help us refine an idea; sometimes they reveal something we weren’t looking for.
 
@@ -1019,8 +1019,8 @@ An explanation can make perfect sense to us and still be missing something impor
 
 #### assumptions
 
-> [!quote] Assumptions is the mother of all fuckups.
-> (a principle from Paradox Interactive)
+> Assumptions is the mother of all fuckups.
+> (a principle, from Paradox Interactive)
 
 We need assumptions to make progress. The problem isn't making them, but forgetting that we've made them and beginning to treat them as facts.
 
@@ -1408,7 +1408,7 @@ We often organize work by assembling a team with the skills we expect to need, t
 
 #### we don't always know whose expertise we'll need
 
-> Teaming in today's and tomorrow's world will be about learning. Old formulas for what a group should be, how it should be organized and run, will not work. One of these old formulas emphasizes group composition-find out what everyone's personal style and competence is and fit the parts together. The most obvious limitation to this formula is that the changing nature of complex tasks makes it difficult to decide ahead of time what personal style and competency set to measure. 
+> Teaming in today's and tomorrow's world will be about learning. Old formulas for what a group should be, how it should be organized and run, will not work. One of these old formulas emphasizes group composition-find out what everyone's personal style and competence is and fit the parts together. The most obvious limitation to this formula is that the changing nature of complex tasks makes it difficult to decide ahead of time what personal style and competency set to measure. (amy edmondson, teaming)
 
 Amy Edmondson uses _teaming_ to shift attention from the structure of a team to the activity of working together: coordinating, sharing knowledge, and learning with the people needed for the task, even when they don’t normally work together. 
 
@@ -1778,7 +1778,7 @@ See also [framing the work as learning experiments](#how-to-fail).
 
 _Bite-sized learnings from designing tools and workflows for game developers._
 
-> “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
+> You’ve got to start with the customer experience and work back toward the technology - not the other way around. (Steve Jobs, some keynote)
 
 #### understanding the users
 
@@ -2232,7 +2232,7 @@ _Not a complete list, but a map of what matters to us as human beings._
 
 ### emergent facilitation
 
-*change begins in a shift in narrative*
+> change begins in a shift in narrative (peter block, community: the structure of belonging)
 
 Emergent facilitation is about helping a group discover its own direction, rather than guiding it towards a predetermined answer, letting solutions emerge organically.
 #### helping groups discover their own answers
@@ -2421,7 +2421,7 @@ brene brown, dare to lead
 > 
 > Most of us avoid clarity because we tell ourselves that we're being kind, when what we're actually doing is being unkind and unfair. Feeding people half-truths or bullshit to make them feel better - which is almost always about making ourselves feel more comfortable - is unkind. 
 > 
-> Not getting clear with a colleague about your expectations because it feels too hard, yet holding them accountable or blaming them for not delivering is unkind. 
+> Not getting clear with a colleague about your expectations because it feels too hard, yet holding them accountable or blaming them for not delivering is unkind. (brene brown, dare to lead)
 
 An observation, a concern, or a sense that something isn’t working can open a conversation. The person raising it doesn’t need all the details or a ready-made solution.
 
@@ -2764,7 +2764,7 @@ amy edmondson, the fearless organization
 
 ### people are doing the best they can with what they have
 
-> Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. 
+> Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
 
 We see what someone produced, but rarely everything they had to navigate to produce it. Differences in performance don't necessarily reflect differences in ability or motivation.
 
@@ -2863,7 +2863,7 @@ kim nordström, up down up
 
 ### motivation
 
-> _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ 
+> _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ (simon sinek, start with why)
 
 
 "Motivating the team" is often described as something a leader does to people. But instead, when people seem unmotivated, it's worth getting curious about their experience of the work before concluding that they lack motivation.
@@ -2886,15 +2886,17 @@ Intrinsic motivation depends not only on the nature of the work itself, but also
 
 #### autonomy and agency
 
-> It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel.
-> 
-> Put simply: less control, more stress.
+> It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel. Put simply: less control, more stress.
 
 There's a difference between being given a problem to solve and a series of instructions to follow. In creative work, figuring out the approach is often one of the most satisfying parts.
 
 Autonomy doesn't mean being left alone. Clear goals, useful constraints, information and support can give us more meaningful control over our work.
 
 Equally important is a **sense of agency**: feeling that our actions can make a difference beyond our immediate work.
+
+> “I want people who are disgruntled because they have a better way of doing things and they are having trouble having an avenue,” Brad told me. “Racing cars that are just spinning their wheels in a garage rather than racing.” (adam grant, think again)
+
+Sometimes frustration comes not from a lack of motivation, but from having motivation and nowhere useful to direct it.
 
 When people repeatedly find that their efforts make little difference, they may learn that taking initiative isn't worthwhile (i.e. learned helplessness). What appears to be a lack of motivation may instead be a diminished sense of agency.
 
@@ -2913,15 +2915,16 @@ Meaning doesn't require an ambitious company mission. Making a colleague's work 
 
 #### a sense of purpose
 
-> _"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."_
 
-Understanding *why* we're doing something helps us make decisions when instructions run out or circumstances change.
+> With a why clearly stated in an organization, anyone within the organization can make a decision as clearly and as accurately as the founder. (Simon Sinek, Start with Why)
 
-But communicating a purpose isn't the same as giving people a sense of purpose. People may understand the vision perfectly well without seeing how their work contributes to it.
+Understanding why we're doing something helps us make decisions when instructions run out or circumstances change. Rules and processes can't anticipate every situation, but a clear purpose gives people something to check their judgment against: *does this move us towards what we're trying to achieve?*
 
-Being able to connect everyday decisions to a meaningful outcome is more useful than being periodically reminded of a mission statement.
+But communicating a purpose isn't the same as giving people a sense of purpose. People may understand the vision perfectly well without seeing how their own work contributes to it.
 
+Sinek tells the story of two stonemasons building the same wall in the same heat with the same heavy stones. Asked about their work, one describes the wall. The other says, *"I'm building a cathedral."* Their work is identical; only one of them can see what it's for.
 
+A sense of purpose comes less from hearing the mission statement than from being able to connect everyday decisions to a meaningful outcome.
 #### recognition is more than praise
 
 Recognition doesn't have to take the form of praise. Taking an interest in someone's thinking, asking about something they've learned, or building on their ideas also communicates that their contribution matters.

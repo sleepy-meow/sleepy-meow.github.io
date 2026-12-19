@@ -5,10 +5,15 @@
 <style>
 *{box-sizing:border-box}body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#15161a;color:#eeeef2;font:14px/1.45 system-ui,sans-serif}
 header{padding:12px 20px 10px;border-bottom:1px solid #44454c}section,nav,button,aside{display:flex;align-items:center;gap:6px}
-section{justify-content:space-between;gap:12px;flex-wrap:wrap}nav{overflow:auto;scrollbar-width:thin}button,select{font:inherit;color:inherit;background:transparent;border:1px solid #404047;border-radius:8px;padding:8px 11px;cursor:pointer;white-space:nowrap}select{color-scheme:dark;background:#202126}
+section{justify-content:space-between;gap:12px;flex-wrap:wrap}nav{min-width:0;max-width:100%;overflow:auto;scrollbar-width:thin}button,select{font:inherit;color:inherit;background:transparent;border:1px solid #404047;border-radius:8px;padding:8px 11px;cursor:pointer;white-space:nowrap}select{color-scheme:dark;background:#202126}
 button:hover,select:hover{border-color:#9696a0}button[aria-pressed=true]{background:#33343c;color:white;border-color:#aaaab4}i{height:16px;width:16px;border:1px solid #ffffff50;border-radius:50%;background:linear-gradient(115deg,var(--paper) 50%,var(--ink) 50%);margin-right:3px}
 aside{margin-top:8px;font-size:13px;color:#b8b8c2;justify-content:space-between;flex-wrap:wrap}strong{font-weight:600}iframe{flex:1;min-height:0;width:100%;border:0}
+@media(min-width:901px) and (max-width:1450px){button,select{padding:7px 8px}nav{gap:4px}section{gap:8px}header{padding-inline:12px}}
 @media(max-width:900px){header{padding:8px 10px}section{gap:7px}nav{width:100%;order:3}aside{font-size:12px}aside span:last-child{display:none}select{max-width:60vw}button,select{padding:6px 9px}}
+#palettes:not([hidden]){display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#palettes button{padding:3px 9px;border-radius:6px}
+#palettes i{background:linear-gradient(115deg,var(--paper) 42%,var(--ink) 42% 72%,var(--detail) 72%)}
+#caption[hidden]{display:none}
 </style></head>
 <body>
 <header><section><strong>Reading styles</strong><nav aria-label="Styles"></nav>
@@ -20,58 +25,132 @@ aside{margin-top:8px;font-size:13px;color:#b8b8c2;justify-content:space-between;
 <option value="designing-for-information-flow">Long article</option>
 <option value="feedback-checklists">Checklist</option>
 </select></section>
-<aside><span id="caption" aria-live="polite"></span><span>Use ← → to switch styles</span></aside></header>
-<iframe title="learnings.team reading preview" src="../index.html"></iframe>
+<aside><div id="palettes" role="group" aria-label="Field notes colours" hidden>Palette</div><span id="caption" aria-live="polite"></span><label hidden style="cursor:pointer;color:#eee"><input type="checkbox" id="original-fonts" style="vertical-align:middle;accent-color:#92cfc3"> Original site fonts</label><span>Use ← → to switch styles</span></aside></header>
+<iframe title="learnings.team reading preview" src="../index.html?v=shell-italic"></iframe>
 <script>
 const themes=[
- ['Current','#191a21 #b8b3e8','Midnight & Lavender · Nunito titles, Source Sans 3 headings and Inter body text.'],
+ ['Current','#18262c #96dfd4','Field Notes · Shell'],
  ['Field notes','#182521 #a2dac5','A personal notebook · Warm handwritten details mark first-hand stories. Mint links connect related ideas.',
  '182521 121e1b 23352f 395047 e9f1e9 c5d4cb a0b8ad a2dac5 d7f6e8 c2d3bb eac19c e0ebe2 2b493f',
  'Nunito','Source Sans 3'],
  ['Reading room','#f6f1e7 #236762','A collection of essays · Book-style paragraphs, quiet teal links and clay-coloured titles.',
  'f6f1e7 eee8dd eae4d7 cfc6b6 382d26 433d36 706457 236762 144944 725542 325e59 342e29 d5e4d8',
- 'Lora','Source Sans 3'],
+ 'Lora','Source Sans 3','light'],
+ ['Reading room dark','#22211e #92cfc3','Current layout and page titles · Reading Room Dark colours only.',
+ '22211e 1b1b19 2d2c27 49473e f4ebdb dcd4c6 b3ac9f 92cfc3 b9eee1 e0b69a a6cfc3 f1e7d6 344c46',
+ 'Nunito','Source Sans 3','dark'],
  ['Workshop','#142231 #91cdfb','A practical handbook · Clear section rules, compact tables and amber markers for things to try.',
  '142231 101a27 1b3045 334b60 e6f0fa c1d1df 9bb3c8 91cdfb d5ecff b5c9da f2c880 e1ebf5 254562',
  'Space Grotesk','Space Grotesk'],
  ['Dusk','#261f2a #e7b5cf','A reflective journal · Soft plum, rose links and a rounded serif for titles and quotations.',
  '261f2a 201a24 332938 503f52 f3e6ee d6c9d4 b7a4b7 e7b5cf f9dfef e2c2b1 c1bddf f1dde7 49344b',
- 'Fraunces','Nunito']
+ 'Fraunces','Nunito'],
+ ['Linen','#fbf6eb #964429','Oat paper, rust links and olive ink · A personal collection of essays with a practical reading list.',
+ 'fbf6eb eee9d9 f4eddd d7cbb4 393924 494438 655f50 964429 692814 535937 8a462c 37382a e0dcc3',
+ 'Fraunces','Fraunces','light'],
+ ['Estuary','#f7f5eb #22655f','Sea glass, sand and deep teal · A quiet field guide with a marker for each starting point.',
+ 'f7f5eb e1eae2 e7efe6 c5d4cb 233f3d 394b47 50665e 17645e 0b433e 305c55 a04d2c 233f3d caded2',
+ 'Nunito','Nunito','light'],
+ ['Ember','#27211f #ffbd8e','Walnut, apricot and pale sage · A darker reading space for reflective pieces and personal stories.',
+ '27211f 211c1b 332c27 52453b f6e9d8 d9cbbf b6a899 ffbd8e ffdfbf c1d1b3 eab088 f1e4d3 503b30',
+ 'Lora','Lora','dark']
 ];
 const frame=document.querySelector('iframe'),nav=document.querySelector('nav'),pages=document.querySelector('select');
 const keys='bg sidebar panel border heading text muted accent accent-hover quote story emph nav-active'.split(' ');
-let chosen=Math.max(0,themes.findIndex(t=>t[0].toLowerCase().replace(' ','-')===(location.hash.slice(1)||'field-notes'))),style,doc,win;
+const fieldPalettes={
+ Original:themes.find(t=>t[0]==='Field notes')[3],
+ Walnut:'22211e 1b1b19 2d2c27 49473e f4ebdb dcd4c6 b3ac9f 92cfc3 b9eee1 e0b69a e7aa85 f1e7d6 344c46',
+ Fern:'21271e 191f17 2c3527 485340 f2f0db d6dac5 aeb79d ebd18b ffeab4 bed4a6 f3b28a e9edd6 464932',
+ Heather:'2b232b 221c23 392e37 564451 f6e9e9 e1cfd4 bfa9b3 f4b5ac ffdbd1 d3bfdc f0cf96 f1e2e7 593b43',
+ Clay:'30231f 251c19 3e2e28 60463b f8eade e7d3c4 c6aa98 d3dca0 f1f4c8 f2b798 f6cf8f f6e5d6 494932',
+ Tidepool:'18262c 121e24 23343b 394e55 e7f1ee c8d9dc a0b8bf f3bc91 ffdfbb a1d6cd f2cd93 e1edeb 49403c',
+ Fjord:'101f2d 0c1824 1a3041 324e61 e8f2f7 c6d7e3 9eb8ca ffc59b ffe2c9 9ed6de f2d4aa e1edf4 364350',
+ Lagoon:'112b2c 0d2123 1c3b3b 365856 e9f4ed c9dfda 9ebeb8 ffaa93 ffd4bf a2e2c7 f5c293 e4f2e9 44423a',
+ Driftwood:'232b2e 1b2225 303b3e 465659 f4efe5 dedbd2 b8bfbb efc585 ffe3b5 a8d4cd eab499 f1eae0 4d4438',
+ Shell:'18262c 121e24 23343b 394e55 e7f1ee c8d9dc a0b8bf 96dfd4 c9fff4 f3bc91 f2cd93 e1edeb 284e50'
+};
+const palettes=document.querySelector('#palettes');
+const [initialStyle,initialPalette]=location.hash.slice(1).split('/');
+let fieldChoice='Original';
+for(const [name,value] of Object.entries(fieldPalettes)){
+ if(name.toLowerCase()===initialPalette)fieldChoice=name;
+ const colors=value.split(' '),button=document.createElement('button'),dot=document.createElement('i');
+ for(const [key,index] of [['paper',0],['ink',7],['detail',9]])dot.style.setProperty('--'+key,'#'+colors[index]);
+ if(name==='Tidepool')button.style.marginLeft='12px';
+ button.append(dot,name);
+ button.onclick=()=>{fieldChoice=name;apply(chosen)};
+ palettes.append(button);
+}
+const originalFonts=document.querySelector('#original-fonts');
+originalFonts.checked=location.hash.endsWith('-sans');
+originalFonts.onchange=()=>apply(chosen);
+let chosen=Math.max(0,themes.findIndex(t=>t[0].toLowerCase().replaceAll(' ','-')===(initialStyle.replace(/-sans$/,'')||'field-notes'))),style,doc,win;
+function scheme(i){return themes[i][6] || 'dark'}
+const organic={
+ Linen:`
+ .md .welcome>blockquote:first-of-type{padding:0 0 0 24px;border-left:3px solid var(--story);font:italic 22px/1.48 Fraunces,Georgia,serif}
+ #content .welcome .callout[data-callout]{background:none;border:0;border-top:1px solid var(--border);border-radius:0;padding:22px 0}
+ .welcome .callout-body p+p{border-bottom:1px solid var(--border);padding-bottom:13px}
+ .welcome .callout-title svg{color:var(--story)}
+ `,
+ Estuary:`
+ .md .welcome>blockquote:first-of-type{font:italic 21px/1.5 Lora,Georgia,serif;text-align:center;border:0;padding:0}
+ .welcome>blockquote:first-of-type:after{content:"";display:block;width:75px;height:12px;margin:20px auto 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 75 12'%3E%3Cpath d='M1 6q6-7 12 0t12 0t12 0t12 0t12 0t12 0' fill='none' stroke='%23ae643d' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+ #content .welcome .callout[data-callout]{border:0;border-radius:26px 8px;padding:24px 28px}
+ .welcome .callout-body p+p{position:relative;padding-left:22px}
+ .welcome .callout-body p+p:before{content:"";position:absolute;left:0;top:8px;width:10px;height:10px;background:var(--story);border-radius:80% 10%}
+ .welcome .callout-title{font-weight:700}
+ `,
+ Ember:`
+ .md .welcome>blockquote:first-of-type{border:0;font:italic 21px/1.52 Lora,Georgia,serif;position:relative;padding:0 0 0 38px}
+ .welcome>blockquote:first-of-type:before{content:"“";font:62px/1 Georgia,serif;position:absolute;top:-7px;left:0;color:var(--accent)}
+ #content .welcome .callout[data-callout]{border-radius:14px;padding:22px 26px}
+ .welcome .callout-body p+p{padding-left:16px;border-left:2px solid var(--border)}
+ .welcome .callout-body p+p:has(a:is(:hover,:focus)){border-color:var(--accent)}
+ .welcome .callout-title svg{color:var(--quote)}
+ `
+};
 function css(i){
+ const darkRoom=themes[i][0]==='Reading room dark';
  const common='#scheme-toggle,#theme-panel{display:none!important}';
  if(!i)return common;
- const [name,,,palette,title,heading]=themes[i],colors=palette.split(' ');
- return common+`
- :root{color-scheme:${i===2?'light':'dark'}!important;
- ${keys.map((k,n)=>'--'+k+':#'+colors[n]+'!important').join(';')};
- --font-title:"${title}",sans-serif;--font-heading:"${heading}",sans-serif;
+ const [name,,,palette,title,heading]=themes[i],colors=(name==='Field notes'?fieldPalettes[fieldChoice]:palette).split(' ');
+ const paletteCss=common+`
+ :root{color-scheme:${scheme(i)}!important;
+ ${keys.map((k,n)=>darkRoom && k==='heading'?'--room-heading:#'+colors[n]:'--'+k+':#'+colors[n]+'!important').join(';')};
  --nav:var(--muted)!important;--nav-heading:var(--emph)!important;--nav-active-tx:var(--heading)!important;
  --nav-draft:var(--muted)!important;--nav-wip:var(--muted)!important;--faint:var(--muted)!important;
  --bg-soft:var(--panel)!important;--code-bg:var(--sidebar)!important;--starter-bg:var(--panel);--starter-border:var(--border);
  --comparison-cool:var(--accent);--control-border:color-mix(in srgb,var(--muted) 70%,var(--bg));--highlight:color-mix(in srgb,var(--accent) 23%,transparent)!important;
  --warning:var(--quote);--success:var(--accent);--danger:var(--story);--ring:color-mix(in srgb,var(--accent) 55%,transparent)!important}
+ `;
+ // Keep the site's --heading on page titles and inherit all layout and type rules.
+ if(name==='Field notes')return paletteCss;
+ if(darkRoom)return paletteCss+`
+ .md :is(h1,h2,h3,h4,h5,h6):not(.page-title){color:var(--room-heading)}
+ #content .welcome .callout[data-callout] .callout-title{color:var(--accent)}`;
+ return paletteCss+`
+ :root{ --font-title:"${originalFonts.checked && name.startsWith('Reading room')?'Nunito':title}",sans-serif;--font-heading:"${heading}",sans-serif;}
  .md .page-title{font-size:clamp(1.85rem,3.3vw,2.4rem)}
  .md blockquote .quote-credit{font-family:Inter,sans-serif}
  .md .callout{font:16px/1.58 Inter,sans-serif}
  .md .callout-title{font-size:18px}
  .md .welcome .callout-body p+p{margin:1em 0 0}
  .md a:hover{text-decoration-thickness:2px}
- `+[
- '',
- `.md .page-title{font-weight:700}
- .md .page-title:after{content:"";display:block;width:52px;height:3px;border-radius:60%;transform:rotate(-2deg);background:var(--story);margin-top:12px}
- .md blockquote.story{background:color-mix(in srgb,var(--story) 5%,var(--bg));border:0;border-radius:10px;padding:18px 22px}
- .md blockquote.story:before{content:"a personal note";font:400 23px/1.3 Kalam,cursive;color:var(--story);display:block;margin-bottom:10px}
- .md blockquote.story p{color:var(--text)}
- .md .welcome blockquote:first-child{font:400 22px/1.5 Kalam,cursive;color:var(--story);border:0;padding:0}
- .md .welcome blockquote:first-child :is(p,em){font-style:normal;color:inherit}
- .md .welcome .callout{border-radius:16px;padding:20px}
- .md .welcome .callout-body p+p{padding-top:12px;border-top:1px solid var(--border)}`,
- `#content{font:18px/1.68 Lora,Georgia,serif}
+ `+(organic[name] ? `
+ body.is-welcome main{padding-top:clamp(38px,7vh,80px)}
+ .welcome>p:first-child:has(+blockquote),.welcome>blockquote+p>br:first-child,.welcome>p:has(+.callout)>br:last-child{display:none}
+ .md .welcome>blockquote:first-of-type{margin:0 0 26px;text-wrap:balance}
+ #content{max-width:42rem;font:17px/1.65 Inter,sans-serif}
+ .brand{font-family:var(--font-title),Georgia,serif}
+ .folder>.folder-title{color:var(--quote)}
+ #content .welcome .callout[data-callout]{margin-top:30px;background:var(--panel);border-color:var(--border)}
+ #content .welcome .callout-title{font-size:23px;color:var(--heading)}
+ #content .welcome .callout a:not(.tag){color:var(--accent);text-underline-offset:3px}
+ #content .welcome .callout a:not(.tag):hover{color:var(--accent-hover)}
+ .md .welcome .callout-body p+p{margin-top:14px}
+ ${organic[name]}` : {
+ 'Reading room':`#content{font:18px/1.68 ${originalFonts.checked?'Inter,sans-serif':'Lora,Georgia,serif'}}
  .md .page-title{color:#87452e}
  .md .page-title,.md .welcome blockquote:first-child{border-bottom:1px solid var(--border);padding-bottom:22px}
  .md .welcome blockquote:first-child{text-align:center;border-left:0;padding-left:0;font-size:1.15em}
@@ -86,7 +165,7 @@ function css(i){
  .md .callout a:not(.tag):hover{color:var(--accent-hover)}
  .md .story{font:17px/1.65 Inter,sans-serif}
  .brand-icon{filter:brightness(.25)}`,
- `.md h1:not(.page-title){border-top:1px solid var(--border);padding-top:18px}
+ Workshop:`.md h1:not(.page-title){border-top:1px solid var(--border);padding-top:18px}
  .md .page-title{font-weight:700;letter-spacing:-.02em}
  .md .callout{border-radius:4px}
  :root .md .callout[data-callout=tip]{border-left:3px solid var(--story)!important}
@@ -97,24 +176,33 @@ function css(i){
  .md .welcome .callout-body p:first-child{grid-column:1/-1}
  .md .welcome .callout-body p+p{padding-top:12px;border-top:1px solid var(--border);margin:0}
  @media(max-width:620px){.md .welcome .callout-body{display:block}.md .welcome .callout-body p+p{margin-top:16px}}`,
- `.md blockquote:not(.story){font:italic 400 19px/1.55 Fraunces,Georgia,serif;border:0!important;padding:0 10px 0 22px;position:relative}
+ Dusk:`.md blockquote:not(.story){font:italic 400 19px/1.55 Fraunces,Georgia,serif;border:0!important;padding:0 10px 0 22px;position:relative}
  .md .welcome blockquote:first-child{padding-left:0}.md .welcome blockquote:first-child:before{display:none}.md blockquote:not(.story):before{content:"“";position:absolute;left:-4px;top:-7px;color:var(--accent);font:40px Fraunces,Georgia,serif}
  .md .page-title{letter-spacing:-.015em}
  .md .callout{border-radius:14px}
  .md .welcome .callout-body p+p{border-left:2px solid var(--border);padding-left:14px}
  .md .welcome .callout-body p+p:hover{border-color:var(--accent)}
  .md .story{border-radius:8px;padding:14px 18px;background:var(--panel)}`
- ][i]
+ }[name])
 }
 function apply(i){
- chosen=i;history.replaceState(null,'','#'+themes[i][0].toLowerCase().replace(' ','-'));
- document.querySelector('#caption').textContent=themes[i][2];
+ const field=themes[i][0]==='Field notes';
+ palettes.hidden=!field;
+ document.querySelector('#caption').hidden=field;
+ for(const button of palettes.children)button.setAttribute('aria-pressed',button.textContent===fieldChoice);
+ const variant=field && fieldChoice!=='Original'?'/'+fieldChoice.toLowerCase():'';
+ const readingRoom=themes[i][0]==='Reading room';
+ originalFonts.parentElement.hidden=!readingRoom;
+ const sans=readingRoom && originalFonts.checked;
+ chosen=i;history.replaceState(null,'','#'+themes[i][0].toLowerCase().replaceAll(' ','-')+(sans?'-sans':variant));
+ document.querySelector('#caption').textContent=sans?'Nunito titles, Source Sans 3 headings and Inter body text.':themes[i][2];
  [...nav.children].forEach((el,k)=>el.setAttribute('aria-pressed',i===k));
  nav.children[i].scrollIntoView({block:'nearest',inline:'nearest'});
  if(!style)return;
  const anchor=[...doc.querySelectorAll('main p,main h1,main h2,main table,main .callout')].find(e=>e.getBoundingClientRect().bottom>12);
  const y=anchor?.getBoundingClientRect().top,scrolled=win.scrollY>5;
- doc.documentElement.dataset.theme=i===2?'light':'dark';
+ doc.documentElement.dataset.theme=scheme(i);
+ doc.getElementById('field-notes').disabled=i!==0 && !field;
  style.textContent=css(i);
  if(anchor&&scrolled)win.scrollBy(0,anchor.getBoundingClientRect().top-y);
 }
@@ -139,7 +227,7 @@ pages.onchange=jump;
 frame.addEventListener('load',()=>{
  doc=frame.contentDocument;win=frame.contentWindow;
  const link=doc.createElement('link');link.rel='stylesheet';
- link.href='https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,400&family=Kalam&family=Lora:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap';
+ link.href='https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap';
  doc.head.append(link);style=doc.createElement('style');doc.head.append(style);
  doc.addEventListener('keydown',keysChange);apply(chosen);
  function sync(){

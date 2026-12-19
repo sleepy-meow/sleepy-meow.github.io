@@ -26,58 +26,58 @@
      Nunito for page titles, Source Sans 3 for section headings. -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Nunito:wght@700&family=Source+Sans+3:wght@500;600&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Kalam&family=Nunito:wght@700&family=Source+Sans+3:wght@500;600&display=swap" />
 
 <style>
   /* ───────────────────────────────────────────────────────
-     Midnight & Lavender with muted quotes and cool emphasis.
+     Field Notes · Shell.
      Dark is the default; light follows the OS
      preference. Every colour in the page comes from a token
      here - there is no bare hex below this block.
      ────────────────────────────────────────────────────── */
   :root {
     /* surfaces, darkest → lightest */
-    --bg:             #191a21;  /* page background            */
-    --sidebar:        #14151b;  /* nav background             */
-    --bg-soft:        #292938;  /* table header               */
-    --code-bg:        #20212c;  /* code                       */
-    --panel:          #242630;  /* inputs, hover              */
-    --border:         #343641;  /* dividing lines             */
-    --success:        #a9cdc4;
-    --danger:         #e5a5b4;
+    --bg:             #18262c;  /* page background            */
+    --sidebar:        #121e24;  /* nav background             */
+    --bg-soft:        var(--panel);  /* table header               */
+    --code-bg:        var(--sidebar);  /* code                       */
+    --panel:          #23343b;  /* inputs, hover              */
+    --border:         #394e55;  /* dividing lines             */
+    --success:        var(--accent);
+    --danger:         var(--story);
     --comparison-neutral: var(--emph);
-    --comparison-cool: #b8b3e8;
-    --starter-bg:     #232532;
-    --starter-border: #383b4d;
-    --control-border: #73758c;
+    --comparison-cool: var(--accent);
+    --starter-bg:     var(--panel);
+    --starter-border: var(--border);
+    --control-border: color-mix(in srgb, var(--muted) 70%, var(--bg));
 
     /* text, brightest → faintest */
-    --heading:        #e5e3ed;  /* h1–h6 + the page title     */
-    --text:           #bebfcc;  /* body                       */
-    --muted:          #9999ac;  /* secondary                  */
-    --faint:          #8c8da3;  /* tertiary                   */
+    --heading:        #e7f1ee;  /* h1–h6 + the page title     */
+    --text:           #c8d9dc;  /* body                       */
+    --muted:          #a0b8bf;  /* secondary                  */
+    --faint:          var(--muted);  /* tertiary                   */
 
     /* accents */
-    --accent:         #bab1ff;  /* links                      */
-    --accent-hover:   #e2deff;
-    --ring:           rgba(184, 179, 232, .52);  /* focus ring */
-    --quote:          #b9b6d2;  /* soft lavender grey         */
-    --warning:        #d2ad83;
-    --story:          #adbbd4;  /* "> story" quotes            */
-    --emph:           #d9d8e6;  /* **bold** and *italic*      */
-    --orange:         #d9d8e6;  /* **bold** inside a fence    */
-    --highlight:      rgba(168, 153, 244, .21);
+    --accent:         #96dfd4;  /* links                      */
+    --accent-hover:   #c9fff4;
+    --ring:           color-mix(in srgb, var(--accent) 55%, transparent);  /* focus ring */
+    --quote:          #f3bc91;  /* peach                      */
+    --warning:        var(--quote);
+    --story:          #f2cd93;  /* "> story" quotes            */
+    --emph:           #e1edeb;  /* **bold** and *italic*      */
+    --orange:         var(--emph);  /* **bold** inside a fence    */
+    --highlight:      color-mix(in srgb, var(--accent) 23%, transparent);
 
 
     /* sidebar chrome */
-    --nav:            #9999ac;  /* idle nav link              */
-    --nav-heading:    #b2afc8;  /* folder titles, WIP toggle  */
-    --nav-draft:      #89899f;  /* "?" drafts                 */
-    --nav-wip:        #9999ac;  /* WIP toggle label           */
-    --nav-active:     #3b3858;  /* selected item background   */
-    --nav-active-dim: #29283c;  /* selected "?" draft         */
-    --nav-active-tx:  #ddd9ff;  /* selected item text         */
-    --nav-active-tx-dim: #b8b5d1;
+    --nav:            var(--muted);  /* idle nav link              */
+    --nav-heading:    var(--emph);  /* folder titles, WIP toggle  */
+    --nav-draft:      var(--muted);  /* "?" drafts                 */
+    --nav-wip:        var(--muted);  /* WIP toggle label           */
+    --nav-active:     #284e50;  /* selected item background   */
+    --nav-active-dim: var(--panel);  /* selected "?" draft         */
+    --nav-active-tx:  var(--heading);  /* selected item text         */
+    --nav-active-tx-dim: var(--muted);
 
     --radius:         8px;
     --radius-s:       4px;
@@ -97,6 +97,13 @@
   /* Light palette. The toggle (or the OS, when nothing was chosen) stamps
      data-theme on <html> before the first paint. */
   :root[data-theme="light"] {
+      --success: #a9cdc4;
+      --danger: #e5a5b4;
+      --comparison-cool: #b8b3e8;
+      --starter-bg: #232532;
+      --starter-border: #383b4d;
+      --control-border: #73758c;
+      --warning: #d2ad83;
       --bg:             #fdfcff;
       --sidebar:        #f4f1fa;
       --bg-soft:        #f4f1fa;
@@ -553,7 +560,7 @@
     color: color-mix(in srgb, var(--tone) 75%, var(--heading));
   }
   :root:not([data-theme="light"]) .md .callout-title .dim-paren { color: var(--muted); }
-  /* Keep the starter list neutral so its links carry the lavender accent. */
+  /* Keep the starter list neutral so its links carry the seafoam accent. */
   :root:not([data-theme="light"]) .welcome .callout[data-callout="tip"] {
     background: var(--starter-bg);
     border-color: var(--starter-border);
@@ -576,6 +583,14 @@
     border-left: 2px solid var(--quote);
     color: var(--quote); font-style: italic;
   }
+  .md q,
+  .md .callout:is([data-callout="quote"], [data-callout="cite"]) > .callout-body {
+    font-style: italic;
+  }
+  /* Only "> ?" keeps the theme's quote accent. */
+  .md blockquote:not(.accent-quote, .story) {
+    --quote: color-mix(in srgb, var(--text) 70%, var(--muted));
+  }
   /* Inner paragraphs inherit the quote colour and don't add big vertical gaps. */
   .md blockquote p, .md blockquote li,
   .md blockquote strong, .md blockquote em { color: var(--quote); }
@@ -584,12 +599,13 @@
   /* "(author, book)" trailing a quote sits a shade back from the quote. */
   .md blockquote .dim-paren { color: var(--muted); }
   /* A quote whose first line is "story" (see markStories): its own colour. */
-  .md blockquote.story { border-left-color: var(--story); font-style: normal; }
+  .md blockquote.story { border-left-color: var(--story); }
   .md blockquote .quote-credit {
-    display: block; margin-top: .5rem; color: var(--muted);
+    margin-top: .5rem;
+    display: block; color: var(--muted);
     font-size: .9375rem; line-height: 1.45; font-style: normal;
   }
-  .md blockquote .quote-credit em { color: inherit; }
+  .md blockquote .quote-credit em { color: inherit; font-style: inherit; }
   .md blockquote.story :is(p, li, strong, em) { color: var(--story); }
   :root:not([data-theme="light"]) .md blockquote:not(.story) {
     border-left-color: color-mix(in srgb, var(--quote) 55%, var(--bg));
@@ -932,6 +948,34 @@
   .tp-mono .tp-track { margin-top: 8px; transition: opacity .14s; }
   .tp-mono[data-on="0"] .tp-track { opacity: .4; }
   .tp-mono .tp-note { margin-top: 8px; }
+</style>
+<style id="field-notes">
+  /* Field Notes typography and spacing for dark mode. */
+  :where(:root:not([data-theme="light"])) {
+    & .md .page-title { font-size: clamp(1.85rem, 3.3vw, 2.4rem); font-weight: 700; }
+    & .md .page-title::after {
+      content: ""; display: block; width: 52px; height: 3px; margin-top: 12px;
+      border-radius: 60%; transform: rotate(-2deg); background: var(--story);
+    }
+    & .md blockquote .quote-credit { font-family: Inter, sans-serif; }
+    & .md blockquote.story {
+      font-size: 1rem;
+      background: color-mix(in srgb, var(--story) 5%, var(--bg));
+      border: 0; border-radius: 10px; padding: 18px 22px;
+    }
+    & .md blockquote.story p { color: color-mix(in srgb, var(--text) 15%, var(--muted)); }
+    & .md .welcome blockquote:first-child {
+      font: italic 400 22px/1.5 Kalam, cursive; color: var(--quote); border: 0; padding: 0;
+    }
+    & .md .welcome blockquote:first-child :is(p, em) { color: inherit; }
+    & .md .callout { font: 16px/1.58 Inter, sans-serif; }
+    & .md .callout-title { font-size: 18px; }
+    & .md .welcome .callout { border-radius: 16px; padding: 20px; }
+    & .md .welcome .callout-body p+p {
+      margin: 1em 0 0; padding-top: 12px; border-top: 1px solid var(--border);
+    }
+    & .md a:hover { text-decoration-thickness: 2px; }
+  }
 </style>
 <script>
 /* ── Theme control panel ────────────────────────────────────────────────
@@ -1923,7 +1967,12 @@ marked.use({ extensions: [
 // Quotes carry their source in "(author, book)" - dim it like a callout
 // subtitle. Callouts are their own token type, so they're untouched here.
 marked.use({ renderer: {
-  blockquote(quote) { return '<blockquote>' + dimParens(quote) + '</blockquote>\n'; }
+  blockquote(quote) {
+    // Marked wraps the first line in a paragraph. Strip only its opening marker.
+    const body = quote.replace(/^<p>\?[ \t]*/, '<p>');
+    const start = body === quote ? '<blockquote>' : '<blockquote class="accent-quote">';
+    return start + dimParens(body) + '</blockquote>\n';
+  }
 } });
 
 // Strip Obsidian comments: %%inline or multi-line%%, and an unclosed %%

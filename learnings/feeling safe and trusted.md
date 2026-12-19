@@ -83,6 +83,7 @@ When people feel comfortable sharing uncertainties, mistakes and concerns, we ha
 A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan. Identifying shortcomings early gives us more opportunities to prevent larger failures or reduce their impact.
 
 ## the illusion of alignment
+> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
 
 Low psychological safety is difficult to recognize because some of its symptoms can be mistaken for signs of a healthy organization.
 
@@ -101,8 +102,6 @@ This becomes self-reinforcing: the less safe people feel speaking up, the less e
 _Establishing genuine alignment requires making it safe to express where we aren't aligned._
 
 ## when things get better, they might initially look worse
-
-> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
 
 As psychological safety improves, we may initially become aware of more problems rather than fewer. More mistakes are acknowledged, disagreements become visible, and previously avoided issues are discussed.
 

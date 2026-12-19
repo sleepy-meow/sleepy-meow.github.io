@@ -1,6 +1,6 @@
 Psychological safety isn't something we can declare into existence.
 
-> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up.
+> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up. (amy edmondson, the fearless organization)
 
 # the unwritten rules of speaking up
 

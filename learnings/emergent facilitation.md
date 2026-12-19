@@ -1,4 +1,4 @@
-*change begins in a shift in narrative*
+> change begins in a shift in narrative (peter block, community: the structure of belonging)
 
 Emergent facilitation is about helping a group discover its own direction, rather than guiding it towards a predetermined answer, letting solutions emerge organically.
 # helping groups discover their own answers

@@ -2,12 +2,14 @@
 
 <!-- learnings/landing page.md -->
 
-> *"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."*
+.
+> *If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
 
 .
 A collection of ideas, learnings, and practical tools about *culture, collaboration, and what creative environments need to thrive*. 
-.
+
 The aim is to make useful knowledge easier to discover and put into practice, for anyone interested in improving how we work together.
+.
 
 > [!tip|wand] Some favourites to start with
 > The topics are interconnected, but there's no specific reading order. Pick something that resonates with you.
@@ -27,11 +29,9 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
 > **Cross-team collaboration:** the invisible glue between teams.
 > → [cross team connectors](#cross-team-connectors)
 
-.
 I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make some useful bits easier to find. -laura
 
 &It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
-.
 
 ---
 
@@ -82,12 +82,12 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
 
 ## why this exists
 
+> There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, leaders eat last)
+
 *"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
 
 
-It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to put them into practice.
-
-> There's an entire section in the bookstore called self-help, but there's no section called help others.
+It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
 
 Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
 
@@ -97,7 +97,7 @@ Of course, not everything can be learned from books alone. Reading about a diffi
 
 
 > story
-> A lot of the tech art job is about understanding what's getting in the way of people doing their best work.
+> A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
 > 
 > Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
 >
@@ -529,13 +529,14 @@ But courage is shaped by what happens next. How we respond to someone else's cou
 
 Courage doesn't necessarily involve doing anything particularly dramatic. Much of it happens in small, ordinary moments.
 
-- sharing an unfinished idea or asking for help
-- admitting a mistake or acknowledging our limitations
-- questioning something everyone else seems to agree on
-- listening to uncomfortable feedback and being willing to change our minds
-- standing up for someone who isn't in the room
-- having a difficult conversation or setting a boundary
-- telling someone they've hurt us
+> [!TIP|flame]- what everyday courage can look like
+>- sharing an unfinished idea or asking for help
+>- admitting a mistake or acknowledging our limitations
+>- questioning something everyone else seems to agree on
+>- listening to uncomfortable feedback and being willing to change our minds
+>- standing up for someone who isn't in the room
+>- having a difficult conversation or setting a boundary
+>- telling someone they've hurt us
 
 What's ordinary to one person may require considerable courage from another. The risks depend on our circumstances, previous experiences, relationships and the amount of influence we have.
 
@@ -615,51 +616,50 @@ An organization that encourages people to speak up also needs to develop its own
 ##### creating the conditions
 Institutional courage requires structures that enable an organization to question its own decisions and practices, even when doing so is uncomfortable.
 
-Some things that help:
-- Providing ways for concerns to reach people beyond the immediate hierarchy.
-- Creating opportunities to challenge established organizational assumptions and decisions.
-- Applying accountability consistently, regardless of someone's position or status.
-- Making it possible to revisit decisions when new evidence emerges.
-- Allocating time and resources to investigate problems and address their underlying causes.
-This requires not only people who are willing to speak up, but an organization capable of acting on what they reveal.
+
+> [!TIP|flame]- How organizations can practise institutional courage
+>
+>- Providing ways for concerns to reach people beyond the immediate hierarchy.
+>- Creating opportunities to challenge established organizational assumptions and decisions.
+>- Applying accountability consistently, regardless of someone's position or status.
+>- Making it possible to revisit decisions when new evidence emerges.
+>- Allocating time and resources to investigate problems and address their underlying causes.
 
 ##### rebuilding trust
 
-Trust develops through our experiences of what we can expect from each other.
+Trust develops through experience. When it's damaged, explaining our intentions or promising to do things differently is rarely enough.
 
-When experiences have undermined that trust, rebuilding it often takes more than explaining our intentions or expressing a commitment to doing things differently.
+People need new experiences that give them reason to update their expectations.
 
-It requires new experiences that give people reason to update their expectations.
+**The goal isn't to convince people to trust us again, but to create conditions in which trusting us makes sense.**
 
-The goal isn't to convince people to trust us again, but to create conditions in which trusting us makes sense.
-
-###### what meaningful repair can involve
-
-**Addressing ongoing difficulties**
-addressing the behaviours or conditions that are still contributing to the problem.
-
-**Understanding different experiences**
-seeking different perspectives and being willing to revisit our own interpretations.
-
-**Acknowledging the impact**
-recognizing not only how someone feels, but what contributed to their experience.
-
-**Taking responsibility**
-understanding people's intentions and limitations without overlooking the consequences.
-
-**Addressing the consequences**
-Considering what can still be improved for those affected, rather than focusing exclusively on preventing similar situations in the future.
-
-**Learning from what happened**
-understanding what made the situation possible and what could prevent it from recurring.
-
-**Making changes visible**
-reducing uncertainty about what people can expect going forward.
-
-**following up**
-finding out whether the changes have actually helped.
-
-Acknowledgment without change leaves the future uncertain. Change without acknowledgment can leave people wondering whether what happened was ever understood.
+> [!TIP|flame]- what meaningful repair can involve
+>
+>**Addressing ongoing difficulties**
+>addressing the behaviours or conditions that are still contributing to the problem.
+>
+>**Understanding different experiences**
+>seeking different perspectives and being willing to revisit our own interpretations.
+>
+>**Acknowledging the impact**
+>recognizing not only how someone feels, but what contributed to their experience.
+>
+>**Taking responsibility**
+>understanding people's intentions and limitations without overlooking the consequences.
+>
+>**Addressing the consequences**
+>Considering what can still be improved for those affected, rather than focusing exclusively on preventing similar situations in the future.
+>
+>**Learning from what happened**
+>understanding what made the situation possible and what could prevent it from recurring.
+>
+>**Making changes visible**
+>reducing uncertainty about what people can expect going forward.
+>
+>**following up**
+>finding out whether the changes have actually helped.
+>
+>Acknowledgment without change leaves the future uncertain. Change without acknowledgment can leave people wondering whether what happened was ever understood.
 
 ##### moving forward
 
@@ -731,7 +731,9 @@ It happens through connecting ideas, experiences, or concepts that don’t seem 
 
 > [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
-> *individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately*
+> Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
+
+Ideas evolve as people build on each other’s observations, make unexpected connections and discover possibilities that none of them might have considered independently.
 #### ideas need room to be unfinished
 
 _Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional lawnmower._
@@ -790,8 +792,10 @@ Creating the conditions for creativity is itself part of creative work. And unli
 
 
 quote sources:
+Mihaly Csikszentmihalyi - Creativity: Flow and the Psychology of Discovery and Invention
 simon sinek - start with why
-simon sinek
+reid hoffman, masters of scale
+
 stanley mcchrystal - team of teams
 adam grant, originals
 brene brown, braving the wilderness
@@ -2878,7 +2882,7 @@ People also need to be paid fairly. Finding meaning in one's work doesn't make u
 
 Relying too heavily on external rewards and pressure can undermine people's existing interest in the work.
 
-ntrinsic motivation isn't only about the nature of the work itself, but also about whether our ways of working allow people to experience what they find rewarding about it (see [designing for flow state](#developer-user-experience))
+Intrinsic motivation depends not only on the nature of the work itself, but also on whether our ways of working allow people to experience what they find rewarding about it. (see [designing for flow state](#developer-user-experience))
 
 #### autonomy and agency
 

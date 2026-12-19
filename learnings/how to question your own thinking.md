@@ -2,8 +2,8 @@ An explanation can make perfect sense to us and still be missing something impor
 
 # assumptions
 
-> [!quote] Assumptions is the mother of all fuckups.
-> (a principle from Paradox Interactive)
+> Assumptions is the mother of all fuckups.
+> (a principle, from Paradox Interactive)
 
 We need assumptions to make progress. The problem isn't making them, but forgetting that we've made them and beginning to treat them as facts.
 

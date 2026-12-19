@@ -152,7 +152,8 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 ![[Pasted image 20261203211720.png]]
 
-(todo: add something about fear can get in the way of articulating the concern clearly especially when you don't have all the information, and how much the words we choose matter during a conversation to signal that you are safe here) (maybe link empathy misses)
+> [!TODO]-
+> add something about fear can get in the way of articulating the concern clearly especially when you don't have all the information, and how much the words we choose matter during a conversation to signal that you are safe here) (maybe link empathy misses)
 
 %%
 # psychological safety on a larger scale

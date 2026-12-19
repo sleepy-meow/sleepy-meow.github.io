@@ -25,6 +25,8 @@ In a psychologically safe environment, much less energy goes into making these c
 
 > This kind of fear cannot be directly seen. Silence - when voice was possible - rarely announces itself!
 
+
+
 %%
 ## What a safe environment looks like
 Speaking up is received with appreciation and curiosity, and engaging in meaningful dialogue doesn't require profound courage or encouragement. There's plenty of debate, questions, admitting mistakes early, half-formed ideas and suggestions, challenging each others thinking, and disagreeing openly, and bad news travels up fast.
@@ -56,13 +58,11 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
 ## the other side of speaking up
-Feeling safe is not just about being able to speak up ourselves, but also being able to trust that others will speak up when something is wrong.
+Feeling safe isn't just about being able to speak up ourselves, but also trusting that others will tell us when something is wrong.
 
-This expectation goes both ways, but the responsibility isn't evenly distributed. Greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
+This goes both ways, but greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
 
-Discovering that concerns have been accumulating without our knowledge can undermine that trust, even when the silence was motivated by discomfort or conflict avoidance rather than ill intent.
-
-When we can no longer rely on others to communicate their concerns, it becomes harder to predict the interpersonal consequences of our actions, which can in turn erode psychological safety.
+Discovering that concerns have been accumulating without our knowledge can undermine that trust. Even when motivated by conflict avoidance rather than ill intent, silence can make the interpersonal consequences of our actions less predictable.
 %%
 A gap between stated values and everyday behaviour can also affect this. When people's lived experiences contradict those principles, it becomes harder to navigate what they can safely do or say.
 
@@ -79,23 +79,38 @@ The less psychologically safe an organization is, the less accurate a picture it
 When people feel comfortable sharing uncertainties, mistakes and concerns, we have a better chance of noticing problems while they're still relatively easy to solve.
 
 > The primary result of responding to failures in a negative way is that you don't hear about them.
-> 
-> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
 
 A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan.
 
 > ﻿﻿Early information about shortcomings can nearly always mitigate the size and impact of future, large-scale failure.
-# the things we can control
 
-> When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
+# the illusion of alignment
 
-![[Pasted image 20260908202757.png|356]]
+Low psychological safety can be surprisingly difficult to recognize from a leader's perspective, because it affects the very channels through which a leader learns about the state of the organization.
 
-Every organization faces two sets of dangers:
-- **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
-- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
+Some of its symptoms can even be mistaken for signs of a healthy organization.
 
-Fear doesn't vanish when there's nothing to fear inside, it just gets turned somewhere useful.
+| What we observe             | What might be happening                                                      |
+| --------------------------- | ---------------------------------------------------------------------------- |
+| Quick consensus             | People feel uncomfortable disagreeing.                                       |
+| Broad support for decisions | People with reservations keep them to themselves.                            |
+| Few concerns are raised     | People have learned that speaking up comes at a cost.                        |
+| Few mistakes are reported   | Mistakes are quietly corrected or concealed.                                 |
+| Positive feedback           | People filter what they communicate upwards.                                 |
+| Few requests for help       | People are afraid of appearing incompetent.                                  |
+| Smooth meetings             | Difficult conversations happen elsewhere.                                    |
+
+Other symptoms, such as a lack of initiative, reluctance to take ownership, excessive requests for approval, or a lack of creative ideas, may be mistaken for shortcomings of individual employees.
+
+When most people remain silent, those who do raise concerns may appear to be outliers rather than messengers of a more widely shared experience. Challenging the prevailing direction may even be interpreted as a lack of commitment or cooperation.
+
+This can become self-reinforcing: the less safe people feel speaking up, the less evidence leaders receive that something needs to change.
+
+What looks like alignment from a leader's perspective may, in practice, be people independently deciding that the cost of expressing disagreement outweighs the potential benefit.
+
+_Establishing genuine alignment requires making it safe to express where we aren't aligned._
+
+> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
 
 # Laziness vs. anxiety
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
@@ -110,6 +125,19 @@ Edmondson talks about four different zones:
 If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
 
 Before asking how we can get better performance out of someone, it's worth asking what is getting in the way.
+
+# the things we can control
+
+> When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
+
+![[Pasted image 20260908202757.png|356]]
+
+Every organization faces two sets of dangers:
+- **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
+- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
+
+Fear doesn't vanish when there's nothing to fear inside, it just gets turned somewhere useful.
+
 # the stakes for speaking up are not equal
 
 >  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing.

@@ -5,10 +5,11 @@
 
 # intrinsic vs extrinsic motivation
 
-- **Intrinsic motivation:** doing something because the activity itself is interesting, enjoyable, or satisfying.
-    
-- **Extrinsic motivation:** doing something for a separate outcome, such as pay, recognition, or avoiding negative consequences.
-    
+**Intrinsic motivation**
+doing something because the activity itself is interesting, enjoyable, or satisfying.
+
+**Extrinsic motivation**
+doing something for a separate outcome, such as pay, recognition, or avoiding negative consequences.
 
 Not all extrinsic motivation is about rewards and punishment. We may willingly do something we don't enjoy because we care about what it accomplishes.
 
@@ -16,16 +17,21 @@ People also need to be paid fairly. Finding meaning in one's work doesn't make u
 
 Relying too heavily on external rewards and pressure can undermine people's existing interest in the work.
 
-# autonomy and ownership of the work
+# autonomy and agency
 
-> It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel. Put simply: less control, more stress.
+> It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel.
+> 
+> Put simply: less control, more stress.
 
-There is a difference between being given a problem to solve and a series of instructions to follow. In creative work, figuring out how to approach a problem can be one of the most satisfying parts of solving it.
+There's a difference between being given a problem to solve and a series of instructions to follow. In creative work, figuring out the approach is often one of the most satisfying parts.
 
-Autonomy doesn't mean being left alone to figure everything out. Clear goals, useful constraints, information, and support can give us more meaningful control over our work.
+Autonomy doesn't mean being left alone. Clear goals, useful constraints, information and support can give us more meaningful control over our work.
 
-Sometimes processes introduced to help people get things done end up removing the very parts of the work they found engaging.
+Equally important is a **sense of agency**: feeling that our actions can make a difference beyond our immediate work.
 
+When people repeatedly find that their efforts make little difference, they may learn that taking initiative isn't worthwhile (i.e. learned helplessness). What appears to be a lack of motivation may instead be a diminished sense of agency.
+
+%%
 # creating the conditions for flow
 
 > _“The flow state is an optimal state of intrinsic motivation, where the person is fully immersed in what they are doing. It amplifies performance, accelerates learning, and heightens creativity.”_
@@ -68,6 +74,7 @@ Many of these conditions are also conditions for psychological safety and effect
 
 > [!EXAMPLE] [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
 
+%%
 # seeing that our work makes a difference
 
 > Our bosses telling us how important our work is, is nowhere near as powerful as us getting to see it ourselves. 

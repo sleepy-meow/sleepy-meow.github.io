@@ -288,14 +288,6 @@ Psychological safety isn't something we can declare into existence.
 
 > Speaking up is only the first step. The true test is how leaders respond when people actually do speak up.
 
-
-> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
-
-> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
-
-> [!TIP] Daniel Coyle - the culture playbook (lots of bite sized practical advice)
-
-
 #### the unwritten rules of speaking up
 
 People often carry assumptions about when it is and isn't safe to speak up at work:
@@ -363,16 +355,15 @@ The more the success of the work depends on learning, the more important it beco
 
 > The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
 
-Thanking someone for bringing up a concern acknowledges the effort it took to share it, regardless of whether their interpretation turns out to be correct (this can be figured out later). Understanding, action where appropriate, and follow-up help make it worthwhile to speak up.
-
-<img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="297">
-The more difficult of a topic, the more thank yous may be needed. 
-
-> this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
-##### what makes it safe to speak up
+ ## what makes it safe to speak up
 
 **Responding well**
-Thanking the person, staying curious, and understanding what they are seeing before evaluating whether they are right.
+Thanking someone for bringing up a concern acknowledges the effort it took to share it. Stay curious and try to understand what they're seeing before evaluating whether they're right.
+
+> this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
+
+<img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="297">
+€The more difficult of a topic, the more thank yous may be needed. 
 
 **Protecting the messenger**
 Making sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
@@ -443,6 +434,13 @@ While leaders can make a difference within their own sphere of influence, we sho
 
 _Improving psychological safety within a team may therefore require looking beyond the team itself._
 
+###### links & resources
+
+> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
+
+> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
+
+> [!TIP] Daniel Coyle - the culture playbook (lots of bite sized practical advice)
 
 
 quote sources:
@@ -456,39 +454,57 @@ amy edmondson - the fearless organization
 
 People often set the bar too high for how polished, certain, senior, or important a contribution needs to be before it's worth saying out loud.
 
-*Lowering the bar for participation is not lowering the bar for standards.* The bar we want to keep high is the standard of the work. The bar we want to keep low is what it costs someone to speak.
-
+_Lowering the bar for participation is not lowering the bar for standards._ The bar we want to keep high is the standard of the work. The bar we want to keep low is what it costs someone to contribute.
 
 #### things that help
 
 **lowering the bar on polish and certainty**
 Explicitly welcoming half-formed ideas, rough drafts, and observations without ready-made solutions.
-Modeling unfinished thinking yourself, leaving things a bit rough around the edges.
+- "What's your gut reaction, even if you can't fully justify it yet?"
+- "What are you noticing, even if you're not sure it matters?"
+
+Modeling unfinished thinking ourselves, leaving things a bit rough around the edges, helps demonstrate that these contributions are welcome. Even the visual polish of a presentation can influence how finished an idea appears and how comfortable people feel questioning it.
 
 **lowering the bar on standing**
 Explicitly inviting perspectives from people whose voices might otherwise go unheard.
+
+A direct invitation can give someone permission to contribute where they might otherwise assume it isn't their place.
 
 **lowering the bar on bravery**
 Not making people fight for airtime.
 - Round-robin: giving everyone an opportunity to speak, with permission to pass.
 - Think-pair-share: discussing in pairs or small groups before sharing with everyone.
 - Writing before speaking: using silent brainstorming or shared documents to reduce performance pressure and the influence of whoever speaks first.
+    
 
 **lowering the bar on exposure**
-Offering anonymous channels where appropriate.
-Accepting input asynchronously through chat, DMs, or document comments, not just live in meetings.
+Offering anonymous channels where appropriate, and accepting input asynchronously through chat, DMs, or document comments, not just live in meetings.
+
+The channels themselves need to be easy to use and trusted by the people using them.
+
+**lowering the bar on preparation**
+Sharing topics and questions in advance, giving people time to process information and formulate their thoughts.
+
+Not everyone does their best thinking on the spot.
 
 **lowering the bar on the question itself**
 "What's one thing that didn't work this sprint?" is easier to answer than "Any feedback?"
+
 "What would have to be true for this to fail?" makes identifying risks part of the task rather than an act of disloyalty.
 
-See also [what makes a good question](#what-makes-a-good-question)
+See also [what makes a good question](#what-makes-a-good-question).
 
 **lowering the bar on understanding**
-Using plain language and concrete examples, and not making people demonstrate mastery of the vocabulary before they're allowed to question the idea.
+Using plain language, familiar words and concrete examples.
+
+If someone first needs to decode the vocabulary before they can contribute, we've raised the cost of entering the conversation.
 
 **making participation routine, not exceptional**
-Creating recurring opportunities for input, such as retrospectives and Q&As. Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
+Creating recurring opportunities for input, such as retrospectives and Q&As.
+
+An open-door policy makes participation possible, but still places much of the responsibility for initiating a conversation on the employee.
+
+Speaking up should be an ordinary part of working together, not something that requires an exceptional act of courage.
 
 **keeping it worth participating**
 - Separating idea generation from evaluation.
@@ -597,16 +613,15 @@ Individual and institutional courage can reinforce one another.
 An organization that encourages people to speak up also needs to develop its own capacity to hear uncomfortable truths and act on them.
 
 ##### creating the conditions
+Institutional courage requires structures that enable an organization to question its own decisions and practices, even when doing so is uncomfortable.
 
 Some things that help:
-- Actively seeking perspectives that might challenge our understanding of the organization
-- Making it safe and worthwhile to share uncomfortable information
-- Making learning and accountability shared responsibilities at every level
-- Creating opportunities for decisions and assumptions to be constructively challenged
-- Providing multiple ways for concerns to reach people who can help address them
-- Treating evidence that challenges our judgment as an opportunity to learn
-
-This requires psychological safety within leadership too: the ability to challenge one another, acknowledge mistakes, ask for help and reconsider decisions.
+- Providing ways for concerns to reach people beyond the immediate hierarchy.
+- Creating opportunities to challenge established organizational assumptions and decisions.
+- Applying accountability consistently, regardless of someone's position or status.
+- Making it possible to revisit decisions when new evidence emerges.
+- Allocating time and resources to investigate problems and address their underlying causes.
+This requires not only people who are willing to speak up, but an organization capable of acting on what they reveal.
 
 ##### rebuilding trust
 
@@ -1548,7 +1563,48 @@ Applying this in practice starts with understanding how work actually gets done,
 
 Related: [understanding the problem](#understanding-the-problem), [start with the users](#start-with-the-users)
 
+#### designing for flow state
 
+The goal isn't just to make work more efficient, but to create conditions in which people can become immersed in meaningful work.
+
+> _“The flow state is an optimal state of intrinsic motivation, where the person is fully immersed in what they are doing.”_
+
+**Conditions that support flow:**
+- Clear goals and direction
+- Timely feedback
+- A balance between skills and challenge
+- Autonomy over the approach
+- Room for experimentation and failure
+- Freedom from unnecessary distractions
+
+Someone may enjoy solving difficult problems but spend much of their day waiting for approvals, navigating tools, switching contexts, or trying to establish what they're supposed to be solving.
+
+From this perspective, motivation and creative performance are also developer user experience considerations.
+
+##### group flow
+
+Flow can also emerge through collaboration, where ideas build on each other almost effortlessly, or a collaborative problem-solving session where people lose track of time and arrive somewhere none of them could have anticipated individually.
+
+Group flow isn't simply several people experiencing individual flow at the same time. It emerges through their interactions. Some conditions:
+
+**Shared horizon**
+a clear, team-level common goal, which is internalized by all members of the team
+
+**Ownership**
+ability to take meaningful responsibility for a piece of the whole 
+
+**Autonomy**
+the absence of coercion (move, adapt, improvise without needing permission)
+
+**Constant communication**
+when everyone is fully engaged and deep listening, when focused on the natural progress emerging from members’ work, not on meeting a deadline set by management.
+
+**Equal participation**
+when all participants play an equal role in the collective creation of the final performance.
+
+Many of these conditions are also conditions for psychological safety and effective collaboration.
+
+> [!EXAMPLE] [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
 
 
 #### the invisible work behind visible results
@@ -2810,10 +2866,11 @@ kim nordström, up down up
 
 #### intrinsic vs extrinsic motivation
 
-- **Intrinsic motivation:** doing something because the activity itself is interesting, enjoyable, or satisfying.
-    
-- **Extrinsic motivation:** doing something for a separate outcome, such as pay, recognition, or avoiding negative consequences.
-    
+**Intrinsic motivation**
+doing something because the activity itself is interesting, enjoyable, or satisfying.
+
+**Extrinsic motivation**
+doing something for a separate outcome, such as pay, recognition, or avoiding negative consequences.
 
 Not all extrinsic motivation is about rewards and punishment. We may willingly do something we don't enjoy because we care about what it accomplishes.
 
@@ -2821,57 +2878,20 @@ People also need to be paid fairly. Finding meaning in one's work doesn't make u
 
 Relying too heavily on external rewards and pressure can undermine people's existing interest in the work.
 
-#### autonomy and ownership of the work
+#### autonomy and agency
 
-> It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel. Put simply: less control, more stress.
+> It is not the demands of the job that cause the most stress, but the degree of control workers feel they have throughout their day. The studies also found that the effort required by a job is not in itself stressful, but rather the imbalance between the effort we give and the reward we feel.
+> 
+> Put simply: less control, more stress.
 
-There is a difference between being given a problem to solve and a series of instructions to follow. In creative work, figuring out how to approach a problem can be one of the most satisfying parts of solving it.
+There's a difference between being given a problem to solve and a series of instructions to follow. In creative work, figuring out the approach is often one of the most satisfying parts.
 
-Autonomy doesn't mean being left alone to figure everything out. Clear goals, useful constraints, information, and support can give us more meaningful control over our work.
+Autonomy doesn't mean being left alone. Clear goals, useful constraints, information and support can give us more meaningful control over our work.
 
-Sometimes processes introduced to help people get things done end up removing the very parts of the work they found engaging.
+Equally important is a **sense of agency**: feeling that our actions can make a difference beyond our immediate work.
 
-#### creating the conditions for flow
+When people repeatedly find that their efforts make little difference, they may learn that taking initiative isn't worthwhile (i.e. learned helplessness). What appears to be a lack of motivation may instead be a diminished sense of agency.
 
-> _“The flow state is an optimal state of intrinsic motivation, where the person is fully immersed in what they are doing. It amplifies performance, accelerates learning, and heightens creativity.”_
-
-**Conditions of flow:**
-- knowing what to do
-- knowing how to do it
-- knowing how well you are doing
-- knowing where to go
-- room for risk (it’s ok fail & experiment)
-- confidence in skills & challenges
-- freedom from distractions
-
-
-<img src="pasted%20images/Pasted%20image%2020260827141138.png" alt="Pasted image 20260827141138.png" width="315">
-
-Someone may enjoy solving difficult problems but spend much of their day waiting for approvals, switching between tasks, or trying to establish what they're supposed to be solving.
-##### group flow
-
-Flow can also emerge through collaboration. Think of a conversation where ideas build on each other almost effortlessly, or a collaborative problem-solving session where people lose track of time and arrive somewhere none of them could have anticipated individually.
-
-Group flow isn't simply several people experiencing individual flow at the same time. It emerges through their interactions. Some conditions:
-
-**Shared horizon**
-a clear, team-level common goal, which is internalized by all members of the team
-
-**Ownership**
-ability to take meaningful responsibility for a piece of the whole 
-
-**Autonomy**
-the absence of coercion (move, adapt, improvise without needing permission)
-
-**Constant communication**
-when everyone is fully engaged and deep listening, when focused on the natural progress emerging from members’ work, not on meeting a deadline set by management.
-
-**Equal participation**
-when all participants play an equal role in the collective creation of the final performance.
-
-Many of these conditions are also conditions for psychological safety and effective collaboration.
-
-> [!EXAMPLE] [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
 
 #### seeing that our work makes a difference
 

@@ -43,40 +43,50 @@ Applying this in practice starts with understanding how work actually gets done,
 
 Related: [[understanding the problem]], [[start with the users]]
 
-%%
 # designing for flow state
 
 The goal isn't just to make work more efficient, but to create conditions in which people can become immersed in meaningful work.
 
-Clear goals, timely feedback, an appropriate level of challenge, autonomy, and freedom from unnecessary distractions all help create these conditions.
+> _“The flow state is an optimal state of intrinsic motivation, where the person is fully immersed in what they are doing.”_
+
+**Conditions that support flow:**
+- Clear goals and direction
+- Timely feedback
+- A balance between skills and challenge
+- Autonomy over the approach
+- Room for experimentation and failure
+- Freedom from unnecessary distractions
 
 Someone may enjoy solving difficult problems but spend much of their day waiting for approvals, navigating tools, switching contexts, or trying to establish what they're supposed to be solving.
 
 From this perspective, motivation and creative performance are also developer user experience considerations.
 
-%%
+## group flow
 
-%%
-# understanding how work actually gets done
-High-level task flows can reveal dependencies and bottlenecks that may otherwise be too abstract to comprehend.
+Flow can also emerge through collaboration, where ideas build on each other almost effortlessly, or a collaborative problem-solving session where people lose track of time and arrive somewhere none of them could have anticipated individually.
 
-This is particularly useful when a workflow crosses multiple tools, disciplines, or teams. Each individual step may seem reasonable in isolation, while the overall experience is unnecessarily complicated.
+Group flow isn't simply several people experiencing individual flow at the same time. It emerges through their interactions. Some conditions:
 
-It's worth looking at where people spend their time and mental energy: searching for information, waiting for others, switching contexts, repeating work, or figuring out what to do next.
+**Shared horizon**
+a clear, team-level common goal, which is internalized by all members of the team
 
-The goal isn't necessarily to optimize individual steps, but to reduce the effort required by the group as a whole. An improvement that makes one person's work easier may simply move the friction somewhere else.
+**Ownership**
+ability to take meaningful responsibility for a piece of the whole 
 
-Observing how people actually work, rather than mapping how a workflow is supposed to work, can reveal friction that would otherwise go unnoticed.
+**Autonomy**
+the absence of coercion (move, adapt, improvise without needing permission)
 
-Once we understand the problem, we can explore possible improvements through small learning experiments.
+**Constant communication**
+when everyone is fully engaged and deep listening, when focused on the natural progress emerging from members’ work, not on meeting a deadline set by management.
 
-Some useful questions
--*How does this impact the cognitive load of individuals and the team overall, in the long run?*
--*How does this scale? (or does it need to)*
--*What are we actually trying to solve here?*
+**Equal participation**
+when all participants play an equal role in the collective creation of the final performance.
+
+Many of these conditions are also conditions for psychological safety and effective collaboration.
+
+> [!EXAMPLE] [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
 
 
-%%
 # the invisible work behind visible results
 
 Documentation, onboarding, planning, knowledge sharing and research rarely produce immediately visible results. Instead, they improve our ability to produce results in the future.

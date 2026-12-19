@@ -138,7 +138,7 @@ This can leave people at every level making decisions based on incomplete inform
 > **An example from Nokia**
 > During Nokia's struggle to compete in the smartphone market, senior managers passed pressure downwards without fully communicating the severity of the competitive threat. Meanwhile, middle managers' fear of delivering bad news contributed to an overly optimistic understanding of Nokia's technical capabilities at the top.
 
-&source: [case study on Nokia by Vuori and Huy](https://doi.org/10.1177/0001839215606951?utm_source=chatgpt.com)
+&source: [case study on Nokia by Vuori and Huy](https://doi.org/10.1177/0001839215606951)
 
 A lead who feels pressure to demonstrate competence may find it difficult to admit uncertainty, acknowledge mistakes, or ask for help, despite these being precisely the behaviours that help create psychological safety for others.
 

@@ -79,10 +79,10 @@ a structured large-group planning method that brings diverse stakeholders togeth
 
 > [!EXAMPLE] [future search](https://participedia.net/method/future-search)
 
-> [!EXAMPLE] [**Facilitator School – Glossary**](https://www.facilitator.school/glossary?utm_source=chatgpt.com)
+> [!EXAMPLE] [**Facilitator School – Glossary**](https://www.facilitator.school/glossary)
 > more of a reference guide to facilitation concepts, frameworks, and techniques. useful for learning what a method is, why it works, and when to use it.
 
-> [!EXAMPLE] [**SessionLab – Library**](https://www.sessionlab.com/library?utm_source=chatgpt.com)
+> [!EXAMPLE] [**SessionLab – Library**](https://www.sessionlab.com/library)
 > a practical activity library. It's useful for finding specific exercises to run in workshops or meetings, often with instructions, timing, and group sizes.
 
 # footer

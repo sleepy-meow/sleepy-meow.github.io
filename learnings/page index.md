@@ -15,7 +15,6 @@
 [[how to question your own thinking]] !!
 
 # breaking down silos
-%%[[designing for  information flow old]] !! %%
 [[designing for information flow]] !!
 [[rigid teams vs teaming]] !!
 [[cross team connectors]] !!

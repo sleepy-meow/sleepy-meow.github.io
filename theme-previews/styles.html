@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading styles · learnings.team</title>
+<style>
+*{box-sizing:border-box}body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#15161a;color:#eeeef2;font:14px/1.45 system-ui,sans-serif}
+header{padding:12px 20px 10px;border-bottom:1px solid #44454c}section,nav,button,aside{display:flex;align-items:center;gap:6px}
+section{justify-content:space-between;gap:12px;flex-wrap:wrap}nav{overflow:auto;scrollbar-width:thin}button,select{font:inherit;color:inherit;background:transparent;border:1px solid #404047;border-radius:8px;padding:8px 11px;cursor:pointer;white-space:nowrap}select{color-scheme:dark;background:#202126}
+button:hover,select:hover{border-color:#9696a0}button[aria-pressed=true]{background:#33343c;color:white;border-color:#aaaab4}i{height:16px;width:16px;border:1px solid #ffffff50;border-radius:50%;background:linear-gradient(115deg,var(--paper) 50%,var(--ink) 50%);margin-right:3px}
+aside{margin-top:8px;font-size:13px;color:#b8b8c2;justify-content:space-between;flex-wrap:wrap}strong{font-weight:600}iframe{flex:1;min-height:0;width:100%;border:0}
+@media(max-width:900px){header{padding:8px 10px}section{gap:7px}nav{width:100%;order:3}aside{font-size:12px}aside span:last-child{display:none}select{max-width:60vw}button,select{padding:6px 9px}}
+</style></head>
+<body>
+<header><section><strong>Reading styles</strong><nav aria-label="Styles"></nav>
+<select aria-label="Try a page">
+<option value="">Homepage</option>
+<option value="courage-is-contagious">Quotes & tips</option>
+<option value="cross-team-connectors" data-target=".story">Personal story</option>
+<option value="developer-user-experience" data-target="table">Comparison table</option>
+<option value="designing-for-information-flow">Long article</option>
+<option value="feedback-checklists">Checklist</option>
+</select></section>
+<aside><span id="caption" aria-live="polite"></span><span>Use ← → to switch styles</span></aside></header>
+<iframe title="learnings.team reading preview" src="../index.html"></iframe>
+<script>
+const themes=[
+ ['Current','#191a21 #b8b3e8','Midnight & Lavender · Nunito titles, Source Sans 3 headings and Inter body text.'],
+ ['Field notes','#182521 #a2dac5','A personal notebook · Warm handwritten details mark first-hand stories. Mint links connect related ideas.',
+ '182521 121e1b 23352f 395047 e9f1e9 c5d4cb a0b8ad a2dac5 d7f6e8 c2d3bb eac19c e0ebe2 2b493f',
+ 'Nunito','Source Sans 3'],
+ ['Reading room','#f6f1e7 #236762','A collection of essays · Book-style paragraphs, quiet teal links and clay-coloured titles.',
+ 'f6f1e7 eee8dd eae4d7 cfc6b6 382d26 433d36 706457 236762 144944 725542 325e59 342e29 d5e4d8',
+ 'Lora','Source Sans 3'],
+ ['Workshop','#142231 #91cdfb','A practical handbook · Clear section rules, compact tables and amber markers for things to try.',
+ '142231 101a27 1b3045 334b60 e6f0fa c1d1df 9bb3c8 91cdfb d5ecff b5c9da f2c880 e1ebf5 254562',
+ 'Space Grotesk','Space Grotesk'],
+ ['Dusk','#261f2a #e7b5cf','A reflective journal · Soft plum, rose links and a rounded serif for titles and quotations.',
+ '261f2a 201a24 332938 503f52 f3e6ee d6c9d4 b7a4b7 e7b5cf f9dfef e2c2b1 c1bddf f1dde7 49344b',
+ 'Fraunces','Nunito']
+];
+const frame=document.querySelector('iframe'),nav=document.querySelector('nav'),pages=document.querySelector('select');
+const keys='bg sidebar panel border heading text muted accent accent-hover quote story emph nav-active'.split(' ');
+let chosen=Math.max(0,themes.findIndex(t=>t[0].toLowerCase().replace(' ','-')===(location.hash.slice(1)||'field-notes'))),style,doc,win;
+function css(i){
+ const common='#scheme-toggle,#theme-panel{display:none!important}';
+ if(!i)return common;
+ const [name,,,palette,title,heading]=themes[i],colors=palette.split(' ');
+ return common+`
+ :root{color-scheme:${i===2?'light':'dark'}!important;
+ ${keys.map((k,n)=>'--'+k+':#'+colors[n]+'!important').join(';')};
+ --font-title:"${title}",sans-serif;--font-heading:"${heading}",sans-serif;
+ --nav:var(--muted)!important;--nav-heading:var(--emph)!important;--nav-active-tx:var(--heading)!important;
+ --nav-draft:var(--muted)!important;--nav-wip:var(--muted)!important;--faint:var(--muted)!important;
+ --bg-soft:var(--panel)!important;--code-bg:var(--sidebar)!important;--starter-bg:var(--panel);--starter-border:var(--border);
+ --comparison-cool:var(--accent);--control-border:color-mix(in srgb,var(--muted) 70%,var(--bg));--highlight:color-mix(in srgb,var(--accent) 23%,transparent)!important;
+ --warning:var(--quote);--success:var(--accent);--danger:var(--story);--ring:color-mix(in srgb,var(--accent) 55%,transparent)!important}
+ .md .page-title{font-size:clamp(1.85rem,3.3vw,2.4rem)}
+ .md blockquote .quote-credit{font-family:Inter,sans-serif}
+ .md .callout{font:16px/1.58 Inter,sans-serif}
+ .md .callout-title{font-size:18px}
+ .md .welcome .callout-body p+p{margin:1em 0 0}
+ .md a:hover{text-decoration-thickness:2px}
+ `+[
+ '',
+ `.md .page-title{font-weight:700}
+ .md .page-title:after{content:"";display:block;width:52px;height:3px;border-radius:60%;transform:rotate(-2deg);background:var(--story);margin-top:12px}
+ .md blockquote.story{background:color-mix(in srgb,var(--story) 5%,var(--bg));border:0;border-radius:10px;padding:18px 22px}
+ .md blockquote.story:before{content:"a personal note";font:400 23px/1.3 Kalam,cursive;color:var(--story);display:block;margin-bottom:10px}
+ .md blockquote.story p{color:var(--text)}
+ .md .welcome blockquote:first-child{font:400 22px/1.5 Kalam,cursive;color:var(--story);border:0;padding:0}
+ .md .welcome blockquote:first-child :is(p,em){font-style:normal;color:inherit}
+ .md .welcome .callout{border-radius:16px;padding:20px}
+ .md .welcome .callout-body p+p{padding-top:12px;border-top:1px solid var(--border)}`,
+ `#content{font:18px/1.68 Lora,Georgia,serif}
+ .md .page-title{color:#87452e}
+ .md .page-title,.md .welcome blockquote:first-child{border-bottom:1px solid var(--border);padding-bottom:22px}
+ .md .welcome blockquote:first-child{text-align:center;border-left:0;padding-left:0;font-size:1.15em}
+ .md .callout,.md table{font-family:Inter,sans-serif}
+ .md .callout{border-radius:3px}
+ .md .comparison th{background:#e4e6d9;color:var(--heading)}
+ .md .comparison thead th+th{color:var(--accent)}
+ .md .comparison tbody th{background:transparent;color:var(--muted)}
+ .md .callout-title{color:var(--accent)}
+ .md .welcome .callout{background:#efeadd;border-color:var(--border)}
+ .md .callout a:not(.tag){color:var(--accent)}
+ .md .callout a:not(.tag):hover{color:var(--accent-hover)}
+ .md .story{font:17px/1.65 Inter,sans-serif}
+ .brand-icon{filter:brightness(.25)}`,
+ `.md h1:not(.page-title){border-top:1px solid var(--border);padding-top:18px}
+ .md .page-title{font-weight:700;letter-spacing:-.02em}
+ .md .callout{border-radius:4px}
+ :root .md .callout[data-callout=tip]{border-left:3px solid var(--story)!important}
+ .md .callout-icon,.md li::marker{color:var(--story)}
+ .md .comparison td{padding-block:10px}
+ .md .comparison tbody:nth-of-type(even),.md .comparison:not(.grouped) tr:nth-child(even){background:color-mix(in srgb,var(--accent) 4%,transparent)}
+ .md .welcome .callout-body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+ .md .welcome .callout-body p:first-child{grid-column:1/-1}
+ .md .welcome .callout-body p+p{padding-top:12px;border-top:1px solid var(--border);margin:0}
+ @media(max-width:620px){.md .welcome .callout-body{display:block}.md .welcome .callout-body p+p{margin-top:16px}}`,
+ `.md blockquote:not(.story){font:italic 400 19px/1.55 Fraunces,Georgia,serif;border:0!important;padding:0 10px 0 22px;position:relative}
+ .md .welcome blockquote:first-child{padding-left:0}.md .welcome blockquote:first-child:before{display:none}.md blockquote:not(.story):before{content:"“";position:absolute;left:-4px;top:-7px;color:var(--accent);font:40px Fraunces,Georgia,serif}
+ .md .page-title{letter-spacing:-.015em}
+ .md .callout{border-radius:14px}
+ .md .welcome .callout-body p+p{border-left:2px solid var(--border);padding-left:14px}
+ .md .welcome .callout-body p+p:hover{border-color:var(--accent)}
+ .md .story{border-radius:8px;padding:14px 18px;background:var(--panel)}`
+ ][i]
+}
+function apply(i){
+ chosen=i;history.replaceState(null,'','#'+themes[i][0].toLowerCase().replace(' ','-'));
+ document.querySelector('#caption').textContent=themes[i][2];
+ [...nav.children].forEach((el,k)=>el.setAttribute('aria-pressed',i===k));
+ nav.children[i].scrollIntoView({block:'nearest',inline:'nearest'});
+ if(!style)return;
+ const anchor=[...doc.querySelectorAll('main p,main h1,main h2,main table,main .callout')].find(e=>e.getBoundingClientRect().bottom>12);
+ const y=anchor?.getBoundingClientRect().top,scrolled=win.scrollY>5;
+ doc.documentElement.dataset.theme=i===2?'light':'dark';
+ style.textContent=css(i);
+ if(anchor&&scrolled)win.scrollBy(0,anchor.getBoundingClientRect().top-y);
+}
+themes.forEach(([name,swatch],i)=>{
+ const btn=document.createElement('button');const dot=document.createElement('i');
+ const [paper,ink]=swatch.split(' ');dot.style.setProperty('--paper',paper);dot.style.setProperty('--ink',ink);
+ btn.append(dot,name);btn.onclick=()=>apply(i);nav.append(btn)
+});
+function keysChange(e){
+ if(!['ArrowLeft','ArrowRight'].includes(e.key)||e.target.closest('input,select,textarea,[contenteditable]')||e.metaKey||e.altKey||e.ctrlKey)return;
+ e.preventDefault();apply((chosen+(e.key==='ArrowRight'?1:-1)+themes.length)%themes.length)
+}
+document.addEventListener('keydown',keysChange);
+function jump(){
+ const opt=pages.selectedOptions[0],target=opt.dataset.target;
+ const hash='#'+pages.value;
+ const scroll=()=>{const el=target&&doc.querySelector('main '+target);win.scrollTo(0,el?el.getBoundingClientRect().top+win.scrollY-45:0)};
+ if(win.location.hash===hash){scroll();return}
+ win.location.hash=hash;
+}
+pages.onchange=jump;
+frame.addEventListener('load',()=>{
+ doc=frame.contentDocument;win=frame.contentWindow;
+ const link=doc.createElement('link');link.rel='stylesheet';
+ link.href='https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,400&family=Kalam&family=Lora:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap';
+ doc.head.append(link);style=doc.createElement('style');doc.head.append(style);
+ doc.addEventListener('keydown',keysChange);apply(chosen);
+ function sync(){
+  const slug=win.location.hash.slice(1).split(':')[0];pages.value=slug;
+  if(pages.selectedIndex<0){const option=new Option(doc.title.split(' · ')[0],slug);pages.add(option);pages.value=slug}
+  const target=pages.selectedOptions[0].dataset.target;
+  if(target&&win.location.hash==='#'+slug){
+   const el=doc.querySelector('main '+target);
+   if(el)win.scrollTo(0,el.getBoundingClientRect().top+win.scrollY-45)
+  }
+ }
+ new MutationObserver(sync).observe(doc.querySelector('#content'),{childList:true});
+ sync()
+});
+apply(chosen)
+</script></body></html>

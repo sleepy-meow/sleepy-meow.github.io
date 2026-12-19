@@ -1,9 +1,11 @@
-> *"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."*
+.
+> *If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
 
 .
 A collection of ideas, learnings, and practical tools about *culture, collaboration, and what creative environments need to thrive*. 
-.
+
 The aim is to make useful knowledge easier to discover and put into practice, for anyone interested in improving how we work together.
+.
 
 > [!tip|wand] Some favourites to start with
 > The topics are interconnected, but there's no specific reading order. Pick something that resonates with you.
@@ -23,11 +25,10 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
 > **Cross-team collaboration:** the invisible glue between teams.
 > → [[cross team connectors]]
 
-.
 I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make some useful bits easier to find. -laura
 
 &It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
-.
+
 
 
 # below tables

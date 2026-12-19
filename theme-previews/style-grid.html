@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Reading styles · learnings.team</title>
+<style>body{background:#101116;color:#edeef8;font:600 16px system-ui;margin:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}a{color:inherit;text-decoration:none}img{margin-top:10px;display:block;width:100%;border-radius:8px}a:hover{color:#bab1ff}@media(max-width:850px){body{grid-template-columns:1fr}}</style>
+<script type="module">
+for(const name of ['Field notes','Reading room','Workshop','Dusk']){
+ const slug=name.toLowerCase().replace(' ','-'),a=document.createElement('a'),img=new Image();
+ a.href='styles.html#'+slug;a.textContent=name+' ↗';img.src=slug+'.jpg';img.alt='Courage is contagious';a.append(img);document.body.append(a)
+}
+</script>

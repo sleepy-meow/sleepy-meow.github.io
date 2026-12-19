@@ -1,12 +1,12 @@
+> There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, leaders eat last)
+
 *"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
 
 %%
 > when you have a value printed on posters hanging on the walls, but you don't dig into the behaviors that support it and teach people those behaviors, you're in bullshit territory
 
 %%
-It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to put them into practice.
-
-> There's an entire section in the bookstore called self-help, but there's no section called help others.
+It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
 
 Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
 
@@ -24,7 +24,7 @@ Of course, not everything can be learned from books alone. Reading about a diffi
 
 
 > story
-> A lot of the tech art job is about understanding what's getting in the way of people doing their best work.
+> A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
 > 
 > Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
 >

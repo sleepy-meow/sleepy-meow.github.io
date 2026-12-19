@@ -23,55 +23,61 @@
 <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js"></script>
 
 <!-- Inter - the text font configured in the source Obsidian vault.
-     Archivo - headings only (variable weight axis). -->
+     Nunito for page titles, Source Sans 3 for section headings. -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Inter:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Nunito:wght@700&family=Source+Sans+3:wght@500;600&display=swap" />
 
 <style>
   /* ───────────────────────────────────────────────────────
-     Deep-plum base, violet links, teal quotes, one warm note
-     for emphasis. Dark is the default; light follows the OS
+     Midnight & Lavender with muted quotes and cool emphasis.
+     Dark is the default; light follows the OS
      preference. Every colour in the page comes from a token
      here - there is no bare hex below this block.
      ────────────────────────────────────────────────────── */
   :root {
     /* surfaces, darkest → lightest */
-    --bg:             #1e1d1c;  /* page background            */
-    --sidebar:        #1a191b;  /* nav background             */
-    --bg-soft:        #121014;  /* table header               */
-    --code-bg:        #150e26;  /* code                       */
-    --panel:          #2d2a27;  /* inputs, hover              */
-    --border:         #383838;  /* dividing lines             */
-    --comparison-warm: #e4c7a6;
-    --comparison-cool: #b7d9cf;
+    --bg:             #191a21;  /* page background            */
+    --sidebar:        #14151b;  /* nav background             */
+    --bg-soft:        #292938;  /* table header               */
+    --code-bg:        #20212c;  /* code                       */
+    --panel:          #242630;  /* inputs, hover              */
+    --border:         #343641;  /* dividing lines             */
+    --success:        #a9cdc4;
+    --danger:         #e5a5b4;
+    --comparison-neutral: var(--emph);
+    --comparison-cool: #b8b3e8;
+    --starter-bg:     #232532;
+    --starter-border: #383b4d;
+    --control-border: #73758c;
 
     /* text, brightest → faintest */
-    --heading:        #bfbbb7;  /* h1–h6 + the page title     */
-    --text:           #aeaba7;  /* body                       */
-    --muted:          #a69a88;  /* secondary                  */
-    --faint:          #786d58;  /* tertiary                   */
+    --heading:        #e5e3ed;  /* h1–h6 + the page title     */
+    --text:           #bebfcc;  /* body                       */
+    --muted:          #9999ac;  /* secondary                  */
+    --faint:          #8c8da3;  /* tertiary                   */
 
     /* accents */
-    --accent:         #ffffff;  /* links                      */
-    --accent-hover:   #c3b3ff;
-    --ring:           rgba(168, 146, 240, .28);  /* focus ring */
-    --quote:          #c99f6f;  /* quote text + its left bar  */
-    --story:          #a9a0d6;  /* "> story" quotes            */
-    --emph:           #cbad8b;  /* **bold** and *italic*      */
-    --orange:         #e0ab7c;  /* **bold** inside a fence    */
-    --highlight:      rgba(232, 190, 106, .30);
+    --accent:         #bab1ff;  /* links                      */
+    --accent-hover:   #e2deff;
+    --ring:           rgba(184, 179, 232, .52);  /* focus ring */
+    --quote:          #b9b6d2;  /* soft lavender grey         */
+    --warning:        #d2ad83;
+    --story:          #adbbd4;  /* "> story" quotes            */
+    --emph:           #d9d8e6;  /* **bold** and *italic*      */
+    --orange:         #d9d8e6;  /* **bold** inside a fence    */
+    --highlight:      rgba(168, 153, 244, .21);
 
 
     /* sidebar chrome */
-    --nav:            #7d7870;  /* idle nav link              */
-    --nav-heading:    #dbbe9e;  /* folder titles, WIP toggle  */
-    --nav-draft:      #6a6280;  /* "?" drafts                 */
-    --nav-wip:        #67607d;  /* WIP toggle label           */
-    --nav-active:     #66635f;  /* selected item background   */
-    --nav-active-dim: #221a3a;  /* selected "?" draft         */
-    --nav-active-tx:  #beaf9f;  /* selected item text         */
-    --nav-active-tx-dim: #9990b0;
+    --nav:            #9999ac;  /* idle nav link              */
+    --nav-heading:    #b2afc8;  /* folder titles, WIP toggle  */
+    --nav-draft:      #89899f;  /* "?" drafts                 */
+    --nav-wip:        #9999ac;  /* WIP toggle label           */
+    --nav-active:     #3b3858;  /* selected item background   */
+    --nav-active-dim: #29283c;  /* selected "?" draft         */
+    --nav-active-tx:  #ddd9ff;  /* selected item text         */
+    --nav-active-tx-dim: #b8b5d1;
 
     --radius:         8px;
     --radius-s:       4px;
@@ -82,8 +88,8 @@
        (round stroke joins). Used by the TOC and foldable callouts. */
     --tri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
 
-    /* Headings: a slightly condensed grotesque against the Inter body. */
-    --font-heading:   "Archivo", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    --font-title:     "Nunito", -apple-system, "Segoe UI", sans-serif;
+    --font-heading:   "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
 
     /* The single hue used when monochrome mode is on (set from the "<" panel). */
     --mono-h:         210;
@@ -184,6 +190,10 @@
     font-size: .88rem; outline: none;
     transition: border-color .12s, box-shadow .12s;
   }
+  :root:not([data-theme="light"]) #search:not(:focus) {
+    border-color: var(--control-border);
+  }
+  :root:not([data-theme="light"]) #search:hover:not(:focus) { border-color: var(--muted); }
   #search:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--ring); }
 
   /* "Show WIP pages" switch - hides the "?" drafts from the nav by default. */
@@ -219,18 +229,22 @@
   .wip-toggle input:focus-visible + .wip-switch,
   .tp-toggle input:focus-visible + .wip-switch { box-shadow: 0 0 0 2px var(--ring); }
 
-  .folder { margin-bottom: 12px; }
+  .folder { margin-bottom: 20px; }
   .folder > .folder-title {
-    font-size: .72rem; text-transform: uppercase; letter-spacing: .08em;
+    font-size: .75rem; text-transform: uppercase; letter-spacing: .08em;
     color: var(--nav-heading); font-weight: 700;
-    padding: 6px 10px; display: flex; align-items: center; gap: 7px;
+    padding: 6px 10px 8px; display: flex; align-items: center; gap: 7px;
   }
-  .folder-title::before { content: "▸"; font-size: .7em; opacity: .7; }
+  :root:not([data-theme="light"]) nav .folder > .folder-title {
+    color: var(--heading);
+  }
+  .folder-title::before { content: "▸"; font-size: .7em; opacity: .9; }
   nav a {
-    display: block; text-decoration: none; color: var(--nav);
+    text-decoration: none; color: var(--nav);
     padding: 5px 10px 5px 22px; border-radius: var(--radius-s);
-    font-size: .9rem; transition: background .12s, color .12s;
-    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    font-size: .875rem; line-height: 1.4; transition: background .12s, color .12s;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+    overflow: hidden; overflow-wrap: anywhere;
   }
   nav a:hover { background: var(--panel); color: var(--text); }
   /* Pages marked "?" in the page index - grey, whatever else they're marked.
@@ -254,6 +268,9 @@
   }
   .side-link:hover { background: var(--panel); color: var(--text); }
   .side-link.active { background: var(--nav-active); color: var(--nav-active-tx); font-weight: 500; }
+  :root:not([data-theme="light"]) :is(nav a, .side-link):not(.active):hover {
+    color: var(--accent-hover);
+  }
 
   /* ---------- Network page ("#network") ---------- */
   /* The page itself doesn't scroll: the diagram fills the window below the
@@ -280,13 +297,15 @@
   }
   /* Landing page: top-aligned, but offset a bit further down the window. */
   body.is-welcome main {
-    padding-top: 16vh;
+    padding-top: clamp(56px, 10vh, 120px);
   }
   #content {
     width: 100%;
     max-width: 40rem;
+    line-height: 1.6;
   }
   .welcome { color: var(--muted); }
+  .md .welcome > blockquote:first-child { margin-top: 0; text-wrap: balance; }
   .welcome h1 { color: var(--text); }
   /* The "No time to read?" aside - picked out by its link to combined.txt so
      the note itself stays plain markdown. */
@@ -390,32 +409,29 @@
     font-family: var(--font-heading);
   }
   .md h1, .md h2, .md h3, .md h4, .md h5, .md h6 {
-    line-height: 1.3; margin: 2.3em 0 1.0em;
+    line-height: 1.3; text-wrap: balance; overflow-wrap: anywhere;
+    font-weight: 600; color: var(--heading); margin: 1.75rem 0 .625rem;
   }
-  /* The note's own headings all sit at 500 - size alone carries the hierarchy.
-     Notes write their sections as "# ", so those are real <h1>s; only the
-     generated page title above them stays at 700. */
-  .md h1 { font-size: 1.7rem; font-weight: 500; color: var(--heading); }
-  /* Only the page title (and a note's very first element) hugs the top. */
-  .md .page-title, .md > :first-child { margin-top: 0; }
-  .md .page-title { color: var(--heading); font-weight: 700; font-size: 2rem;
-                    padding: .5em 0 0; margin-bottom: 20px; }
-  .md .page-title + * { margin-top: .2em; }
-  /* The notes are written with lowercase headings. Capitalise the first
-     letter on screen, so the markdown in the vault stays as authored. The
-     page title comes from the filename, so it is left exactly as named. */
-  .md h1::first-letter, .md h2::first-letter, .md h3::first-letter,
-  .md h4::first-letter, .md h5::first-letter, .md h6::first-letter {
-    text-transform: uppercase;
+  .md h1 { font-size: 1.625rem; margin: 3rem 0 1rem; }
+  .md h2 { font-size: 1.3125rem; margin: 2.25rem 0 .75rem; }
+  .md h3 { font-size: 1.125rem; }
+  .md h4 { font-size: 1.0625rem; }
+  .md h5 { font-size: 1rem; }
+  .md h6 { font-size: .9375rem; }
+  .md .page-title {
+    font-family: var(--font-title);
+    font-size: 2.125rem; font-weight: 700; line-height: 1.2;
+    margin: 0 0 2rem; padding-top: 1rem;
   }
-  .md .page-title::first-letter { text-transform: none; }
-  .md h2 { font-size: 1.5rem; font-weight: 500; color: var(--heading); }
-  .md h3 { font-size: 1.2rem; font-weight: 500; color: var(--heading); }
-  .md h4 { font-size: 1.1rem; font-weight: 500; color: var(--heading); }
-  .md h5 { font-size: 1rem;   font-weight: 500; color: var(--heading); }
-  .md h6 { font-size: .9rem;  font-weight: 500; color: var(--heading); }
+  .md > :first-child { margin-top: 0; }
+  /* Let the heading set the gap, even when the next block has a top margin. */
+  .md :is(h1,h2,h3,h4,h5,h6) + * { margin-top: 0; }
+  /* Lowercase the opening letter while retaining acronyms such as UX and AI. */
+  .md :is(h1,h2,h3,h4,h5,h6):not(.starts-with-acronym)::first-letter {
+    text-transform: lowercase;
+  }
   .md p, .md li { color: var(--text); }
-  .md strong { color: var(--emph); font-weight: 700; }
+  .md strong { color: var(--emph); font-weight: 600; }
   .md em { color: var(--emph); }
   .md a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
   .md a:hover { color: var(--accent-hover); }
@@ -474,13 +490,14 @@
   /* ---------- Callouts (Obsidian-style) ---------- */
   .md .callout {
     --cl: 217;
+    overflow-wrap: anywhere;
     /* --cs scales every saturation below, so the hues keep their relative
        strengths. Callouts are muted by default; the warning family opts
        back up to full colour so it still carries urgency. */
     --cs: .22;
     /* Slightly more bottom padding: the title's line-height pads the top
        optically, so equal values read as bottom-tight. */
-    margin: 1.2em 0; padding: .55em 1em .8em;
+    margin: 1.2em 0; padding: .8em 1em 1em;
     border-radius: var(--radius);
     background: hsl(var(--cl) calc(70% * var(--cs)) 50% / .1);
     border: 1px solid hsl(var(--cl) calc(70% * var(--cs)) 50% / .22);
@@ -491,7 +508,7 @@
   .md .callout[data-callout="attention"] { --cs: 1; }
   .md .callout-title {
     display: flex; align-items: center; gap: .5em;
-    font-weight: 700; color: hsl(var(--cl) calc(75% * var(--cs)) 68%);
+    font-weight: 600; line-height: 1.4; color: hsl(var(--cl) calc(75% * var(--cs)) 68%);
   }
   .md .callout-title .dim-paren {
     font-weight: 400; color: hsl(var(--cl) calc(45% * var(--cs)) 55%);
@@ -499,6 +516,7 @@
   .md .callout-icon { width: 1.1em; height: 1.1em; flex: 0 0 auto; }
   /* Foldable callouts ("[!x]-" / "[!x]+") are <details>: the title toggles
      the body, with the disclosure triangle after it, as in Obsidian. */
+  .md details.callout:not([open]) { padding-block: .625em; }
   .md details.callout > summary { list-style: none; cursor: pointer; user-select: none; }
   .md details.callout > summary::-webkit-details-marker { display: none; }
   .md details.callout > summary::after {
@@ -510,12 +528,43 @@
   .md details.callout > summary:focus-visible {
     outline: none; box-shadow: 0 0 0 2px var(--ring); border-radius: var(--radius-s);
   }
-  .md .callout-body { margin-top: .4em; }
+  .md .callout-body { margin-top: .75rem; }
   .md .callout-body > :first-child { margin-top: 0; }
   .md .callout-body > :last-child { margin-bottom: 0; }
-  /* Links inside a callout read as body text - only the underline marks them. */
-  .md .callout a:not(.tag),
-  .md .callout a:not(.tag):hover { color: inherit; }
+  /* Use the article link colour in dark callouts. Preserve the light palette. */
+  [data-theme="light"] .md .callout a:not(.tag),
+  [data-theme="light"] .md .callout a:not(.tag):hover { color: inherit; }
+  :root:not([data-theme="light"]) .md .callout {
+    --tone: var(--accent);
+    background: color-mix(in srgb, var(--tone) 7%, var(--bg));
+    border-color: color-mix(in srgb, var(--tone) 24%, var(--bg));
+  }
+  :root:not([data-theme="light"], .mono) .md .callout:is(
+    [data-callout="warning"], [data-callout="attention"], [data-callout="caution"],
+    [data-callout="question"], [data-callout="help"], [data-callout="faq"]) { --tone: var(--warning); }
+  :root:not([data-theme="light"], .mono) .md .callout:is(
+    [data-callout="quote"], [data-callout="cite"]) { --tone: var(--quote); }
+  :root:not([data-theme="light"], .mono) .md .callout:is(
+    [data-callout="success"], [data-callout="check"], [data-callout="done"]) { --tone: var(--success); }
+  :root:not([data-theme="light"], .mono) .md .callout:is(
+    [data-callout="danger"], [data-callout="error"], [data-callout="bug"],
+    [data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) { --tone: var(--danger); }
+  :root:not([data-theme="light"]) .md .callout-title {
+    color: color-mix(in srgb, var(--tone) 75%, var(--heading));
+  }
+  :root:not([data-theme="light"]) .md .callout-title .dim-paren { color: var(--muted); }
+  /* Keep the starter list neutral so its links carry the lavender accent. */
+  :root:not([data-theme="light"]) .welcome .callout[data-callout="tip"] {
+    background: var(--starter-bg);
+    border-color: var(--starter-border);
+  }
+  :root:not([data-theme="light"]) .welcome .callout[data-callout="tip"] .callout-title {
+    color: var(--heading);
+  }
+  :root:not([data-theme="light"]) .md details.callout:has(> summary:is(:hover, :focus-visible)) {
+    background: color-mix(in srgb, var(--tone) 12%, var(--bg));
+    border-color: color-mix(in srgb, var(--tone) 65%, var(--bg));
+  }
   [data-theme="light"] .md .callout {
     background: hsl(var(--cl) calc(65% * var(--cs)) 48% / .08);
     border-color: hsl(var(--cl) calc(60% * var(--cs)) 45% / .25); }
@@ -523,8 +572,8 @@
   [data-theme="light"] .md .callout-title .dim-paren { color: hsl(var(--cl) calc(35% * var(--cs)) 32%); }
   .md hr { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
   .md blockquote {
-    margin: 1.2em 0; padding: .1em 0 .1em .6em;
-    border-left: 3px solid var(--quote);
+    margin: 1.2em 0; padding: .1em 0 .1em 1rem;
+    border-left: 2px solid var(--quote);
     color: var(--quote); font-style: italic;
   }
   /* Inner paragraphs inherit the quote colour and don't add big vertical gaps. */
@@ -535,8 +584,16 @@
   /* "(author, book)" trailing a quote sits a shade back from the quote. */
   .md blockquote .dim-paren { color: var(--muted); }
   /* A quote whose first line is "story" (see markStories): its own colour. */
-  .md blockquote.story { border-left-color: var(--story); }
+  .md blockquote.story { border-left-color: var(--story); font-style: normal; }
+  .md blockquote .quote-credit {
+    display: block; margin-top: .5rem; color: var(--muted);
+    font-size: .9375rem; line-height: 1.45; font-style: normal;
+  }
+  .md blockquote .quote-credit em { color: inherit; }
   .md blockquote.story :is(p, li, strong, em) { color: var(--story); }
+  :root:not([data-theme="light"]) .md blockquote:not(.story) {
+    border-left-color: color-mix(in srgb, var(--quote) 55%, var(--bg));
+  }
   /* A line starting with "&" (see the preprocess hook): darker, quieter text. */
   .md .dim-line, .md .dim-line :is(strong, em, a) {
     color: color-mix(in srgb, var(--faint) 60%, var(--muted));
@@ -573,12 +630,12 @@
     white-space: pre-wrap; overflow-wrap: anywhere;
   }
   /* **bold** and "1." list markers inside a fence (markdown isn't parsed
-     there) → orange. */
+     there) use the code emphasis colour. */
   .md pre .code-strong, .md pre .code-strong *,
   .md pre .code-num { color: var(--orange); }
-  .md table { border-collapse: collapse; width: 100%; margin: 1.2em 0; }
+  .md table { font-size: 1rem; line-height: 1.5; border-collapse: collapse; width: 100%; margin: 1.2em 0; }
   .md th, .md td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
-  .md th { background: var(--bg-soft); }
+  .md th { font-weight: 600; background: var(--bg-soft); }
   .md table.comparison {
     table-layout: fixed;
     border-collapse: separate;
@@ -589,10 +646,9 @@
   }
   .md .comparison :is(th, td) {
     border: 0;
-    padding: .9em clamp(8px, 2vw, 16px);
+    padding: .875rem 1rem;
     vertical-align: top;
     overflow-wrap: anywhere;
-    line-height: 1.4;
   }
   .md .comparison thead th { vertical-align: middle; color: var(--heading); }
   .md .comparison tbody + tbody th,
@@ -617,7 +673,7 @@
     border-color: var(--rule);
   }
   :root:not([data-theme="light"]) .md .comparison thead th {
-    color: var(--comparison-warm);
+    color: var(--comparison-neutral);
     background: color-mix(in srgb, currentColor 14%, var(--bg));
   }
   :root:not([data-theme="light"]) .md .comparison thead th + th {
@@ -640,6 +696,28 @@
   }
   .md ul, .md ol { padding-left: 1.4em; }
   .md li { margin: .3em 0; }
+
+  /* Dark reading surfaces share the same link, focus and secondary text colours. */
+  :root:not([data-theme="light"]) #search::placeholder { color: var(--muted); }
+  :root:not([data-theme="light"]) :is(a, summary):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  :root:not([data-theme="light"]) .md :is(.note-footer, .welcome-after) :is(p, li, strong, em, blockquote),
+  :root:not([data-theme="light"]) .welcome p:has(a[href$="combined.txt"]) { color: var(--muted); }
+  :root:not([data-theme="light"]) .md :is(.welcome, .note-footer, .dim-line) a:not(.tag),
+  :root:not([data-theme="light"]) .md :is(.welcome, .note-footer, .dim-line) a:not(.tag) :is(strong, em) {
+    color: var(--accent);
+  }
+  :root:not([data-theme="light"]) .md :is(.welcome, .note-footer, .dim-line) a:not(.tag):hover,
+  :root:not([data-theme="light"]) .md :is(.welcome, .note-footer, .dim-line) a:not(.tag):hover :is(strong, em) {
+    color: var(--accent-hover);
+  }
+  :root:not([data-theme="light"]) .md a:not(.tag) {
+    text-decoration-color: color-mix(in srgb, currentColor 60%, transparent);
+  }
+  :root:not([data-theme="light"]) .md a:not(.tag):hover { text-decoration-color: currentColor; }
+  :root:not([data-theme="light"]) .md mark { color: var(--heading); }
 
   /* ---------- Tags (Obsidian-style pills) ---------- */
   /* Each tag carries its own hue via the --th custom property (set in JS). */
@@ -677,8 +755,13 @@
   [data-theme="light"] .md a.tag:hover { background: hsl(0 0% 45% / .22); color: var(--text); }
   .tag-count { opacity: .55; font-size: .85em; font-variant-numeric: tabular-nums; }
 
-  /* Monochrome mode: callouts and sidebar tags carry their own hue as an
-     inline style, so folding them into the single hue needs !important. */
+  :root:not([data-theme="light"]) :is(.md a.tag, .tag-list .tag) {
+    background: var(--panel); color: var(--accent);
+  }
+  :root:not([data-theme="light"]) :is(.md a.tag:hover, .tag-list .tag:hover, .tag-list .tag.active) {
+    background: var(--nav-active); color: var(--nav-active-tx);
+  }
+  /* Override inline hues when monochrome mode is enabled. */
   .mono .md .callout { --cl: var(--mono-h) !important; }
   .mono .md a.tag,
   .mono .tag-list .tag { --th: var(--mono-h) !important; }
@@ -725,6 +808,13 @@
       background: rgba(0,0,0,.5);
     }
     main { margin-left: 0; padding: 70px 22px 40vh; }
+    body.is-welcome main { padding-top: 84px; }
+    nav a, .side-link { min-height: 44px; padding-block: 12px; }
+    .md .page-title { font-size: 1.75rem; }
+    .md h1:not(.page-title) { font-size: 1.4375rem; margin-top: 2.25rem; }
+    .md h2 { font-size: 1.1875rem; margin-top: 1.875rem; }
+    .md table { font-size: .9375rem; }
+    .md .comparison :is(th, td) { padding: .75rem .625rem; }
   }
 
 
@@ -1697,7 +1787,7 @@ function calloutIconSvg(name) {
 }
 
 // Markdown isn't parsed inside a code fence, so **bold** and numbered-list
-// markers stay literal there. Colour both orange (and drop the asterisks).
+// markers stay literal there. Highlight both and drop the asterisks.
 function styleCodeText(block) {
   block.innerHTML = block.innerHTML
     .replace(/^([ \t]*)(\d+\.)/gm, '$1<span class="code-num">$2</span>')
@@ -1969,10 +2059,12 @@ async function loadFile(path, anchor) {
     });
     wrapFooter(content);
     markStories(content);
+    formatQuoteCredits(content);
     // Give headings ids so "#note:heading" routes can scroll to them. Prefixed
     // so they can't clash with the page's own element ids.
     const seen = new Set();
     content.querySelectorAll('h1:not(.page-title), h2, h3, h4, h5, h6').forEach(h => {
+      if (/^[A-Z]{2}/.test(h.textContent.trim())) h.classList.add('starts-with-acronym');
       const base = slugify(h.textContent);
       if (!base || seen.has(base)) return;
       seen.add(base);
@@ -2010,6 +2102,28 @@ function markStories(root) {
     if (br && br.nodeName === 'BR') br.remove();
     q.classList.add('story');
   });
+}
+
+// Only move a trailing author/source pair or an explicit credit line.
+function formatQuoteCredits(root) {
+  for (const p of root.querySelectorAll('blockquote:not(.story) > p:last-child')) {
+    const source = p.lastElementChild;
+    if (source?.matches('.dim-paren') && !source.nextSibling?.textContent.trim()) {
+      const credit = source.textContent.slice(1, -1);
+      if (/^[\p{L}.’-]+(?: [\p{L}.’-]+){1,4}(?:, | - )\S/u.test(credit) ||
+          /^(?:[A-Z]\. ){1,3}\p{Lu}\p{L}+$/u.test(credit)) {
+        source.textContent = '— ' + credit;
+        source.classList.add('quote-credit');
+        continue;
+      }
+    }
+    const br = p.querySelector('br:last-of-type');
+    if (!br || !br.nextSibling?.textContent.trimStart().startsWith('— ')) continue;
+    const credit = document.createElement('span');
+    credit.className = 'quote-credit';
+    while (br.nextSibling) credit.append(br.nextSibling);
+    br.replaceWith(credit);
+  }
 }
 
 // A box on the landing page: the "annotated table of contents" note,
@@ -2107,6 +2221,7 @@ async function showWelcome() {
         }
         wrapFooter(wel);
         markStories(wel);
+        formatQuoteCredits(wel);
         renderAnnotated();
         return;
       }

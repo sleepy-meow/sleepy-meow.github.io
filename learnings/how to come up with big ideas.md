@@ -8,7 +8,9 @@ It happens through connecting ideas, experiences, or concepts that don’t seem 
 
 > [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
-> *individual observations and suggestions build on each other, taking new shape and creating new value, especially compared to what happens when individual feedback is collected separately*
+> Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
+
+Ideas evolve as people build on each other’s observations, make unexpected connections and discover possibilities that none of them might have considered independently.
 # ideas need room to be unfinished
 
 _Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional lawnmower._
@@ -74,8 +76,10 @@ Creating the conditions for creativity is itself part of creative work. And unli
 
 # footer
 quote sources:
+Mihaly Csikszentmihalyi - Creativity: Flow and the Psychology of Discovery and Invention
 simon sinek - start with why
-simon sinek
+reid hoffman, masters of scale
+
 stanley mcchrystal - team of teams
 adam grant, originals
 brene brown, braving the wilderness

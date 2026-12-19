@@ -8,13 +8,14 @@ But courage is shaped by what happens next. How we respond to someone else's cou
 
 Courage doesn't necessarily involve doing anything particularly dramatic. Much of it happens in small, ordinary moments.
 
-- sharing an unfinished idea or asking for help
-- admitting a mistake or acknowledging our limitations
-- questioning something everyone else seems to agree on
-- listening to uncomfortable feedback and being willing to change our minds
-- standing up for someone who isn't in the room
-- having a difficult conversation or setting a boundary
-- telling someone they've hurt us
+> [!TIP|flame]- what everyday courage can look like
+>- sharing an unfinished idea or asking for help
+>- admitting a mistake or acknowledging our limitations
+>- questioning something everyone else seems to agree on
+>- listening to uncomfortable feedback and being willing to change our minds
+>- standing up for someone who isn't in the room
+>- having a difficult conversation or setting a boundary
+>- telling someone they've hurt us
 
 What's ordinary to one person may require considerable courage from another. The risks depend on our circumstances, previous experiences, relationships and the amount of influence we have.
 
@@ -94,51 +95,50 @@ An organization that encourages people to speak up also needs to develop its own
 ## creating the conditions
 Institutional courage requires structures that enable an organization to question its own decisions and practices, even when doing so is uncomfortable.
 
-Some things that help:
-- Providing ways for concerns to reach people beyond the immediate hierarchy.
-- Creating opportunities to challenge established organizational assumptions and decisions.
-- Applying accountability consistently, regardless of someone's position or status.
-- Making it possible to revisit decisions when new evidence emerges.
-- Allocating time and resources to investigate problems and address their underlying causes.
-This requires not only people who are willing to speak up, but an organization capable of acting on what they reveal.
+
+> [!TIP|flame]- How organizations can practise institutional courage
+>
+>- Providing ways for concerns to reach people beyond the immediate hierarchy.
+>- Creating opportunities to challenge established organizational assumptions and decisions.
+>- Applying accountability consistently, regardless of someone's position or status.
+>- Making it possible to revisit decisions when new evidence emerges.
+>- Allocating time and resources to investigate problems and address their underlying causes.
 
 ## rebuilding trust
 
-Trust develops through our experiences of what we can expect from each other.
+Trust develops through experience. When it's damaged, explaining our intentions or promising to do things differently is rarely enough.
 
-When experiences have undermined that trust, rebuilding it often takes more than explaining our intentions or expressing a commitment to doing things differently.
+People need new experiences that give them reason to update their expectations.
 
-It requires new experiences that give people reason to update their expectations.
+**The goal isn't to convince people to trust us again, but to create conditions in which trusting us makes sense.**
 
-The goal isn't to convince people to trust us again, but to create conditions in which trusting us makes sense.
-
-### what meaningful repair can involve
-
-**Addressing ongoing difficulties**
-addressing the behaviours or conditions that are still contributing to the problem.
-
-**Understanding different experiences**
-seeking different perspectives and being willing to revisit our own interpretations.
-
-**Acknowledging the impact**
-recognizing not only how someone feels, but what contributed to their experience.
-
-**Taking responsibility**
-understanding people's intentions and limitations without overlooking the consequences.
-
-**Addressing the consequences**
-Considering what can still be improved for those affected, rather than focusing exclusively on preventing similar situations in the future.
-
-**Learning from what happened**
-understanding what made the situation possible and what could prevent it from recurring.
-
-**Making changes visible**
-reducing uncertainty about what people can expect going forward.
-
-**following up**
-finding out whether the changes have actually helped.
-
-Acknowledgment without change leaves the future uncertain. Change without acknowledgment can leave people wondering whether what happened was ever understood.
+> [!TIP|flame]- what meaningful repair can involve
+>
+>**Addressing ongoing difficulties**
+>addressing the behaviours or conditions that are still contributing to the problem.
+>
+>**Understanding different experiences**
+>seeking different perspectives and being willing to revisit our own interpretations.
+>
+>**Acknowledging the impact**
+>recognizing not only how someone feels, but what contributed to their experience.
+>
+>**Taking responsibility**
+>understanding people's intentions and limitations without overlooking the consequences.
+>
+>**Addressing the consequences**
+>Considering what can still be improved for those affected, rather than focusing exclusively on preventing similar situations in the future.
+>
+>**Learning from what happened**
+>understanding what made the situation possible and what could prevent it from recurring.
+>
+>**Making changes visible**
+>reducing uncertainty about what people can expect going forward.
+>
+>**following up**
+>finding out whether the changes have actually helped.
+>
+>Acknowledgment without change leaves the future uncertain. Change without acknowledgment can leave people wondering whether what happened was ever understood.
 
 ## moving forward
 

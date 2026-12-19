@@ -43,6 +43,8 @@
     --code-bg:        #150e26;  /* code                       */
     --panel:          #2d2a27;  /* inputs, hover              */
     --border:         #383838;  /* dividing lines             */
+    --comparison-warm: #e4c7a6;
+    --comparison-cool: #b7d9cf;
 
     /* text, brightest → faintest */
     --heading:        #bfbbb7;  /* h1–h6 + the page title     */
@@ -577,6 +579,56 @@
   .md table { border-collapse: collapse; width: 100%; margin: 1.2em 0; }
   .md th, .md td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
   .md th { background: var(--bg-soft); }
+  .md table.comparison {
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .md .comparison :is(th, td) {
+    border: 0;
+    padding: .9em clamp(8px, 2vw, 16px);
+    vertical-align: top;
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+  }
+  .md .comparison thead th { vertical-align: middle; color: var(--heading); }
+  .md .comparison tbody + tbody th,
+  .md .comparison:not(.grouped) tbody tr + tr td {
+    border-top: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
+  }
+  .md .comparison tbody th {
+    background: transparent;
+    color: var(--muted);
+    font-size: .9em;
+    font-weight: 500;
+    padding-bottom: .35em;
+  }
+  .md .comparison.grouped td {
+    padding-top: .35em;
+    border-top: 0;
+  }
+  :root:not([data-theme="light"]) .md .comparison {
+    --rule: color-mix(in srgb, var(--border) 92%, var(--muted));
+    background: color-mix(in srgb, var(--bg) 75%, var(--panel));
+    color: color-mix(in srgb, var(--text) 70%, white);
+    border-color: var(--rule);
+  }
+  :root:not([data-theme="light"]) .md .comparison thead th {
+    color: var(--comparison-warm);
+    background: color-mix(in srgb, currentColor 14%, var(--bg));
+  }
+  :root:not([data-theme="light"]) .md .comparison thead th + th {
+    color: var(--comparison-cool);
+  }
+  :root:not([data-theme="light"]) .md .comparison tbody th {
+    color: var(--emph);
+  }
+  :root:not([data-theme="light"]) .md .comparison tbody :is(th, td) {
+    border-color: var(--rule);
+  }
   .md img {
     max-width: 100%; border-radius: var(--radius-s);
     box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.24);
@@ -1847,6 +1899,39 @@ function scrollToHeading(anchor) {
 
 let currentPath = null;
 
+// Keep the Markdown comparison readable as three columns in the source.
+// Each topic heads its own pair of values in the rendered table.
+function formatComparisons(root) {
+  for (const table of root.querySelectorAll('table')) {
+    const headers = table.tHead?.rows[0]?.cells;
+    if (headers?.length === 2) {
+      table.classList.add('comparison');
+      continue;
+    }
+    if (headers?.length !== 3 || table.tBodies.length !== 1) continue;
+    const topic = headers[0].textContent.trim();
+    // A blank corner or category heading identifies the row-label column.
+    if (!/^(management approach|dimension)?$/i.test(topic)) continue;
+    const body = table.tBodies[0];
+    if (!body.rows.length || Array.from(body.rows).some(row => row.cells.length !== 3)) continue;
+    table.classList.add('comparison', 'grouped');
+    if (topic) table.setAttribute('aria-label', topic);
+    headers[0].remove();
+    for (const header of headers) header.scope = 'col';
+    for (const row of Array.from(body.rows)) {
+      const group = table.createTBody();
+      const label = document.createElement('th');
+      label.scope = 'rowgroup';
+      label.colSpan = 2;
+      label.append(...row.cells[0].childNodes);
+      row.deleteCell(0);
+      group.insertRow().append(label);
+      group.append(row);
+    }
+    body.remove();
+  }
+}
+
 async function loadFile(path, anchor) {
   // Same note, different section - just scroll, don't re-fetch.
   if (path === currentPath && !body.classList.contains('is-welcome') &&
@@ -1867,6 +1952,7 @@ async function loadFile(path, anchor) {
       title.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</h1>';
     const html = heading + DOMPurify.sanitize(marked.parse(stripComments(raw)));
     content.innerHTML = html;
+    formatComparisons(content);
     // Fences in these notes hold prose, not code, so only highlight the ones
     // that explicitly name a language - auto-detection colours random words.
     content.querySelectorAll('pre code').forEach(b => {

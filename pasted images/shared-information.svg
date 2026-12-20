@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="472" height="382" viewBox="0 0 472 382">
+  <title>Unique and common information</title>
+  <defs>
+    <clipPath id="mary"><circle cx="159" cy="151" r="130"/></clipPath>
+    <clipPath id="peter"><circle cx="313" cy="151" r="130"/></clipPath>
+  </defs>
+  <rect width="472" height="382" fill="#30302f"/>
+  <g clip-path="url(#mary)">
+    <g clip-path="url(#peter)"><circle cx="236" cy="236" r="130" fill="#435e59"/></g>
+  </g>
+  <g fill="none" stroke-width="2.3">
+    <circle cx="159" cy="151" r="130" stroke="#e9ad91"/>
+    <circle cx="313" cy="151" r="130" stroke="#93c7c0"/>
+    <circle cx="236" cy="236" r="130" stroke="#dbbd79"/>
+  </g>
+  <g text-anchor="middle" fill="#efe9df" style="font:600 14px system-ui">
+    <text x="89" y="103">Mary’s<tspan x="89" dy="17">unique</tspan><tspan x="89" dy="17">information</tspan></text>
+    <text x="383" y="103">Peter’s<tspan x="383" dy="17">unique</tspan><tspan x="383" dy="17">information</tspan></text>
+    <text x="236" y="315">Luka’s<tspan x="236" dy="17">unique</tspan><tspan x="236" dy="17">information</tspan></text>
+    <text x="236" y="154">Common<tspan x="236" dy="17">information</tspan></text>
+  </g>
+</svg>

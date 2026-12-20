@@ -1,10 +1,5 @@
 > ?The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
-%%
-> Adaptability, not efficiency, must become our central competency.
-
-%%
-
 In complex environments, we don't know in advance what information or expertise will turn out to be useful.
 
 An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know, and act on what it learns.
@@ -12,6 +7,16 @@ An organization's ability to adapt depends on how quickly it can notice changes,
 Designing for information flow can improve the speed and quality of decisions, enable innovation through unexpected connections, and help learnings accumulate organizational knowledge.
 
 The challenge is to enable information to travel across organizational boundaries without overwhelming our limited attention.
+
+# efficiency vs adaptability
+
+When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
+
+> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
+
+Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [[a learning mindset#organizing to execute vs organizing to learn|a learning mindset]])
+
+Efficiency in terms of reducing unnecessary friction, can create more room for learning and experimentation. However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
 
 # a team of teams
 
@@ -26,16 +31,6 @@ Rather than expecting a small number of people to integrate all the knowledge an
 An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
 
 > The most effective teams are those that can rapidly adapt to the ever-changing environment.
-
-# efficiency vs adaptability
-
-When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
-
-> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
-
-Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [[a learning mindset#organizing to execute vs organizing to learn|a learning mindset]])
-
-Efficiency in terms of reducing unnecessary friction, can create more room for learning and experimentation. However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
 
 # shared consciousness: autonomy requires context
 
@@ -66,8 +61,8 @@ See also: [[distributed decision-making]] & [[logging decisions]]
 
 ![[Pasted image 20260627140901.png|528]]
 
-> [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
-
+> [!TIP] stanley mcchrystal - a team of teams: new rules of engagement in a complex world
+> [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 
 # barriers to information flow
 
@@ -131,12 +126,39 @@ How discussions are facilitated, and how safe people feel contributing unfamilia
 
 &source: [Twenty-five years of hidden profiles in group decision making: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/21896790/)
 
-![[Pasted image 20260910163235.png|472]]
+![[shared-information.svg|472]]
 
 The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
 
 > [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
+# attention is a limited resource
+
+> A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
+
+When evaluating a communication process or information system, it's worth considering its collective attentional cost.
+
+A reporting process might save one person's time while requiring twenty others to spend time compiling information.
+
+> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
+
+**Attention is also about what we choose to ignore.**  
+Being selective about information becomes increasingly important as its abundance grows.
+
+**Making information accessible doesn't mean demanding everyone's attention.**  
+We can increase the amount of information available to people while reducing the demands on their attention.
+
+This requires distinguishing between information that may be useful to someone, information that someone needs to know, and information that requires someone to act.
+
+> No matter how quickly computers can process information, human attention remains a limiting factor.
+
+Rather than everyone independently navigating the same abundance of information, we can build on each other's discoveries, recommendations and connections between ideas.
+
+The attention one person invests in exploring and making sense of information can benefit many others.
+
+> [!TIP] Chris Hayes — The Sirens' Call: How Attention Became the World's Most Endangered Resource
+> 
+> _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
 
 # the UX of information sharing
 
@@ -170,30 +192,6 @@ Small inconveniences in sharing and finding information, multiplied across an or
 An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
 
 Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
-# attention is a limited resource
-
-> Information is abundant, but attention is scarce.
-
-When evaluating a communication process or information system, it's worth considering its collective attentional cost.
-
-A reporting process might save one person's time while requiring twenty others to spend time compiling information.
-
-> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
-
-**Attention is also about what we choose to ignore.**  
-Being selective about information becomes increasingly important as its abundance grows.
-
-**Making information accessible doesn't mean demanding everyone's attention.**  
-We can increase the amount of information available to people while reducing the demands on their attention.
-
-This requires distinguishing between information that may be useful to someone, information that someone needs to know, and information that requires someone to act.
-
-> No matter how quickly computers can process information, human attention remains a limiting factor.
-
-Rather than everyone independently navigating the same abundance of information, we can build on each other's discoveries, recommendations and connections between ideas.
-
-The attention one person invests in exploring and making sense of information can benefit many others.
-
 # shared attention shapes culture
 
 > One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
@@ -243,10 +241,7 @@ Making it easy to keep information current and distinguish established guidance 
 Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
 
 ### links & resources
-> [!TIP] stanley mcchrystal - a team of teams: New Rules of Engagement in a Complex World
-> [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
-
-> [!TIP] chris hayes - a sirens' call: How Attention Became the World's Most Endangered Resource
+> [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
 > [!TIP] Amy Edmondson - Teaming
 

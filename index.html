@@ -692,6 +692,22 @@
     box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.24);
     display: block; margin: 1.2em auto; height: auto;
   }
+  .md .graphite-image {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 2em auto;
+    padding: 14px 16px;
+    background: #30302f;
+    border: 1px solid #494845;
+    border-radius: 9px;
+    isolation: isolate;
+  }
+  .md .graphite-image img { margin: 0; box-shadow: none; }
+  .md .graphite-image.team-network img {
+    filter: invert(1) sepia(.24) brightness(1.35);
+    mix-blend-mode: screen;
+  }
   .md .ivory-image {
     display: block;
     width: fit-content;
@@ -993,7 +1009,7 @@
       padding: 26px 23px 20px;
     }
     & .md blockquote.story::before {
-      content: "a personal story";
+      content: "personal note";
       position: absolute;
       top: -16px;
       left: 15px;
@@ -1984,9 +2000,17 @@ marked.use({ extensions: [
   },
   renderer(token) {
     const src = 'pasted images/' + token.file;
-    const alt = token.file.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+    const alt = token.file === 'shared-information.svg'
+      ? 'Mary, Peter and Luka each have unique information. The overlap shows what all three know.'
+      : token.file === 'Pasted image 20260627140901.png'
+      ? 'Command, Command of Teams and Team of Teams, showing how connections spread across teams.'
+      : token.file.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
     const w = /^\d+$/.test(token.opt) ? ' width="' + token.opt + '"' : '';
     const img = '<img src="' + encodeURI(src) + '" alt="' + alt + '"' + w + ' />';
+    if (token.file === 'Pasted image 20260627140901.png')
+      return '<span class="graphite-image team-network">' + img + '</span>';
+    if (token.file === 'shared-information.svg')
+      return '<span class="graphite-image">' + img + '</span>';
     if (token.file === 'Pasted image 20260908202819.png')
       return '<span class="ivory-image brain-capacity">' + img + '</span>';
     if (token.file === 'Pasted image 20260908202757.png' ||

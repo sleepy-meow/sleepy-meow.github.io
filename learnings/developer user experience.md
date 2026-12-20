@@ -96,14 +96,15 @@ If this work is something we only do when we have spare time, a sufficiently bus
 
 As friction accumulates, it consumes the very time and attention needed to address it, gradually reducing the organization's capacity to improve and adapt.
 
-%%
 # the firefighting trap
-When an organization is constantly firefighting, preventative work can start to look like a luxury.
 
-The better someone becomes at putting out fires, the less incentive there may be to give them time to prevent fires. Meanwhile, successful prevention is often invisible: nobody notices the problem that didn't happen.
+When everyone's time is fully allocated, even small unexpected problems can create delays elsewhere in the organization.
 
-It's worth asking whether we're getting better at solving problems or simply getting better at living with them.
-%%
+As more time is spent firefighting, less time remains to address the underlying causes. Preventative work starts to look like a luxury, and successful prevention is often invisible: nobody notices the problem that didn't happen.
+
+Spare capacity allows people not only to respond to emerging problems, but to prevent them from recurring and improve how work is done.
+
+*An organization can become less effective precisely because it's trying to use everyone's time as efficiently as possible.*
 
 # a culture of busyness
 
@@ -117,9 +118,10 @@ When designing tools and ways of working, it's worth asking whether we're reduci
 
 > [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
 
+An organization that allocates all of its capacity to executing its current plans leaves very little capacity for discovering how those plans could be improved.
 
 # the cost of interrupted work
-_Spending 50% on one project and 50% on another does not necessarily add up to 100%._
+_Spending 50% on one project and 50% on another does not add up to 100%._
 
 When allocating people's time across projects, it's easy to account for the hours without accounting for the cognitive cost of switching between them.
 
@@ -132,6 +134,7 @@ The way we allocate people's time affects how effectively they can use it.
 > [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
 
 Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
+
 # designing for different kinds of minds
 
 Just as there is no single user, there is no single developer.

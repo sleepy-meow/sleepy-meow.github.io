@@ -25,8 +25,6 @@ In a psychologically safe environment, much less energy goes into making these c
 
 > This kind of fear cannot be directly seen. Silence - when voice was possible - rarely announces itself!
 
-
-
 %%
 ## What a safe environment looks like
 Speaking up is received with appreciation and curiosity, and engaging in meaningful dialogue doesn't require profound courage or encouragement. There's plenty of debate, questions, admitting mistakes early, half-formed ideas and suggestions, challenging each others thinking, and disagreeing openly, and bad news travels up fast.

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Information flow · Diagram styles</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;background:#242424;color:#d8d5cf;font:14px/1.5 system-ui;display:flex;flex-direction:column;color-scheme:dark}
+header,nav{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header{background:#1d1d1c;border-bottom:1px solid #494845;padding:14px 20px;justify-content:space-between}
+button,select{font:inherit;color:inherit;background:#302f2e;border:1px solid #514f4c;border-radius:7px;padding:7px 12px;cursor:pointer}
+button:hover,select:hover{border-color:#e6bfa9}
+button[aria-pressed=true]{color:#f3d4c2;border-color:#dbb49e;background:#463933}
+main{overflow:auto;padding:20px}
+section{max-width:1160px;margin:0 auto 42px}
+h2{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #494845;padding-bottom:10px;font-size:16px;color:#e6bfa9}
+h2 button{font-size:13px;font-weight:400}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.pair button{padding:0;background:transparent;border:0}
+iframe{flex:1;min-height:0;border:0;width:100%}
+@media(max-width:950px){.pair{grid-template-columns:1fr}}
+</style>
+<header><strong>Information flow · Diagrams</strong><nav></nav><select aria-label="View"><option>Both diagrams</option><option>Team of teams in article</option><option>Shared information in article</option></select></header>
+<main></main><iframe hidden title="Designing for information flow"></iframe>
+<script>
+const modes=['Compare','Original','Ivory','Graphite','Sage','Borderless'];
+const diagrams=[['20260627140901',528,'Command, Command of Teams and Team of Teams'],['20260910163235',472,'Unique and common information']];
+const frame=document.querySelector('iframe'),menu=document.querySelector('select'),main=document.querySelector('main');
+const css=`
+.figure{display:block;width:fit-content;max-width:100%;margin:auto;border-radius:9px;overflow:hidden;padding:14px 16px;box-sizing:border-box}
+.figure img,.figure svg{display:block;max-width:100%;height:auto;margin:0;box-shadow:none}
+.md .figure{margin:2em auto}
+.original{padding:0;background:white}
+.ivory{background:#efe6d8;isolation:isolate}
+.ivory img{mix-blend-mode:darken}
+.graphite{background:#30302f;border:1px solid #494845}
+.sage{background:#dde5de}
+.sage img{mix-blend-mode:multiply}
+.sage{isolation:isolate}
+.borderless{padding:0;background:#242424}
+.graphite img,.borderless img{filter:invert(1) sepia(.24) brightness(1.35);mix-blend-mode:screen}
+.graphite,.borderless{isolation:isolate}
+`;
+function styles(doc){const el=doc.createElement('style');el.textContent=css;doc.head.append(el)}
+styles(document);
+function figure(mode,n){
+ const box=document.createElement('span'),[id,w,alt]=diagrams[n];
+ box.className='figure '+mode.toLowerCase();
+ if(!n||mode==='Original'||mode==='Ivory'){
+ const img=new Image();img.width=w;img.alt=alt;img.src=new URL('../pasted images/Pasted image '+id+'.png',location.href);box.append(img);
+ }else{
+ const light=mode==='Sage',ink=light?'#283c37':'#efe9df';
+ const colors=light?['#a95642','#336d73','#937135']:['#e9ad91','#93c7c0','#dbbd79'];
+ const uid='clip'+mode;
+ box.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+alt+'" width="472" viewBox="0 0 472 382">'+
+ '<defs><clipPath id="'+uid+'a"><circle cx="159" cy="151" r="130"/></clipPath><clipPath id="'+uid+'b"><circle cx="313" cy="151" r="130"/></clipPath></defs>'+
+ '<g clip-path="url(#'+uid+'a)"><g clip-path="url(#'+uid+'b)"><circle cx="236" cy="236" r="130" fill="'+(light?'#a1c5b9':'#435e59')+'"/></g></g>'+
+ [[159,151],[313,151],[236,236]].map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="130" fill="none" stroke="'+colors[i]+'" stroke-width="2.3"/>').join('')+
+ [[89,103,"Mary’s"],[383,103,"Peter’s"],[236,315,"Luka’s"],[236,154,'Common']].map(([x,y,name],i)=>'<text text-anchor="middle" fill="'+ink+'" style="font:600 14px system-ui">'+(i===3?[name,'information']:[name,'unique','information']).map((line,k)=>'<tspan x="'+x+'" y="'+(y+k*17)+'">'+line+'</tspan>').join('')+'</text>').join('')+'</svg>';
+ }
+ return box;
+}
+let mode='Compare',slots=[];
+function show(name,index){
+ mode=name;menu.selectedIndex=index;const full=index>0;
+ main.hidden=full;frame.hidden=!full;
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===mode));
+ if(!full){main.querySelectorAll('section').forEach(s=>s.hidden=mode!=='Compare'&&mode!==s.id);main.scrollTop=0;return}
+ if(!slots[0]?.isConnected){
+ const doc=frame.contentDocument;
+ const images=Array.from(doc.querySelectorAll('main .graphite-image'));
+ if(images.length!==2)return;
+ if(images.some(img=>!img)){if(!frame.hidden)requestAnimationFrame(()=>{if(menu.selectedIndex)show(mode,menu.selectedIndex)});return}
+ styles(doc);
+ slots=images.map(img=>{const el=doc.createElement('span');el.style.display='block';img.replaceWith(el);return el});
+ }
+ slots.forEach((s,i)=>s.replaceChildren(figure(mode,i)));
+ {const target=slots[index-1].firstElementChild;target.scrollIntoView({block:'center'});}
+}
+for(const name of modes){
+ const btn=document.createElement('button');btn.textContent=name;btn.onclick=()=>show(name,name==='Compare'?0:menu.selectedIndex);document.querySelector('nav').append(btn);
+ if(name==='Compare')continue;
+ const s=document.createElement('section');s.id=name;
+ s.innerHTML='<h2>'+name+'<button>View in article ↗</button></h2><div class="pair"></div>';
+ s.querySelector('button').onclick=()=>show(name,1);
+ for(let i=0;i<2;i++){const b=document.createElement('button');b.append(figure(name,i));b.onclick=()=>show(name,i+1);s.lastChild.append(b)}
+ main.append(s);
+}
+main.prepend(document.getElementById('Graphite'));
+menu.onchange=()=>show(mode==='Compare'?'Graphite':mode,menu.selectedIndex);
+show('Compare',0);frame.src='../index.html#designing-for-information-flow';
+</script></html>

@@ -1,15 +1,15 @@
-> To make things hard is easy. To make things easy is hard.
+> ?It is easy to make things hard. It is hard to make things easy. (Alphonse Chapanis, a pioneer of human factors and ergonomics)
 
 In complex work, different people may experience different parts of the same problem, and have quite different ideas about what needs solving.
 
 Before trying to agree on a solution, it can be useful to explore whether we even have a shared understanding of the problem.
 
 > story
-> The better we understand the problem we're solving, the simpler the solution usually becomes.
+> In my experience, the better we understand the problem we're solving, the simpler the solution often becomes.
 > 
-> Jumping the gun and implementing a complicated solution can often be quite appealing, especially when the simpler answer isn't as interesting from a technical perspective.
+> Jumping the gun to implement a complicated solution can be appealing, especially when the simple answer isn't as interesting from a technical perspective.
 > 
-> The fastest way to unlearn this is to end up in maintenance hell supporting those complicated systems yourself.
+> The fastest way to unlearn this is to end up in maintenance hell supporting an overengineered system yourself.
 
 Here are some tools that can help make our different perspectives, assumptions and observations visible.
 
@@ -45,7 +45,7 @@ A way to explore what lies beneath an observable problem by repeatedly asking wh
 > [!EXAMPLE] [5 Whys](https://en.wikipedia.org/wiki/Five_whys)
 
 > story
-> In my experience, when going well beyond 5x whys, you eventually arrive at either "nobody knows anything" or "capitalism", which aren't very actionable. The point is to get somewhere that we can meaningfully change.
+> Maybe the reason there are just 5 whys and not more, is at some point you usually arrive at either "nobody knows anything" or "capitalism", which aren't very actionable. The point is to get somewhere that we can meaningfully change.
 
 **Systems mapping**  
 Making relationships, dependencies and feedback loops visible. Useful when addressing a problem in one part of a system may create unintended consequences elsewhere.  

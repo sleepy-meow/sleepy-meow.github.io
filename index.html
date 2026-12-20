@@ -303,6 +303,7 @@
   .welcome { color: var(--muted); }
   .md .welcome > blockquote:first-child { margin-top: 0; text-wrap: balance; }
   .welcome h1 { color: var(--text); }
+  .welcome .reading-arrow { -webkit-text-stroke: .75px currentColor; }
   /* The "No time to read?" aside - picked out by its link to combined.txt so
      the note itself stays plain markdown. */
   .welcome p:has(a[href$="combined.txt"]),
@@ -2337,9 +2338,10 @@ async function showWelcome() {
     try {
       const res = await fetch(encodeURI(manifest.landing), { cache: 'no-cache' });
       if (res.ok) {
-        const raw = await res.text();
+        const landing = stripComments(await res.text()).replace(
+          /^(>\s*)→(?= +\[\[)/gm, '$1<span class="reading-arrow">→</span>');
         content.innerHTML = '<div class="welcome">' +
-          DOMPurify.sanitize(marked.parse(stripComments(raw))) + '</div>';
+          DOMPurify.sanitize(marked.parse(landing)) + '</div>';
         content.querySelectorAll('pre code').forEach(styleCodeText);
         content.querySelectorAll('a[href^="http"]').forEach(a => {
           a.target = '_blank'; a.rel = 'noopener noreferrer';

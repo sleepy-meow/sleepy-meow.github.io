@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<title>Landing page arrows · learnings.team</title>
+<style>
+body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#242424;color:#eee9e2;font:14px system-ui}
+header{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:14px 20px;background:#1d1d1c;border-bottom:1px solid #494845}
+strong{margin-right:auto}
+button{color:inherit;background:#302f2e;border:1px solid #514f4c;border-radius:7px;cursor:pointer;padding:8px 12px;font:inherit}
+button:hover,button[aria-pressed=true]{color:#f3d4c2;border-color:#dbb49e;background:#463933}
+iframe{flex:1;min-height:0;border:0}
+</style>
+<header><strong>Landing page arrows</strong></header>
+<iframe title="Landing page preview"></iframe>
+<script>
+const names=['Compare','Original','Thicker','Long arrow','Chevron','Curved','Circled','After link'];
+const paths=['','','','M1 12h21m-6-6 6 6-6 6','M8 5l7 7-7 7','M4 3v7q0 6 6 6h11m-5-5 5 5-5 5','M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M7 12h10m-4-4 4 4-4 4','M3 12h17m-7-7 7 7-7 7'];
+const slug=n=>n.toLowerCase().replaceAll(' ','-');
+const frame=document.querySelector('iframe');
+let doc,grid,tip,source,selected=Math.max(0,names.findIndex(n=>slug(n)===location.hash.slice(1)));
+const css=`
+#arrow-grid{max-width:1160px;margin:26px auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 26px;padding:0 24px}
+#arrow-grid[hidden],body.compare> :is(main,#sidebar,#menu-toggle,#scheme-toggle){display:none!important}
+#arrow-grid button{font:600 14px Inter,sans-serif;text-align:left;background:none;border:0;padding:0;width:100%;cursor:pointer;color:var(--text)}
+#arrow-grid button::after{content:"View on page ↗";float:right;font-weight:400;color:var(--muted)}
+#arrow-grid section{cursor:pointer}
+#arrow-grid section:hover button{color:var(--accent)}
+#arrow-grid .callout{margin:8px 0 0;padding:14px 18px}
+#arrow-grid .callout-body{margin:0}
+#arrow-grid p{line-height:1.55}
+#arrow-grid p+p{margin-top:12px}
+.arrow-icon{vertical-align:-.16em;margin-right:.4em;color:var(--accent);width:1.05em;height:1.05em}
+.arrow-icon.trailing{margin:0 0 0 .35em}
+@media(max-width:980px){#arrow-grid{grid-template-columns:1fr}}
+`;
+function decorate(root,i){
+ if(i===2)return;
+ root.querySelectorAll('.reading-arrow').forEach(span=>span.replaceWith('→'));
+ root.normalize();
+ if(i===1)return;
+ for(const a of root.querySelectorAll('a')){
+ const prev=a.previousSibling;
+ if(!prev||prev.nodeType!==3||!prev.data.includes('→'))continue;
+ prev.data=prev.data.replace(/→\s*$/,'');
+ const svg='<svg aria-hidden="true" class="arrow-icon'+(i===7?' trailing':'')+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="'+(i===4?2.3:1.65)+'" stroke-linecap="round" stroke-linejoin="round"><path d="'+paths[i]+'"/></svg>';
+ a.insertAdjacentHTML(i===7?'beforeend':'afterbegin',svg);
+ }
+}
+function show(i){
+ selected=i;
+ history.replaceState(null,'','#'+slug(names[i]));
+ [...document.querySelectorAll('button')].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ if(!source)return;
+ doc.body.classList.toggle('compare',!i);grid.hidden=!!i;
+ if(i){
+ const next=source.cloneNode(true);decorate(next,i);tip.replaceWith(next);tip=next;
+ frame.contentWindow.scrollTo(0,tip.getBoundingClientRect().top+frame.contentWindow.scrollY-35);
+ }else frame.contentWindow.scrollTo(0,0);
+}
+names.forEach((name,i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>show(i);document.querySelector('header').append(b)});
+frame.onload=()=>{
+ doc=frame.contentDocument;
+ const style=doc.createElement('style');style.textContent=css;doc.head.append(style);
+ grid=doc.createElement('div');grid.id='arrow-grid';grid.className='md';doc.body.append(grid);
+ function init(){
+ if(tip?.isConnected)return;
+ tip=[...doc.querySelectorAll('main .callout')].find(el=>el.textContent.includes('→'));
+ if(!tip)return;
+ source=tip.cloneNode(true);grid.replaceChildren();
+ names.slice(1).forEach((name,j)=>{
+ const s=doc.createElement('section'),button=doc.createElement('button'),example=source.cloneNode(true);
+ s.className='welcome';button.textContent=name;
+ example.querySelector('.callout-title')?.remove();
+ const body=example.querySelector('.callout-body');
+ body.replaceChildren(...[...body.querySelectorAll('p')].filter(el=>el.textContent.includes('→')).slice(0,2));
+ decorate(example,j+1);
+ s.append(button,example);s.onclick=e=>{e.preventDefault();e.stopPropagation();show(j+1)};grid.append(s);
+ });
+ show(selected);
+ }
+ new MutationObserver(init).observe(doc.querySelector('#content'),{childList:true,subtree:true});init();
+};
+frame.src='../index.html';
+</script></html>

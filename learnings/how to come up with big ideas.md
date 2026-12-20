@@ -58,7 +58,7 @@ Sharing values can give us a foundation for working together, without requiring 
 
 # creating the conditions
 
-> The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
+> It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
 Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
 

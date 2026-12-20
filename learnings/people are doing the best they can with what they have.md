@@ -82,7 +82,7 @@ If honesty is punished, people learn to construct defensible accounts of what ha
 
 Blame tends to end the inquiry once we've found someone to hold responsible. Accountability should help us understand what happened, repair the harm, and identify what needs to change and who is in a position to change it.
 
-*A leader may be under considerable pressure themselves, and sometimes there are no easy answers.* A decision may be understandable given the circumstances while still causing harm to others.
+*A leader may also be under considerable pressure themselves, and sometimes there are no easy answers.* A decision may be understandable given the circumstances while still causing harm to others.
 
 Understanding the circumstances doesn't mean accepting harmful behaviour, or that changing the circumstances will always be enough.
 

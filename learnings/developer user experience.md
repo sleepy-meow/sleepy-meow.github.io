@@ -1,7 +1,4 @@
-%%
-> “You’ve got to start with the customer experience and work back toward the technology - not the other way around.” -Steve Jobs
-
-%%
+> ?The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
 
 Most of us understand the value of UX in the products we build. An often overlooked opportunity is to apply that same knowledge to the systems through which we build them: our tools, processes, and ways of working.
 # the accumulating cost of friction
@@ -32,6 +29,8 @@ The same questions we ask about a user interface apply here: Is it clear what to
 | Consistency                    | Predictable expectations across teams         |
 
 # UX as an organizational capability
+
+> The environment must be built by the people who live in it. (christopher alexander, the timeless way of building)
 
 Organizations may already possess considerable expertise in how people process information, learn, make decisions, and interact with systems, without necessarily making use of it when designing their own working environments.
 

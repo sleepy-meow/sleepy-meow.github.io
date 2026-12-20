@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Topic spiciness · learnings.team</title>
+<style>
+body{margin:0;background:#242424;color:#d8d5cf;font:16px/1.5 system-ui}
+header{display:flex;align-items:center;gap:12px;padding:14px 20px;background:#1d1d1c;border-bottom:1px solid #494845}
+button{color:inherit;background:transparent;border:1px solid #565350;border-radius:7px;padding:8px 13px;font:inherit;cursor:pointer}
+button:hover,button[aria-pressed=true]{color:#f3d4c2;border-color:#dbb49e;background:#463933}
+main{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:36px auto}
+main button{border:0;padding:0 0 12px;color:#e6bfa9}
+img{display:block;width:297px;border-radius:7px;margin-bottom:12px}
+iframe{width:100%;height:calc(100vh - 74px);border:0}
+p{text-align:center;color:#b6b1a9}
+</style>
+<header><strong>Topic spiciness</strong></header>
+<div id="compare"><main></main><p>Choose an image to see it in the article.</p></div>
+<iframe hidden title="Article preview"></iframe>
+<script>
+const names=['Compare','Original','Peach on charcoal','Graphite and sage','Warm paper'];
+const paths=['','../pasted images/Pasted image 20261203224909.png','../pasted images/topic-spiciness-peach.png','../generated_images/exec-7f06cc0d-c2c5-4f9a-99e5-127a3ea3f05e.png','../pasted images/topic-spiciness-warm-paper.jpg'];
+const frame=document.querySelector('iframe');
+let graph,selected=0;
+function show(i){
+ selected=i;
+ document.querySelectorAll('header button').forEach((el,j)=>el.setAttribute('aria-pressed',j===i));
+ frame.hidden=!i;document.querySelector('#compare').hidden=!!i;
+ if(!i||!graph)return;
+ graph.src=new URL(paths[i],location.href);
+ graph.scrollIntoView({block:'center'});
+}
+names.forEach((name,i)=>{
+ for(const target of i?['header','main']:['header']){
+ const b=document.createElement('button');
+ if(target==='main'){const img=new Image();img.src=paths[i];img.alt='';b.append(img)}
+ b.append(name);b.onclick=()=>show(i);document.querySelector(target).append(b);
+ }
+});
+frame.onload=()=>{
+ const doc=frame.contentDocument;
+ doc.documentElement.dataset.theme='dark';
+ function find(){
+ graph=doc.querySelector('img[src*="topic-spiciness-peach.png"]');
+ if(graph){observer.disconnect();show(selected)}
+ }
+ const observer=new MutationObserver(find);observer.observe(doc.body,{childList:true,subtree:true});find();
+};
+show(0);frame.src='../index.html#how-to-psychological-safety';
+</script></html>

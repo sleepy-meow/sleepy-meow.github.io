@@ -1,7 +1,6 @@
 Psychological safety isn't something we can declare into existence.
 
-> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up. (amy edmondson, the fearless organization)
-
+> ?Speaking up is only the first step. The true test is how leaders respond when people actually do speak up. (amy edmondson, the fearless organization)
 # the unwritten rules of speaking up
 
 People often carry assumptions about when it is and isn't safe to speak up at work:
@@ -14,6 +13,38 @@ People often carry assumptions about when it is and isn't safe to speak up at wo
 &&*Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work.*
 
 A good starting point is to make sure we're not inadvertently reinforcing these assumptions. Every response to someone speaking up is an opportunity to either reinforce or challenge these unwritten rules.
+
+# the importance of the words we choose
+
+When someone comes to us with a concern, shares a difficult experience or asks for help, the words we choose can matter enormously.
+
+> story
+> After encountering a series of textbook empathy misses, I can't quite describe how much it meant to receive even a single empathetic response.
+> 
+> It was as simple as a few sentences.
+> 
+> I could almost recognize the book this person had probably read to know what to say in that particular situation. Knowing that didn't make their response any less meaningful.
+> 
+> If you're reading this and know what I'm talking about, thank you.
+
+> [!EXAMPLE] [Empathy misses — Brené Brown](https://brenebrown.com/resources/empathy-misses/)
+
+Even when we're genuinely trying to help, our responses can leave someone feeling dismissed, misunderstood or regretting having said anything at all.
+
+Sometimes, in our eagerness to help, we jump to offering solutions, reassuring someone that things aren't that bad, sharing a similar experience of our own, or explaining why someone else might have acted the way they did.
+
+All of these can get in the way of understanding what the person is actually trying to tell us.
+
+**Things that can help**
+- Acknowledging what they've shared before offering your perspective.
+- Resisting the urge to explain, defend or immediately fix things.
+- Asking questions to understand their experience.
+- Checking what kind of support they're looking for.
+- Being willing to sit with discomfort without trying to make it go away.
+
+We can acknowledge someone's experience without necessarily agreeing with their interpretation of events.
+
+_How we respond to someone speaking up today helps determine what they'll be willing to tell us tomorrow._
 
 # simple everyday behaviours
 
@@ -46,37 +77,27 @@ Demonstrating that people can disagree about ideas without it affecting their re
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
-# judging vs enabling performance
-
-When the work is predictable and the best approach is already known, leadership can focus on execution. But when the work involves uncertainty, creativity and discovery, no single person can be expected to have all the answers.
-
-This changes what we need from leaders.
-
-|                 | Leadership as directing and judging            | Leadership as enabling and learning                             |
-| --------------- | ---------------------------------------------- | --------------------------------------------------------------- |
-| **Knowledge**   | The leader is expected to have the answers.    | Relevant knowledge is distributed across the team.              |
-| **Direction**   | Tell people what to do.                        | Set direction and invite people to help shape the path forward. |
-| **Performance** | Evaluate how well people execute instructions. | Create the conditions for people to do their best work.         |
-| **People**      | Executors of decisions.                        | Contributors to decisions and discoveries.                      |
-| **Mistakes**    | Evidence of poor execution.                    | Opportunities to understand and improve.                        |
-| **Speaking up** | A potential risk to one's reputation.          | An essential contribution to learning and decision-making.      |
-
-&source: Amy Edmondson – The Fearless Organization.
-
-The more the success of the work depends on learning, the more important it becomes to have access to what everyone knows, notices and questions.
-
 # conditions leaders can help create
 
-> The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
+> ?The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
 
- ## what makes it safe to speak up
+When thinking about participation, it can help to distinguish between four questions:
+
+- Is it **safe** to speak up?
+- Is it **easy** to contribute?
+- Is it **worthwhile** to do so?
+- Can people **reliably predict** how their contributions will be received?
+
+## what makes it safe to speak up
 
 **Responding well**
-Thanking someone for bringing up a concern acknowledges the effort it took to share it. Stay curious and try to understand what they're seeing before evaluating whether they're right.
+When someone raises a concern in front of others, everyone watching learns something about what happens when people speak up.
 
-> this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
+Even when we disagree with what's being said, we can acknowledge the effort it took to say it.
 
-![[Pasted image 20261203224909.png|297]]
+> What feels like an ordinary conversation to someone in a position of authority may represent a considerable interpersonal risk to the person speaking up.
+
+![[topic-spiciness-peach.png|297]]
 €The more difficult of a topic, the more thank yous may be needed. 
 
 **Protecting the messenger**
@@ -126,6 +147,24 @@ Rebuilding safety may require acknowledging what happened, repairing the consequ
 
 Consistent behaviour over time gives people new evidence on which to base their expectations.
 
+# judging vs enabling performance
+
+When the work is predictable and the best approach is already known, leadership can focus on execution. But when the work involves uncertainty, creativity and discovery, no single person can be expected to have all the answers.
+
+This changes what we need from leaders.
+
+|                 | Leadership as directing and judging            | Leadership as enabling and learning                             |
+| --------------- | ---------------------------------------------- | --------------------------------------------------------------- |
+| **Knowledge**   | The leader is expected to have the answers.    | Relevant knowledge is distributed across the team.              |
+| **Direction**   | Tell people what to do.                        | Set direction and invite people to help shape the path forward. |
+| **Performance** | Evaluate how well people execute instructions. | Create the conditions for people to do their best work.         |
+| **People**      | Executors of decisions.                        | Contributors to decisions and discoveries.                      |
+| **Mistakes**    | Evidence of poor execution.                    | Opportunities to understand and improve.                        |
+| **Speaking up** | A potential risk to one's reputation.          | An essential contribution to learning and decision-making.      |
+
+&source: Amy Edmondson – The Fearless Organization.
+
+The more the success of the work depends on learning, the more important it becomes to have access to what everyone knows, notices and questions.
 # psychological safety across the hierarchy
 A lead's ability to create psychological safety depends partly on how safe they feel themselves.
 
@@ -135,10 +174,10 @@ Low psychological safety can also distort information in both directions. While 
 
 This can leave people at every level making decisions based on incomplete information.
 
-> **An example from Nokia**
+> ?**An example from Nokia**
 > During Nokia's struggle to compete in the smartphone market, senior managers passed pressure downwards without fully communicating the severity of the competitive threat. Meanwhile, middle managers' fear of delivering bad news contributed to an overly optimistic understanding of Nokia's technical capabilities at the top.
 
-&source: [case study on Nokia by Vuori and Huy](https://doi.org/10.1177/0001839215606951)
+&&source: [case study on Nokia by Vuori and Huy](https://knowledge.insead.edu/strategy/who-killed-nokia-nokia-did)
 
 A lead who feels pressure to demonstrate competence may find it difficult to admit uncertainty, acknowledge mistakes, or ask for help, despite these being precisely the behaviours that help create psychological safety for others.
 

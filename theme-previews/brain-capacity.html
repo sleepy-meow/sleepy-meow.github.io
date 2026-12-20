@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Brain capacity · learnings.team</title>
+<style>
+body{margin:0;background:#242424;color:#d8d5cf;font:16px/1.5 system-ui}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:14px 20px;background:#1d1d1c;border-bottom:1px solid #494845}
+button{color:inherit;background:transparent;border:1px solid #565350;border-radius:7px;padding:8px 13px;font:inherit;cursor:pointer}
+button:hover,button[aria-pressed=true]{color:#f3d4c2;border-color:#dbb49e;background:#463933}
+main{display:flex;flex-wrap:wrap;justify-content:center;gap:24px;max-width:920px;margin:24px auto}
+main button{border:0;padding:0 0 12px;color:#e6bfa9}
+img{display:block;width:426px;border-radius:7px;margin-bottom:12px}
+iframe{width:100%;height:calc(100vh - 74px);border:0}
+p{text-align:center;color:#b6b1a9}
+</style>
+<header><strong>Brain capacity</strong></header>
+<div id="compare"><main></main><p>Choose an image to see it in the article.</p></div>
+<iframe hidden title="Article preview"></iframe>
+<script>
+const names=["Compare","Chalk","Silhouettes","Sage and clay","Warm paper","Chalk hybrid","Outline","Deadpan","Original"];
+const paths=["","../generated_images/exec-042a9dd0-9000-49d5-adcc-6008e35079e7.png","../generated_images/exec-a0e392ea-97cb-40ba-9ee9-7e52afa4a28b.png","../generated_images/exec-727d5fef-1c14-4bd3-bd0c-d495553589a8.png","../pasted images/brain-capacity-warm-paper.jpg","../generated_images/exec-8d52574a-6f9d-4dea-98e9-d48c30a8a8f6.png","../generated_images/exec-2029b67b-6ae9-4c7f-8533-e2c6e0ae5408.png","../generated_images/exec-c2cd2b40-d431-4486-a426-6e7ee8b7bb81.png","../pasted images/Pasted image 20260908202819.png"];
+const frame=document.querySelector('iframe');
+let graph,selected=0;
+function show(i){
+ selected=i;
+ document.querySelectorAll('header button').forEach((el,j)=>el.setAttribute('aria-pressed',j===i));
+ frame.hidden=!i;document.querySelector('#compare').hidden=!!i;
+ if(!i||!graph)return;
+ graph.style.boxShadow=i<=2?"none":"";graph.style.aspectRatio=(i<=3||i===5)?"1":"auto";
+ graph.src=new URL(paths[i],location.href);
+ graph.scrollIntoView({block:'center'});
+}
+names.forEach((name,i)=>{
+ for(const target of i?['header','main']:['header']){
+ const b=document.createElement('button');
+ if(target==='main'){const img=new Image();img.src=paths[i];img.alt='';b.append(img)}
+ b.append(name);b.onclick=()=>show(i);document.querySelector(target).append(b);
+ }
+});
+frame.onload=()=>{
+ const doc=frame.contentDocument;
+ doc.documentElement.dataset.theme='dark';
+ function find(){
+ graph=doc.querySelector('.brain-capacity img');
+ if(graph)graph.parentElement.replaceWith(graph);
+ if(graph){observer.disconnect();show(selected)}
+ }
+ const observer=new MutationObserver(find);observer.observe(doc.body,{childList:true,subtree:true});find();
+};
+show(location.hash==="#hybrid"?5:0);frame.src='../index.html#feeling-safe-and-trusted';
+</script></html>

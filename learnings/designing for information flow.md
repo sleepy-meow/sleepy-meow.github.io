@@ -1,4 +1,4 @@
-> The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
+> ?The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
 %%
 > Adaptability, not efficiency, must become our central competency.

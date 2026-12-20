@@ -25,9 +25,11 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
 > **Cross-team collaboration:** the invisible glue between teams.
 > → [[cross team connectors]]
 
-I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and figured i'd try and make some useful bits easier to find. -laura
 
-&It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
+> story
+> I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and figured i'd try and make some useful bits easier to find. -laura
+>
+> &It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
 
 
 

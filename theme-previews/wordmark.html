@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Sidebar wordmark · learnings.team</title>
+<style>
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#242424;color:#eee9e2;font:14px system-ui}
+header{display:flex;align-items:center;gap:12px;padding:14px 22px;background:#1d1d1c;border-bottom:1px solid #494845}
+strong{margin-right:auto}
+button,select{font:inherit;color:inherit;background:#302f2e;border:1px solid #565350;border-radius:7px;padding:8px 12px;cursor:pointer;color-scheme:dark}
+button:hover,select:hover{border-color:#e6bfa9}
+iframe{width:100%;flex:1;border:0}
+</style>
+<header><strong>Sidebar wordmark</strong><a style="color:#e6bfa9" id="set"></a><button>Compare all</button><select aria-label="Wordmark font"></select></header>
+<iframe title="Wordmark preview"></iframe>
+<script>
+const first=location.search==='?first';
+const switcher=document.querySelector('#set');
+switcher.href=first?'wordmark.html#compare':'?first#compare';
+switcher.textContent=first?'Distinctive fonts':'Earlier fonts';
+const fonts=first?[
+ ['Current',700,16.8],['IBM Plex Sans',500,19],['Manrope',700,18],
+ ['DM Sans',600,19],['Nunito',700,19],['Source Sans 3',600,20],
+ ['Fraunces',600,19],['Lora',600,19],['Kalam',400,21]
+]:[
+ ['Current',700,16.8],['Bree Serif',400,23],['DM Serif Display',400,23,'italic'],
+ ['Oswald',500,23],['Special Elite',400,20],['Space Mono',700,18],
+ ['Fredoka',600,22],['Caveat',700,27],['Yellowtail',400,25]
+];
+const frame=document.querySelector('iframe'),select=document.querySelector('select');
+const key=name=>name.toLowerCase().replaceAll(' ','-');
+select.add(new Option('All fonts','compare'));
+for(const [name] of fonts)select.add(new Option(name,key(name)));
+function apply(el,[name,weight,size,slant='normal']){
+ el.style.cssText=name==='Current'?'':'font: '+slant+' '+weight+' '+size+'px/1.1 "'+name+'";letter-spacing:0';
+}
+function show(value){
+ const doc=frame.contentDocument,choice=fonts.find(([name])=>key(name)===value);
+ const mode=choice?value:'compare';
+ select.value=mode;
+ history.replaceState(null,'','#'+mode);
+ doc.body.classList.toggle('comparing',!choice);
+ if(choice)apply(doc.querySelector('#brand-title'),choice);
+}
+select.onchange=()=>show(select.value);
+document.querySelector('button').onclick=()=>show('compare');
+frame.onload=()=>{
+ const doc=frame.contentDocument;
+ for(const [name,weight,,slant] of fonts.slice(1)){
+   const link=doc.createElement('link');
+   link.rel='stylesheet';
+   link.href='https://fonts.googleapis.com/css2?family='+name.replaceAll(' ','+')+(slant?':ital,wght@1,':':wght@')+weight+'&display=swap';
+   doc.head.append(link);
+ }
+ const style=doc.createElement('style');
+ style.textContent=`
+ body.comparing> :not(#wordmarks){display:none!important}
+ #wordmarks{display:none}
+ body.comparing #wordmarks{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;max-width:1020px;margin:6vh auto;padding:0 24px}
+ #wordmarks button{background:var(--sidebar);border:1px solid var(--border);border-radius:10px;overflow:hidden;padding:0;text-align:left;cursor:pointer;color:var(--text);font:inherit}
+ #wordmarks button:hover,#wordmarks button:focus-visible{border-color:var(--accent)}
+ #wordmarks .brand{padding:26px 22px;pointer-events:none}
+ #wordmarks small{display:flex;justify-content:space-between;font:500 13px Inter,sans-serif;color:var(--accent);padding:11px 20px;background:var(--bg-soft)}
+ #wordmarks small::after{content:"View in sidebar ↗";color:var(--muted);font-weight:400}
+ `;
+ doc.head.append(style);
+ const grid=doc.createElement('div');grid.id='wordmarks';
+ for(const font of fonts){
+ const button=doc.createElement('button'),label=doc.createElement('small'),brand=doc.createElement('span');
+ brand.className='brand';
+ brand.innerHTML=doc.querySelector('#sidebar .brand').innerHTML;
+ const title=brand.querySelector('span');title.removeAttribute('id');apply(title,font);
+ label.textContent=font[0];button.append(brand,label);button.onclick=()=>show(key(font[0]));grid.append(button);
+ }
+ doc.body.append(grid);show(location.hash.slice(1));
+};
+frame.src='../index.html';
+</script>
+</html>

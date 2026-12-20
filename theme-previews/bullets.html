@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>List markers · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#1d1d1c;color:#f0ede8;font:14px/1.45 system-ui,sans-serif;color-scheme:dark}
+header,nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+header{padding:12px 16px;border-bottom:1px solid #494845;justify-content:space-between}
+button,select{font:inherit;color:inherit;background:#262625;padding:7px 10px;border:1px solid #494845;border-radius:7px;cursor:pointer}
+button:hover,select:hover{border-color:#e6bfa9}
+button[aria-pressed=true]{color:#f3d4c2;border-color:#dbb49e;background:#463933}
+iframe{flex:1;min-height:0;width:100%;border:0}
+</style>
+<header><strong>List markers</strong><nav aria-label="Bullet styles"></nav>
+<select aria-label="Example list">
+<option>Participation questions</option>
+<option>Unwritten rules</option>
+<option>Things that can help</option>
+</select></header>
+<iframe title="List preview"></iframe>
+<script>
+const choices=['Compare','Previous','Peach dot','Short dash','Fine ring','Diamond','Chevron'];
+const frame=document.querySelector('iframe'),nav=document.querySelector('nav'),pages=document.querySelector('select');
+const slug=name=>name.toLowerCase().replaceAll(' ','-');
+let selected=Math.max(0,choices.findIndex(n=>slug(n)===location.hash.slice(1))),doc,grid,sample;
+const css=`
+#scheme-toggle,#theme-panel{display:none!important}
+#samples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;width:min(1360px,94%);margin:24px auto 44px}
+#samples[hidden],body.compare> :is(main,#sidebar,#menu-toggle){display:none!important}
+#samples button{display:block;width:100%;background:none;color:var(--text);border:0;text-align:left;cursor:pointer;font:600 14px Inter,sans-serif;padding:0 0 10px}
+#samples button::after{content:"View in article  ↗";float:right;font:400 13px Inter,sans-serif;color:var(--muted)}
+#samples section:hover button,#samples button:focus-visible{color:var(--accent)}
+#samples section{cursor:pointer;min-width:0}
+#samples ul{margin:0;line-height:1.6}
+.md ul[data-look="1"]>li::marker{color:inherit}
+.md ul[data-look="1"]>li::before{content:none}
+.md ul[data-look]:where(:not([data-look="1"],[data-look="4"]))>li::before{
+ border:0;color:var(--accent);width:.34em;height:.34em;background:currentColor}
+.md ul[data-look="3"]>li::before{width:.68em;height:2px;border-radius:2px}
+.md ul[data-look="5"]>li::before{border-radius:1px;transform:translate(-50%,-50%) rotate(45deg)}
+.md ul[data-look="6"]>li::before{background:none;border:solid;border-width:2px 2px 0 0;border-radius:0;width:.42em;height:.42em;transform:translate(-50%,-50%) rotate(45deg)}
+@media(max-width:900px){#samples{grid-template-columns:1fr}}
+`;
+function show(i){
+ selected=i;
+ history.replaceState(null,'','#'+slug(choices[i]));
+ [...nav.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ if(!grid||!sample)return;
+ doc.body.classList.toggle('compare',!i);
+ grid.hidden=!!i;
+ doc.querySelectorAll('main .md ul, main.md ul').forEach(el=>el.dataset.look=i||1);
+ const win=frame.contentWindow;
+ win.scrollTo(0,i?Math.max(0,sample.getBoundingClientRect().top+win.scrollY-120):0);
+}
+choices.forEach((name,i)=>{
+ const b=document.createElement('button');b.textContent=name;b.onclick=()=>show(i);nav.append(b);
+});
+function update(){
+ sample=Array.from(doc.querySelectorAll('main ul')).find(el=>el.textContent.includes(['safe to speak up?', 'criticize something', 'Acknowledging what'][pages.selectedIndex]));
+ if(!sample)return;
+ grid.replaceChildren();
+ choices.slice(1).forEach((name,j)=>{
+  const section=doc.createElement('section'),button=doc.createElement('button'),copy=sample.cloneNode(true);
+  button.textContent=name;
+  copy.dataset.look=j+1;
+  copy.querySelectorAll('a').forEach(a=>a.removeAttribute('href'));
+  section.append(button,copy);section.onclick=()=>show(j+1);grid.append(section);
+ });
+ show(selected);
+}
+frame.onload=()=>{
+ doc=frame.contentDocument;
+ doc.documentElement.dataset.theme='dark';
+ doc.documentElement.style.colorScheme='dark';
+ const style=doc.createElement('style');style.textContent=css;
+ doc.head.append(style);
+ grid=doc.createElement('div');grid.id='samples';grid.className='md';doc.body.append(grid);
+ new MutationObserver(update).observe(doc.querySelector('#content'),{childList:true});
+ update();
+};
+pages.onchange=update;
+show(selected);
+frame.src='../index.html?v=bullet-options#how-to-psychological-safety';
+</script>
+</html>

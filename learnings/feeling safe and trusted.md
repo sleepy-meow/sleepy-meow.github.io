@@ -71,7 +71,7 @@ A gap between stated values and everyday behaviour can also affect this. When pe
 %%
 
 # Why it's bad for business
-> Your greatest fear as a CEO is that people aren't telling you the truth.
+> ?Your greatest fear as a CEO is that people aren't telling you the truth.
 > — Mark Costa
 
 The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
@@ -124,7 +124,7 @@ Before asking how we can get better performance out of someone, it's worth askin
 
 # the things we can control
 
-> When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
+> ?When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
 
 ![[Pasted image 20260908202757.png|356]]
 

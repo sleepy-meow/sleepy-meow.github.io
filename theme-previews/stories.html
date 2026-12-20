@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal stories · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#1d1d1c;color:#f0ede8;font:14px/1.45 system-ui,sans-serif;color-scheme:dark}
+header,nav{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+header{padding:12px 16px;border-bottom:1px solid #494845;justify-content:space-between}
+button,select{font:inherit;color:inherit;background:#262625;padding:7px 10px;border:1px solid #494845;border-radius:7px;cursor:pointer}
+button:hover,select:hover{border-color:#e6bfa9}
+button[aria-pressed=true]{color:#f3d4c2;border-color:#dbb49e;background:#463933}
+iframe{flex:1;min-height:0;width:100%;border:0}
+</style>
+<header><strong>Personal stories</strong><nav aria-label="Story treatments"></nav>
+<select aria-label="Example article">
+<option value="how-to-psychological-safety">Empathy</option>
+<option value="cross-team-connectors">Cross-team connectors</option>
+<option value="how-to-listen">Listening</option>
+<option value="">Homepage</option>
+</select></header>
+<iframe title="Story preview"></iframe>
+<script>
+const choices=['Compare','Previous','Peach edge','Letter','Warm paper','Bookplate','Margin note'];
+const frame=document.querySelector('iframe'),nav=document.querySelector('nav'),pages=document.querySelector('select');
+const slug=name=>name.toLowerCase().replaceAll(' ','-');
+let selected=Math.max(0,choices.findIndex(n=>slug(n)===location.hash.slice(1))),doc,grid,story;
+const css=`
+#scheme-toggle,#theme-panel{display:none!important}
+#stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;width:min(1360px,94%);margin:24px auto 44px}
+#stories[hidden],body.compare> :is(main,#sidebar,#menu-toggle){display:none!important}
+#stories button{display:block;width:100%;background:none;color:var(--text);border:0;text-align:left;cursor:pointer;font:600 14px Inter,sans-serif;padding:0 0 10px}
+#stories button::after{content:"View in article  ↗";float:right;font:400 13px Inter,sans-serif;color:var(--muted)}
+#stories section:hover button,#stories button:focus-visible{color:var(--accent)}
+#stories section{cursor:pointer;min-width:0}
+#stories blockquote{margin:0;line-height:1.6}
+#stories p+p{margin-top:12px}
+#stories p:last-child{margin-bottom:0}
+.md blockquote.story:where([data-look]:not([data-look="5"])){
+ background:color-mix(in srgb,var(--story) 5%,var(--bg));border:0;margin-top:1.2em;padding:18px 22px;font-style:italic}
+.md blockquote.story:where([data-look]:not([data-look="5"]))::before{
+ position:static;display:block;background:none;padding:0;margin-bottom:.5rem}
+.md blockquote.story[data-look="1"] p{color:color-mix(in srgb,var(--text) 15%,var(--muted))}
+.md blockquote.story[data-look="1"]::before{color:var(--story)}
+.md blockquote.story[data-look="2"]{
+ background:color-mix(in srgb,var(--story) 8%,var(--bg));border-left:3px solid var(--story);border-radius:2px 10px 10px 2px}
+.md blockquote.story[data-look="3"]{
+ background:none;border-radius:0;border-block:1px solid var(--border);padding:16px 8px;font:italic 18px/1.55 Lora,Georgia,serif}
+.md blockquote.story[data-look="3"]::before{text-align:center}
+.md blockquote.story[data-look="4"]{
+ background:#efe4d2;--text:#483c35;--quote:#884729;--accent:#814328;--accent-hover:#542913;--muted:#6d5a50;--story:#77432b;--faint:#705d50;
+ border-radius:4px 16px 4px 16px;font-style:normal;padding:20px 24px}
+#stories blockquote[data-look="5"]{margin-top:14px}
+.md blockquote.story[data-look="6"]{
+ background:none;border-radius:0;padding:4px 0 4px 135px;position:relative;font-style:normal}
+.md blockquote.story[data-look="6"]::before{
+ position:absolute;left:0;top:2px;width:104px;line-height:1.25;text-align:right}
+.md blockquote.story[data-look="6"]::after{
+ content:"";position:absolute;inset:5px auto 5px 118px;border-left:1px solid var(--story)}
+@media(max-width:900px){#stories{grid-template-columns:1fr}}
+`;
+function show(i){
+ selected=i;
+ history.replaceState(null,'','#'+slug(choices[i]));
+ [...nav.children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ if(!grid||!story)return;
+ doc.body.classList.toggle('compare',!i);
+ grid.hidden=!!i;
+ doc.querySelectorAll('main blockquote.story').forEach(el=>el.dataset.look=i||1);
+ const win=frame.contentWindow;
+ win.scrollTo(0,i?Math.max(0,story.getBoundingClientRect().top+win.scrollY-120):0);
+}
+choices.forEach((name,i)=>{
+ const b=document.createElement('button');b.textContent=name;b.onclick=()=>show(i);nav.append(b);
+});
+function update(){
+ story=doc.querySelector('main blockquote.story');
+ if(!story)return;
+ grid.replaceChildren();
+ choices.slice(1).forEach((name,j)=>{
+  const section=doc.createElement('section'),button=doc.createElement('button'),copy=story.cloneNode(true);
+  button.textContent=name;
+  copy.dataset.look=j+1;
+  const paragraphs=copy.querySelectorAll('p');
+  if(paragraphs.length>2) Array.from(paragraphs).slice(2).forEach(p=>p.remove());
+  copy.querySelectorAll('a').forEach(a=>a.removeAttribute('href'));
+  section.append(button,copy);section.onclick=()=>show(j+1);grid.append(section);
+ });
+ show(selected);
+}
+frame.onload=()=>{
+ doc=frame.contentDocument;
+ doc.documentElement.dataset.theme='dark';
+ doc.documentElement.style.colorScheme='dark';
+ const style=doc.createElement('style');style.textContent=css;
+ const font=doc.createElement('link');font.rel='stylesheet';font.href='https://fonts.googleapis.com/css2?family=Lora:ital,wght@1,400&display=swap';
+ doc.head.append(font,style);
+ grid=doc.createElement('div');grid.id='stories';grid.className='md';doc.body.append(grid);
+ new MutationObserver(update).observe(doc.querySelector('#content'),{childList:true});
+ update();
+};
+pages.onchange=()=>frame.contentWindow.location.hash=pages.value;
+show(selected);
+frame.src='../index.html?v=story-options#'+pages.value;
+</script>
+</html>

@@ -26,7 +26,7 @@
      IBM Plex Sans Medium for page titles, Source Sans 3 for section headings. -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Kalam&family=IBM+Plex+Sans:wght@500&family=Source+Sans+3:wght@500;600&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Kalam&family=IBM+Plex+Sans:wght@500&family=Source+Sans+3:wght@500;600&family=Nunito:wght@700&display=swap" />
 
 <style>
   /* ───────────────────────────────────────────────────────
@@ -59,7 +59,7 @@
     --faint:          var(--muted);  /* tertiary                   */
 
     /* accents */
-    --accent:         #dbb49e;  /* links                      */
+    --accent:         #e6bfa9;  /* links                      */
     --accent-hover:   #f3d4c2;
     --ring:           color-mix(in srgb, var(--accent) 55%, transparent);  /* focus ring */
     --quote:          #efb88f;  /* peach                      */
@@ -75,7 +75,8 @@
     --nav-heading:    var(--emph);  /* folder titles, WIP toggle  */
     --nav-draft:      var(--muted);  /* "?" drafts                 */
     --nav-wip:        var(--muted);  /* WIP toggle label           */
-    --nav-active:     #544139;  /* selected item background   */
+    --nav-selected-text: #dbb49e;
+    --nav-active:     #464341;  /* selected item background   */
     --nav-active-dim: var(--panel);  /* selected "?" draft         */
     --nav-active-tx:  var(--heading);  /* selected item text         */
     --nav-active-tx-dim: var(--muted);
@@ -167,6 +168,10 @@
     text-decoration: none; cursor: pointer;
     padding: 4px 10px 18px;
   }
+  .brand > span {
+    font: 700 19px/1.1 Nunito, Inter, sans-serif;
+    letter-spacing: 0;
+  }
   .brand:hover { color: var(--accent); }
   .brand .brand-icon {
     width: 30px; height: 30px; border-radius: var(--radius-s);
@@ -241,6 +246,7 @@
      Listed before .active so a selected draft still highlights normally. */
   nav a.draft { color: var(--nav-draft); }
   nav a.draft:hover { color: var(--muted); }
+  :root[data-theme="dark"] #sidebar nav a.active:not(.draft) { color: var(--nav-selected-text); }
   nav a.active {
     background: var(--nav-active);
     color: var(--nav-active-tx); font-weight: 500;
@@ -423,6 +429,9 @@
   .md p, .md li { color: var(--text); }
   .md strong { color: var(--emph); font-weight: 600; }
   .md em { color: var(--emph); }
+  :where([data-theme="dark"]) .md :where(p, li) em:not(:where(.callout *, table *, blockquote *, a *)) {
+    color: color-mix(in srgb, var(--emph) 35%, var(--quote));
+  }
   .md a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
   .md a:hover { color: var(--accent-hover); }
   /* Bold/italic inside a link should keep the link colour, not the strong/em colour. */
@@ -554,7 +563,7 @@
   }
   .md hr { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
   .md blockquote {
-    margin: 1.2em 0; padding: .1em 0 .1em 1rem;
+    margin: 1.5em 0; padding: .1em 0 .1em 1rem;
     border-left: 2px solid var(--quote);
     color: var(--quote); font-style: italic;
   }
@@ -573,15 +582,13 @@
   .md blockquote > :last-child { margin-bottom: 0; }
   /* "(author, book)" trailing a quote sits a shade back from the quote. */
   .md blockquote .dim-paren { color: var(--muted); }
-  /* A quote whose first line is "story" (see markStories): its own colour. */
-  .md blockquote.story { border-left-color: var(--story); }
   .md blockquote .quote-credit {
     margin-top: .5rem;
     display: block; color: var(--muted);
     font-size: .9375rem; line-height: 1.45; font-style: normal;
   }
   .md blockquote .quote-credit em { color: inherit; font-style: inherit; }
-  .md blockquote.story :is(p, li, strong, em) { color: var(--story); }
+  .md blockquote.story :is(p, li, strong, em) { color: var(--text); }
   :root[data-theme] .md blockquote:not(.story) {
     border-left-color: color-mix(in srgb, var(--quote) 55%, var(--bg));
   }
@@ -628,58 +635,87 @@
   .md th, .md td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
   .md th { font-weight: 600; background: var(--bg-soft); }
   .md table.comparison {
+    --rule: color-mix(in srgb, var(--border) 92%, var(--muted));
+    --cell-space: 18px;
     table-layout: fixed;
     border-collapse: separate;
     border-spacing: 0;
-    border: 1px solid var(--border);
+    border: 1px solid var(--rule);
     border-radius: var(--radius);
     overflow: hidden;
-  }
-  .md .comparison :is(th, td) {
-    border: 0;
-    padding: .875rem 1rem;
-    vertical-align: top;
-    overflow-wrap: anywhere;
-  }
-  .md .comparison thead th { vertical-align: middle; color: var(--heading); }
-  .md .comparison tbody + tbody th,
-  .md .comparison:not(.grouped) tbody tr + tr td {
-    border-top: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
-  }
-  .md .comparison tbody th {
-    background: transparent;
-    color: var(--muted);
-    font-size: .9em;
-    font-weight: 500;
-    padding-bottom: .35em;
-  }
-  .md .comparison.grouped td {
-    padding-top: .35em;
-    border-top: 0;
-  }
-  :root[data-theme] .md .comparison {
-    --rule: color-mix(in srgb, var(--border) 92%, var(--muted));
     background: color-mix(in srgb, var(--bg) 75%, var(--panel));
     color: var(--comparison-text);
-    border-color: var(--rule);
   }
-  :root[data-theme] .md .comparison thead th {
+  .md .comparison :is(th, td) { border: 0; overflow-wrap: anywhere; }
+  .md .comparison thead th {
+    vertical-align: middle;
+    padding: 13px var(--cell-space);
+    text-wrap: balance;
     color: var(--comparison-neutral);
     background: color-mix(in srgb, currentColor 14%, var(--bg));
   }
-  :root[data-theme] .md .comparison thead th + th {
+  .md .comparison thead th + th {
     color: var(--comparison-cool);
+    border-left: 1px solid var(--rule);
   }
-  :root[data-theme] .md .comparison tbody th {
-    color: var(--emph);
+  .md .comparison td {
+    vertical-align: top;
+    padding: 12px var(--cell-space);
+    line-height: 1.55;
+    text-wrap: pretty;
   }
-  :root[data-theme] .md .comparison tbody :is(th, td) {
-    border-color: var(--rule);
+  .md .comparison:not(.grouped) tbody tr + tr td { border-top: 1px solid var(--rule); }
+  .md .comparison.grouped td { padding-top: 0; }
+  .md .comparison.grouped tbody th {
+    background: transparent;
+    color: var(--accent);
+    font-size: .9em;
+    text-align: center;
+    padding: 12px 0 7px;
+  }
+  .md .comparison.grouped tbody th > strong {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: inherit;
+    font-weight: 600;
+  }
+  .md .comparison.grouped tbody th > strong::before,
+  .md .comparison.grouped tbody th > strong::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
   }
   .md img {
     max-width: 100%; border-radius: var(--radius-s);
     box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.24);
     display: block; margin: 1.2em auto; height: auto;
+  }
+  .md .ivory-image {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 2em auto;
+    padding: 14px 16px;
+    background: #efe6d8;
+    border-radius: 8px;
+    isolation: isolate;
+  }
+  .md .ivory-image img {
+    margin: 0;
+    box-shadow: none;
+    mix-blend-mode: darken;
+  }
+  .md .brain-capacity img {
+    filter: url(#brain-capacity-lettering);
+    clip-path: inset(2px 0);
+  }
+  .md img[src$="topic-spiciness-peach.png"] {
+    background: #242424;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: none;
   }
   .md mark {
     background: var(--highlight);
@@ -687,6 +723,22 @@
   }
   .md ul, .md ol { padding-left: 1.4em; }
   .md li { margin: .3em 0; }
+  .md p:has(+ ul) { margin-bottom: .45em; }
+  .md ul { margin-top: .45em; }
+  .md ul > li { position: relative; }
+  .md ul > li::marker { color: transparent; }
+  .md ul > li::before {
+    content: "";
+    position: absolute;
+    box-sizing: border-box;
+    left: -.87em;
+    top: .5lh;
+    transform: translate(-50%, -50%);
+    width: .4em;
+    height: .4em;
+    border: 1.5px solid var(--accent);
+    border-radius: 50%;
+  }
 
   /* Both reading surfaces share the same link, focus and secondary text colours. */
   :root[data-theme] #search::placeholder { color: var(--muted); }
@@ -805,7 +857,7 @@
     .md h1:not(.page-title) { font-size: 1.4375rem; margin-top: 2.25rem; }
     .md h2 { font-size: 1.1875rem; margin-top: 1.875rem; }
     .md table { font-size: .9375rem; }
-    .md .comparison :is(th, td) { padding: .75rem .625rem; }
+    .md table.comparison { --cell-space: .625rem; }
   }
 
 
@@ -925,15 +977,31 @@
 </style>
 <style id="field-notes">
   /* Shared Field Notes typography and spacing. */
+  :root { --story-bg: #312b28; --story-border: #695143; }
+  :root[data-theme="light"] { --story-bg: #f7ede4; --story-border: #cfb49f; }
   :where(:root) {
     & .md .page-title { font-size: clamp(1.85rem, 3.3vw, 2.4rem); }
     & .md blockquote .quote-credit { font-family: Inter, sans-serif; }
     & .md blockquote.story {
+      position: relative;
       font-size: 1rem;
-      background: color-mix(in srgb, var(--story) 5%, var(--bg));
-      border: 0; border-radius: 10px; padding: 18px 22px;
+      font-style: normal;
+      background: var(--story-bg);
+      border: 1px solid var(--story-border);
+      border-radius: 10px;
+      margin-top: 2.4em;
+      padding: 26px 23px 20px;
     }
-    & .md blockquote.story p { color: color-mix(in srgb, var(--text) 15%, var(--muted)); }
+    & .md blockquote.story::before {
+      content: "a personal story";
+      position: absolute;
+      top: -16px;
+      left: 15px;
+      background: linear-gradient(var(--bg) 50%, var(--story-bg) 50%);
+      padding: 0 10px;
+      font: normal 400 1.3125rem/1.45 Kalam, cursive;
+      color: var(--quote);
+    }
     & .md .welcome blockquote:first-child {
       font: italic 400 22px/1.5 Kalam, cursive; color: var(--quote); border: 0; padding: 0;
     }
@@ -1590,6 +1658,20 @@
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- Lighten only the two text bands in the original 858 × 808 meme. -->
+      <filter id="brain-capacity-lettering" primitiveUnits="objectBoundingBox" color-interpolation-filters="sRGB">
+        <feFlood x="0" y="0.01" width="1" height="0.21" flood-color="white" flood-opacity=".12" result="topText"/>
+        <feFlood x="0" y="0.57" width="1" height=".105" flood-color="white" flood-opacity=".12" result="bottomText"/>
+        <feMerge>
+          <feMergeNode in="SourceGraphic"/>
+          <feMergeNode in="topText"/>
+          <feMergeNode in="bottomText"/>
+        </feMerge>
+      </filter>
+    </defs>
+  </svg>
   <button id="menu-toggle" aria-label="Toggle menu">☰</button>
   <button id="scheme-toggle" type="button" aria-label="Switch colour scheme">
     <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -1904,7 +1986,13 @@ marked.use({ extensions: [
     const src = 'pasted images/' + token.file;
     const alt = token.file.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
     const w = /^\d+$/.test(token.opt) ? ' width="' + token.opt + '"' : '';
-    return '<img src="' + encodeURI(src) + '" alt="' + alt + '"' + w + ' />';
+    const img = '<img src="' + encodeURI(src) + '" alt="' + alt + '"' + w + ' />';
+    if (token.file === 'Pasted image 20260908202819.png')
+      return '<span class="ivory-image brain-capacity">' + img + '</span>';
+    if (token.file === 'Pasted image 20260908202757.png' ||
+        token.file === 'Pasted image 20261203211720.png')
+      return '<span class="ivory-image">' + img + '</span>';
+    return img;
   }
 },
 {
@@ -2032,7 +2120,16 @@ function formatComparisons(root) {
       const label = document.createElement('th');
       label.scope = 'rowgroup';
       label.colSpan = 2;
-      label.append(...row.cells[0].childNodes);
+      // Give plain and Markdown-bold topic labels the same divider layout.
+      const cell = row.cells[0];
+      const title = cell.querySelector(':scope > strong:only-child');
+      if (title && title.textContent.trim() === cell.textContent.trim()) {
+        label.append(title);
+      } else {
+        const strong = document.createElement('strong');
+        strong.append(...cell.childNodes);
+        label.append(strong);
+      }
       row.deleteCell(0);
       group.insertRow().append(label);
       group.append(row);

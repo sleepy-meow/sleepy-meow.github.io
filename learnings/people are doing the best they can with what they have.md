@@ -24,7 +24,7 @@ Rather than asking _"why would anyone do that?"_, we can ask _"what made this a 
 
 # how our roles shape what we see
 
-> ?It is difficult to get a man to understand something, when his salary depends upon his not understanding it. (upton sinclair, .)
+> It is difficult to get a man to understand something, when his salary depends upon his not understanding it. (upton sinclair, .)
 
 Our roles shape not only what we notice, but what we can afford to question.
 

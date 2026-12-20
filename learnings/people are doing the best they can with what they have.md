@@ -22,6 +22,20 @@ Rather than asking _"why would anyone do that?"_, we can ask _"what made this a 
 
 > [!EXAMPLE] [The local rationality principle](https://psychsafety.com/local-rationality/)
 
+# how our roles shape what we see
+
+> ?It is difficult to get a man to understand something, when his salary depends upon his not understanding it. (upton sinclair, .)
+
+Our roles shape not only what we notice, but what we can afford to question.
+
+Acknowledging a problem may mean questioning a decision we're responsible for, a way of working our success is measured by, or the value of our own expertise. This doesn't necessarily happen consciously.
+
+People can be acting reasonably within their respective roles while collectively producing undesirable outcomes.
+
+When we struggle to understand each other's perspectives, it's worth asking what we're each accountable for, what we're rewarded for, and what we stand to lose.
+
+Sometimes the obstacle to shared understanding isn't communication, but the conditions under which we're expected to succeed.
+
 # we work in the ways we know
 
 > Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.

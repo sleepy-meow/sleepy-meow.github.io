@@ -3,7 +3,7 @@
 <!-- learnings/landing page.md -->
 
 .
-> *If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
+> ?*If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
 
 .
 A collection of ideas, learnings, and practical tools about *culture, collaboration, and what creative environments need to thrive*. 
@@ -29,9 +29,11 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
 > **Cross-team collaboration:** the invisible glue between teams.
 > → [cross team connectors](#cross-team-connectors)
 
-I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd&utm_source=chatgpt.com) and figured i'd try and make some useful bits easier to find. -laura
 
-&It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
+> story
+> I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and figured i'd try and make some useful bits easier to find. -laura
+>
+> &It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
 
 ---
 
@@ -82,7 +84,7 @@ I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b
 
 ## why this exists
 
-> There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, leaders eat last)
+> ?There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, leaders eat last)
 
 *"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
 
@@ -115,7 +117,7 @@ simon sinek, leaders eat last
 
 ### feeling safe and trusted
 
-> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
+> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 #### why it matters
 It's hard for anyone to do their best work when they're afraid.
 
@@ -174,7 +176,7 @@ Discovering that concerns have been accumulating without our knowledge can under
 
 
 #### Why it's bad for business
-> Your greatest fear as a CEO is that people aren't telling you the truth.
+> ?Your greatest fear as a CEO is that people aren't telling you the truth.
 > — Mark Costa
 
 The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
@@ -227,7 +229,7 @@ Before asking how we can get better performance out of someone, it's worth askin
 
 #### the things we can control
 
-> When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
+> ?When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
 
 <img src="pasted%20images/Pasted%20image%2020260908202757.png" alt="Pasted image 20260908202757.png" width="356">
 
@@ -287,8 +289,7 @@ mike monteiro, ruined by design
 
 Psychological safety isn't something we can declare into existence.
 
-> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up. (amy edmondson, the fearless organization)
-
+> ?Speaking up is only the first step. The true test is how leaders respond when people actually do speak up. (amy edmondson, the fearless organization)
 #### the unwritten rules of speaking up
 
 People often carry assumptions about when it is and isn't safe to speak up at work:
@@ -301,6 +302,38 @@ People often carry assumptions about when it is and isn't safe to speak up at wo
 &&*Source: Detert & Edmondson (2011) – Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work.*
 
 A good starting point is to make sure we're not inadvertently reinforcing these assumptions. Every response to someone speaking up is an opportunity to either reinforce or challenge these unwritten rules.
+
+#### the importance of the words we choose
+
+When someone comes to us with a concern, shares a difficult experience or asks for help, the words we choose can matter enormously.
+
+> story
+> After encountering a series of textbook empathy misses, I can't quite describe how much it meant to receive even a single empathetic response.
+> 
+> It was as simple as a few sentences.
+> 
+> I could almost recognize the book this person had probably read to know what to say in that particular situation. Knowing that didn't make their response any less meaningful.
+> 
+> If you're reading this and know what I'm talking about, thank you.
+
+> [!EXAMPLE] [Empathy misses — Brené Brown](https://brenebrown.com/resources/empathy-misses/)
+
+Even when we're genuinely trying to help, our responses can leave someone feeling dismissed, misunderstood or regretting having said anything at all.
+
+Sometimes, in our eagerness to help, we jump to offering solutions, reassuring someone that things aren't that bad, sharing a similar experience of our own, or explaining why someone else might have acted the way they did.
+
+All of these can get in the way of understanding what the person is actually trying to tell us.
+
+**Things that can help**
+- Acknowledging what they've shared before offering your perspective.
+- Resisting the urge to explain, defend or immediately fix things.
+- Asking questions to understand their experience.
+- Checking what kind of support they're looking for.
+- Being willing to sit with discomfort without trying to make it go away.
+
+We can acknowledge someone's experience without necessarily agreeing with their interpretation of events.
+
+_How we respond to someone speaking up today helps determine what they'll be willing to tell us tomorrow._
 
 #### simple everyday behaviours
 
@@ -333,37 +366,27 @@ Demonstrating that people can disagree about ideas without it affecting their re
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
-#### judging vs enabling performance
-
-When the work is predictable and the best approach is already known, leadership can focus on execution. But when the work involves uncertainty, creativity and discovery, no single person can be expected to have all the answers.
-
-This changes what we need from leaders.
-
-|                 | Leadership as directing and judging            | Leadership as enabling and learning                             |
-| --------------- | ---------------------------------------------- | --------------------------------------------------------------- |
-| **Knowledge**   | The leader is expected to have the answers.    | Relevant knowledge is distributed across the team.              |
-| **Direction**   | Tell people what to do.                        | Set direction and invite people to help shape the path forward. |
-| **Performance** | Evaluate how well people execute instructions. | Create the conditions for people to do their best work.         |
-| **People**      | Executors of decisions.                        | Contributors to decisions and discoveries.                      |
-| **Mistakes**    | Evidence of poor execution.                    | Opportunities to understand and improve.                        |
-| **Speaking up** | A potential risk to one's reputation.          | An essential contribution to learning and decision-making.      |
-
-&source: Amy Edmondson – The Fearless Organization.
-
-The more the success of the work depends on learning, the more important it becomes to have access to what everyone knows, notices and questions.
-
 #### conditions leaders can help create
 
-> The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
+> ?The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
 
- ## what makes it safe to speak up
+When thinking about participation, it can help to distinguish between four questions:
+
+- Is it **safe** to speak up?
+- Is it **easy** to contribute?
+- Is it **worthwhile** to do so?
+- Can people **reliably predict** how their contributions will be received?
+
+##### what makes it safe to speak up
 
 **Responding well**
-Thanking someone for bringing up a concern acknowledges the effort it took to share it. Stay curious and try to understand what they're seeing before evaluating whether they're right.
+When someone raises a concern in front of others, everyone watching learns something about what happens when people speak up.
 
-> this does not mean you have to agree with what someone said. You don't even have to like it. But you do have to appreciate the effort it took for them to say it.
+Even when we disagree with what's being said, we can acknowledge the effort it took to say it.
 
-<img src="pasted%20images/Pasted%20image%2020261203224909.png" alt="Pasted image 20261203224909.png" width="297">
+> What feels like an ordinary conversation to someone in a position of authority may represent a considerable interpersonal risk to the person speaking up.
+
+<img src="pasted%20images/topic-spiciness-peach.png" alt="topic-spiciness-peach.png" width="297">
 €The more difficult of a topic, the more thank yous may be needed. 
 
 **Protecting the messenger**
@@ -413,6 +436,24 @@ Rebuilding safety may require acknowledging what happened, repairing the consequ
 
 Consistent behaviour over time gives people new evidence on which to base their expectations.
 
+#### judging vs enabling performance
+
+When the work is predictable and the best approach is already known, leadership can focus on execution. But when the work involves uncertainty, creativity and discovery, no single person can be expected to have all the answers.
+
+This changes what we need from leaders.
+
+|                 | Leadership as directing and judging            | Leadership as enabling and learning                             |
+| --------------- | ---------------------------------------------- | --------------------------------------------------------------- |
+| **Knowledge**   | The leader is expected to have the answers.    | Relevant knowledge is distributed across the team.              |
+| **Direction**   | Tell people what to do.                        | Set direction and invite people to help shape the path forward. |
+| **Performance** | Evaluate how well people execute instructions. | Create the conditions for people to do their best work.         |
+| **People**      | Executors of decisions.                        | Contributors to decisions and discoveries.                      |
+| **Mistakes**    | Evidence of poor execution.                    | Opportunities to understand and improve.                        |
+| **Speaking up** | A potential risk to one's reputation.          | An essential contribution to learning and decision-making.      |
+
+&source: Amy Edmondson – The Fearless Organization.
+
+The more the success of the work depends on learning, the more important it becomes to have access to what everyone knows, notices and questions.
 #### psychological safety across the hierarchy
 A lead's ability to create psychological safety depends partly on how safe they feel themselves.
 
@@ -422,10 +463,10 @@ Low psychological safety can also distort information in both directions. While 
 
 This can leave people at every level making decisions based on incomplete information.
 
-> **An example from Nokia**
+> ?**An example from Nokia**
 > During Nokia's struggle to compete in the smartphone market, senior managers passed pressure downwards without fully communicating the severity of the competitive threat. Meanwhile, middle managers' fear of delivering bad news contributed to an overly optimistic understanding of Nokia's technical capabilities at the top.
 
-&source: [case study on Nokia by Vuori and Huy](https://doi.org/10.1177/0001839215606951?utm_source=chatgpt.com)
+&&source: [case study on Nokia by Vuori and Huy](https://knowledge.insead.edu/strategy/who-killed-nokia-nokia-did)
 
 A lead who feels pressure to demonstrate competence may find it difficult to admit uncertainty, acknowledge mistakes, or ask for help, despite these being precisely the behaviours that help create psychological safety for others.
 
@@ -520,7 +561,7 @@ _Inviting input and repeatedly ignoring it teaches people that participation is 
 
 ### courage is contagious
 
-> The level of collective courage in an organization is the absolute best predictor of that organization's ability to be successful in terms of its culture, to develop leaders, and to meet its mission. (brene brown, dare to lead)
+> ?The level of collective courage in an organization is the absolute best predictor of that organization's ability to be successful in terms of its culture, to develop leaders, and to meet its mission. (brene brown, dare to lead)
 
 Every time someone admits a mistake, asks for help, questions an assumption or says something others have been afraid to say, they create a little more room for others to do the same.
 
@@ -1140,7 +1181,7 @@ reid hoffman, masters of scale
 
 ### designing for information flow
 
-> The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
+> ?The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
 
 
@@ -1440,7 +1481,7 @@ In complex organizations, knowledge is distributed across many people and teams.
 
 People differ in how they explore problems and make connections. Some approach problems through associations rather than linear sequences, following threads across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
 
-> I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
+> ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
 #### what connectors make possible
 
 Connectors help turn distributed knowledge into collective intelligence by:
@@ -1777,9 +1818,9 @@ See also [framing the work as learning experiments](#how-to-fail).
 
 ### start with the users
 
-_Bite-sized learnings from designing tools and workflows for game developers._
+> ?You’ve got to start with the customer experience and work back toward the technology - not the other way around. (Steve Jobs, some keynote)
 
-> You’ve got to start with the customer experience and work back toward the technology - not the other way around. (Steve Jobs, some keynote)
+_Bite-sized learnings from designing tools and workflows for game developers._
 
 #### understanding the users
 
@@ -2314,10 +2355,10 @@ a structured large-group planning method that brings diverse stakeholders togeth
 
 > [!EXAMPLE] [future search](https://participedia.net/method/future-search)
 
-> [!EXAMPLE] [**Facilitator School – Glossary**](https://www.facilitator.school/glossary?utm_source=chatgpt.com)
+> [!EXAMPLE] [**Facilitator School – Glossary**](https://www.facilitator.school/glossary)
 > more of a reference guide to facilitation concepts, frameworks, and techniques. useful for learning what a method is, why it works, and when to use it.
 
-> [!EXAMPLE] [**SessionLab – Library**](https://www.sessionlab.com/library?utm_source=chatgpt.com)
+> [!EXAMPLE] [**SessionLab – Library**](https://www.sessionlab.com/library)
 > a practical activity library. It's useful for finding specific exercises to run in workshops or meetings, often with instructions, timing, and group sizes.
 
 quote sources:
@@ -2765,7 +2806,7 @@ amy edmondson, the fearless organization
 
 ### people are doing the best they can with what they have
 
-> Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
+> ?Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
 
 We see what someone produced, but rarely everything they had to navigate to produce it. Differences in performance don't necessarily reflect differences in ability or motivation.
 

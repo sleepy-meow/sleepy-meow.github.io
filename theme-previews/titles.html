@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page titles · learnings.team</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;600&family=Lora:wght@600&family=Manrope:wght@700&family=Nunito:wght@700&family=Source+Sans+3:wght@600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@600&family=IBM+Plex+Sans:wght@500&family=Literata:wght@500&family=Newsreader:wght@500&family=Source+Serif+4:wght@600&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#1d1d1c;color:#f0ede8;font:14px/1.5 Inter,sans-serif;color-scheme:dark;accent-color:#a1c9c0}
+header,main{max-width:1450px;margin:auto;padding:18px 24px}
+header,label{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font-size:18px;margin:0 auto 0 0}
+select,button{font:inherit;color:inherit;background:#30302f;border:1px solid #494845;border-radius:8px;cursor:pointer;padding:7px 12px}
+button:hover,select:hover{border-color:#a1c9c0}
+main{padding-top:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+article{min-width:0;background:#242424;border:1px solid #494845;border-radius:12px;padding:18px 26px 22px}
+article button{display:flex;align-items:center;width:100%;padding:0 0 12px;border:0;border-radius:0;border-bottom:1px solid #494845;color:#dbb49e;background:none;text-align:left;font-weight:600}
+small{margin-left:auto;color:#b6b1a9;font-weight:400}
+h2{font:var(--weight) clamp(1.85rem,3.3vw,2.4rem)/1.2 var(--face),sans-serif;text-wrap:balance;overflow-wrap:anywhere;margin:18px 0}
+select{max-width:290px}
+.short h2::after,.rule h2::after,.split h2::after{content:"";display:block;margin-top:14px;height:1px;background:#565450}
+.short h2::after{width:42px;height:2px;background:#c6ac90}
+.split h2::after{background:linear-gradient(to right,#a1c9c0 42px,#494845 42px)}
+.side h2{border-left:3px solid #a1c9c0;padding-left:16px}
+.line h2::after{content:"";display:block;width:52px;height:3px;margin-top:12px;border-radius:60%;transform:rotate(-2deg);background:#c6ac90}
+p{font:17px/1.6 Inter,sans-serif;color:#d8d5cf;margin:0}
+.single{grid-template-columns:1fr;max-width:742px}
+.single h2{margin:48px 0 32px}
+@media(max-width:940px){main{grid-template-columns:1fr}}
+iframe{border:0;width:100%;flex:1;min-height:0}
+body.viewing{display:flex;flex-direction:column;height:100dvh}
+.viewing header{width:100%;border-bottom:1px solid #494845}
+.viewing main,.viewing #fixed,.viewing #modeLabel{display:none}
+@media(min-width:941px){main:not(.single) article{padding-block:12px 15px}main:not(.single) h2{margin:12px 0}}
+</style>
+<body>
+<header><h1>Page titles · Warm Graphite</h1>
+<select aria-label="Example title"></select>
+<label id="modeLabel">Compare <select id="mode"><option value="new">New fonts</option><option value="details">Title details</option><option value="fonts">Earlier fonts</option></select></label>
+<label id="fixed"><span>Font</span><select id="choice"></select></label>
+<select id="liveFont" aria-label="Article title font" hidden></select>
+<button id="all" hidden>Compare all</button></header>
+<main></main>
+<iframe hidden title="Article preview"></iframe>
+<script>
+const faces=[['IBM Plex Sans',500],['Source Serif 4',600],['Nunito',700],['Newsreader',500],['DM Sans',600],['Literata',500],['Source Sans 3',600],['Manrope',700],['Inter',600],['Lora',600],['Fraunces',600]];
+const frame=document.querySelector('iframe'),liveFont=document.querySelector('#liveFont');
+const slugs=['cross-team-connectors','designing-for-information-flow','people-are-doing-the-best-they-can-with-what-they-have'];
+faces.forEach(([name],i)=>liveFont.add(new Option(name,i)));
+function styleArticle(){
+ const doc=frame.contentDocument;
+ if(!doc?.querySelector('#content'))return;
+ doc.documentElement.dataset.theme='dark';
+ doc.documentElement.style.colorScheme='dark';
+ if(!doc.querySelector('#title-fonts')){
+   for(const link of document.querySelectorAll('link[rel="stylesheet"]'))doc.head.append(link.cloneNode());
+   const style=doc.createElement('style');
+   style.id='title-fonts';doc.head.append(style);
+ }
+ const [name,weight]=faces[faceIndex];
+ doc.querySelector('#title-fonts').textContent=`#scheme-toggle{display:none}#content .page-title{font-family:"${name}",sans-serif;font-weight:${weight}}`;
+}
+frame.onload=styleArticle;
+liveFont.onchange=()=>{faceIndex=liveFont.selectedIndex;styleArticle()};
+const examples=[
+ ['cross team connectors','In complex organizations, knowledge is distributed across many people and teams.'],
+ ['designing for information flow','How easily can someone share a discovery with the people who could use it?'],
+ ['people are doing the best they can with what they have','What can we learn by looking at the conditions people are working in?']
+];
+const main=document.querySelector('main'),select=document.querySelector('select'),all=document.querySelector('#all');
+examples.forEach(([title],i)=>select.add(new Option(title,i)));
+function show(index){
+ main.classList.toggle('single',index>=0);
+ all.hidden=index<0;
+ Array.from(main.children).forEach((el,i)=>el.hidden=index>=0 && i!==index);
+}
+const details=[
+ ['Spacing only · current','plain'],['Tilted line','line'],
+ ['Hairline divider','rule'],['Two-tone divider','split'],
+ ['Vertical accent','side'],['Short brass line','short']
+];
+const mode=document.querySelector('#mode'),choice=document.querySelector('#choice');
+let faceIndex=0,detailIndex=0;
+function render(){
+ const comparingFonts=mode.value!=='details';
+ main.replaceChildren();
+ show(-1);
+ const options=mode.value==='new'?[0,1,2,3,4,5]:comparingFonts?[0,6,7,8,9,10]:details.map((_,i)=>i);
+ options.forEach((i,position)=>{
+  const name=comparingFonts?faces[i][0]:details[i][0];
+  const [face,weight]=faces[comparingFonts?i:faceIndex];
+  const [detail,style]=details[comparingFonts?detailIndex:i];
+  const card=document.createElement('article');
+  card.className=style;
+  card.style.setProperty('--face','"'+face+'"');
+  card.style.setProperty('--weight',weight);
+  const [title,copy]=examples[select.selectedIndex];
+  card.innerHTML=`<button>${name}${comparingFonts && i===0?' · current':''}<small>${comparingFonts?({500:'Medium',600:'Semibold',700:'Bold'})[weight]:face} ↗</small></button><h2>${title}</h2><p>${copy}</p>`;
+  card.querySelector('button').onclick=()=>{
+   if(comparingFonts)faceIndex=i;else detailIndex=i;
+   if(comparingFonts && detailIndex===0){
+    liveFont.selectedIndex=i;
+    frame.hidden=liveFont.hidden=all.hidden=false;
+    document.body.classList.add('viewing');
+    if(!frame.hasAttribute('src')) frame.src='../index.html?v=title-peach-links#'+slugs[select.selectedIndex];
+    else {frame.contentWindow.location.hash=slugs[select.selectedIndex];styleArticle()}
+   }else show(all.hidden?position:-1);
+  };
+  main.append(card);
+ });
+}
+mode.onchange=()=>{
+ const comparingFonts=mode.value!=='details';
+ document.querySelector('#fixed span').textContent=comparingFonts?'Detail':'Font';
+ choice.replaceChildren();
+ (comparingFonts?details:faces).forEach(([label],i)=>choice.add(new Option(label,i)));
+ choice.selectedIndex=comparingFonts?detailIndex:faceIndex;
+ render();
+};
+choice.onchange=()=>{
+ if(mode.value!=='details')detailIndex=choice.selectedIndex;else faceIndex=choice.selectedIndex;
+ render();
+};
+select.onchange=()=>{
+ if(!frame.hidden)frame.contentWindow.location.hash=slugs[select.selectedIndex];
+ const [title,copy]=examples[select.selectedIndex];
+ for(const card of main.children){
+  card.querySelector('h2').textContent=title;
+  card.querySelector('p').textContent=copy;
+ }
+};
+all.onclick=()=>{
+ frame.hidden=liveFont.hidden=true;
+ document.body.classList.remove('viewing');
+ show(-1);
+};
+mode.onchange();
+</script>
+</body></html>

@@ -1,4 +1,4 @@
-> We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
+> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 # why it matters
 It's hard for anyone to do their best work when they're afraid.
 

@@ -1,4 +1,4 @@
-> There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, leaders eat last)
+> ?There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, leaders eat last)
 
 *"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
 

@@ -9,12 +9,23 @@ section{justify-content:space-between;gap:12px;flex-wrap:wrap}nav{min-width:0;ma
 button:hover,select:hover{border-color:#9696a0}button[aria-pressed=true]{background:#33343c;color:white;border-color:#aaaab4}i{height:16px;width:16px;border:1px solid #ffffff50;border-radius:50%;background:linear-gradient(115deg,var(--paper) 50%,var(--ink) 50%);margin-right:3px}
 aside{margin-top:8px;font-size:13px;color:#b8b8c2;justify-content:space-between;flex-wrap:wrap}strong{font-weight:600}iframe{flex:1;min-height:0;width:100%;border:0}
 @media(min-width:901px) and (max-width:1450px){button,select{padding:7px 8px}nav{gap:4px}section{gap:8px}header{padding-inline:12px}}
+@media(min-width:901px) and (max-width:1340px){section{flex-wrap:nowrap;font-size:13px}section strong,section select{flex:none}nav button{padding-inline:6px;gap:4px}nav i{margin:0;width:14px;height:14px}}
 @media(max-width:900px){header{padding:8px 10px}section{gap:7px}nav{width:100%;order:3}aside{font-size:12px}aside span:last-child{display:none}select{max-width:60vw}button,select{padding:6px 9px}}
 #palettes:not([hidden]){display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 #palettes button{padding:3px 9px;border-radius:6px}
 #palettes i{background:linear-gradient(115deg,var(--paper) 42%,var(--ink) 42% 72%,var(--detail) 72%)}
 #caption[hidden]{display:none}
-</style></head>
+#palettes select{padding:3px 6px}
+#samples:not([hidden]){display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,minmax(min-content,1fr));gap:2px;overflow:auto;flex:1;background:#44454c}
+#samples button{white-space:normal;text-align:left;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:12px;background:var(--bg);color:var(--text);border:0;border-radius:0;padding:20px clamp(18px,2.1vw,42px);font:16px/1.5 Inter,system-ui,sans-serif}
+#samples button:is(:hover,:focus-visible){box-shadow:inset 0 0 0 2px var(--accent)}
+#samples strong{font:500 23px/1.2 "IBM Plex Sans",system-ui;color:var(--heading)}
+#samples strong:before{content:"↗";float:right;color:var(--muted);font:18px system-ui}
+#samples em{border-left:2px solid var(--quote);padding-left:14px;color:var(--quote)}
+#samples span{padding:13px 15px;border-radius:14px;background:var(--panel);border:1px solid var(--border);font-size:15px}
+#samples b{color:var(--emph)}#samples u{display:block;color:var(--accent);text-underline-offset:3px}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Sans:wght@500&display=swap"></head>
 <body>
 <header><section><strong>Reading styles</strong><nav aria-label="Styles"></nav>
 <select aria-label="Try a page">
@@ -25,11 +36,13 @@ aside{margin-top:8px;font-size:13px;color:#b8b8c2;justify-content:space-between;
 <option value="designing-for-information-flow">Long article</option>
 <option value="feedback-checklists">Checklist</option>
 </select></section>
-<aside><div id="palettes" role="group" aria-label="Field notes colours" hidden>Palette</div><span id="caption" aria-live="polite"></span><label hidden style="cursor:pointer;color:#eee"><input type="checkbox" id="original-fonts" style="vertical-align:middle;accent-color:#92cfc3"> Original site fonts</label><span>Use ← → to switch styles</span></aside></header>
-<iframe title="learnings.team reading preview" src="../index.html?v=shell-italic"></iframe>
+<aside><div id="palettes" role="group" aria-label="Field notes colours" hidden><button id="compare">Compare</button><select id="collection" aria-label="Palette collection"><option value="explore">New palettes</option><option value="compare">Earlier palettes</option></select><select id="others" aria-label="Other palettes"><option value="">More palettes</option></select></div><span id="caption" aria-live="polite"></span><label hidden style="cursor:pointer;color:#eee"><input type="checkbox" id="original-fonts" style="vertical-align:middle;accent-color:#92cfc3"> Original site fonts</label><span>Use ← → to switch styles</span></aside></header>
+<div id="samples" hidden></div>
+<iframe title="learnings.team reading preview" src="../index.html?v=graphite-sidebar"></iframe>
 <script>
 const themes=[
- ['Current','#18262c #96dfd4','Field Notes · Shell'],
+ ['Current','#242424 #dbb49e','Field Notes · Warm Graphite'],
+ ['Shell light','#faf9f4 #146961','Field Notes · Shell in light mode.'],
  ['Field notes','#182521 #a2dac5','A personal notebook · Warm handwritten details mark first-hand stories. Mint links connect related ideas.',
  '182521 121e1b 23352f 395047 e9f1e9 c5d4cb a0b8ad a2dac5 d7f6e8 c2d3bb eac19c e0ebe2 2b493f',
  'Nunito','Source Sans 3'],
@@ -67,25 +80,67 @@ const fieldPalettes={
  Fjord:'101f2d 0c1824 1a3041 324e61 e8f2f7 c6d7e3 9eb8ca ffc59b ffe2c9 9ed6de f2d4aa e1edf4 364350',
  Lagoon:'112b2c 0d2123 1c3b3b 365856 e9f4ed c9dfda 9ebeb8 ffaa93 ffd4bf a2e2c7 f5c293 e4f2e9 44423a',
  Driftwood:'232b2e 1b2225 303b3e 465659 f4efe5 dedbd2 b8bfbb efc585 ffe3b5 a8d4cd eab499 f1eae0 4d4438',
- Shell:'18262c 121e24 23343b 394e55 e7f1ee c8d9dc a0b8bf 96dfd4 c9fff4 f3bc91 f2cd93 e1edeb 284e50'
+ Shell:'18262c 121e24 23343b 394e55 e7f1ee c8d9dc a0b8bf 96dfd4 c9fff4 f3bc91 f2cd93 e1edeb 284e50',
+ 'Muted Shell':'1c272c 162025 263439 3b4b50 e6eeec cdd7d7 a2b3b6 91c5bd bce3dc d6b395 c3aa85 e2eae7 30494a',
+ 'Deep Slate':'1c242e 161d26 26323f 3c4a59 e8edf2 cdd5de a6b2c0 9dbdd8 c9dff3 c9b69f bba78e e1e7ee 324457',
+ 'Warm Graphite':'242424 1d1d1c 30302f 494845 f0ede8 d8d5cf b6b1a9 dbb49e f3d4c2 efb88f c6ac90 eae6df 544139',
+ Petroleum:'18282d 122126 21363c 364d54 e4eeef cedbdb a2b7bb a0c5cc cce6ea d5c2a5 c9b698 e0ebea 2d474e',
+ 'Charcoal & Sage':'222725 1b201e 2d3531 424e48 e9ede7 d1d9d2 aab7ac aec9b4 d4e7d6 d1bea5 c2ac90 e4eae3 394b40',
+ 'Ink & Honey':'181d29 131721 222938 394151 f4f0e9 d5d8df a6aec0 e6bf78 f9dfaa b3c9df d2af72 ebe9e5 414052',
+ 'Cedar':'2b211f 221a19 382d29 54423c f6eee3 e0d5ca c0aa9f a7d1bc d0ecdf ebb392 c6a477 f1e5d7 3b4940',
+ 'Juniper':'182722 111f1c 243630 3b5147 eef1e5 d4ddd3 a6bcb2 e4c79e f6e5c7 a6cebf c8ad7d e8ece0 41473a',
+ 'Aubergine':'2b212e 221a25 392c3b 554256 f4edf0 e0d4dd bdaaba e9b3b0 ffdbce c7bbdf c9a782 f1e5ed 503947',
+ 'Basalt':'1c1d1f 161719 282a2d 404348 efefec d1d3d4 a6adb3 afc9e6 d9e8f7 e4baab c3a98a e4e7e8 343f4c'
 };
 const palettes=document.querySelector('#palettes');
 const [initialStyle,initialPalette]=location.hash.slice(1).split('/');
-let fieldChoice='Original';
-for(const [name,value] of Object.entries(fieldPalettes)){
- if(name.toLowerCase()===initialPalette)fieldChoice=name;
- const colors=value.split(' '),button=document.createElement('button'),dot=document.createElement('i');
- for(const [key,index] of [['paper',0],['ink',7],['detail',9]])dot.style.setProperty('--'+key,'#'+colors[index]);
- if(name==='Tidepool')button.style.marginLeft='12px';
- button.append(dot,name);
- button.onclick=()=>{fieldChoice=name;apply(chosen)};
- palettes.append(button);
+const compare=document.querySelector('#compare'),samples=document.querySelector('#samples'),others=document.querySelector('#others');
+const slug=name=>name.toLowerCase().replaceAll(' & ','-').replaceAll(' ','-');
+const collections={
+ explore:['Warm Graphite','Ink & Honey','Cedar','Juniper','Aubergine','Basalt'],
+ compare:['Shell','Muted Shell','Deep Slate','Warm Graphite','Petroleum','Charcoal & Sage']
+};
+const collection=document.querySelector('#collection');
+let comparing=Object.hasOwn(collections,initialPalette);
+let fieldChoice=Object.keys(fieldPalettes).find(name=>slug(name)===initialPalette)
+ || (comparing?collections[initialPalette][0]:'Original');
+collection.value=initialPalette==='compare'||!collections.explore.includes(fieldChoice)?'compare':'explore';
+function choosePalette(name){fieldChoice=name;comparing=false;apply(chosen)}
+compare.onclick=()=>{comparing=!comparing;apply(chosen)};
+others.onchange=()=>{if(others.value)choosePalette(others.value)};
+function renderCollection(){
+ const names=collections[collection.value];
+ samples.replaceChildren();
+ palettes.querySelectorAll('button:not(#compare)').forEach(button=>button.remove());
+ others.length=1;
+ for(const name of Object.keys(fieldPalettes)){
+   if(!names.includes(name))others.add(new Option(name,name));
+ }
+ for(const name of names){
+   const colors=fieldPalettes[name].split(' '),button=document.createElement('button'),dot=document.createElement('i');
+   for(const [key,index] of [['paper',0],['ink',7],['detail',9]])dot.style.setProperty('--'+key,'#'+colors[index]);
+   button.append(dot,name);
+   button.onclick=()=>choosePalette(name);
+   palettes.append(button);
+   const sample=document.createElement('button');
+   keys.forEach((key,i)=>sample.style.setProperty('--'+key,'#'+colors[i]));
+   sample.innerHTML=`<strong>${name}${name==='Warm Graphite'?' · current':''}</strong><em>Instead, teach them to yearn for the vast and endless sea.</em>A collection of ideas, learnings, and practical tools about culture and collaboration.<span><b>Psychological safety:</b> the hidden cost of a quiet room.<u>→ feeling safe and trusted</u></span>`;
+   sample.onclick=button.onclick;
+   samples.append(sample);
+ }
 }
+collection.onchange=()=>{
+ renderCollection();
+ fieldChoice=collections[collection.value][0];
+ comparing=true;
+ apply(chosen);
+};
+renderCollection();
 const originalFonts=document.querySelector('#original-fonts');
 originalFonts.checked=location.hash.endsWith('-sans');
 originalFonts.onchange=()=>apply(chosen);
 let chosen=Math.max(0,themes.findIndex(t=>t[0].toLowerCase().replaceAll(' ','-')===(initialStyle.replace(/-sans$/,'')||'field-notes'))),style,doc,win;
-function scheme(i){return themes[i][6] || 'dark'}
+function scheme(i){return themes[i][0]==='Shell light'?'light':themes[i][6] || 'dark'}
 const organic={
  Linen:`
  .md .welcome>blockquote:first-of-type{padding:0 0 0 24px;border-left:3px solid var(--story);font:italic 22px/1.48 Fraunces,Georgia,serif}
@@ -113,7 +168,7 @@ const organic={
 function css(i){
  const darkRoom=themes[i][0]==='Reading room dark';
  const common='#scheme-toggle,#theme-panel{display:none!important}';
- if(!i)return common;
+ if(!i || themes[i][0]==='Shell light')return common;
  const [name,,,palette,title,heading]=themes[i],colors=(name==='Field notes'?fieldPalettes[fieldChoice]:palette).split(' ');
  const paletteCss=common+`
  :root{color-scheme:${scheme(i)}!important;
@@ -189,8 +244,14 @@ function apply(i){
  const field=themes[i][0]==='Field notes';
  palettes.hidden=!field;
  document.querySelector('#caption').hidden=field;
- for(const button of palettes.children)button.setAttribute('aria-pressed',button.textContent===fieldChoice);
- const variant=field && fieldChoice!=='Original'?'/'+fieldChoice.toLowerCase():'';
+ comparing=field && comparing;
+ samples.hidden=!comparing;
+ frame.hidden=comparing;
+ pages.disabled=comparing;
+ compare.setAttribute('aria-pressed',comparing);
+ others.value=Array.from(others.options).some(o=>o.value===fieldChoice)?fieldChoice:'';
+ for(const button of palettes.querySelectorAll('button:not(#compare)'))button.setAttribute('aria-pressed',!comparing && button.textContent===fieldChoice);
+ const variant=comparing?'/'+collection.value:field && fieldChoice!=='Original'?'/'+slug(fieldChoice):'';
  const readingRoom=themes[i][0]==='Reading room';
  originalFonts.parentElement.hidden=!readingRoom;
  const sans=readingRoom && originalFonts.checked;
@@ -202,7 +263,8 @@ function apply(i){
  const anchor=[...doc.querySelectorAll('main p,main h1,main h2,main table,main .callout')].find(e=>e.getBoundingClientRect().bottom>12);
  const y=anchor?.getBoundingClientRect().top,scrolled=win.scrollY>5;
  doc.documentElement.dataset.theme=scheme(i);
- doc.getElementById('field-notes').disabled=i!==0 && !field;
+ doc.documentElement.style.colorScheme=scheme(i);
+ doc.getElementById('field-notes').disabled=i!==0 && !field && themes[i][0]!=='Shell light';
  style.textContent=css(i);
  if(anchor&&scrolled)win.scrollBy(0,anchor.getBoundingClientRect().top-y);
 }
@@ -227,7 +289,7 @@ pages.onchange=jump;
 frame.addEventListener('load',()=>{
  doc=frame.contentDocument;win=frame.contentWindow;
  const link=doc.createElement('link');link.rel='stylesheet';
- link.href='https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@600;700&display=swap';
+ link.href='https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,400&family=Lora:ital,wght@0,400;0,600;1,400&family=Nunito:wght@700&family=Space+Grotesk:wght@600;700&display=swap';
  doc.head.append(link);style=doc.createElement('style');doc.head.append(style);
  doc.addEventListener('keydown',keysChange);apply(chosen);
  function sync(){

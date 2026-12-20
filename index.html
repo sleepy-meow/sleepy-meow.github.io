@@ -23,48 +23,49 @@
 <script src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/highlight.min.js"></script>
 
 <!-- Inter - the text font configured in the source Obsidian vault.
-     Nunito for page titles, Source Sans 3 for section headings. -->
+     IBM Plex Sans Medium for page titles, Source Sans 3 for section headings. -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Kalam&family=Nunito:wght@700&family=Source+Sans+3:wght@500;600&display=swap" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Kalam&family=IBM+Plex+Sans:wght@500&family=Source+Sans+3:wght@500;600&display=swap" />
 
 <style>
   /* ───────────────────────────────────────────────────────
-     Field Notes · Shell.
+     Field Notes · Warm Graphite.
      Dark is the default; light follows the OS
      preference. Every colour in the page comes from a token
      here - there is no bare hex below this block.
      ────────────────────────────────────────────────────── */
   :root {
     /* surfaces, darkest → lightest */
-    --bg:             #18262c;  /* page background            */
-    --sidebar:        #121e24;  /* nav background             */
+    --bg:             #242424;  /* page background            */
+    --sidebar:        #1d1d1c;  /* nav background             */
     --bg-soft:        var(--panel);  /* table header               */
     --code-bg:        var(--sidebar);  /* code                       */
-    --panel:          #23343b;  /* inputs, hover              */
-    --border:         #394e55;  /* dividing lines             */
-    --success:        var(--accent);
+    --panel:          #30302f;  /* inputs, hover              */
+    --border:         #494845;  /* dividing lines             */
+    --success:        #a1c9c0;
     --danger:         var(--story);
+    --comparison-text: color-mix(in srgb, var(--text) 70%, white);
     --comparison-neutral: var(--emph);
-    --comparison-cool: var(--accent);
+    --comparison-cool: var(--success);
     --starter-bg:     var(--panel);
     --starter-border: var(--border);
     --control-border: color-mix(in srgb, var(--muted) 70%, var(--bg));
 
     /* text, brightest → faintest */
-    --heading:        #e7f1ee;  /* h1–h6 + the page title     */
-    --text:           #c8d9dc;  /* body                       */
-    --muted:          #a0b8bf;  /* secondary                  */
+    --heading:        #f0ede8;  /* h1–h6 + the page title     */
+    --text:           #d8d5cf;  /* body                       */
+    --muted:          #b6b1a9;  /* secondary                  */
     --faint:          var(--muted);  /* tertiary                   */
 
     /* accents */
-    --accent:         #96dfd4;  /* links                      */
-    --accent-hover:   #c9fff4;
+    --accent:         #dbb49e;  /* links                      */
+    --accent-hover:   #f3d4c2;
     --ring:           color-mix(in srgb, var(--accent) 55%, transparent);  /* focus ring */
-    --quote:          #f3bc91;  /* peach                      */
-    --warning:        var(--quote);
-    --story:          #f2cd93;  /* "> story" quotes            */
-    --emph:           #e1edeb;  /* **bold** and *italic*      */
+    --quote:          #efb88f;  /* peach                      */
+    --warning:        #d3b99c;
+    --story:          #c6ac90;  /* "> story" quotes            */
+    --emph:           #eae6df;  /* **bold** and *italic*      */
     --orange:         var(--emph);  /* **bold** inside a fence    */
     --highlight:      color-mix(in srgb, var(--accent) 23%, transparent);
 
@@ -74,7 +75,7 @@
     --nav-heading:    var(--emph);  /* folder titles, WIP toggle  */
     --nav-draft:      var(--muted);  /* "?" drafts                 */
     --nav-wip:        var(--muted);  /* WIP toggle label           */
-    --nav-active:     #284e50;  /* selected item background   */
+    --nav-active:     #544139;  /* selected item background   */
     --nav-active-dim: var(--panel);  /* selected "?" draft         */
     --nav-active-tx:  var(--heading);  /* selected item text         */
     --nav-active-tx-dim: var(--muted);
@@ -88,7 +89,7 @@
        (round stroke joins). Used by the TOC and foldable callouts. */
     --tri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
 
-    --font-title:     "Nunito", -apple-system, "Segoe UI", sans-serif;
+    --font-title:     "IBM Plex Sans", -apple-system, "Segoe UI", sans-serif;
     --font-heading:   "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
 
     /* The single hue used when monochrome mode is on (set from the "<" panel). */
@@ -97,43 +98,25 @@
   /* Light palette. The toggle (or the OS, when nothing was chosen) stamps
      data-theme on <html> before the first paint. */
   :root[data-theme="light"] {
-      --success: #a9cdc4;
-      --danger: #e5a5b4;
-      --comparison-cool: #b8b3e8;
-      --starter-bg: #232532;
-      --starter-border: #383b4d;
-      --control-border: #73758c;
-      --warning: #d2ad83;
-      --bg:             #fdfcff;
-      --sidebar:        #f4f1fa;
-      --bg-soft:        #f4f1fa;
-      --code-bg:        #f4f1fa;
-      --panel:          #ffffff;
-      --border:         #e6e0f2;
+    /* Shell in daylight. Derived colours follow the same tokens as dark mode. */
+    --bg:             #faf9f4;
+    --sidebar:        #e9f0ee;
+    --panel:          #edf3f1;
+    --border:         #c9d8d5;
 
-      --heading:        #2b2438;
-      --text:           #2b2438;
-      --muted:          #6b6280;
-      --faint:          #9b93ad;
+    --heading:        #18343b;
+    --text:           #32494f;
+    --muted:          #526a70;
+    --emph:           #213c42;
 
-      --accent:         #6b46d6;
-      --accent-hover:   #5231b5;
-      --ring:           rgba(107, 70, 214, .22);
-      --quote:          #26787f;
-      --story:          #6a5aa8;
-      --emph:           #9a5d24;
-      --orange:         #9a5d24;
-      --highlight:      rgba(232, 190, 106, .50);
-
-
-      --nav:            #4c4460;
-      --nav-heading:    #7a7290;
-      --nav-draft:      #948bab;
-      --nav-wip:        #625b75;
-      --nav-active:     #ddd2f8;
-      --nav-active-dim: #ece7f6;
-      --nav-active-tx:  #2b2438;
-      --nav-active-tx-dim: #7d7594;
+    --accent:         #146961;
+    --success:        var(--accent);
+    --accent-hover:   #084b45;
+    --quote:          #984c2c;
+    --warning:        var(--quote);
+    --story:          #865916;
+    --nav-active:     #cce5df;
+    --comparison-text: var(--text);
   }
 
   * { box-sizing: border-box; }
@@ -197,10 +180,10 @@
     font-size: .88rem; outline: none;
     transition: border-color .12s, box-shadow .12s;
   }
-  :root:not([data-theme="light"]) #search:not(:focus) {
+  :root[data-theme] #search:not(:focus) {
     border-color: var(--control-border);
   }
-  :root:not([data-theme="light"]) #search:hover:not(:focus) { border-color: var(--muted); }
+  :root[data-theme] #search:hover:not(:focus) { border-color: var(--muted); }
   #search:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--ring); }
 
   /* "Show WIP pages" switch - hides the "?" drafts from the nav by default. */
@@ -242,7 +225,7 @@
     color: var(--nav-heading); font-weight: 700;
     padding: 6px 10px 8px; display: flex; align-items: center; gap: 7px;
   }
-  :root:not([data-theme="light"]) nav .folder > .folder-title {
+  :root[data-theme] nav .folder > .folder-title {
     color: var(--heading);
   }
   .folder-title::before { content: "▸"; font-size: .7em; opacity: .9; }
@@ -275,7 +258,7 @@
   }
   .side-link:hover { background: var(--panel); color: var(--text); }
   .side-link.active { background: var(--nav-active); color: var(--nav-active-tx); font-weight: 500; }
-  :root:not([data-theme="light"]) :is(nav a, .side-link):not(.active):hover {
+  :root[data-theme] :is(nav a, .side-link):not(.active):hover {
     color: var(--accent-hover);
   }
 
@@ -427,7 +410,7 @@
   .md h6 { font-size: .9375rem; }
   .md .page-title {
     font-family: var(--font-title);
-    font-size: 2.125rem; font-weight: 700; line-height: 1.2;
+    font-size: 2.125rem; font-weight: 500; line-height: 1.2;
     margin: 0 0 2rem; padding-top: 1rem;
   }
   .md > :first-child { margin-top: 0; }
@@ -538,45 +521,37 @@
   .md .callout-body { margin-top: .75rem; }
   .md .callout-body > :first-child { margin-top: 0; }
   .md .callout-body > :last-child { margin-bottom: 0; }
-  /* Use the article link colour in dark callouts. Preserve the light palette. */
-  [data-theme="light"] .md .callout a:not(.tag),
-  [data-theme="light"] .md .callout a:not(.tag):hover { color: inherit; }
-  :root:not([data-theme="light"]) .md .callout {
+  :root[data-theme] .md .callout {
     --tone: var(--accent);
     background: color-mix(in srgb, var(--tone) 7%, var(--bg));
     border-color: color-mix(in srgb, var(--tone) 24%, var(--bg));
   }
-  :root:not([data-theme="light"], .mono) .md .callout:is(
+  :root:not(.mono) .md .callout:is(
     [data-callout="warning"], [data-callout="attention"], [data-callout="caution"],
     [data-callout="question"], [data-callout="help"], [data-callout="faq"]) { --tone: var(--warning); }
-  :root:not([data-theme="light"], .mono) .md .callout:is(
+  :root:not(.mono) .md .callout:is(
     [data-callout="quote"], [data-callout="cite"]) { --tone: var(--quote); }
-  :root:not([data-theme="light"], .mono) .md .callout:is(
+  :root:not(.mono) .md .callout:is(
     [data-callout="success"], [data-callout="check"], [data-callout="done"]) { --tone: var(--success); }
-  :root:not([data-theme="light"], .mono) .md .callout:is(
+  :root:not(.mono) .md .callout:is(
     [data-callout="danger"], [data-callout="error"], [data-callout="bug"],
     [data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) { --tone: var(--danger); }
-  :root:not([data-theme="light"]) .md .callout-title {
+  :root[data-theme] .md .callout-title {
     color: color-mix(in srgb, var(--tone) 75%, var(--heading));
   }
-  :root:not([data-theme="light"]) .md .callout-title .dim-paren { color: var(--muted); }
+  :root[data-theme] .md .callout-title .dim-paren { color: var(--muted); }
   /* Keep the starter list neutral so its links carry the seafoam accent. */
-  :root:not([data-theme="light"]) .welcome .callout[data-callout="tip"] {
+  :root[data-theme] .welcome .callout[data-callout="tip"] {
     background: var(--starter-bg);
     border-color: var(--starter-border);
   }
-  :root:not([data-theme="light"]) .welcome .callout[data-callout="tip"] .callout-title {
+  :root[data-theme] .welcome .callout[data-callout="tip"] .callout-title {
     color: var(--heading);
   }
-  :root:not([data-theme="light"]) .md details.callout:has(> summary:is(:hover, :focus-visible)) {
+  :root[data-theme] .md details.callout:has(> summary:is(:hover, :focus-visible)) {
     background: color-mix(in srgb, var(--tone) 12%, var(--bg));
     border-color: color-mix(in srgb, var(--tone) 65%, var(--bg));
   }
-  [data-theme="light"] .md .callout {
-    background: hsl(var(--cl) calc(65% * var(--cs)) 48% / .08);
-    border-color: hsl(var(--cl) calc(60% * var(--cs)) 45% / .25); }
-  [data-theme="light"] .md .callout-title { color: hsl(var(--cl) calc(60% * var(--cs)) 40%); }
-  [data-theme="light"] .md .callout-title .dim-paren { color: hsl(var(--cl) calc(35% * var(--cs)) 32%); }
   .md hr { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
   .md blockquote {
     margin: 1.2em 0; padding: .1em 0 .1em 1rem;
@@ -607,7 +582,7 @@
   }
   .md blockquote .quote-credit em { color: inherit; font-style: inherit; }
   .md blockquote.story :is(p, li, strong, em) { color: var(--story); }
-  :root:not([data-theme="light"]) .md blockquote:not(.story) {
+  :root[data-theme] .md blockquote:not(.story) {
     border-left-color: color-mix(in srgb, var(--quote) 55%, var(--bg));
   }
   /* A line starting with "&" (see the preprocess hook): darker, quieter text. */
@@ -682,23 +657,23 @@
     padding-top: .35em;
     border-top: 0;
   }
-  :root:not([data-theme="light"]) .md .comparison {
+  :root[data-theme] .md .comparison {
     --rule: color-mix(in srgb, var(--border) 92%, var(--muted));
     background: color-mix(in srgb, var(--bg) 75%, var(--panel));
-    color: color-mix(in srgb, var(--text) 70%, white);
+    color: var(--comparison-text);
     border-color: var(--rule);
   }
-  :root:not([data-theme="light"]) .md .comparison thead th {
+  :root[data-theme] .md .comparison thead th {
     color: var(--comparison-neutral);
     background: color-mix(in srgb, currentColor 14%, var(--bg));
   }
-  :root:not([data-theme="light"]) .md .comparison thead th + th {
+  :root[data-theme] .md .comparison thead th + th {
     color: var(--comparison-cool);
   }
-  :root:not([data-theme="light"]) .md .comparison tbody th {
+  :root[data-theme] .md .comparison tbody th {
     color: var(--emph);
   }
-  :root:not([data-theme="light"]) .md .comparison tbody :is(th, td) {
+  :root[data-theme] .md .comparison tbody :is(th, td) {
     border-color: var(--rule);
   }
   .md img {
@@ -713,27 +688,27 @@
   .md ul, .md ol { padding-left: 1.4em; }
   .md li { margin: .3em 0; }
 
-  /* Dark reading surfaces share the same link, focus and secondary text colours. */
-  :root:not([data-theme="light"]) #search::placeholder { color: var(--muted); }
-  :root:not([data-theme="light"]) :is(a, summary):focus-visible {
+  /* Both reading surfaces share the same link, focus and secondary text colours. */
+  :root[data-theme] #search::placeholder { color: var(--muted); }
+  :root[data-theme] :is(a, summary):focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
   }
-  :root:not([data-theme="light"]) .md :is(.note-footer, .welcome-after) :is(p, li, strong, em, blockquote),
-  :root:not([data-theme="light"]) .welcome p:has(a[href$="combined.txt"]) { color: var(--muted); }
-  :root:not([data-theme="light"]) .md :is(.welcome, .note-footer, .dim-line) a:not(.tag),
-  :root:not([data-theme="light"]) .md :is(.welcome, .note-footer, .dim-line) a:not(.tag) :is(strong, em) {
+  :root[data-theme] .md :is(.note-footer, .welcome-after) :is(p, li, strong, em, blockquote),
+  :root[data-theme] .welcome p:has(a[href$="combined.txt"]) { color: var(--muted); }
+  :root[data-theme] .md :is(.welcome, .note-footer, .dim-line) a:not(.tag),
+  :root[data-theme] .md :is(.welcome, .note-footer, .dim-line) a:not(.tag) :is(strong, em) {
     color: var(--accent);
   }
-  :root:not([data-theme="light"]) .md :is(.welcome, .note-footer, .dim-line) a:not(.tag):hover,
-  :root:not([data-theme="light"]) .md :is(.welcome, .note-footer, .dim-line) a:not(.tag):hover :is(strong, em) {
+  :root[data-theme] .md :is(.welcome, .note-footer, .dim-line) a:not(.tag):hover,
+  :root[data-theme] .md :is(.welcome, .note-footer, .dim-line) a:not(.tag):hover :is(strong, em) {
     color: var(--accent-hover);
   }
-  :root:not([data-theme="light"]) .md a:not(.tag) {
+  :root[data-theme] .md a:not(.tag) {
     text-decoration-color: color-mix(in srgb, currentColor 60%, transparent);
   }
-  :root:not([data-theme="light"]) .md a:not(.tag):hover { text-decoration-color: currentColor; }
-  :root:not([data-theme="light"]) .md mark { color: var(--heading); }
+  :root[data-theme] .md a:not(.tag):hover { text-decoration-color: currentColor; }
+  :root[data-theme] .md mark { color: var(--heading); }
 
   /* ---------- Tags (Obsidian-style pills) ---------- */
   /* Each tag carries its own hue via the --th custom property (set in JS). */
@@ -771,10 +746,10 @@
   [data-theme="light"] .md a.tag:hover { background: hsl(0 0% 45% / .22); color: var(--text); }
   .tag-count { opacity: .55; font-size: .85em; font-variant-numeric: tabular-nums; }
 
-  :root:not([data-theme="light"]) :is(.md a.tag, .tag-list .tag) {
+  :root[data-theme] :is(.md a.tag, .tag-list .tag) {
     background: var(--panel); color: var(--accent);
   }
-  :root:not([data-theme="light"]) :is(.md a.tag:hover, .tag-list .tag:hover, .tag-list .tag.active) {
+  :root[data-theme] :is(.md a.tag:hover, .tag-list .tag:hover, .tag-list .tag.active) {
     background: var(--nav-active); color: var(--nav-active-tx);
   }
   /* Override inline hues when monochrome mode is enabled. */
@@ -840,10 +815,9 @@
     width: min(310px, 90vw); height: 100vh; height: 100dvh; overflow-y: auto;
     background: var(--sidebar); border-left: 1px solid var(--border);
     transform: translateX(101%); transition: transform .2s ease;
-    box-shadow: -10px 0 34px rgba(0, 0, 0, .38);
     font-size: .85rem; color: var(--text);
   }
-  body.theme-open #theme-panel { transform: translateX(0); }
+  body.theme-open #theme-panel { transform: translateX(0); box-shadow: -10px 0 34px rgba(0, 0, 0, .38); }
   .tp-head {
     position: sticky; top: 0; z-index: 1;
     background: var(--sidebar); border-bottom: 1px solid var(--border);
@@ -950,13 +924,9 @@
   .tp-mono .tp-note { margin-top: 8px; }
 </style>
 <style id="field-notes">
-  /* Field Notes typography and spacing for dark mode. */
-  :where(:root:not([data-theme="light"])) {
-    & .md .page-title { font-size: clamp(1.85rem, 3.3vw, 2.4rem); font-weight: 700; }
-    & .md .page-title::after {
-      content: ""; display: block; width: 52px; height: 3px; margin-top: 12px;
-      border-radius: 60%; transform: rotate(-2deg); background: var(--story);
-    }
+  /* Shared Field Notes typography and spacing. */
+  :where(:root) {
+    & .md .page-title { font-size: clamp(1.85rem, 3.3vw, 2.4rem); }
     & .md blockquote .quote-credit { font-family: Inter, sans-serif; }
     & .md blockquote.story {
       font-size: 1rem;

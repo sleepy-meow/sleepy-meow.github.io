@@ -22,6 +22,16 @@ Rather than asking _"why would anyone do that?"_, we can ask _"what made this a 
 
 > [!EXAMPLE] [The local rationality principle](https://psychsafety.com/local-rationality/)
 
+# we work in the ways we know
+
+> Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.
+
+Someone who has spent years in a hierarchical organization may instinctively seek permission before making decisions. Someone who has only experienced feedback as criticism may naturally become defensive when receiving it. It's difficult to question a way of working if we've never experienced an alternative.
+
+> People work in the ways they know and are used to, and if they run teams, departments, or even studios, their ways of working will be changed too.
+
+Rather than expecting people to simply behave differently, we may need to give them opportunities to experience, understand, and practise different ways of working.
+
 # the cost of understanding
 
 > It is difficult to get a man to understand something, when his salary depends upon his not understanding it. (upton sinclair, .)
@@ -36,36 +46,19 @@ This doesn't necessarily happen consciously. What we need to be true can influen
 
 When someone struggles to acknowledge a problem, it's worth considering not only what information they might be missing, but what accepting that information might mean for them.
 
-# we work in the ways we know
+# questioning our own understanding
 
-> Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.
+Rather than starting with what's wrong with someone, it can be useful to ask:
+- What might they be up against that I can't see?
+- What have their experiences taught them to expect?
+- What makes doing the right thing difficult?
+- How might I or the organization have contributed to these circumstances?
+- What might my own circumstances make difficult for me to see?
+- What might accepting a different interpretation mean for me?
 
-Someone who has spent years in a hierarchical organization may instinctively seek permission before making decisions. Someone who has only experienced feedback as criticism may naturally become defensive when receiving it. It's difficult to question a way of working if we've never experienced an alternative.
+Understanding the circumstances helps distinguish between what needs to change in someone's behaviour and what needs to change in the environment around them.
 
-> People work in the ways they know and are used to, and if they run teams, departments, or even studios, their ways of working will be changed too.
-
-Rather than expecting people to simply behave differently, we may need to give them opportunities to experience, understand, and practise different ways of working.
-
-# accountability without blame
-
-Rather than holding people accountable for outcomes that may not have been entirely within their control, we can ask them to explain their reasoning, decisions, and actions. This requires both a willingness to give an honest account and a willingness to receive it with an open mind.
-
-If honesty is punished, people learn to construct defensible accounts of what happened rather than truthful ones.
-
-Blame tends to end the inquiry once we've found someone to hold responsible. Accountability should help us understand what happened, repair the harm, and identify what needs to change and who is in a position to change it.
-
-> [!EXAMPLE] [accountability (psychsafety.org)](https://psychsafety.com/accountability/)
-
-> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
-
-A leader may be under considerable pressure themselves, making their decisions understandable while still causing harm to others.
-
-%%
-Understanding the pressures helps us identify what needs to change. Accountability helps us ensure that something actually does.
-
-%%
-
-Being responsible for improving an outcome is different from being in control of it. Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
+If we misdiagnose a problem of circumstances as a problem of character, we may end up putting pressure on someone to overcome the very obstacles we could be helping to remove.
 
 # treating systemic problems as individual failures
 
@@ -79,19 +72,25 @@ If we repeatedly encounter similar problems with different people, it's worth qu
 
 Misdiagnosing systemic problems as individual failures can lead us to invest in coaching, performance management, or replacing people, while leaving the underlying problem intact.
 
-# What might my own circumstances make difficult for me to see?
 
-Rather than starting with what's wrong with someone, it can be useful to ask:
-- What might they be up against that I can't see?
-- What information or resources do they have available?
-- What have their current and previous environments taught them to expect?
-- What makes doing the right thing difficult?
-- What would I need if I were in their position?
-- How might I or the organization have contributed to these circumstances?
 
-Understanding the circumstances helps distinguish between what needs to change in someone's behaviour and what needs to change in the environment around them.
+# accountability without blame
 
-If we misdiagnose a problem of circumstances as a problem of character, we may end up putting pressure on someone to overcome the very obstacles we could be helping to remove.
+Being responsible for improving an outcome is different from being in control of it. Rather than judging people solely by outcomes, we can ask them to explain their reasoning, decisions and actions.
+
+If honesty is punished, people learn to construct defensible accounts of what happened rather than truthful ones.
+
+Blame tends to end the inquiry once we've found someone to hold responsible. Accountability should help us understand what happened, repair the harm, and identify what needs to change and who is in a position to change it.
+
+*A leader may be under considerable pressure themselves, and sometimes there are no easy answers.* A decision may be understandable given the circumstances while still causing harm to others.
+
+Understanding the circumstances doesn't mean accepting harmful behaviour, or that changing the circumstances will always be enough.
+
+
+> [!EXAMPLE] [accountability (psychsafety.org)](https://psychsafety.com/accountability/)
+
+> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+
 
 # current performance isn't the same as potential
 

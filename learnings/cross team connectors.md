@@ -1,8 +1,8 @@
+> ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
+
 In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
 
 People differ in how they explore problems and make connections. Some approach problems through associations rather than linear sequences, following threads across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
-
-> ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
 # what connectors make possible
 
 Connectors help turn distributed knowledge into collective intelligence by:

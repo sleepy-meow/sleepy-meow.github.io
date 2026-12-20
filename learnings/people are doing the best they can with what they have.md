@@ -22,19 +22,19 @@ Rather than asking _"why would anyone do that?"_, we can ask _"what made this a 
 
 > [!EXAMPLE] [The local rationality principle](https://psychsafety.com/local-rationality/)
 
-# how our roles shape what we see
+# the cost of understanding
 
 > It is difficult to get a man to understand something, when his salary depends upon his not understanding it. (upton sinclair, .)
 
-Our roles shape not only what we notice, but what we can afford to question.
+Sometimes understanding something comes at a cost.
 
-Acknowledging a problem may mean questioning a decision we're responsible for, a way of working our success is measured by, or the value of our own expertise. This doesn't necessarily happen consciously.
+Acknowledging a problem may threaten not only our professional interests, but also relationships, our sense of belonging, or our understanding of an institution we depend on.
 
-People can be acting reasonably within their respective roles while collectively producing undesirable outcomes.
+Jennifer Freyd's research explores how remaining unaware of harmful experiences can serve a protective function when recognizing it might threaten a relationship we rely on.
 
-When we struggle to understand each other's perspectives, it's worth asking what we're each accountable for, what we're rewarded for, and what we stand to lose.
+This doesn't necessarily happen consciously. What we need to be true can influence what we're able to see.
 
-Sometimes the obstacle to shared understanding isn't communication, but the conditions under which we're expected to succeed.
+When someone struggles to acknowledge a problem, it's worth considering not only what information they might be missing, but what accepting that information might mean for them.
 
 # we work in the ways we know
 
@@ -79,10 +79,9 @@ If we repeatedly encounter similar problems with different people, it's worth qu
 
 Misdiagnosing systemic problems as individual failures can lead us to invest in coaching, performance management, or replacing people, while leaving the underlying problem intact.
 
-# what would make this behaviour make sense?
+# What might my own circumstances make difficult for me to see?
 
 Rather than starting with what's wrong with someone, it can be useful to ask:
-
 - What might they be up against that I can't see?
 - What information or resources do they have available?
 - What have their current and previous environments taught them to expect?

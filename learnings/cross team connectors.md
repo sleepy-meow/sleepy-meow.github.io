@@ -34,13 +34,13 @@ Connectors can help both in making these problems visible and in bringing togeth
 %%
 
 > story
-> One of the most interesting things about technical art is that working at the intersection of different disciplines gives you exposure to many parts of the development process.
->
-> What initially looks like a tooling issue may have its roots in communication or information findability. Understanding both can lead to simpler solutions than addressing either in isolation.
->
-> People elsewhere in the organization may already be investigating similar problems. Connecting these efforts can help address a whole class of problems rather than reinventing the wheel within each team.
+> One of the most interesting things about technical art is working at the intersection of different disciplines that don't necessarily share the same terminology or mental models, despite ultimately working towards the same goal.
 > 
-> The value isn't just in building tools, but also in enabling others through a better shared understanding.
+> Sometimes artists and programmers can have an entire conversation using the same words to mean different things, without either realizing it.. ..and as the only tech artist in the room, you might also be the only person who understands both interpretations well enough to notice the misunderstanding in the first place.
+> 
+> So part of the challenge is figuring out how to build a shared understanding between people who already think they have one.
+> 
+> (At some point I started collecting these misunderstandings and inadvertently ended up putting together an entire programmer ↔ artist dictionary.)
 
 Connecting doesn't necessarily need to be a separate job. Being involved in the actual work gives people the context to recognize which connections might be useful in the first place.
 # making room for different ways of thinking
@@ -62,6 +62,13 @@ A seemingly unproductive conversation today may provide the missing piece of con
 The cost of connecting may be visible to one team, while its benefits are distributed across many others. When performance is evaluated through local deliverables, people may learn to prioritize work that's easier to demonstrate over work that's more valuable to the organization as a whole.
 
 Recognizing these contributions requires looking at their impact beyond the immediate team: at problems avoided, duplicated work reduced, and what others have been enabled to accomplish.
+
+> story  
+>How do you measure the value of a random conversation in the smoking area where someone mentions a problem they're working on, and you happen to know that another team is trying to solve something very similar?
+>
+>_"You two might want to compare notes."_
+>
+> You may never find out what came of that conversation, let alone what would have happened without it.
 
 # creating the conditions for connectors
 

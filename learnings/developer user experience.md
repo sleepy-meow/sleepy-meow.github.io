@@ -120,6 +120,12 @@ When designing tools and ways of working, it's worth asking whether we're reduci
 
 An organization that allocates all of its capacity to executing its current plans leaves very little capacity for discovering how those plans could be improved.
 
+> story
+> Shower thoughts are a thing for a reason.
+> 
+> In hindsight, simply taking more breaks, going for a walk, looking out of the window for a while (or my personal favorite, taking a sauna where there is very little more to do than to let your thoughts wander), has almost always been a better use of time than staying glued to the computer screen for hours on end.
+> 
+> Yet it's surprisingly difficult to shake the deeply ingrained feeling that unless you're sitting at your computer typing away, you're not actually working.
 # the cost of interrupted work
 _Spending 50% on one project and 50% on another does not add up to 100%._
 

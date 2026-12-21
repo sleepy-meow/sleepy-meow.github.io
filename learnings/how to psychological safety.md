@@ -19,9 +19,9 @@ A good starting point is to make sure we're not inadvertently reinforcing these 
 When someone comes to us with a concern, shares a difficult experience or asks for help, the words we choose can matter enormously.
 
 > story
-> After encountering a series of textbook empathy misses, I can't quite describe how much it meant to receive even a single empathetic response.
+> After experiencing a series of textbook empathy misses, I can't quite put into words how much even a single empathetic response can mean.
 > 
-> It was as simple as a few sentences.
+> Sometimes it's as simple as a few sententces.
 > 
 > I could almost recognize the book this person had probably read to know what to say in that particular situation. Knowing that didn't make their response any less meaningful.
 > 

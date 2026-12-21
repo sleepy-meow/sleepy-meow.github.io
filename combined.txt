@@ -56,7 +56,7 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
   - [start with the users](#start-with-the-users)
   - [distributed decision-making](#distributed-decision-making)
   - [logging decisions](#logging-decisions)
-- **learning & creativity**
+- **learning & thinking**
   - [a learning mindset](#a-learning-mindset)
   - [how to fail](#how-to-fail)
   - [how to question your own thinking](#how-to-question-your-own-thinking)
@@ -1872,7 +1872,7 @@ simon sinek
 
 ---
 
-## learning & creativity
+## learning & thinking
 
 <!-- learnings/a learning mindset.md -->
 

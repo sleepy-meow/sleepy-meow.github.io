@@ -18,7 +18,7 @@
 [[start with the users]] !!
 [[distributed decision-making]] !!
 [[logging decisions]] !!
-# learning & creativity
+# learning & thinking
 
 [[a learning mindset]] !!
 [[how to fail]] !!

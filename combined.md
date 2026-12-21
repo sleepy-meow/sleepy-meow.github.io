@@ -46,16 +46,16 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
   - [how to psychological safety](#how-to-psychological-safety)
   - [lowering the bar for participation](#lowering-the-bar-for-participation)
   - [courage is contagious](#courage-is-contagious)
-- **breaking down silos**
-  - [designing for information flow](#designing-for-information-flow)
-  - [rigid teams vs teaming](#rigid-teams-vs-teaming)
-  - [cross team connectors](#cross-team-connectors)
 - **designing ways of working**
   - [developer user experience](#developer-user-experience)
   - [understanding the problem](#understanding-the-problem)
   - [start with the users](#start-with-the-users)
   - [distributed decision-making](#distributed-decision-making)
   - [logging decisions](#logging-decisions)
+- **breaking down silos**
+  - [designing for information flow](#designing-for-information-flow)
+  - [rigid teams vs teaming](#rigid-teams-vs-teaming)
+  - [cross team connectors](#cross-team-connectors)
 - **learning & thinking**
   - [a learning mindset](#a-learning-mindset)
   - [how to fail](#how-to-fail)
@@ -851,463 +851,6 @@ The goal isn't to create a culture where everyone constantly needs to be brave. 
 
 ---
 
-## breaking down silos
-
-<!-- learnings/designing for information flow.md -->
-
-### designing for information flow
-
-> ?The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
-
-In complex environments, we don't know in advance what information or expertise will turn out to be useful.
-
-An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know, and act on what it learns.
-
-Designing for information flow can improve the speed and quality of decisions, enable innovation through unexpected connections, and help learnings accumulate organizational knowledge.
-
-The challenge is to enable information to travel across organizational boundaries without overwhelming our limited attention.
-
-#### efficiency vs adaptability
-
-When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
-
-> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
-
-Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [a learning mindset](#a-learning-mindset))
-
-Efficiency in terms of reducing unnecessary friction, can create more room for learning and experimentation. However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
-
-#### a team of teams
-
-As an organization grows, specialization across multiple teams becomes necessary. But great teams that don't talk to each other aren't a great organization; they're silos with good morale.
-
-> Complex environments are, by definition, too complicated for any one person to grasp fully.
-
-In *Team of Teams*, Stanley McChrystal explores how individual brain capacity limits hierarchical communication and decision-making structures.
-
-Rather than expecting a small number of people to integrate all the knowledge and coordinate everyone's actions, we can distribute the capacity to make sense of information and respond to it throughout the organization.
-
-An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
-
-> The most effective teams are those that can rapidly adapt to the ever-changing environment.
-
-#### shared consciousness: autonomy requires context
-
-> Free flow of information is a fundamental prerequisite for self-managing organizations.
-
-Giving people the authority to make decisions is only one part of enabling autonomy. They also need the context to make those decisions well.
-
-McChrystal describes two complementary principles:
-
-**Shared consciousness**  
-People understand enough of the broader organizational context, goals and interdependencies to make informed decisions.
-
-**Empowered execution**  
-People can act on that understanding without constantly asking permission.
-
-Autonomy doesn't remove the need for coordination. Shared understanding makes it possible to coordinate without every decision requiring centralized approval.
-
-Making the reasoning behind decisions visible helps others learn to make similar decisions themselves.
-
-> “…it allowed all members of the organization to see problems being solved in real time and to understand the perspective of the senior leadership team. This gave them the skills and confidence to solve their own similar problem without the need for further guidance or clarification.”
-
-Transparency, in this sense, is an investment in the organization's future decision-making capacity.
-
-Not everyone needs to know everyone or everything, but there need to be enough connections for information to travel where it's needed.
-
-
-See also: [distributed decision-making](#distributed-decision-making) & [logging decisions](#logging-decisions)
-
-<img src="pasted%20images/Pasted%20image%2020260627140901.png" alt="Pasted image 20260627140901.png" width="528">
-
-> [!TIP] stanley mcchrystal - a team of teams: new rules of engagement in a complex world
-> [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
-
-#### barriers to information flow
-
-Information doesn't necessarily flow freely just because channels for sharing it exist.
-
-**Lack of psychological safety**  
-Sharing information may mean exposing mistakes, raising uncomfortable issues or challenging someone's judgment.
-
-**Assumptions about relevance**  
-We assume others already know what we know, or fail to recognize who might benefit from it.
-
-**Organizational silos**  
-People lack natural points of contact outside their immediate team.
-
-**The cost of sharing**  
-Information goes unshared if it takes too much effort to document or present.
-
-**Misaligned incentives**  
-Sharing knowledge may come at a personal cost if people are rewarded primarily for individual or team performance, or if exclusive knowledge is a source of influence.
-
-**Permission and ownership**  
-People feel they need approval to share information, or that it's someone else's responsibility.
-
-**Differences in language and context**  
-Information that is meaningful within one discipline may be difficult to interpret outside it.
-
-When communication isn't working, it's worth investigating what's getting in the way.
-
-#### how information gets lost
-
-##### the telephone game
-Much like in the children's game of telephone, information can gradually change as it passes from one person to another.
-
-The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
-
-Each step in the communication chain can introduce delays, additional work and loss of context, slowing down the organization's ability to respond.
-
-> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
-> — Ed Catmull, Creativity, Inc.
-
-It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
-##### we don't always know what's relevant to someone else
-
-When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
-
-Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
-
-This effect is amplified when information travels upwards in an organization with [low psychological safety](#feeling-safe-and-trusted), causing people to make judgments about what feels safe to pass on, and uncomfortable information gets watered down before it reaches the people who could act on it.
-
-Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
-
-##### shared information bias
-
-Bringing people with different knowledge together doesn't guarantee that their knowledge will be combined.
-
-Research on group decision-making shows that groups tend to over-discuss information they already share more than information known only to individual members.
-
-_The information that is most valuable to share may be the least likely to enter the conversation._
-
-How discussions are facilitated, and how safe people feel contributing unfamiliar or contradictory information, influence how effectively the group makes use of its collective knowledge.
-
-&source: [Twenty-five years of hidden profiles in group decision making: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/21896790/)
-
-<img src="pasted%20images/shared-information.svg" alt="shared-information.svg" width="472">
-
-The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
-
-> [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
-
-#### attention is a limited resource
-
-> A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
-
-When evaluating a communication process or information system, it's worth considering its collective attentional cost.
-
-A reporting process might save one person's time while requiring twenty others to spend time compiling information.
-
-> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
-
-**Attention is also about what we choose to ignore.**  
-Being selective about information becomes increasingly important as its abundance grows.
-
-**Making information accessible doesn't mean demanding everyone's attention.**  
-We can increase the amount of information available to people while reducing the demands on their attention.
-
-This requires distinguishing between information that may be useful to someone, information that someone needs to know, and information that requires someone to act.
-
-> No matter how quickly computers can process information, human attention remains a limiting factor.
-
-Rather than everyone independently navigating the same abundance of information, we can build on each other's discoveries, recommendations and connections between ideas.
-
-The attention one person invests in exploring and making sense of information can benefit many others.
-
-> [!TIP] Chris Hayes — The Sirens' Call: How Attention Became the World's Most Endangered Resource
-> 
-> _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
-
-#### the UX of information sharing
-
-The design of our information platforms can steer us towards particular communication structures, either reinforcing existing organizational boundaries or making it easier to work across them.
-
-Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures. This can mean that finding information requires knowing which team owns it, rather than simply knowing what we're looking for.
-
-This relates to Conway's Law:
-
-> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.
-
-This can create a feedback loop: organizational silos shape the information architecture, and the information architecture in turn reinforces those silos.
-
-##### accessibility vs discoverability
-
-_People don't know what they don't know._
-
-Search is useful when we know what we're looking for, but much of the value of cross-team information sharing comes from unexpected discoveries.
-
-Just as the architecture of an office influences who happens to bump into whom, the information architecture of our digital workspaces influences which ideas, conversations and discoveries we happen to encounter.
-
-We don't always need the knowledge itself. Sometimes knowing that it exists, and who to turn to when we need it, is enough. (see [cross team connectors](#cross-team-connectors))
-
-Small inconveniences in sharing and finding information, multiplied across an organization and over time, can significantly influence its ability to learn and adapt.
-
-##### cross-pollination of ideas
-
-> We never throw an idea away because you never know when someone else may need it.  
-> — Art Fry, co-inventor of the Post-it Note (_3M: A Century of Innovation_)
-
-An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
-
-Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
-#### shared attention shapes culture
-
-> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
-
-Just as personalized social media feeds expose people to different realities, organizational silos can create increasingly separate informational worlds.
-
-While the division of labour enables specialization, it can also disconnect us from each other's work, the bigger picture and the impact of our contributions.
-
-Understanding what others are working on, struggling with and excited about helps create a sense of being part of something larger, even when it isn't immediately relevant to our own work.
-
-What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
-
-#### designing for adaptability
-
-Understanding how information currently flows within an organization is a useful starting point for improving it. Sometimes the best intervention is to reduce the need for communication in the first place.
-
-**Observing actual behaviour**  
-Watching how people share and find information, where they encounter difficulties and how they work around shortcomings in the system.
-
-**Defaulting to openness**  
-Where confidentiality isn't necessary, making information accessible without requiring people to justify why they need it.
-
-**Reducing the cost of sharing**  
-Making it easy to share information within existing workflows, without requiring excessive polish.
-
-**Designing around information needs**  
-Organizing knowledge around how people use it, not just who produces it.
-
-**Preserving context**  
-Documenting the reasoning behind decisions and linking summaries to underlying information.
-
-**Designing for cross-pollination**  
-Creating opportunities for people to encounter and build on discoveries made elsewhere.
-
-**Distributing understanding**  
-Helping people understand the bigger picture and how their work relates to it.
-
-**Protecting people's attention**  
-Distinguishing between information that is available and information that requires attention or action. Making responsibility explicit where action is needed.
-
-**Making learning travel**  
-Making what people learn useful beyond those directly involved.
-
-**Designing for maintenance**  
-Making it easy to keep information current and distinguish established guidance from historical information and unfinished ideas.
-
-Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
-
-###### links & resources
-> [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
-
-> [!TIP] Amy Edmondson - Teaming
-
-Related pages: [cross team connectors](#cross-team-connectors), [rigid teams vs teaming](#rigid-teams-vs-teaming), [developer user experience](#developer-user-experience), [a learning mindset](#a-learning-mindset)
-
-quote sources:
-Stanley McChrystal et al. – Team of Teams
-Amy Edmondson – The Fearless Organization
-Chris Hayes – The Sirens' Call
-Ed Catmull – Creativity, Inc.
-Melvin Conway – How Do Committees Invent?
-Art Fry – 3M, A Century of Innovation
-
----
-
-<!-- learnings/rigid teams vs teaming.md -->
-
-### rigid teams vs teaming
-
-An organization can give every team considerable autonomy while making it surprisingly difficult for people to work together across teams.
-
-We often organize work by assembling a team with the skills we expect to need, then assigning it a problem. But in complex work, understanding the problem is part of the work itself. What we learn may change whose knowledge we need.
-
-#### we don't always know whose expertise we'll need
-
-> ?Teaming in today's and tomorrow's world will be about learning. Old formulas for what a group should be, how it should be organized and run, will not work. One of these old formulas emphasizes group composition-find out what everyone's personal style and competence is and fit the parts together. The most obvious limitation to this formula is that the changing nature of complex tasks makes it difficult to decide ahead of time what personal style and competency set to measure. (amy edmondson, teaming)
-
-Amy Edmondson uses _teaming_ to shift attention from the structure of a team to the activity of working together: coordinating, sharing knowledge, and learning with the people needed for the task, even when they don’t normally work together. 
-
-> [!EXAMPLE] video: [amy edmondson on building high performing teams](https://www.youtube.com/watch?v=21iTX70R0V0)
-
-#### recognizing interdependence
-We can be willing to collaborate with others without realizing that we need to.
-
-Someone making a decision about a tool, workflow or technical implementation may have little visibility into how that decision affects people several steps further down the production pipeline.
-
-The more specialized our responsibilities become, the easier it is to lose sight of the larger process we're contributing to.
-
-Making these dependencies visible can help people recognize when to involve others, whose knowledge they need, and who might benefit from knowing what they've discovered.
-
-_It's difficult to coordinate with someone when neither of you realizes you're working on the same problem._
-
-#### when everyone does their job well
-
-In _Teaming_, Amy Edmondson describes a hospital patient who had to wait nearly four days for a CT scan, despite the combined work involved taking less than two hours.
-
-Everyone involved had competently performed their individual tasks. However, the people responsible for different parts of the procedure understood themselves primarily as members of their respective departments. Few recognized that they were also part of a temporary team responsible for getting this particular patient scanned.
-
-Each department organized its work according to its own priorities, while the responsibility for coordinating the entire procedure remained largely invisible.
-
-_An organization can have highly effective teams and still be remarkably ineffective at accomplishing work that requires several of them._
-
-#### collaborating beyond team boundaries
-A problem can be important to the organization without being sufficiently important to any individual team's priorities.
-
-The useful group emerges as the problem becomes clearer. If collaboration stops at the original team boundary, we may solve only the part that fits our existing responsibilities.
-
-Stable teams can provide continuity and established relationships. Teaming lets those teams reach beyond their boundaries when the work requires it. The aim is to make collaboration possible without reorganizing everyone each time a problem crosses the org chart.
-
-#### When does teaming make sense?
-
-Collaboration also comes at a cost. Bringing more people into a problem doesn't necessarily improve our ability to solve it.
-
-The value of teaming becomes particularly apparent when we face considerable uncertainty and the knowledge needed to resolve it is distributed across several people.
-
-Drawing on Amy Edmondson's distinction between uncertainty and interdependence, we can think about different ways of organizing work according to how much of each it involves.
-
-| |Low interdependence|High interdependence|
-|---|---|---|
-|**Low uncertainty**|Independent execution|Established coordination and reliable handoffs|
-|**High uncertainty**|Independent exploration and experimentation|Collaborative discovery and continuous teaming|
-
-#### the boundaries we don't see
-
-Removing organizational boundaries doesn't necessarily remove the barriers to collaboration.
-
-People sitting next to each other, working on the same project and reporting to the same person can still experience considerable difficulty combining their knowledge.
-
-Amy Edmondson describes three types of boundaries that can make teaming difficult:
-
-|Boundary|What makes collaboration difficult|
-|---|---|
-|Distance|People work in different locations, time zones or environments, reducing opportunities for informal coordination.|
-|Status|Differences in authority and perceived expertise influence whose knowledge is shared, questioned or taken seriously.|
-|Knowledge|Different disciplines develop their own terminology, assumptions, priorities and ways of understanding problems.|
-
-Many of these boundaries are difficult to recognize from within our own area of expertise. What seems obvious to us may depend on years of accumulated knowledge and experiences that others have had little opportunity to acquire.
-
-_Putting people from different disciplines in the same team doesn't automatically give them the ability to think together._
-#### giving people something to think together with
-
-Different disciplines often develop their own terminology, mental models and ways of evaluating what matters. Explaining a problem entirely through the language of one discipline can make it difficult for others to contribute.
-
-_Boundary objects_ are things that people with different areas of expertise can use to develop a shared understanding.
-
-In game development, these might include:
-
-- A playable prototype.
-- A visual representation of a production pipeline.
-- A performance capture.
-- A mockup of an artist-facing tool.
-- A particularly problematic asset.
-- A recording of someone attempting to complete a task.
-
-An artist, programmer and designer may understand quite different things when discussing a performance problem. Looking at the same scene together, changing individual elements and observing the effects can help them discover how their respective concerns relate to one another.
-
-**Sometimes the most useful thing we can do to help people understand each other is to give them something they can explore together.**
-
-> [!tip] amy edmondson - teaming (a practical guide for collaboration and learning)
-
-> [!EXAMPLE] article: [how teams grow organically](https://frederickvanbrabant.com/blog/2025-08-22-how-teams-grow-organically/)
-
-quote sources:
-amy edmondson, teaming
-
----
-
-<!-- learnings/cross team connectors.md -->
-
-### cross team connectors
-
-> ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
-
-In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
-
-People differ in how they explore problems and make connections. Some approach problems through associations rather than linear sequences, following threads across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
-#### what connectors make possible
-
-Connectors help turn distributed knowledge into collective intelligence by:
-- Recognizing when different teams are solving variations of the same problem.
-- Connecting people with complementary expertise.
-- Transferring discoveries between different contexts.
-- Translating between disciplines with different terminology and assumptions.
-- Identifying systemic problems and opportunities that aren't visible from within individual teams.
-- Building trust and relationships across teams, lowering the threshold for future collaboration.
-- *Picking up oddly shaped problems that would otherwise fall between the cracks because they don't fit neatly within a single team's responsibilities or area of expertise.*
-
-Organizational boundaries shape not only how we solve problems, but which problems we notice in the first place. Different teams may experience different symptoms of the same underlying problem, without anyone seeing the whole.
-
-These boundaries also shape what we consider possible. People working together tend to develop shared assumptions about what's normal or worth doing. Something one team takes for granted may be something another team has never considered. Exposure to different contexts gives us a wider range of possibilities to draw from.
-
-
-
-> story
-> One of the most interesting things about technical art is that working at the intersection of different disciplines gives you exposure to many parts of the development process.
->
-> What initially looks like a tooling issue may have its roots in communication or information findability. Understanding both can lead to simpler solutions than addressing either in isolation.
->
-> People elsewhere in the organization may already be investigating similar problems. Connecting these efforts can help address a whole class of problems rather than reinventing the wheel within each team.
-> 
-> The value isn't just in building tools, but also in enabling others through a better shared understanding.
-
-Connecting doesn't necessarily need to be a separate job. Being involved in the actual work gives people the context to recognize which connections might be useful in the first place.
-#### making room for different ways of thinking
-
-Some people naturally approach problems through associations rather than linear sequences, following connections across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
-
-When we have a narrow definition of what productive work looks like, we may inadvertently discourage the very behaviors that make these discoveries possible.
-
-Accommodating neurodiversity is not only about helping people meet existing expectations. It can also be about questioning whether those expectations allow us to benefit from the diversity of thinking we already have.
-
-#### the difficulty of recognizing the value
-
-The benefits of being the "glue between teams" are often distributed, delayed, and difficult to attribute to any single person.
-
-> We know true collaboration happened when the idea can no longer be traced to one person.
-
-A seemingly unproductive conversation today may provide the missing piece of context for solving a problem six months from now.
-
-The cost of connecting may be visible to one team, while its benefits are distributed across many others. When performance is evaluated through local deliverables, people may learn to prioritize work that's easier to demonstrate over work that's more valuable to the organization as a whole.
-
-Recognizing these contributions requires looking at their impact beyond the immediate team: at problems avoided, duplicated work reduced, and what others have been enabled to accomplish.
-
-#### creating the conditions for connectors
-
-Much of this work emerges organically through curiosity, relationships and exposure to different contexts. Some things that help:
-
-**Exposure to different contexts**  
-opportunities to encounter knowledge, problems and perspectives we wouldn't have known to look for, through cross-team demos, shared work, informal conversations and discoverable information.
-
-**Room for exploration**  
-capacity to follow connections without knowing in advance where they might lead, rather than expecting this work to happen in people's spare time.
-
-**Leadership support**  
-working across team boundaries is not just permitted, but encouraged and recognized as valuable work.
-
-**Time to build relationships**  
-developing trust, understanding different disciplines and learning who knows what.
-
-**Flexibility in what productive work looks like**  
-allowing different approaches to problem-solving and recognizing contributions through what they enable others to accomplish.
-
-Requiring exploratory work to demonstrate its value in advance limits the possibility of discovering unexpected opportunities.
-
-#### connecting without becoming a bottleneck
-
-Part of the skill of connecting is recognizing which connections are worth pursuing, when an introduction is enough, and when a problem calls for deeper involvement.
-
-Sometimes the most valuable thing a connector can do is create a connection that no longer needs them.
-
-> story
-> In my experience, becoming a bottleneck can happen surprisingly easily, to the point that it's shaped my approach to this kind of work: actively trying to make myself redundant wherever it makes sense, by leaving behind connections, knowledge and capabilities that no longer depend on me.
-> 
-> The same philosophy applies to creating tools: maximizing what others are able to do independently while minimizing the need for maintenance and tech support.
-
----
-
 ## designing ways of working
 
 <!-- learnings/developer user experience.md -->
@@ -1869,6 +1412,463 @@ Make it easy to contribute missing context or ask questions. Keep changes to the
 
 quote sources:
 simon sinek
+
+---
+
+## breaking down silos
+
+<!-- learnings/designing for information flow.md -->
+
+### designing for information flow
+
+> ?The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
+
+In complex environments, we don't know in advance what information or expertise will turn out to be useful.
+
+An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know, and act on what it learns.
+
+Designing for information flow can improve the speed and quality of decisions, enable innovation through unexpected connections, and help learnings accumulate organizational knowledge.
+
+The challenge is to enable information to travel across organizational boundaries without overwhelming our limited attention.
+
+#### efficiency vs adaptability
+
+When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
+
+> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
+
+Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [a learning mindset](#a-learning-mindset))
+
+Efficiency in terms of reducing unnecessary friction, can create more room for learning and experimentation. However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
+
+#### a team of teams
+
+As an organization grows, specialization across multiple teams becomes necessary. But great teams that don't talk to each other aren't a great organization; they're silos with good morale.
+
+> Complex environments are, by definition, too complicated for any one person to grasp fully.
+
+In *Team of Teams*, Stanley McChrystal explores how individual brain capacity limits hierarchical communication and decision-making structures.
+
+Rather than expecting a small number of people to integrate all the knowledge and coordinate everyone's actions, we can distribute the capacity to make sense of information and respond to it throughout the organization.
+
+An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
+
+> The most effective teams are those that can rapidly adapt to the ever-changing environment.
+
+#### shared consciousness: autonomy requires context
+
+> Free flow of information is a fundamental prerequisite for self-managing organizations.
+
+Giving people the authority to make decisions is only one part of enabling autonomy. They also need the context to make those decisions well.
+
+McChrystal describes two complementary principles:
+
+**Shared consciousness**  
+People understand enough of the broader organizational context, goals and interdependencies to make informed decisions.
+
+**Empowered execution**  
+People can act on that understanding without constantly asking permission.
+
+Autonomy doesn't remove the need for coordination. Shared understanding makes it possible to coordinate without every decision requiring centralized approval.
+
+Making the reasoning behind decisions visible helps others learn to make similar decisions themselves.
+
+> “…it allowed all members of the organization to see problems being solved in real time and to understand the perspective of the senior leadership team. This gave them the skills and confidence to solve their own similar problem without the need for further guidance or clarification.”
+
+Transparency, in this sense, is an investment in the organization's future decision-making capacity.
+
+Not everyone needs to know everyone or everything, but there need to be enough connections for information to travel where it's needed.
+
+
+See also: [distributed decision-making](#distributed-decision-making) & [logging decisions](#logging-decisions)
+
+<img src="pasted%20images/Pasted%20image%2020260627140901.png" alt="Pasted image 20260627140901.png" width="528">
+
+> [!TIP] stanley mcchrystal - a team of teams: new rules of engagement in a complex world
+> [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
+
+#### barriers to information flow
+
+Information doesn't necessarily flow freely just because channels for sharing it exist.
+
+**Lack of psychological safety**  
+Sharing information may mean exposing mistakes, raising uncomfortable issues or challenging someone's judgment.
+
+**Assumptions about relevance**  
+We assume others already know what we know, or fail to recognize who might benefit from it.
+
+**Organizational silos**  
+People lack natural points of contact outside their immediate team.
+
+**The cost of sharing**  
+Information goes unshared if it takes too much effort to document or present.
+
+**Misaligned incentives**  
+Sharing knowledge may come at a personal cost if people are rewarded primarily for individual or team performance, or if exclusive knowledge is a source of influence.
+
+**Permission and ownership**  
+People feel they need approval to share information, or that it's someone else's responsibility.
+
+**Differences in language and context**  
+Information that is meaningful within one discipline may be difficult to interpret outside it.
+
+When communication isn't working, it's worth investigating what's getting in the way.
+
+#### how information gets lost
+
+##### the telephone game
+Much like in the children's game of telephone, information can gradually change as it passes from one person to another.
+
+The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
+
+Each step in the communication chain can introduce delays, additional work and loss of context, slowing down the organization's ability to respond.
+
+> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
+> — Ed Catmull, Creativity, Inc.
+
+It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
+##### we don't always know what's relevant to someone else
+
+When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
+
+Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
+
+This effect is amplified when information travels upwards in an organization with [low psychological safety](#feeling-safe-and-trusted), causing people to make judgments about what feels safe to pass on, and uncomfortable information gets watered down before it reaches the people who could act on it.
+
+Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
+
+##### shared information bias
+
+Bringing people with different knowledge together doesn't guarantee that their knowledge will be combined.
+
+Research on group decision-making shows that groups tend to over-discuss information they already share more than information known only to individual members.
+
+_The information that is most valuable to share may be the least likely to enter the conversation._
+
+How discussions are facilitated, and how safe people feel contributing unfamiliar or contradictory information, influence how effectively the group makes use of its collective knowledge.
+
+&source: [Twenty-five years of hidden profiles in group decision making: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/21896790/)
+
+<img src="pasted%20images/shared-information.svg" alt="shared-information.svg" width="472">
+
+The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
+
+> [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
+
+#### attention is a limited resource
+
+> A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
+
+When evaluating a communication process or information system, it's worth considering its collective attentional cost.
+
+A reporting process might save one person's time while requiring twenty others to spend time compiling information.
+
+> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
+
+**Attention is also about what we choose to ignore.**  
+Being selective about information becomes increasingly important as its abundance grows.
+
+**Making information accessible doesn't mean demanding everyone's attention.**  
+We can increase the amount of information available to people while reducing the demands on their attention.
+
+This requires distinguishing between information that may be useful to someone, information that someone needs to know, and information that requires someone to act.
+
+> No matter how quickly computers can process information, human attention remains a limiting factor.
+
+Rather than everyone independently navigating the same abundance of information, we can build on each other's discoveries, recommendations and connections between ideas.
+
+The attention one person invests in exploring and making sense of information can benefit many others.
+
+> [!TIP] Chris Hayes — The Sirens' Call: How Attention Became the World's Most Endangered Resource
+> 
+> _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
+
+#### the UX of information sharing
+
+The design of our information platforms can steer us towards particular communication structures, either reinforcing existing organizational boundaries or making it easier to work across them.
+
+Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures. This can mean that finding information requires knowing which team owns it, rather than simply knowing what we're looking for.
+
+This relates to Conway's Law:
+
+> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.
+
+This can create a feedback loop: organizational silos shape the information architecture, and the information architecture in turn reinforces those silos.
+
+##### accessibility vs discoverability
+
+_People don't know what they don't know._
+
+Search is useful when we know what we're looking for, but much of the value of cross-team information sharing comes from unexpected discoveries.
+
+Just as the architecture of an office influences who happens to bump into whom, the information architecture of our digital workspaces influences which ideas, conversations and discoveries we happen to encounter.
+
+We don't always need the knowledge itself. Sometimes knowing that it exists, and who to turn to when we need it, is enough. (see [cross team connectors](#cross-team-connectors))
+
+Small inconveniences in sharing and finding information, multiplied across an organization and over time, can significantly influence its ability to learn and adapt.
+
+##### cross-pollination of ideas
+
+> We never throw an idea away because you never know when someone else may need it.  
+> — Art Fry, co-inventor of the Post-it Note (_3M: A Century of Innovation_)
+
+An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
+
+Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
+#### shared attention shapes culture
+
+> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
+
+Just as personalized social media feeds expose people to different realities, organizational silos can create increasingly separate informational worlds.
+
+While the division of labour enables specialization, it can also disconnect us from each other's work, the bigger picture and the impact of our contributions.
+
+Understanding what others are working on, struggling with and excited about helps create a sense of being part of something larger, even when it isn't immediately relevant to our own work.
+
+What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
+
+#### designing for adaptability
+
+Understanding how information currently flows within an organization is a useful starting point for improving it. Sometimes the best intervention is to reduce the need for communication in the first place.
+
+**Observing actual behaviour**  
+Watching how people share and find information, where they encounter difficulties and how they work around shortcomings in the system.
+
+**Defaulting to openness**  
+Where confidentiality isn't necessary, making information accessible without requiring people to justify why they need it.
+
+**Reducing the cost of sharing**  
+Making it easy to share information within existing workflows, without requiring excessive polish.
+
+**Designing around information needs**  
+Organizing knowledge around how people use it, not just who produces it.
+
+**Preserving context**  
+Documenting the reasoning behind decisions and linking summaries to underlying information.
+
+**Designing for cross-pollination**  
+Creating opportunities for people to encounter and build on discoveries made elsewhere.
+
+**Distributing understanding**  
+Helping people understand the bigger picture and how their work relates to it.
+
+**Protecting people's attention**  
+Distinguishing between information that is available and information that requires attention or action. Making responsibility explicit where action is needed.
+
+**Making learning travel**  
+Making what people learn useful beyond those directly involved.
+
+**Designing for maintenance**  
+Making it easy to keep information current and distinguish established guidance from historical information and unfinished ideas.
+
+Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
+
+###### links & resources
+> [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
+
+> [!TIP] Amy Edmondson - Teaming
+
+Related pages: [cross team connectors](#cross-team-connectors), [rigid teams vs teaming](#rigid-teams-vs-teaming), [developer user experience](#developer-user-experience), [a learning mindset](#a-learning-mindset)
+
+quote sources:
+Stanley McChrystal et al. – Team of Teams
+Amy Edmondson – The Fearless Organization
+Chris Hayes – The Sirens' Call
+Ed Catmull – Creativity, Inc.
+Melvin Conway – How Do Committees Invent?
+Art Fry – 3M, A Century of Innovation
+
+---
+
+<!-- learnings/rigid teams vs teaming.md -->
+
+### rigid teams vs teaming
+
+An organization can give every team considerable autonomy while making it surprisingly difficult for people to work together across teams.
+
+We often organize work by assembling a team with the skills we expect to need, then assigning it a problem. But in complex work, understanding the problem is part of the work itself. What we learn may change whose knowledge we need.
+
+#### we don't always know whose expertise we'll need
+
+> ?Teaming in today's and tomorrow's world will be about learning. Old formulas for what a group should be, how it should be organized and run, will not work. One of these old formulas emphasizes group composition-find out what everyone's personal style and competence is and fit the parts together. The most obvious limitation to this formula is that the changing nature of complex tasks makes it difficult to decide ahead of time what personal style and competency set to measure. (amy edmondson, teaming)
+
+Amy Edmondson uses _teaming_ to shift attention from the structure of a team to the activity of working together: coordinating, sharing knowledge, and learning with the people needed for the task, even when they don’t normally work together. 
+
+> [!EXAMPLE] video: [amy edmondson on building high performing teams](https://www.youtube.com/watch?v=21iTX70R0V0)
+
+#### recognizing interdependence
+We can be willing to collaborate with others without realizing that we need to.
+
+Someone making a decision about a tool, workflow or technical implementation may have little visibility into how that decision affects people several steps further down the production pipeline.
+
+The more specialized our responsibilities become, the easier it is to lose sight of the larger process we're contributing to.
+
+Making these dependencies visible can help people recognize when to involve others, whose knowledge they need, and who might benefit from knowing what they've discovered.
+
+_It's difficult to coordinate with someone when neither of you realizes you're working on the same problem._
+
+#### when everyone does their job well
+
+In _Teaming_, Amy Edmondson describes a hospital patient who had to wait nearly four days for a CT scan, despite the combined work involved taking less than two hours.
+
+Everyone involved had competently performed their individual tasks. However, the people responsible for different parts of the procedure understood themselves primarily as members of their respective departments. Few recognized that they were also part of a temporary team responsible for getting this particular patient scanned.
+
+Each department organized its work according to its own priorities, while the responsibility for coordinating the entire procedure remained largely invisible.
+
+_An organization can have highly effective teams and still be remarkably ineffective at accomplishing work that requires several of them._
+
+#### collaborating beyond team boundaries
+A problem can be important to the organization without being sufficiently important to any individual team's priorities.
+
+The useful group emerges as the problem becomes clearer. If collaboration stops at the original team boundary, we may solve only the part that fits our existing responsibilities.
+
+Stable teams can provide continuity and established relationships. Teaming lets those teams reach beyond their boundaries when the work requires it. The aim is to make collaboration possible without reorganizing everyone each time a problem crosses the org chart.
+
+#### When does teaming make sense?
+
+Collaboration also comes at a cost. Bringing more people into a problem doesn't necessarily improve our ability to solve it.
+
+The value of teaming becomes particularly apparent when we face considerable uncertainty and the knowledge needed to resolve it is distributed across several people.
+
+Drawing on Amy Edmondson's distinction between uncertainty and interdependence, we can think about different ways of organizing work according to how much of each it involves.
+
+| |Low interdependence|High interdependence|
+|---|---|---|
+|**Low uncertainty**|Independent execution|Established coordination and reliable handoffs|
+|**High uncertainty**|Independent exploration and experimentation|Collaborative discovery and continuous teaming|
+
+#### the boundaries we don't see
+
+Removing organizational boundaries doesn't necessarily remove the barriers to collaboration.
+
+People sitting next to each other, working on the same project and reporting to the same person can still experience considerable difficulty combining their knowledge.
+
+Amy Edmondson describes three types of boundaries that can make teaming difficult:
+
+|Boundary|What makes collaboration difficult|
+|---|---|
+|Distance|People work in different locations, time zones or environments, reducing opportunities for informal coordination.|
+|Status|Differences in authority and perceived expertise influence whose knowledge is shared, questioned or taken seriously.|
+|Knowledge|Different disciplines develop their own terminology, assumptions, priorities and ways of understanding problems.|
+
+Many of these boundaries are difficult to recognize from within our own area of expertise. What seems obvious to us may depend on years of accumulated knowledge and experiences that others have had little opportunity to acquire.
+
+_Putting people from different disciplines in the same team doesn't automatically give them the ability to think together._
+#### giving people something to think together with
+
+Different disciplines often develop their own terminology, mental models and ways of evaluating what matters. Explaining a problem entirely through the language of one discipline can make it difficult for others to contribute.
+
+_Boundary objects_ are things that people with different areas of expertise can use to develop a shared understanding.
+
+In game development, these might include:
+
+- A playable prototype.
+- A visual representation of a production pipeline.
+- A performance capture.
+- A mockup of an artist-facing tool.
+- A particularly problematic asset.
+- A recording of someone attempting to complete a task.
+
+An artist, programmer and designer may understand quite different things when discussing a performance problem. Looking at the same scene together, changing individual elements and observing the effects can help them discover how their respective concerns relate to one another.
+
+**Sometimes the most useful thing we can do to help people understand each other is to give them something they can explore together.**
+
+> [!tip] amy edmondson - teaming (a practical guide for collaboration and learning)
+
+> [!EXAMPLE] article: [how teams grow organically](https://frederickvanbrabant.com/blog/2025-08-22-how-teams-grow-organically/)
+
+quote sources:
+amy edmondson, teaming
+
+---
+
+<!-- learnings/cross team connectors.md -->
+
+### cross team connectors
+
+> ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
+
+In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
+
+People differ in how they explore problems and make connections. Some approach problems through associations rather than linear sequences, following threads across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
+#### what connectors make possible
+
+Connectors help turn distributed knowledge into collective intelligence by:
+- Recognizing when different teams are solving variations of the same problem.
+- Connecting people with complementary expertise.
+- Transferring discoveries between different contexts.
+- Translating between disciplines with different terminology and assumptions.
+- Identifying systemic problems and opportunities that aren't visible from within individual teams.
+- Building trust and relationships across teams, lowering the threshold for future collaboration.
+- *Picking up oddly shaped problems that would otherwise fall between the cracks because they don't fit neatly within a single team's responsibilities or area of expertise.*
+
+Organizational boundaries shape not only how we solve problems, but which problems we notice in the first place. Different teams may experience different symptoms of the same underlying problem, without anyone seeing the whole.
+
+These boundaries also shape what we consider possible. People working together tend to develop shared assumptions about what's normal or worth doing. Something one team takes for granted may be something another team has never considered. Exposure to different contexts gives us a wider range of possibilities to draw from.
+
+
+
+> story
+> One of the most interesting things about technical art is that working at the intersection of different disciplines gives you exposure to many parts of the development process.
+>
+> What initially looks like a tooling issue may have its roots in communication or information findability. Understanding both can lead to simpler solutions than addressing either in isolation.
+>
+> People elsewhere in the organization may already be investigating similar problems. Connecting these efforts can help address a whole class of problems rather than reinventing the wheel within each team.
+> 
+> The value isn't just in building tools, but also in enabling others through a better shared understanding.
+
+Connecting doesn't necessarily need to be a separate job. Being involved in the actual work gives people the context to recognize which connections might be useful in the first place.
+#### making room for different ways of thinking
+
+Some people naturally approach problems through associations rather than linear sequences, following connections across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
+
+When we have a narrow definition of what productive work looks like, we may inadvertently discourage the very behaviors that make these discoveries possible.
+
+Accommodating neurodiversity is not only about helping people meet existing expectations. It can also be about questioning whether those expectations allow us to benefit from the diversity of thinking we already have.
+
+#### the difficulty of recognizing the value
+
+The benefits of being the "glue between teams" are often distributed, delayed, and difficult to attribute to any single person.
+
+> We know true collaboration happened when the idea can no longer be traced to one person.
+
+A seemingly unproductive conversation today may provide the missing piece of context for solving a problem six months from now.
+
+The cost of connecting may be visible to one team, while its benefits are distributed across many others. When performance is evaluated through local deliverables, people may learn to prioritize work that's easier to demonstrate over work that's more valuable to the organization as a whole.
+
+Recognizing these contributions requires looking at their impact beyond the immediate team: at problems avoided, duplicated work reduced, and what others have been enabled to accomplish.
+
+#### creating the conditions for connectors
+
+Much of this work emerges organically through curiosity, relationships and exposure to different contexts. Some things that help:
+
+**Exposure to different contexts**  
+opportunities to encounter knowledge, problems and perspectives we wouldn't have known to look for, through cross-team demos, shared work, informal conversations and discoverable information.
+
+**Room for exploration**  
+capacity to follow connections without knowing in advance where they might lead, rather than expecting this work to happen in people's spare time.
+
+**Leadership support**  
+working across team boundaries is not just permitted, but encouraged and recognized as valuable work.
+
+**Time to build relationships**  
+developing trust, understanding different disciplines and learning who knows what.
+
+**Flexibility in what productive work looks like**  
+allowing different approaches to problem-solving and recognizing contributions through what they enable others to accomplish.
+
+Requiring exploratory work to demonstrate its value in advance limits the possibility of discovering unexpected opportunities.
+
+#### connecting without becoming a bottleneck
+
+Part of the skill of connecting is recognizing which connections are worth pursuing, when an introduction is enough, and when a problem calls for deeper involvement.
+
+Sometimes the most valuable thing a connector can do is create a connection that no longer needs them.
+
+> story
+> In my experience, becoming a bottleneck can happen surprisingly easily, to the point that it's shaped my approach to this kind of work: actively trying to make myself redundant wherever it makes sense, by leaving behind connections, knowledge and capabilities that no longer depend on me.
+> 
+> The same philosophy applies to creating tools: maximizing what others are able to do independently while minimizing the need for maintenance and tech support.
 
 ---
 

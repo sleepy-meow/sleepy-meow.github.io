@@ -181,116 +181,6 @@
       ]
     },
     {
-      "name": "breaking down silos",
-      "files": [
-        {
-          "name": "designing for information flow",
-          "path": "learnings/designing for information flow.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "efficiency vs adaptability"
-            },
-            {
-              "title": "a team of teams"
-            },
-            {
-              "title": "shared consciousness: autonomy requires context"
-            },
-            {
-              "title": "barriers to information flow"
-            },
-            {
-              "title": "how information gets lost",
-              "sub": [
-                "the telephone game",
-                "we don't always know what's relevant to someone else",
-                "shared information bias"
-              ]
-            },
-            {
-              "title": "attention is a limited resource"
-            },
-            {
-              "title": "the UX of information sharing",
-              "sub": [
-                "accessibility vs discoverability",
-                "cross-pollination of ideas"
-              ]
-            },
-            {
-              "title": "shared attention shapes culture"
-            },
-            {
-              "title": "designing for adaptability"
-            }
-          ],
-          "links": [
-            "learnings/a learning mindset.md",
-            "learnings/distributed decision-making.md",
-            "learnings/logging decisions.md",
-            "learnings/feeling safe and trusted.md",
-            "learnings/cross team connectors.md",
-            "learnings/rigid teams vs teaming.md",
-            "learnings/developer user experience.md"
-          ],
-          "done": true
-        },
-        {
-          "name": "rigid teams vs teaming",
-          "path": "learnings/rigid teams vs teaming.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "we don't always know whose expertise we'll need"
-            },
-            {
-              "title": "recognizing interdependence"
-            },
-            {
-              "title": "when everyone does their job well"
-            },
-            {
-              "title": "collaborating beyond team boundaries"
-            },
-            {
-              "title": "When does teaming make sense?"
-            },
-            {
-              "title": "the boundaries we don't see"
-            },
-            {
-              "title": "giving people something to think together with"
-            }
-          ],
-          "done": true
-        },
-        {
-          "name": "cross team connectors",
-          "path": "learnings/cross team connectors.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "what connectors make possible"
-            },
-            {
-              "title": "making room for different ways of thinking"
-            },
-            {
-              "title": "the difficulty of recognizing the value"
-            },
-            {
-              "title": "creating the conditions for connectors"
-            },
-            {
-              "title": "connecting without becoming a bottleneck"
-            }
-          ],
-          "done": true
-        }
-      ]
-    },
-    {
       "name": "designing ways of working",
       "files": [
         {
@@ -429,6 +319,116 @@
           ],
           "links": [
             "learnings/feedback without ownership.md"
+          ],
+          "done": true
+        }
+      ]
+    },
+    {
+      "name": "breaking down silos",
+      "files": [
+        {
+          "name": "designing for information flow",
+          "path": "learnings/designing for information flow.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "efficiency vs adaptability"
+            },
+            {
+              "title": "a team of teams"
+            },
+            {
+              "title": "shared consciousness: autonomy requires context"
+            },
+            {
+              "title": "barriers to information flow"
+            },
+            {
+              "title": "how information gets lost",
+              "sub": [
+                "the telephone game",
+                "we don't always know what's relevant to someone else",
+                "shared information bias"
+              ]
+            },
+            {
+              "title": "attention is a limited resource"
+            },
+            {
+              "title": "the UX of information sharing",
+              "sub": [
+                "accessibility vs discoverability",
+                "cross-pollination of ideas"
+              ]
+            },
+            {
+              "title": "shared attention shapes culture"
+            },
+            {
+              "title": "designing for adaptability"
+            }
+          ],
+          "links": [
+            "learnings/a learning mindset.md",
+            "learnings/distributed decision-making.md",
+            "learnings/logging decisions.md",
+            "learnings/feeling safe and trusted.md",
+            "learnings/cross team connectors.md",
+            "learnings/rigid teams vs teaming.md",
+            "learnings/developer user experience.md"
+          ],
+          "done": true
+        },
+        {
+          "name": "rigid teams vs teaming",
+          "path": "learnings/rigid teams vs teaming.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "we don't always know whose expertise we'll need"
+            },
+            {
+              "title": "recognizing interdependence"
+            },
+            {
+              "title": "when everyone does their job well"
+            },
+            {
+              "title": "collaborating beyond team boundaries"
+            },
+            {
+              "title": "When does teaming make sense?"
+            },
+            {
+              "title": "the boundaries we don't see"
+            },
+            {
+              "title": "giving people something to think together with"
+            }
+          ],
+          "done": true
+        },
+        {
+          "name": "cross team connectors",
+          "path": "learnings/cross team connectors.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "what connectors make possible"
+            },
+            {
+              "title": "making room for different ways of thinking"
+            },
+            {
+              "title": "the difficulty of recognizing the value"
+            },
+            {
+              "title": "creating the conditions for connectors"
+            },
+            {
+              "title": "connecting without becoming a bottleneck"
+            }
           ],
           "done": true
         }

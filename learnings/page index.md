@@ -8,16 +8,16 @@
 [[lowering the bar for participation]] !!
 [[why to thank the messenger]] !! ?
 [[courage is contagious]] !!
-# breaking down silos
-[[designing for information flow]] !!
-[[rigid teams vs teaming]] !!
-[[cross team connectors]] !!
 # designing ways of working
 [[developer user experience]] !! <3
 [[understanding the problem]] !!
 [[start with the users]] !!
 [[distributed decision-making]] !!
 [[logging decisions]] !!
+# breaking down silos
+[[designing for information flow]] !!
+[[rigid teams vs teaming]] !!
+[[cross team connectors]] !!
 # learning & thinking
 
 [[a learning mindset]] !!

@@ -1,5 +1,3 @@
-> ?The biggest barrier to originality is not idea generation—it’s idea selection. (adam grant, originals)
-
 It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
 
 > Creativity generally involves crossing the boundaries of domains. 

@@ -135,6 +135,8 @@ The way we allocate people's time affects how effectively they can use it.
 
 Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
 
+In addition, people may compensate for inefficient working conditions by increasing their effort, making the cost of those conditions invisible in conventional productivity measurements.
+
 # designing for different kinds of minds
 
 Just as there is no single user, there is no single developer.

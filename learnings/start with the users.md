@@ -81,7 +81,7 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > More interactions are not inherently negative if they reduce the mental effort required to accomplish something.
 
 > [!SUCCESS] reducing distractions
-> context switching - around 9-23 minutes (or more) can be lost each time you switch your attention from one topic to another before regaining full focus.
+> context switching - a considerable time can be lost each time you switch your attention from one topic to another before regaining full focus.
 > 
 > it’s often possible to still “feel” like you’re doing something useful, but in the end get nothing done.
 > 

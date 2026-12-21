@@ -4,7 +4,6 @@
 - Improves problem solving, learning from mistakes, and future decisions
 - To avoid re-deciding what was already decided, or drifting to "we've always done it that way" with no one able to say why.
 - Accountability for decision-making. Similarly to the [[feedback without ownership|invisible army in feedback]], saying "it has been decided" can be a way to obscure responsibility
-> [!EXAMPLE] [monkeys, bananas and ladder experiment: obeying absurd rules](https://psychologyfor.com/the-monkeys-bananas-and-ladder-experiment-obeying-absurd-rules/)
 ## decisions without ownership
 Decisions can also arrive without anyone taking responsibility for them. It's easy to say 'we've been asked to…' when relaying something we didn't decide.
 

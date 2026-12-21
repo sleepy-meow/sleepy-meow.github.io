@@ -1,6 +1,7 @@
 #index
 
 [[why this exists]] !!
+[[how to come up with big ideas]] !!
 # psychological safety
 [[feeling safe and trusted]] !! <3
 [[how to psychological safety]] !!
@@ -18,7 +19,7 @@
 [[distributed decision-making]] !!
 [[logging decisions]] !!
 # learning & creativity
-[[how to come up with big ideas]] !!
+
 [[a learning mindset]] !!
 [[how to fail]] !!
 [[how to question your own thinking]] !!

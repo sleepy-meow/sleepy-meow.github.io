@@ -10,6 +10,29 @@
           "tags": [],
           "headings": [],
           "done": true
+        },
+        {
+          "name": "how to come up with big ideas",
+          "path": "learnings/how to come up with big ideas.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "ideas need room to be unfinished"
+            },
+            {
+              "title": "diversity of thought"
+            },
+            {
+              "title": "culture fit vs culture contribution"
+            },
+            {
+              "title": "the cost of the ideas we never pursue"
+            },
+            {
+              "title": "creating the conditions"
+            }
+          ],
+          "done": true
         }
       ]
     },
@@ -414,29 +437,6 @@
     {
       "name": "learning & creativity",
       "files": [
-        {
-          "name": "how to come up with big ideas",
-          "path": "learnings/how to come up with big ideas.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "ideas need room to be unfinished"
-            },
-            {
-              "title": "diversity of thought"
-            },
-            {
-              "title": "culture fit vs culture contribution"
-            },
-            {
-              "title": "the cost of the ideas we never pursue"
-            },
-            {
-              "title": "creating the conditions"
-            }
-          ],
-          "done": true
-        },
         {
           "name": "a learning mindset",
           "path": "learnings/a learning mindset.md",

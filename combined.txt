@@ -40,16 +40,12 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
 ## contents
 
 - [why this exists](#why-this-exists)
+- [how to come up with big ideas](#how-to-come-up-with-big-ideas)
 - **psychological safety**
   - [feeling safe and trusted](#feeling-safe-and-trusted)
   - [how to psychological safety](#how-to-psychological-safety)
   - [lowering the bar for participation](#lowering-the-bar-for-participation)
   - [courage is contagious](#courage-is-contagious)
-- **learning & creativity**
-  - [how to come up with big ideas](#how-to-come-up-with-big-ideas)
-  - [a learning mindset](#a-learning-mindset)
-  - [how to fail](#how-to-fail)
-  - [how to question your own thinking](#how-to-question-your-own-thinking)
 - **breaking down silos**
   - [designing for information flow](#designing-for-information-flow)
   - [rigid teams vs teaming](#rigid-teams-vs-teaming)
@@ -60,6 +56,10 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
   - [start with the users](#start-with-the-users)
   - [distributed decision-making](#distributed-decision-making)
   - [logging decisions](#logging-decisions)
+- **learning & creativity**
+  - [a learning mindset](#a-learning-mindset)
+  - [how to fail](#how-to-fail)
+  - [how to question your own thinking](#how-to-question-your-own-thinking)
 - **conversations & facilitation**
   - [how to listen](#how-to-listen)
   - [what makes a good question](#what-makes-a-good-question)
@@ -84,7 +84,7 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
 
 ## why this exists
 
-> ?There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, leaders eat last)
+> ?There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
 
 *"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
 
@@ -111,13 +111,111 @@ simon sinek, leaders eat last
 
 ---
 
+<!-- learnings/how to come up with big ideas.md -->
+
+## how to come up with big ideas
+
+> ?The biggest barrier to originality is not idea generation—it’s idea selection. (adam grant, originals)
+
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
+
+> Creativity generally involves crossing the boundaries of domains. 
+
+Having different kinds of expertise is not the same as being able to use them together.
+
+It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
+
+> [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
+
+> Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
+
+Ideas evolve as people build on each other’s observations, make unexpected connections and discover possibilities that none of them might have considered independently.
+### ideas need room to be unfinished
+
+_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional lawnmower._
+
+If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
+
+Expecting people to bring solutions rather than problems can also prevent us from collectively exploring what actually needs solving.
+
+> We know true collaboration happened when the idea can no longer be traced to one person.
+
+Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered, but this requires treating ideas as starting points rather than finished proposals.
+
+### diversity of thought
+
+> In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction.
+
+Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+
+If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
+
+This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
+
+This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
+
+> [!EXAMPLE] [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
+
+A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
+
+> story
+> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
+
+> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
+A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
+
+### culture fit vs culture contribution
+Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
+
+Sharing values can give us a foundation for working together, without requiring us to share perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
+
+> When we default to “culture fit,” we’re not just choosing teammates—we’re choosing the boundaries of belonging. And too often, those boundaries exclude people who would challenge, stretch, and _transform_ us for the better.
+
+
+> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+
+### the cost of the ideas we never pursue
+
+When we invest in an unsuccessful idea, the cost is usually fairly visible. We know how much time, money and effort went into it.
+
+When we reject a promising idea, we may never discover what it could have become.
+
+This creates an asymmetry in how we evaluate the quality of our decisions. We have considerably more information about the mistakes we made by doing something than the mistakes we made by deciding against it.
+
+Over time, an organization may become increasingly effective at avoiding visible failures while becoming less effective at recognizing opportunities.
+
+_How would we know if we had become too good at saying no?_
+### creating the conditions
+
+> It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
+
+Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
+
+Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it's something that can be deliberately designed.
+
+
+    
+
+
+quote sources:
+Mihaly Csikszentmihalyi - Creativity: Flow and the Psychology of Discovery and Invention
+simon sinek - start with why
+reid hoffman, masters of scale
+
+stanley mcchrystal - team of teams
+adam grant, originals
+brene brown, braving the wilderness
+
+---
+
 ## psychological safety
 
 <!-- learnings/feeling safe and trusted.md -->
 
 ### feeling safe and trusted
 
-> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
+> ?We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results—the results of feeling safe and trusted among the people with whom we work. (simon sinek, leaders eat last)
 #### why it matters
 It's hard for anyone to do their best work when they're afraid.
 
@@ -185,10 +283,10 @@ When people feel comfortable sharing uncertainties, mistakes and concerns, we ha
 
 A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan. Identifying shortcomings early gives us more opportunities to prevent larger failures or reduce their impact.
 
-##### the illusion of alignment
+#### the illusion of alignment
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
 
-Low psychological safety is difficult to recognize because some of its symptoms can be mistaken for signs of a healthy organization.
+When expressing doubt about a plan is interpreted as expressing doubt about the person leading it, it becomes increasingly difficult to distinguish genuine confidence from the appearance of alignment. 
 
 | What we observe           | What might be happening                               |
 | ------------------------- | ----------------------------------------------------- |
@@ -201,8 +299,6 @@ Low psychological safety is difficult to recognize because some of its symptoms 
 When most people remain silent, those who do raise concerns may appear to be outliers rather than messengers of a more widely shared experience.
 
 This becomes self-reinforcing: the less safe people feel speaking up, the less evidence leaders receive that something needs to change.
-
-_Establishing genuine alignment requires making it safe to express where we aren't aligned._
 
 ##### when things get better, they might initially look worse
 
@@ -755,495 +851,6 @@ The goal isn't to create a culture where everyone constantly needs to be brave. 
 
 ---
 
-## learning & creativity
-
-<!-- learnings/how to come up with big ideas.md -->
-
-### how to come up with big ideas
-
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
-
-> Creativity generally involves crossing the boundaries of domains. 
-
-Having different kinds of expertise is not the same as being able to use them together.
-
-It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
-
-> [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
-
-> Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
-
-Ideas evolve as people build on each other’s observations, make unexpected connections and discover possibilities that none of them might have considered independently.
-#### ideas need room to be unfinished
-
-_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional lawnmower._
-
-If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
-
-Expecting people to bring solutions rather than problems can also prevent us from collectively exploring what actually needs solving.
-
-> We know true collaboration happened when the idea can no longer be traced to one person.
-
-Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered, but this requires treating ideas as starting points rather than finished proposals.
-
-#### diversity of thought
-
-> In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction.
-
-Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
-
-If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
-
-This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
-
-This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
-
-> [!EXAMPLE] [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
-
-A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
-
-> story
-> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
-
-> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
-
-A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
-
-#### culture fit vs culture contribution
-Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
-
-Sharing values can give us a foundation for working together, without requiring us to share perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
-
-> When we default to “culture fit,” we’re not just choosing teammates—we’re choosing the boundaries of belonging. And too often, those boundaries exclude people who would challenge, stretch, and _transform_ us for the better.
-
-
-> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
-
-#### creating the conditions
-
-> It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
-
-Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
-
-Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it's something that can be deliberately designed.
-
-
-    
-
-
-quote sources:
-Mihaly Csikszentmihalyi - Creativity: Flow and the Psychology of Discovery and Invention
-simon sinek - start with why
-reid hoffman, masters of scale
-
-stanley mcchrystal - team of teams
-adam grant, originals
-brene brown, braving the wilderness
-
----
-
-<!-- learnings/a learning mindset.md -->
-
-### a learning mindset
-
-A learning mindset reframes *"did you do it right?"* to *"what did we learn?"*
-
-Learning is essential in complex work, simply because we are generally pretty bad at predicting things.
-
-> ?..we are not easily able to conceive of future inventions. If we were, they would have already been invented.
-
-We rarely know every step in advance, and even the goal can change as we discover more about the problem we're trying to solve.
-
-In these circumstances, our ability to make progress depends in part on how quickly we can recognize mistaken assumptions, discover new possibilities and adapt our approach.
-
-**Learning is part of the work itself.**
-
-> What makes Pixar special is that we will acknowledge we will always have problems, many of them hidden from our view.
-
-#### the curiosity gap
-
-> *"In the absence of data we will always make up stories – it’s how our brains function."*
-
-Curiosity arises when we notice a gap between what we know and what we want to understand. A good question can make that gap visible.
-
-Interestingly, we need some knowledge of a subject before we can become curious about it. *We can't wonder about something we're entirely unaware of.*
-
-This is one reason why exposure to other people's work, problems and discoveries can be so valuable. It can spark questions we wouldn't otherwise have thought to ask.
-
-Curiosity also requires courage and humility. It involves admitting what we don't know, questioning what we think we know, and being open to discoveries that may make us uncomfortable.
-
-> [!EXAMPLE] [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
-
-#### from information to understanding
-
-How well something sticks depends in part on what we do with the information we encounter.
-
-The [ICAP framework](https://doi.org/10.1080/00461520.2014.965823) distinguishes between four modes of cognitive engagement:
-
-**Passive**: reading or listening.
-**Active**: highlighting or copying passages.
-**Constructive**: putting ideas into our own words and making connections.
-**Interactive**: building on and challenging each other's thinking.
-
-Sometimes the value of making notes is less in having the notes and more in the thinking that goes into making them.
-
-#### creating your own book index
-
-In the book the gifts of imperfection, Brené Brown introduces a lovely practice of *creating an alternative index for the books she reads*, using categories that are personally meaningful to her.
-
-As you read, you add page numbers under categories of your own choosing, adding new ones as you go.
-
-Some examples of categories Brené uses herself include:
-- Beautiful language
-- I had no idea!
-- Things I don't understand yet
-- Things to discuss over family dinner
-- Ideas for organizational change
-- Quotes worth remembering
-- More books to read
-- Research rabbit holes to go down
-- Things that hit a little too close to home and that I'll need to come back to later
-
-Part of the value of doing this is that it encourages you to pause and consider _why_ something caught your attention, how it relates to your own experiences and where else it might be useful.
-
-> [!EXAMPLE] _[Brené Brown – The Integration Index](https://brenebrown.com/integration-index/)_
-
-Two people reading the same book could end up with entirely different indexes.
-
-Bringing those people together to discuss what they found interesting might reveal things that neither would have discovered independently.
-
-Similarly, trying to explain something to someone else can reveal gaps in our own understanding.
-
-##### Sharing knowledge can itself be a powerful way of learning
-When designing for learning within organizations, it's worth considering how much room people have to make sense of information together, challenge each other's interpretations and put their discoveries into practice.
-
-#### organizing to execute vs organizing to learn
-
-When we already know how to achieve a particular outcome, it makes sense to organize work around consistency, efficiency and the reduction of errors.
-
-When we're still figuring out how to achieve it, the same practices can get in the way of discovering better approaches.
-
-Amy Edmondson describes this distinction in *Teaming*:
-
-| Management approach | Organizing to execute | Organizing to learn |
-|---|---|---|
-| Hiring | Conformers, rule followers. | Problem solvers, experimenters. |
-| Training | Learning before doing. | Learning from doing. |
-| Measuring performance | Did YOU do it right? | Did WE learn? |
-| Structuring work | Separate expertise. | Integrate expertise. |
-| Employee discretion allowed | Choose among options. | Experiment through trial and error. |
-| Empowerment means | Employees can deviate from the script if special circumstances make it necessary. | There is no script. Improvise! |
-| Process goal | Drive out variance. | Use variance to analyze and improve. |
-| Watercooler conversation | About the weather. | About the work. |
-| Business goal | Make money now. | Make money later. |
-| Works when | Path forward is clear. | *Path forward is not clear.* |
-
-Most organizations need both approaches, often within the same team or project.
-
-*Game development, for example, is inherently complex work where the path forward is rarely clear*. Even with a well-defined vision, much of what makes a game enjoyable can only be discovered through iteration and playtesting.
-
-> The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity.
-
-Some aspects of development, such as build and deployment processes, benefit considerably from standardization and predictability. Much of the work involved, however, consists of figuring out how to automate routine tasks, which can itself be a highly exploratory undertaking.
-
-**Creating predictability can be highly unpredictable work.**
-
-An organization can encourage curiosity, experimentation and continuous learning while inadvertently structuring work, allocating time and measuring performance in ways that discourage all three.
-
-For example, if teams are evaluated primarily on their ability to deliver what they originally planned, discovering that something else would be more valuable can become a liability.
-
-*When exploratory work is managed as though the answers are already known, people may become better at demonstrating progress than at discovering whether they're heading in the right direction.*
-
-> What do our current measures of performance encourage people to learn, and what might they discourage people from discovering?
-
-
-Quote sources:
-
-- *The Black Swan*, Nassim Nicholas Taleb
-- *Dare to Lead*, Brené Brown
-- *Creativity, Inc.*, Ed Catmull
-
----
-
-<!-- learnings/how to fail.md -->
-
-### how to fail
-
-> Failure isn't a necessary evil. In fact, it isn't evil at all. It is a necessary consequence of doing something new. (amy edmondson, the right kind of wrong: the science of failing well)
-
-Finding a good idea often means trying things that don’t work. Sometimes those attempts help us refine an idea; sometimes they reveal something we weren’t looking for.
-
-We might not even entirely know what we are looking for in advance, but stumble upon an invention through failing at something else.
-
-#### different kinds of failures
-
-Before deciding how to respond to a failure, we need to understand what kind it was. In the book *The Right Kind of Wrong*, amy edmondson defines three categories of failures:
-
-1. **Preventable:** deviation from a known good procedure in routine work. Never good news. Fix with training and system design.
-2. **Complex:**  a novel confluence of factors in a familiar system, but not preventable in the conventional sense. Respond by analyzing the system, not the person.
-3. **Intelligent:** an undesired result of a thoughtful step into new territory. Good news, as long as we learn from it. Edmondson's four criteria:
-	- It's in new territory
-	- it pursues a worthwhile opportunity
-	- it's informed by what we already know (a hypothesis, not a gamble)
-	- it's as small as possible while still teaching us something
-
-
-##### Framing the work as learning experiments
-
-Rather than treating every decision as a commitment to a solution, we can often treat it as an experiment. We don't need to know in advance whether something will work, but we should know what we're hoping to learn.
-
-The same iterative, user-centered approach we use to design products can be applied to how we work together.
-
-It's basically _a continuous learning cycle_:
-1. Understanding people's goals, context, and difficulties.
-2. Forming a hypothesis about what might help.
-3. Trying a small, preferably reversible change with the people affected.
-4. Observing what happens, including unintended consequences.
-5. Refining, keeping, or discarding the change based on what we learned.
-
-Involving the people doing the work throughout the experiment, rather than just asking them to evaluate the result, makes it possible to draw on their understanding as the solution evolves.
-
-The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
-#### Making it safer to experiment
-
-> Trust doesn't mean that you trust that someone won't screw up—it means you trust them even when they do screw up.
-
-Reducing avoidable failures can give us more room to try new things. When a small mistake is less likely to cause serious harm, we can spend less energy worrying about what might go wrong and more on exploring what might work.
-
-One approach is to layer safeguards. The Swiss cheese model illustrates this: every layer has gaps, but another layer can catch what slips through. The layers reduce the chance that a mistake turns into a larger failure.
-
-<img src="pasted%20images/Pasted%20image%2020260820092041.png" alt="Pasted image 20260820092041.png" width="384">
-
-The aim is to provide enough protection for people to explore, without making experimentation unnecessarily difficult.
-
-Failing well means being thoughtful about what we try, limiting the potential downside, and using what we learn to decide what to do next.
-
-#### learning from failures
-
-A useful approach to learn from failures is to reconstruct the situation from the perspectives of the people involved, based on what they knew at the time.
-
-Some useful questions:
-- What did people know at different points in time?
-- What made their decisions seem reasonable at the time?
-- What assumptions were people working from?
-- What information was missing or difficult to access?
-- What conditions contributed to the outcome?
-- What went well and prevented things from becoming worse?
-- What could we change to make a better outcome more likely in the future?
-
-The aim is not just to understand why something went wrong, but to understand how the system normally works, including the ways people adapt to its shortcomings.
-
-**Making learning a regular practice**
-
-We don't need to wait for something to go seriously wrong to learn from it. Near misses, everyday friction, unexpected successes and things that turned out differently than anticipated can all reveal something useful about the way we work.
-
-**Closing the learning loop**
-
-A retrospective that produces a list of action items isn't necessarily a successful retrospective. The value comes from what we learn, what changes as a result, and whether those changes actually help.
-
-Making learnings accessible beyond the people who participated, helps avoid other teams have shit hit the fan separately.
-
-**Blameless postmortems**
-learning from incidents without making individuals the explanation for systemic failures.
-
-**After-action reviews**
-comparing what we expected to happen with what actually happened.
-
-**Learning reviews**
-exploring how work unfolds through the perspectives of those involved.
-
-**Safety-II**
-learning from how things go right, not just how they go wrong.
-
-**Near-miss reporting**
-learning from failures before they have significant consequences.
-
-> [!QUOTE]- postmortem short
-> # What happened  
-> - Why did it happen (digging for the root cause) 
-> - How did you fix it?  
-> - Was it a permanent fix or a temporary one
-> - How can we detect this earlier in the future if it happens again  
-> - How can we prevent this from happening again
-> - links and resources
-
-> [!QUOTE]- postmortem template long
-> **leadup**
-> list sequence of events that led to the incident
-> 
-> **fault**
-> describe how the change was implemented didn't work as expected. if possible, include relevant data visualizations
-> 
->**impact**
->describe how internal and external users were impacted during the incident. include how many support cases were raised
->
->**detection**
->report when the team detected the incident and how they knew it was happening. describe how the team could've improved the time to detection
->
->**response**
->report who responded to the incident and describe what they did at what times. include any delays or obstacles to responding
->
->**recovery**
->report how the user impact was mitigated and when the incident was deemed resolved. describe how the team could've improved time to mitigation
->
->**timeline**
->detail the incident timeline (using utc) include lead-up events, post-impact event, and any decisions or changes made
->
->**five whys root cause identification**
->run a 5 whys analysis https://en.wikipedia.org/wiki/Five_whys to understand the true causes of the incident
->
->**blameless root cause**
->note the final root cause and describe what needs to change without placing blame to prevent this class of incident recurring
->
->**backlog check**
->review the engineering backlog to find out if there was unplanned work that could've prevented the incident or reduced its impact
->
->**related incidents**
->check if any past incidents could've had the same root cause. note what mitigation was attempted in those incidents and ask why this incident occurred again
->
->**lessons learned**
->describe what you learned, what went well, and how you can improve
->
->**follow-up tasks**
->list the jira issues created to prevent this class of incident in the future. note who is responsible, when they have to complete the work, and where that work is being tracked.
-
-#### identifying patterns over time
-An individual incident may seem like an isolated event, but looking at several incidents together can help idenfify recurring patterns that aren't obvious when examining them separately.
-
-###### links & resources
-
-> [!TIP] amy edmondson - the right kind of wrong: the science of failing well
-
-> [!EXAMPLE] video: [It doesn’t matter if you fail. It matters *how* you fail](https://www.youtube.com/watch?v=Gb9tjnJWu5g)
-
-> [!EXAMPLE] podcast: [how to succeed at failing ](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
-
-> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
-
----
-
-<!-- learnings/how to question your own thinking.md -->
-
-### how to question your own thinking
-
-An explanation can make perfect sense to us and still be missing something important. Questioning our thinking means asking: What am I assuming? What else could explain this? What would make me change my mind?
-
-#### assumptions
-
-> Assumptions is the mother of all fuckups.
-> (a principle, from Paradox Interactive)
-
-We need assumptions to make progress. The problem isn't making them, but forgetting that we've made them and beginning to treat them as facts.
-
-In collaborative work, making our assumptions explicit gives others an opportunity to notice things we've missed.
-
-Some useful questions:
-
-- What are we taking for granted?
-- What do we know, and what are we assuming?
-- What would have to be true for this to work?
-- How could we test that assumption?
-- What if the opposite were true?
-
-> Confabulation shows up at work when we share what we believe is factual information, but it's really just our opinion.
-
-Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered.
-
-
-> [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
-
-_Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered._
-#### cognitive biases
-Learning about cognitive biases can help identify where our own reasoning might need another look. Here are some examples:
-
-> [!quote|book]+ curse of knowledge
-> …occurs when a person who has specialized knowledge assumes that others share in that knowledge.
-> > story
-> > if there is one single cognitive bias that i feel like i should tattoo on my forehead, it's this. it's so easy to learn something incredibly difficult and then think afterwards "well even a child would know this". it happens all the time, even when aware of the bias.
-
-
----
-
-> [!quote|anchor]- anchoring bias
-> a psychological phenomenon in which an individual's judgments or decisions are influenced by a reference point or "anchor" which can be completely irrelevant.
->
-
-> [!quote|escalator-up]- escalation of commitment
-> an individual or group facing increasingly negative outcomes from a decision, action, or investment nevertheless continue the behavior instead of altering course.
-
-> [!quote|info-circle]- information overload
-> the difficulty in understanding an issue and effectively making decisions when one has too much information about it, and is generally associated with the excessive quantity of daily information.
-
-> [!quote|hierarchy]- authority bias
-> An individual is more influenced by the opinion of an authority figure, believing their views to be more credible, and hence place greater emphasis on the authority figure's viewpoint and are more likely to obey them.
-
-> [!quote|bed]- status quo bias
-> a preference for the maintenance of one's existing state of affairs / inaction
-
-> [!quote|cloud]- groupthink
-> ..occurs within a group of people in which the desire for harmony or conformity in the group results in an irrational or dysfunctional decision-making outcome.
->
-> relevant symptom: lack of dissent/diversity of perspectives
->
-
-> [!quote|run]- action bias
-> favoring action over inaction, even when there is no indication that doing so would point towards a better result.
-
-> [!quote|users]- social proof
-> Social proof is used in ambiguous social situations where people are unable to determine the appropriate mode of behavior, and is driven by the assumption that the surrounding people possess more knowledge about the current situation.
-
-> [!quote|circle-check]- confirmation bias
-> the tendency to search for, interpret, favor and recall information in a way that confirms or supports one's prior beliefs or values.
-
-> [!quote|wand]- illusory truth effect
-> the tendency to believe false information to be correct after repeated exposure.
-
-> [!quote|mountain]- construal level theory (psychological distance)
-> the relation between psychological distance and the extent to which people's thinking is abstract or concrete
-
-> [!quote|edit]- response bias
-> a wide range of tendencies for participants to respond inaccurately or falsely to questions, and can have a large impact on the validity of questionnaires or surveys.
-
-> [!quote|mist]- diffusion of responsibility
-> (bystander effect)
-
-#### cognitive biases & AI
-LLMs tend to tell us what we want to hear, and can construct convincing explanations around our assumptions, creating a feedback loop that reinforces our existing biases.
-
-The danger is that we may mistake agreement for independent validation.
-
-Even when asking it to make the strongest case against our conclusions, it's hard to get around this.
-
-> story
-> in my experience, a better approach, depending a bit on the topic, has been to find people with sufficient domain knowledge and ask them what they think, or read books i know i'll probably disagree with, just to understand the perspectives of people who have read those same books.
-> 
-> It's absolutely not comfortable, but being able to truly listen, even for a while, to someone who strongly disagrees on things, has been the best way to see the same underlying human needs in all of us.
-
-> How do I find the smartest people who disagree with me?
-
-
-
-###### links & resources
-> [!TIP] adam grant - think again
-
-> [!TIP] celia hodent - the gamer's brain
-
-> [!TIP] david marquet - leadership is language
-
-> [!example]- Lists of biases & other thinking errors
-> - cognitive biases [wiki](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
-> - anti-patterns [wiki](https://en.wikipedia.org/wiki/Anti-pattern)
-> - fallacies [wiki](https://en.wikipedia.org/wiki/List_of_fallacies)
-> - social phenomena [wiki]
-> - [cognitive bias codex](https://upload.wikimedia.org/wikipedia/commons/6/65/Cognitive_bias_codex_en.svg)
-
-
-quote sources:
-kim nordström - up down up
-reid hoffman, masters of scale
-
----
-
 ## breaking down silos
 
 <!-- learnings/designing for information flow.md -->
@@ -1513,23 +1120,94 @@ Art Fry – 3M, A Century of Innovation
 
 ### rigid teams vs teaming
 
+An organization can give every team considerable autonomy while making it surprisingly difficult for people to work together across teams.
+
 We often organize work by assembling a team with the skills we expect to need, then assigning it a problem. But in complex work, understanding the problem is part of the work itself. What we learn may change whose knowledge we need.
 
 #### we don't always know whose expertise we'll need
 
-> Teaming in today's and tomorrow's world will be about learning. Old formulas for what a group should be, how it should be organized and run, will not work. One of these old formulas emphasizes group composition-find out what everyone's personal style and competence is and fit the parts together. The most obvious limitation to this formula is that the changing nature of complex tasks makes it difficult to decide ahead of time what personal style and competency set to measure. (amy edmondson, teaming)
+> ?Teaming in today's and tomorrow's world will be about learning. Old formulas for what a group should be, how it should be organized and run, will not work. One of these old formulas emphasizes group composition-find out what everyone's personal style and competence is and fit the parts together. The most obvious limitation to this formula is that the changing nature of complex tasks makes it difficult to decide ahead of time what personal style and competency set to measure. (amy edmondson, teaming)
 
 Amy Edmondson uses _teaming_ to shift attention from the structure of a team to the activity of working together: coordinating, sharing knowledge, and learning with the people needed for the task, even when they don’t normally work together. 
 
 > [!EXAMPLE] video: [amy edmondson on building high performing teams](https://www.youtube.com/watch?v=21iTX70R0V0)
 
-For example, an artist reports that publishing an asset takes too long. It initially looks like a tooling problem. A technical artist investigates and discovers that much of the delay comes from unclear review expectations. A programmer can improve part of the tool, but resolving the whole problem also requires the people reviewing and receiving the asset.
+#### recognizing interdependence
+We can be willing to collaborate with others without realizing that we need to.
+
+Someone making a decision about a tool, workflow or technical implementation may have little visibility into how that decision affects people several steps further down the production pipeline.
+
+The more specialized our responsibilities become, the easier it is to lose sight of the larger process we're contributing to.
+
+Making these dependencies visible can help people recognize when to involve others, whose knowledge they need, and who might benefit from knowing what they've discovered.
+
+_It's difficult to coordinate with someone when neither of you realizes you're working on the same problem._
+
+#### when everyone does their job well
+
+In _Teaming_, Amy Edmondson describes a hospital patient who had to wait nearly four days for a CT scan, despite the combined work involved taking less than two hours.
+
+Everyone involved had competently performed their individual tasks. However, the people responsible for different parts of the procedure understood themselves primarily as members of their respective departments. Few recognized that they were also part of a temporary team responsible for getting this particular patient scanned.
+
+Each department organized its work according to its own priorities, while the responsibility for coordinating the entire procedure remained largely invisible.
+
+_An organization can have highly effective teams and still be remarkably ineffective at accomplishing work that requires several of them._
 
 #### collaborating beyond team boundaries
+A problem can be important to the organization without being sufficiently important to any individual team's priorities.
 
 The useful group emerges as the problem becomes clearer. If collaboration stops at the original team boundary, we may solve only the part that fits our existing responsibilities.
 
 Stable teams can provide continuity and established relationships. Teaming lets those teams reach beyond their boundaries when the work requires it. The aim is to make collaboration possible without reorganizing everyone each time a problem crosses the org chart.
+
+#### When does teaming make sense?
+
+Collaboration also comes at a cost. Bringing more people into a problem doesn't necessarily improve our ability to solve it.
+
+The value of teaming becomes particularly apparent when we face considerable uncertainty and the knowledge needed to resolve it is distributed across several people.
+
+Drawing on Amy Edmondson's distinction between uncertainty and interdependence, we can think about different ways of organizing work according to how much of each it involves.
+
+| |Low interdependence|High interdependence|
+|---|---|---|
+|**Low uncertainty**|Independent execution|Established coordination and reliable handoffs|
+|**High uncertainty**|Independent exploration and experimentation|Collaborative discovery and continuous teaming|
+
+#### the boundaries we don't see
+
+Removing organizational boundaries doesn't necessarily remove the barriers to collaboration.
+
+People sitting next to each other, working on the same project and reporting to the same person can still experience considerable difficulty combining their knowledge.
+
+Amy Edmondson describes three types of boundaries that can make teaming difficult:
+
+|Boundary|What makes collaboration difficult|
+|---|---|
+|Distance|People work in different locations, time zones or environments, reducing opportunities for informal coordination.|
+|Status|Differences in authority and perceived expertise influence whose knowledge is shared, questioned or taken seriously.|
+|Knowledge|Different disciplines develop their own terminology, assumptions, priorities and ways of understanding problems.|
+
+Many of these boundaries are difficult to recognize from within our own area of expertise. What seems obvious to us may depend on years of accumulated knowledge and experiences that others have had little opportunity to acquire.
+
+_Putting people from different disciplines in the same team doesn't automatically give them the ability to think together._
+#### giving people something to think together with
+
+Different disciplines often develop their own terminology, mental models and ways of evaluating what matters. Explaining a problem entirely through the language of one discipline can make it difficult for others to contribute.
+
+_Boundary objects_ are things that people with different areas of expertise can use to develop a shared understanding.
+
+In game development, these might include:
+
+- A playable prototype.
+- A visual representation of a production pipeline.
+- A performance capture.
+- A mockup of an artist-facing tool.
+- A particularly problematic asset.
+- A recording of someone attempting to complete a task.
+
+An artist, programmer and designer may understand quite different things when discussing a performance problem. Looking at the same scene together, changing individual elements and observing the effects can help them discover how their respective concerns relate to one another.
+
+**Sometimes the most useful thing we can do to help people understand each other is to give them something they can explore together.**
 
 > [!tip] amy edmondson - teaming (a practical guide for collaboration and learning)
 
@@ -1647,7 +1325,7 @@ But even seemingly minor inefficiencies add up, a lot. One person wasting 10 min
 
 And that's without accounting for the additional costs of interrupted focus, cognitive load, or frustration.
 
-A common response to slow progress is to hire more people, which in turn introduces additional communication and coordination overhead. This can create a self-reinforcing cycle where increasing production capacity also increases the friction that limits it.
+A common response to slow progress is to hire more people, which can introduce [additional coordination costs](#the-hidden-cost-of-complexity), potentially amplifying the very friction that's slowing development down.
 
 _Optimizing how work gets done allows us to increase development capacity without necessarily increasing the size or complexity of the organization._
 #### ways of working have a user experience
@@ -2194,13 +1872,418 @@ simon sinek
 
 ---
 
+## learning & creativity
+
+<!-- learnings/a learning mindset.md -->
+
+### a learning mindset
+
+A learning mindset reframes *"did you do it right?"* to *"what did we learn?"*
+
+Learning is essential in complex work, simply because we are generally pretty bad at predicting things.
+
+> ?..we are not easily able to conceive of future inventions. If we were, they would have already been invented.
+
+We rarely know every step in advance, and even the goal can change as we discover more about the problem we're trying to solve.
+
+In these circumstances, our ability to make progress depends in part on how quickly we can recognize mistaken assumptions, discover new possibilities and adapt our approach.
+
+**Learning is part of the work itself.**
+
+> What makes Pixar special is that we will acknowledge we will always have problems, many of them hidden from our view.
+
+#### the curiosity gap
+
+> *"In the absence of data we will always make up stories – it’s how our brains function."*
+
+Curiosity arises when we notice a gap between what we know and what we want to understand. A good question can make that gap visible.
+
+Interestingly, we need some knowledge of a subject before we can become curious about it. *We can't wonder about something we're entirely unaware of.*
+
+This is one reason why exposure to other people's work, problems and discoveries can be so valuable. It can spark questions we wouldn't otherwise have thought to ask.
+
+Curiosity also requires courage and humility. It involves admitting what we don't know, questioning what we think we know, and being open to discoveries that may make us uncomfortable.
+
+> [!EXAMPLE] [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
+
+#### from information to understanding
+
+How well something sticks depends in part on what we do with the information we encounter.
+
+The [ICAP framework](https://doi.org/10.1080/00461520.2014.965823) distinguishes between four modes of cognitive engagement:
+
+**Passive**: reading or listening.
+**Active**: highlighting or copying passages.
+**Constructive**: putting ideas into our own words and making connections.
+**Interactive**: building on and challenging each other's thinking.
+
+Sometimes the value of making notes is less in having the notes and more in the thinking that goes into making them.
+
+#### creating your own book index
+
+In the book the gifts of imperfection, Brené Brown introduces a lovely practice of *creating an alternative index for the books she reads*, using categories that are personally meaningful to her.
+
+As you read, you add page numbers under categories of your own choosing, adding new ones as you go.
+
+Some examples of categories Brené uses herself include:
+- Beautiful language
+- I had no idea!
+- Things I don't understand yet
+- Things to discuss over family dinner
+- Ideas for organizational change
+- Quotes worth remembering
+- More books to read
+- Research rabbit holes to go down
+- Things that hit a little too close to home and that I'll need to come back to later
+
+Part of the value of doing this is that it encourages you to pause and consider _why_ something caught your attention, how it relates to your own experiences and where else it might be useful.
+
+> [!EXAMPLE] _[Brené Brown – The Integration Index](https://brenebrown.com/integration-index/)_
+
+Two people reading the same book could end up with entirely different indexes.
+
+Bringing those people together to discuss what they found interesting might reveal things that neither would have discovered independently.
+
+Similarly, trying to explain something to someone else can reveal gaps in our own understanding.
+
+##### Sharing knowledge can itself be a powerful way of learning
+When designing for learning within organizations, it's worth considering how much room people have to make sense of information together, challenge each other's interpretations and put their discoveries into practice.
+
+#### organizing to execute vs organizing to learn
+
+When we already know how to achieve a particular outcome, it makes sense to organize work around consistency, efficiency and the reduction of errors.
+
+When we're still figuring out how to achieve it, the same practices can get in the way of discovering better approaches.
+
+Amy Edmondson describes this distinction in *Teaming*:
+
+| Management approach | Organizing to execute | Organizing to learn |
+|---|---|---|
+| Hiring | Conformers, rule followers. | Problem solvers, experimenters. |
+| Training | Learning before doing. | Learning from doing. |
+| Measuring performance | Did YOU do it right? | Did WE learn? |
+| Structuring work | Separate expertise. | Integrate expertise. |
+| Employee discretion allowed | Choose among options. | Experiment through trial and error. |
+| Empowerment means | Employees can deviate from the script if special circumstances make it necessary. | There is no script. Improvise! |
+| Process goal | Drive out variance. | Use variance to analyze and improve. |
+| Watercooler conversation | About the weather. | About the work. |
+| Business goal | Make money now. | Make money later. |
+| Works when | Path forward is clear. | *Path forward is not clear.* |
+
+Most organizations need both approaches, often within the same team or project.
+
+*Game development, for example, is inherently complex work where the path forward is rarely clear*. Even with a well-defined vision, much of what makes a game enjoyable can only be discovered through iteration and playtesting.
+
+> The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity.
+
+Some aspects of development, such as build and deployment processes, benefit considerably from standardization and predictability. Much of the work involved, however, consists of figuring out how to automate routine tasks, which can itself be a highly exploratory undertaking.
+
+**Creating predictability can be highly unpredictable work.**
+
+An organization can encourage curiosity, experimentation and continuous learning while inadvertently structuring work, allocating time and measuring performance in ways that discourage all three.
+
+For example, if teams are evaluated primarily on their ability to deliver what they originally planned, discovering that something else would be more valuable can become a liability.
+
+*When exploratory work is managed as though the answers are already known, people may become better at demonstrating progress than at discovering whether they're heading in the right direction.*
+
+> What do our current measures of performance encourage people to learn, and what might they discourage people from discovering?
+
+
+Quote sources:
+
+- *The Black Swan*, Nassim Nicholas Taleb
+- *Dare to Lead*, Brené Brown
+- *Creativity, Inc.*, Ed Catmull
+
+---
+
+<!-- learnings/how to fail.md -->
+
+### how to fail
+
+> ?Failure isn't a necessary evil. In fact, it isn't evil at all. It is a necessary consequence of doing something new. (Ed Catmull, Creativity Inc)
+
+Finding a good idea often means trying things that don’t work. Sometimes those attempts help us refine an idea; sometimes they reveal something we weren’t looking for.
+
+We might not even entirely know what we are looking for in advance, but stumble upon an invention through failing at something else.
+
+#### different kinds of failures
+
+Before deciding how to respond to a failure, we need to understand what kind it was. In the book *The Right Kind of Wrong*, amy edmondson defines three categories of failures:
+
+1. **Preventable:** deviation from a known good procedure in routine work. Never good news. Fix with training and system design.
+2. **Complex:**  a novel confluence of factors in a familiar system, but not preventable in the conventional sense. Respond by analyzing the system, not the person.
+3. **Intelligent:** an undesired result of a thoughtful step into new territory. Good news, as long as we learn from it. Edmondson's four criteria:
+	- It's in new territory
+	- it pursues a worthwhile opportunity
+	- it's informed by what we already know (a hypothesis, not a gamble)
+	- it's as small as possible while still teaching us something
+
+
+##### Framing the work as learning experiments
+
+Rather than treating every decision as a commitment to a solution, we can often treat it as an experiment. We don't need to know in advance whether something will work, but we should know what we're hoping to learn.
+
+The same iterative, user-centered approach we use to design products can be applied to how we work together.
+
+It's basically _a continuous learning cycle_:
+1. Understanding people's goals, context, and difficulties.
+2. Forming a hypothesis about what might help.
+3. Trying a small, preferably reversible change with the people affected.
+4. Observing what happens, including unintended consequences.
+5. Refining, keeping, or discarding the change based on what we learned.
+
+Involving the people doing the work throughout the experiment, rather than just asking them to evaluate the result, makes it possible to draw on their understanding as the solution evolves.
+
+The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
+#### Making it safer to experiment
+
+> Trust doesn't mean that you trust that someone won't screw up—it means you trust them even when they do screw up.
+
+Reducing avoidable failures can give us more room to try new things. When a small mistake is less likely to cause serious harm, we can spend less energy worrying about what might go wrong and more on exploring what might work.
+
+One approach is to layer safeguards. The Swiss cheese model illustrates this: every layer has gaps, but another layer can catch what slips through. The layers reduce the chance that a mistake turns into a larger failure.
+
+<img src="pasted%20images/Pasted%20image%2020260820092041.png" alt="Pasted image 20260820092041.png" width="384">
+
+The aim is to provide enough protection for people to explore, without making experimentation unnecessarily difficult.
+
+Failing well means being thoughtful about what we try, limiting the potential downside, and using what we learn to decide what to do next.
+
+#### learning from failures
+
+A useful approach to learn from failures is to reconstruct the situation from the perspectives of the people involved, based on what they knew at the time.
+
+Some useful questions:
+- What did people know at different points in time?
+- What made their decisions seem reasonable at the time?
+- What assumptions were people working from?
+- What information was missing or difficult to access?
+- What conditions contributed to the outcome?
+- What went well and prevented things from becoming worse?
+- What could we change to make a better outcome more likely in the future?
+
+The aim is not just to understand why something went wrong, but to understand how the system normally works, including the ways people adapt to its shortcomings.
+
+**Making learning a regular practice**
+
+We don't need to wait for something to go seriously wrong to learn from it. Near misses, everyday friction, unexpected successes and things that turned out differently than anticipated can all reveal something useful about the way we work.
+
+**Closing the learning loop**
+
+A retrospective that produces a list of action items isn't necessarily a successful retrospective. The value comes from what we learn, what changes as a result, and whether those changes actually help.
+
+Making learnings accessible beyond the people who participated, helps avoid other teams have shit hit the fan separately.
+
+**Blameless postmortems**
+learning from incidents without making individuals the explanation for systemic failures.
+
+**After-action reviews**
+comparing what we expected to happen with what actually happened.
+
+**Learning reviews**
+exploring how work unfolds through the perspectives of those involved.
+
+**Safety-II**
+learning from how things go right, not just how they go wrong.
+
+**Near-miss reporting**
+learning from failures before they have significant consequences.
+
+> [!QUOTE]- postmortem short
+> # What happened  
+> - Why did it happen (digging for the root cause) 
+> - How did you fix it?  
+> - Was it a permanent fix or a temporary one
+> - How can we detect this earlier in the future if it happens again  
+> - How can we prevent this from happening again
+> - links and resources
+
+> [!QUOTE]- postmortem template long
+> **leadup**
+> list sequence of events that led to the incident
+> 
+> **fault**
+> describe how the change was implemented didn't work as expected. if possible, include relevant data visualizations
+> 
+>**impact**
+>describe how internal and external users were impacted during the incident. include how many support cases were raised
+>
+>**detection**
+>report when the team detected the incident and how they knew it was happening. describe how the team could've improved the time to detection
+>
+>**response**
+>report who responded to the incident and describe what they did at what times. include any delays or obstacles to responding
+>
+>**recovery**
+>report how the user impact was mitigated and when the incident was deemed resolved. describe how the team could've improved time to mitigation
+>
+>**timeline**
+>detail the incident timeline (using utc) include lead-up events, post-impact event, and any decisions or changes made
+>
+>**five whys root cause identification**
+>run a 5 whys analysis https://en.wikipedia.org/wiki/Five_whys to understand the true causes of the incident
+>
+>**blameless root cause**
+>note the final root cause and describe what needs to change without placing blame to prevent this class of incident recurring
+>
+>**backlog check**
+>review the engineering backlog to find out if there was unplanned work that could've prevented the incident or reduced its impact
+>
+>**related incidents**
+>check if any past incidents could've had the same root cause. note what mitigation was attempted in those incidents and ask why this incident occurred again
+>
+>**lessons learned**
+>describe what you learned, what went well, and how you can improve
+>
+>**follow-up tasks**
+>list the jira issues created to prevent this class of incident in the future. note who is responsible, when they have to complete the work, and where that work is being tracked.
+
+#### identifying patterns over time
+An individual incident may seem like an isolated event, but looking at several incidents together can help idenfify recurring patterns that aren't obvious when examining them separately.
+
+###### links & resources
+
+> [!TIP] amy edmondson - the right kind of wrong: the science of failing well
+
+> [!EXAMPLE] video: [It doesn’t matter if you fail. It matters *how* you fail](https://www.youtube.com/watch?v=Gb9tjnJWu5g)
+
+> [!EXAMPLE] podcast: [how to succeed at failing ](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
+
+> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+
+---
+
+<!-- learnings/how to question your own thinking.md -->
+
+### how to question your own thinking
+
+An explanation can make perfect sense to us and still be missing something important. Questioning our thinking means asking: What am I assuming? What else could explain this? What would make me change my mind?
+
+#### assumptions
+
+> ?Assumptions is the mother of all fuckups.
+> (a principle, from Paradox Interactive)
+
+We need assumptions to make progress. The problem isn't making them, but forgetting that we've made them and beginning to treat them as facts.
+
+In collaborative work, making our assumptions explicit gives others an opportunity to notice things we've missed.
+
+Some useful questions:
+
+- What are we taking for granted?
+- What do we know, and what are we assuming?
+- What would have to be true for this to work?
+- How could we test that assumption?
+- What if the opposite were true?
+
+> Confabulation shows up at work when we share what we believe is factual information, but it's really just our opinion.
+
+Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered.
+
+
+> [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
+
+_Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered._
+#### cognitive biases
+Learning about cognitive biases can help identify where our own reasoning might need another look. Here are some examples:
+
+> [!quote|book]+ curse of knowledge
+> …occurs when a person who has specialized knowledge assumes that others share in that knowledge.
+> > story
+> > if there is one single cognitive bias that i feel like i should tattoo on my forehead, it's this. it's so easy to learn something incredibly difficult and then think afterwards "well even a child would know this". it happens all the time, even when aware of the bias.
+
+
+---
+
+> [!quote|anchor]- anchoring bias
+> a psychological phenomenon in which an individual's judgments or decisions are influenced by a reference point or "anchor" which can be completely irrelevant.
+>
+
+> [!quote|escalator-up]- escalation of commitment
+> an individual or group facing increasingly negative outcomes from a decision, action, or investment nevertheless continue the behavior instead of altering course.
+
+> [!quote|info-circle]- information overload
+> the difficulty in understanding an issue and effectively making decisions when one has too much information about it, and is generally associated with the excessive quantity of daily information.
+
+> [!quote|hierarchy]- authority bias
+> An individual is more influenced by the opinion of an authority figure, believing their views to be more credible, and hence place greater emphasis on the authority figure's viewpoint and are more likely to obey them.
+
+> [!quote|bed]- status quo bias
+> a preference for the maintenance of one's existing state of affairs / inaction
+
+> [!quote|cloud]- groupthink
+> ..occurs within a group of people in which the desire for harmony or conformity in the group results in an irrational or dysfunctional decision-making outcome.
+>
+> relevant symptom: lack of dissent/diversity of perspectives
+>
+
+> [!quote|run]- action bias
+> favoring action over inaction, even when there is no indication that doing so would point towards a better result.
+
+> [!quote|users]- social proof
+> Social proof is used in ambiguous social situations where people are unable to determine the appropriate mode of behavior, and is driven by the assumption that the surrounding people possess more knowledge about the current situation.
+
+> [!quote|circle-check]- confirmation bias
+> the tendency to search for, interpret, favor and recall information in a way that confirms or supports one's prior beliefs or values.
+
+> [!quote|wand]- illusory truth effect
+> the tendency to believe false information to be correct after repeated exposure.
+
+> [!quote|mountain]- construal level theory (psychological distance)
+> the relation between psychological distance and the extent to which people's thinking is abstract or concrete
+
+> [!quote|edit]- response bias
+> a wide range of tendencies for participants to respond inaccurately or falsely to questions, and can have a large impact on the validity of questionnaires or surveys.
+
+> [!quote|mist]- diffusion of responsibility
+> (bystander effect)
+
+#### cognitive biases & AI
+LLMs tend to tell us what we want to hear, and can construct convincing explanations around our assumptions, creating a feedback loop that reinforces our existing biases.
+
+The danger is that we may mistake agreement for independent validation.
+
+Even when asking it to make the strongest case against our conclusions, it's hard to get around this.
+
+> story
+> in my experience, a better approach, depending a bit on the topic, has been to find people with sufficient domain knowledge and ask them what they think, or read books i know i'll probably disagree with, just to understand the perspectives of people who have read those same books.
+> 
+> It's absolutely not comfortable, but being able to truly listen, even for a while, to someone who strongly disagrees on things, has been the best way to see the same underlying human needs in all of us.
+
+> How do I find the smartest people who disagree with me?
+
+
+
+
+###### links & resources
+> [!TIP] adam grant - think again
+
+> [!TIP] celia hodent - the gamer's brain
+
+> [!TIP] david marquet - leadership is language
+
+> [!example]- Lists of biases & other thinking errors
+> - cognitive biases [wiki](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
+> - anti-patterns [wiki](https://en.wikipedia.org/wiki/Anti-pattern)
+> - fallacies [wiki](https://en.wikipedia.org/wiki/List_of_fallacies)
+> - social phenomena [wiki]
+> - [cognitive bias codex](https://upload.wikimedia.org/wikipedia/commons/6/65/Cognitive_bias_codex_en.svg)
+
+
+quote sources:
+kim nordström - up down up
+reid hoffman, masters of scale
+
+---
+
 ## conversations & facilitation
 
 <!-- learnings/how to listen.md -->
 
 ### how to listen
 
-Listening, being truly present in a conversation, is a skill, and not necessarily one we develop simply by spending a lot of time in conversations.
+*Listening, being truly present in a conversation, is a skill*, and not necessarily one we develop simply by spending a lot of time in conversations.
 
 It's surprisingly easy to spend a conversation preparing our response, interpreting what someone is saying through our own experiences, or trying to solve a problem before we've understood it.
 
@@ -2450,6 +2533,8 @@ peter block - community
 <!-- learnings/conflict avoidance.md -->
 
 ### conflict avoidance
+
+> ?There was, on the whole, an astounding absence of serious antagonisms, considering the conditions under which they were attempting to exist. Possibly it was because they were in a state of almost perpetual minor friction. (alfred lansing, endurance)
 
 Avoiding conflict can feel comfortable in the moment. Sometimes we call this being kind. Sometimes we're afraid of damaging the relationship, looking difficult, or making things worse.
 
@@ -3001,7 +3086,7 @@ kim nordström, up down up
 
 ### motivation
 
-> _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ (simon sinek, start with why)
+> ?People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job. (simon sinek, start with why)
 
 
 "Motivating the team" is often described as something a leader does to people. But instead, when people seem unmotivated, it's worth getting curious about their experience of the work before concluding that they lack motivation.
@@ -3037,6 +3122,8 @@ Equally important is a **sense of agency**: feeling that our actions can make a 
 Sometimes frustration comes not from a lack of motivation, but from having motivation and nowhere useful to direct it.
 
 When people repeatedly find that their efforts make little difference, they may gradually learn that taking initiative isn't worthwhile (i.e. learned helplessness). By the time someone appears disengaged, they may already have spent considerable energy trying to make a difference.
+
+> Even the most compelling sense of purpose can become a source of frustration when people have little ability to influence the outcome.
 
 
 #### seeing that our work makes a difference
@@ -3120,29 +3207,25 @@ Mihaly Csikszentmihaly - Flow: The Psychology of Optimal Experience
 
 ### the hidden cost of complexity
 
-Many problems emerge gradually, through a series of decisions that made perfect sense at the time.
+Many organizational problems emerge through a series of perfectly reasonable decisions.
 
-Hiring more people to speed up development, introducing metrics to improve performance, adding processes to prevent mistakes, or expanding the scope of a promising project.
+**We tend to evaluate decisions individually, but experience their consequences collectively.**
 
-Some problems are also considerably easier to prevent than to recognize and address once they've become part of the way we work.
-
-The benefits of these decisions are often immediate, visible and concentrated in one place, while their cumulative costs may be delayed, difficult to measure and distributed across many others.
+The benefits are often immediate, visible and concentrated in one place, while the cumulative costs may be delayed, difficult to measure and distributed across many others.
 
 #### losing sight of the original purpose
-Even the clearest vision can become blurry over time. People join, circumstances change, decisions accumulate, and the reasoning behind earlier choices gradually disappears.
+Even the clearest vision can become muddled over time. People join, circumstances change, decisions accumulate, and the reasoning behind earlier choices gradually disappears.
 
 We may become increasingly proficient at executing a plan while becoming less certain about what the plan was originally supposed to achieve.
 
-Understanding a vision also gives people the ability to recognize when following the original plan no longer serves it.
-
-#### scope creep
-Very few projects become unnecessarily complicated through a single obviously unreasonable decision.
-
-Each individual addition may be useful, relatively inexpensive and easy to justify. Their combined effect can be considerably harder to anticipate.
+Understanding the vision behind a plan allows us to recognize when following it no longer serves its purpose.
+##### scope creep
+When the original purpose becomes less clear, it becomes increasingly difficult to distinguish what's essential from what might simply be nice to have.
 
 Adding a feature can introduce new interactions with existing systems, additional testing requirements, balancing considerations, onboarding complexity and ongoing maintenance.
 
-The cost of a feature includes everything that becomes more difficult because it exists.
+_The cost of a feature includes everything that becomes more difficult because it exists._
+
 
 #### lines of communication
 > The typical response to slow progress is to add more and more people to the teams.
@@ -3155,8 +3238,6 @@ The number of potential communication channels increases quadratically with team
 
 Hiring also requires some of the capacity we're trying to increase. Existing team members need time to recruit, onboard, share context and establish new working relationships.
 
-Workflows that may be fine for a small team also don't necessarily scale for a larger team. Growing a team too fast can slow everything down, (and can also reduce psychological safety).
-
 > [!EXAMPLE] article: [lines of communication and team size - applying brooks law](https://www.liminalarc.co/2018/02/lines-of-communication-team-size-applying-brooks-law/)
 > 
 > 
@@ -3164,17 +3245,15 @@ Workflows that may be fine for a small team also don't necessarily scale for a l
 > [!EXAMPLE] article: [dunbar's number, psychological safety and team size](https://psychsafety.com/psychological-safety-82-dunbars-number-and-team-size/)
 
 #### Culture transfer rate
-> ?So goes the leader, so goes the culture. So goes the culture, so goes the company. (simon sinek, .)
+
 
 Much of what makes a team work well exists in shared experiences, relationships, unwritten agreements and habits developed over time.
 
-When an organization grows, new people bring with them ways of working that made sense in their previous environments. Existing employees have less time to demonstrate, explain and reinforce the practices that made the organization successful in the first place.
-
-> People will generally just work in the way they have previously done, simply because that's what they know. 
-
-Some ways of working may also have depended on conditions that no longer exist, such as everyone knowing each other or being able to participate in the same conversations.
+Some ways of working may have depended on conditions that no longer exist, such as everyone knowing each other or being able to participate in the same conversations.
 
 Preserving a culture through growth requires understanding which conditions made it possible, which practices are worth retaining and which need to evolve.
+
+When an organization grows, new people bring with them [ways of working](#people-are-doing-the-best-they-can-with-what-they-have) that made sense in their previous environments.
 
 Growth can also change the behaviour of existing employees. People who previously had time to mentor others, maintain relationships across teams and improve shared ways of working may find themselves increasingly occupied with coordination and onboarding.
 
@@ -3192,54 +3271,13 @@ Changing the fundamental relationship between an organization and its employees 
 
 Interestingly, the negative effects of changing the organizational blueprint were most pronounced in companies originally built around commitment.
 
-People may have joined an organization precisely because of the characteristics it is now trying to change.
-
 > A new blueprint boosted turnover by more than 25 percent. Many employees who used to feel part of the team decided it was time to leave for greener pastures.
 
 _The challenge is figuring out how to evolve the organization without accidentally dismantling what made it worth joining in the first place._
 
-#### Solving problems by adding processes
-
-When something goes wrong, introducing a new approval step, checklist, meeting or reporting requirement can be a perfectly reasonable response.
-
-Each additional requirement may take only a few minutes. Over time, however, these requirements accumulate, often without anyone having visibility into their combined cost.
-
-The people introducing a process may experience its benefits directly, while the cost of following it is distributed across hundreds of people.
-
-Processes can also outlive the problems they were originally introduced to solve.
-
-Introducing a process usually requires identifying a problem and proposing a solution. Removing one may require challenging an established way of working, finding out who owns it and accepting responsibility for what happens without it.
-
-This makes it considerably easier for processes to accumulate than to disappear.
-
-##### finding the canary in the coal mine
-
-In _Originals_, Adam Grant describes how Google's People Operations team established a group of employees known as the Canaries. Selected for their diverse perspectives and willingness to speak their minds, they were consulted about proposed policy changes to help identify potential problems before implementation.
-
-Consulting a large number of people doesn't necessarily mean we've encountered a broad range of perspectives.
-
-People who are particularly sensitive to inefficiencies, inconsistencies or unintended consequences may be valuable contributors to the design of organizational processes, even when their observations are uncomfortable to hear.
-
-_The people most likely to object to a change may also be the people best positioned to help us improve it._
-#### "what isn't measured won't be done"
-
-> Goodhart's law: when a measure becomes a target, it can cease to be a good measure.
-
-A metric can be useful for understanding how well a system is working without being a useful measure of an individual's performance.
-
-For example, user satisfaction can help us identify problems with a product. But it tells us very little about the performance of an individual designer if many of the decisions affecting that experience are made by other people.
-
-Before using a metric to evaluate someone, we should understand what influences it, what it leaves out, and what behaviours rewarding it might encourage.
-
-When people are evaluated against a particular measure, they have an incentive to improve the measure. Whether this also improves the underlying outcome depends on how closely the two are connected.
-
-Measuring teams by their ability to deliver planned features may discourage them from discovering that some of those features aren't worth building.
-
-Measuring individuals by their visible output may discourage them from spending time helping others become more effective.
-
-Metrics are useful starting points for inquiry, but poor substitutes for understanding.
-
 #### leaving agreements implicit
+As an organization grows, agreements that once existed implicitly between a handful of people become increasingly difficult to rely on. What used to be common knowledge may never have been communicated to anyone who joined later.
+
 When everyone is aligned, it can feel unnecessary or even uncomfortable to discuss what happens when we disagree.
 
 Agreements are generally much easier to make _before_ they're actually needed. Once someone has something to lose, you're negotiating instead of designing.
@@ -3256,33 +3294,41 @@ This applies to things like commitment levels, IP ownership and exit expectation
 
 > [!TIP] Eric Ries - Incorruptible (practical things aimed more at established companies, good thoughts on why the timing matters)
 
-#### when principles collide
+#### Solving problems by adding processes
 
-An organization can have a clearly articulated set of values, and widespread agreement about their importance, while still having considerable disagreement about how to act.
+When something goes wrong, introducing a new approval step, checklist, meeting or reporting requirement can be a perfectly reasonable response.
 
-- What happens when autonomy conflicts with alignment?
-- When speed conflicts with quality?
-- When transparency conflicts with confidentiality?
-- When individual accountability conflicts with collective ownership?
-- When creative ambition conflicts with financial sustainability?
+Each additional requirement may take only a few minutes. Over time, however, these requirements accumulate, often without anyone having visibility into their combined cost.
 
-The situations in which we most need our values to guide us are often precisely those in which several of them point in different directions.
+The people introducing a process may experience its benefits directly, while the cost of following it is distributed across hundreds of people.
 
-Without a shared understanding of how to navigate these trade-offs, people can make entirely different decisions while believing they're acting in accordance with the same organizational values.
+Processes can also outlive the problems they were originally introduced to solve.
 
-_What happens when two of our values are in conflict may tell us more about our culture than the values themselves._
+Introducing a process usually requires identifying a problem and proposing a solution. Removing one may require challenging an established way of working, finding out who owns it and accepting responsibility for what happens without it.
 
-#### the cost of the ideas we never pursue
+This makes it considerably easier for processes to accumulate than to disappear.
 
-When we invest in an unsuccessful idea, the cost is usually fairly visible. We know how much time, money and effort went into it.
+**A useful distinction is whether the structure we're introducing reduces the need for coordination or creates more of it.**
+##### finding the canary in the coal mine
 
-When we reject a promising idea, we may never discover what it could have become.
+In _Originals_, Adam Grant describes how Google's People Operations team established a group of employees known as the Canaries. Selected for their diverse perspectives and willingness to speak their minds, they were consulted about proposed policy changes to help identify potential problems before implementation.
 
-This creates an asymmetry in how we evaluate the quality of our decisions. We have considerably more information about the mistakes we made by doing something than the mistakes we made by deciding against it.
+Consulting a large number of people doesn't necessarily mean we've encountered a broad range of perspectives.
 
-Over time, an organization may become increasingly effective at avoiding visible failures while becoming less effective at recognizing opportunities.
+_The people most likely to object to a change may also be the people best positioned to help us improve it._
+#### "what isn't measured won't be done"
 
-_How would we know if we had become too good at saying no?_
+> Goodhart's law: when a measure becomes a target, it can cease to be a good measure.
+
+Measuring teams by the number of features delivered may reward adding complexity while giving little recognition to removing it.
+
+Similarly, someone introducing a new process may be evaluated on the problem it solves, while the additional work it creates becomes someone else's responsibility.
+
+_What we choose to measure can influence the complexity we accumulate._
+
+
+
+
 
 #### "This ship can never sink."
 

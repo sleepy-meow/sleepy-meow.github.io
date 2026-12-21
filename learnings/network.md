@@ -46,7 +46,7 @@ Collective intelligence: Common information effect, [[emergent facilitation|Emer
 [[developer user experience|Developer UX]]: Workflow friction, Cognitive load, Interruptions, Invisible work, Process vs bureaucracy, Attention
 [[distributed decision-making|Distributed decisions]]: [[logging decisions|Decision logs]], Autonomy, Power & hierarchy, Ownership
 [[logging decisions|Decision logs]]: [[feedback without ownership|Feedback ownership]], Implicit agreements
-[[some pitfalls|Organizational pitfalls]]: Lines of communication, Structural guardrails, Implicit agreements, Blurry vision, Process vs bureaucracy
+[[the hidden cost of complexity|Organizational pitfalls]]: Lines of communication, Structural guardrails, Implicit agreements, Blurry vision, Process vs bureaucracy
 Workflow friction: Process vs bureaucracy, Invisible work
 Blurry vision: Purpose
 

@@ -1,4 +1,10 @@
-> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
+%%
+
+> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. 
+
+%%
+
+> ?We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results—the results of feeling safe and trusted among the people with whom we work. (simon sinek, leaders eat last)
 # why it matters
 It's hard for anyone to do their best work when they're afraid.
 
@@ -80,10 +86,10 @@ When people feel comfortable sharing uncertainties, mistakes and concerns, we ha
 
 A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan. Identifying shortcomings early gives us more opportunities to prevent larger failures or reduce their impact.
 
-## the illusion of alignment
+# the illusion of alignment
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
 
-Low psychological safety is difficult to recognize because some of its symptoms can be mistaken for signs of a healthy organization.
+When expressing doubt about a plan is interpreted as expressing doubt about the person leading it, it becomes increasingly difficult to distinguish genuine confidence from the appearance of alignment. 
 
 | What we observe           | What might be happening                               |
 | ------------------------- | ----------------------------------------------------- |
@@ -96,8 +102,6 @@ Low psychological safety is difficult to recognize because some of its symptoms 
 When most people remain silent, those who do raise concerns may appear to be outliers rather than messengers of a more widely shared experience.
 
 This becomes self-reinforcing: the less safe people feel speaking up, the less evidence leaders receive that something needs to change.
-
-_Establishing genuine alignment requires making it safe to express where we aren't aligned._
 
 ## when things get better, they might initially look worse
 

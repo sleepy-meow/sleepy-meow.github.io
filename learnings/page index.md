@@ -7,13 +7,6 @@
 [[lowering the bar for participation]] !!
 [[why to thank the messenger]] !! ?
 [[courage is contagious]] !!
-
-# learning & creativity
-[[how to come up with big ideas]] !!
-[[a learning mindset]] !!
-[[how to fail]] !!
-[[how to question your own thinking]] !!
-
 # breaking down silos
 [[designing for information flow]] !!
 [[rigid teams vs teaming]] !!
@@ -24,7 +17,11 @@
 [[start with the users]] !!
 [[distributed decision-making]] !!
 [[logging decisions]] !!
-
+# learning & creativity
+[[how to come up with big ideas]] !!
+[[a learning mindset]] !!
+[[how to fail]] !!
+[[how to question your own thinking]] !!
 # conversations & facilitation
 [[how to listen]] !!
 [[what makes a good question]] !!
@@ -46,7 +43,7 @@
 %%[[hope is not an emotion]] !! ?%%
 %%[[leadership approaches]] !! ? %%
 
-[[some pitfalls]] !!
+[[the hidden cost of complexity]] !!
 
 %%[[bad advice books]] !! ? %%
 [[links & resource]] !!

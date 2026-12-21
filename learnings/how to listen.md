@@ -1,4 +1,4 @@
-Listening, being truly present in a conversation, is a skill, and not necessarily one we develop simply by spending a lot of time in conversations.
+*Listening, being truly present in a conversation, is a skill*, and not necessarily one we develop simply by spending a lot of time in conversations.
 
 It's surprisingly easy to spend a conversation preparing our response, interpreting what someone is saying through our own experiences, or trying to solve a problem before we've understood it.
 

@@ -1,4 +1,4 @@
-> _People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job._ (simon sinek, start with why)
+> ?People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job. (simon sinek, start with why)
 
 
 "Motivating the team" is often described as something a leader does to people. But instead, when people seem unmotivated, it's worth getting curious about their experience of the work before concluding that they lack motivation.
@@ -34,6 +34,8 @@ Equally important is a **sense of agency**: feeling that our actions can make a 
 Sometimes frustration comes not from a lack of motivation, but from having motivation and nowhere useful to direct it.
 
 When people repeatedly find that their efforts make little difference, they may gradually learn that taking initiative isn't worthwhile (i.e. learned helplessness). By the time someone appears disengaged, they may already have spent considerable energy trying to make a difference.
+
+> Even the most compelling sense of purpose can become a source of frustration when people have little ability to influence the outcome.
 
 %%
 # creating the conditions for flow

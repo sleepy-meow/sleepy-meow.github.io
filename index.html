@@ -161,6 +161,8 @@
     padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
     border-top: 1px solid var(--border);
   }
+  /* Search and the WIP switch can be hidden; with both gone, so is the footer. */
+  #sidebar-foot:not(:has(> :not([hidden]))) { display: none; }
   .brand {
     display: flex; align-items: center; gap: 9px;
     font-size: 1.05rem; font-weight: 700; letter-spacing: .2px;
@@ -202,6 +204,7 @@
     filter: grayscale(1);
   }
   .wip-toggle:hover { color: var(--muted); }
+  .wip-toggle[hidden] { display: none; }
   .wip-toggle input, .tp-toggle input { position: absolute; opacity: 0; width: 0; height: 0; }
   .wip-switch {
     position: relative; flex: 0 0 auto;
@@ -648,6 +651,11 @@
     color: var(--comparison-text);
   }
   .md .comparison :is(th, td) { border: 0; overflow-wrap: anywhere; }
+  .md table.comparison.boundaries { table-layout: auto; }
+  .md .comparison.boundaries :is(th, td):first-child {
+    width: 25%;
+    white-space: nowrap;
+  }
   .md .comparison thead th {
     vertical-align: middle;
     padding: 13px var(--cell-space);
@@ -1711,8 +1719,8 @@
       <div id="tags"></div>
     </div>
     <div id="sidebar-foot">
-      <input id="search" type="search" placeholder="Search notes…" autocomplete="off" />
-      <label class="wip-toggle">
+      <input id="search" type="search" placeholder="Search notes…" autocomplete="off" hidden />
+      <label class="wip-toggle" hidden>
         <input id="wip-check" type="checkbox" autocomplete="off" />
         <span class="wip-switch" aria-hidden="true"></span>
         <span>Show very WIP pages</span>
@@ -1737,9 +1745,13 @@ const body     = document.body;
 let manifest   = { folders: [] };
 // WIP ("?") pages start hidden; the sidebar switch reveals them, and the
 // choice is remembered across reloads (storage can be unavailable - ignore).
+// While the switch itself is hidden, a remembered "on" is ignored too, so no
+// one is left seeing drafts with no way to turn them off.
 const WIP_KEY  = 'sleepy-meow:show-wip';
 let showWip    = false;
-try { showWip = localStorage.getItem(WIP_KEY) === '1'; } catch {}
+if (!wipCheck.closest('.wip-toggle').hidden) {
+  try { showWip = localStorage.getItem(WIP_KEY) === '1'; } catch {}
+}
 
 // Deterministic hue (0–359) per tag name, so each tag gets its own colour.
 function tagHue(t) {
@@ -2128,6 +2140,7 @@ function formatComparisons(root) {
     const headers = table.tHead?.rows[0]?.cells;
     if (headers?.length === 2) {
       table.classList.add('comparison');
+      if (headers[0].textContent.trim() === 'Boundary') table.classList.add('boundaries');
       continue;
     }
     if (headers?.length !== 3 || table.tBodies.length !== 1) continue;

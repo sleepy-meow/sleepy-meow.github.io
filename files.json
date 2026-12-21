@@ -37,9 +37,11 @@
               ]
             },
             {
-              "title": "Why it's bad for business",
+              "title": "Why it's bad for business"
+            },
+            {
+              "title": "the illusion of alignment",
               "sub": [
-                "the illusion of alignment",
                 "when things get better, they might initially look worse"
               ]
             },
@@ -156,85 +158,6 @@
       ]
     },
     {
-      "name": "learning & creativity",
-      "files": [
-        {
-          "name": "how to come up with big ideas",
-          "path": "learnings/how to come up with big ideas.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "ideas need room to be unfinished"
-            },
-            {
-              "title": "diversity of thought"
-            },
-            {
-              "title": "culture fit vs culture contribution"
-            },
-            {
-              "title": "creating the conditions"
-            }
-          ],
-          "done": true
-        },
-        {
-          "name": "a learning mindset",
-          "path": "learnings/a learning mindset.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "The curiosity gap"
-            },
-            {
-              "title": "organizing to execute vs organizing to learn"
-            }
-          ],
-          "done": true
-        },
-        {
-          "name": "how to fail",
-          "path": "learnings/how to fail.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "different kinds of failures",
-              "sub": [
-                "Framing the work as learning experiments"
-              ]
-            },
-            {
-              "title": "Making it safer to experiment"
-            },
-            {
-              "title": "learning from failures"
-            },
-            {
-              "title": "identifying patterns over time"
-            }
-          ],
-          "done": true
-        },
-        {
-          "name": "how to question your own thinking",
-          "path": "learnings/how to question your own thinking.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "assumptions"
-            },
-            {
-              "title": "cognitive biases"
-            },
-            {
-              "title": "cognitive biases & AI"
-            }
-          ],
-          "done": true
-        }
-      ]
-    },
-    {
       "name": "breaking down silos",
       "files": [
         {
@@ -243,10 +166,10 @@
           "tags": [],
           "headings": [
             {
-              "title": "a team of teams"
+              "title": "efficiency vs adaptability"
             },
             {
-              "title": "efficiency vs adaptability"
+              "title": "a team of teams"
             },
             {
               "title": "shared consciousness: autonomy requires context"
@@ -263,14 +186,14 @@
               ]
             },
             {
+              "title": "attention is a limited resource"
+            },
+            {
               "title": "the UX of information sharing",
               "sub": [
                 "accessibility vs discoverability",
                 "cross-pollination of ideas"
               ]
-            },
-            {
-              "title": "attention is a limited resource"
             },
             {
               "title": "shared attention shapes culture"
@@ -299,7 +222,22 @@
               "title": "we don't always know whose expertise we'll need"
             },
             {
+              "title": "recognizing interdependence"
+            },
+            {
+              "title": "when everyone does their job well"
+            },
+            {
               "title": "collaborating beyond team boundaries"
+            },
+            {
+              "title": "When does teaming make sense?"
+            },
+            {
+              "title": "the boundaries we don't see"
+            },
+            {
+              "title": "giving people something to think together with"
             }
           ],
           "done": true
@@ -356,6 +294,9 @@
               "title": "the invisible work behind visible results"
             },
             {
+              "title": "the firefighting trap"
+            },
+            {
               "title": "a culture of busyness"
             },
             {
@@ -366,6 +307,7 @@
             }
           ],
           "links": [
+            "learnings/the hidden cost of complexity.md",
             "learnings/understanding the problem.md",
             "learnings/start with the users.md"
           ],
@@ -464,6 +406,97 @@
           ],
           "links": [
             "learnings/feedback without ownership.md"
+          ],
+          "done": true
+        }
+      ]
+    },
+    {
+      "name": "learning & creativity",
+      "files": [
+        {
+          "name": "how to come up with big ideas",
+          "path": "learnings/how to come up with big ideas.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "ideas need room to be unfinished"
+            },
+            {
+              "title": "diversity of thought"
+            },
+            {
+              "title": "culture fit vs culture contribution"
+            },
+            {
+              "title": "the cost of the ideas we never pursue"
+            },
+            {
+              "title": "creating the conditions"
+            }
+          ],
+          "done": true
+        },
+        {
+          "name": "a learning mindset",
+          "path": "learnings/a learning mindset.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "the curiosity gap"
+            },
+            {
+              "title": "from information to understanding"
+            },
+            {
+              "title": "creating your own book index",
+              "sub": [
+                "Sharing knowledge can itself be a powerful way of learning"
+              ]
+            },
+            {
+              "title": "organizing to execute vs organizing to learn"
+            }
+          ],
+          "done": true
+        },
+        {
+          "name": "how to fail",
+          "path": "learnings/how to fail.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "different kinds of failures",
+              "sub": [
+                "Framing the work as learning experiments"
+              ]
+            },
+            {
+              "title": "Making it safer to experiment"
+            },
+            {
+              "title": "learning from failures"
+            },
+            {
+              "title": "identifying patterns over time"
+            }
+          ],
+          "done": true
+        },
+        {
+          "name": "how to question your own thinking",
+          "path": "learnings/how to question your own thinking.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "assumptions"
+            },
+            {
+              "title": "cognitive biases"
+            },
+            {
+              "title": "cognitive biases & AI"
+            }
           ],
           "done": true
         }
@@ -691,13 +724,16 @@
               "title": "we work in the ways we know"
             },
             {
-              "title": "accountability without blame"
+              "title": "the cost of understanding"
+            },
+            {
+              "title": "questioning our own understanding"
             },
             {
               "title": "treating systemic problems as individual failures"
             },
             {
-              "title": "what would make this behaviour make sense?"
+              "title": "accountability without blame"
             },
             {
               "title": "current performance isn't the same as potential"
@@ -745,34 +781,43 @@
       "name": "other things",
       "files": [
         {
-          "name": "some pitfalls",
-          "path": "learnings/some pitfalls.md",
+          "name": "the hidden cost of complexity",
+          "path": "learnings/the hidden cost of complexity.md",
           "tags": [],
           "headings": [
             {
-              "title": "the vision getting blurry"
-            },
-            {
-              "title": "scope creep"
+              "title": "losing sight of the original purpose",
+              "sub": [
+                "scope creep"
+              ]
             },
             {
               "title": "lines of communication"
             },
             {
+              "title": "Culture transfer rate"
+            },
+            {
+              "title": "changing the organizational blueprint"
+            },
+            {
+              "title": "leaving agreements implicit"
+            },
+            {
+              "title": "Solving problems by adding processes",
+              "sub": [
+                "finding the canary in the coal mine"
+              ]
+            },
+            {
               "title": "\"what isn't measured won't be done\""
             },
             {
-              "title": "missing structural guardrails / leaving agreements implicit"
-            },
-            {
               "title": "\"This ship can never sink.\""
-            },
-            {
-              "title": "throwing people at the problem"
-            },
-            {
-              "title": "Culture transfer rate"
             }
+          ],
+          "links": [
+            "learnings/people are doing the best they can with what they have.md"
           ],
           "done": true
         },

@@ -1,3 +1,5 @@
+> ?The biggest barrier to originality is not idea generation—it’s idea selection. (adam grant, originals)
+
 It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
 
 > Creativity generally involves crossing the boundaries of domains. 
@@ -56,6 +58,17 @@ Sharing values can give us a foundation for working together, without requiring 
 
 > [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
 
+# the cost of the ideas we never pursue
+
+When we invest in an unsuccessful idea, the cost is usually fairly visible. We know how much time, money and effort went into it.
+
+When we reject a promising idea, we may never discover what it could have become.
+
+This creates an asymmetry in how we evaluate the quality of our decisions. We have considerably more information about the mistakes we made by doing something than the mistakes we made by deciding against it.
+
+Over time, an organization may become increasingly effective at avoiding visible failures while becoming less effective at recognizing opportunities.
+
+_How would we know if we had become too good at saying no?_
 # creating the conditions
 
 > It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)

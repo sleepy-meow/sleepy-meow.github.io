@@ -363,9 +363,11 @@ def build(sections, assets, out_dir: str, toc: bool, landing=None) -> tuple:
 
 
 def main(keep=keep_done, default_output: str = DEFAULT_OUTPUT,
-         description: str = __doc__) -> None:
+         description: str = __doc__, exclude=(), landing: bool = True) -> None:
     """Run the combine. `keep` and `default_output` let a sibling script reuse
-    all of this with a different set of pages - see build-combined-wip.py."""
+    all of this with a different set of pages - see build-combined-wip.py.
+    `exclude` names pages to leave out whatever they're marked, and
+    `landing=False` drops the landing page - see build-combined-no-intro.py."""
     ap = argparse.ArgumentParser(description=description,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("-o", "--output", default=os.path.join(ROOT, default_output),
@@ -385,10 +387,14 @@ def main(keep=keep_done, default_output: str = DEFAULT_OUTPUT,
     notes = find_notes()
     sections, missing, dupes, skipped = parse_index(
         index_path, notes, keep_all if args.all_pages else keep)
+    excluded = {name.lower() for name in exclude}
+    sections = [(section, [(t, p) for t, p in pages if t.lower() not in excluded])
+                for section, pages in sections]
+    sections = [s for s in sections if s[1]]
     if not sections:
         raise SystemExit(f"{INDEX_FILE} lists no notes that exist.")
 
-    landing_path = find_special(LANDING_FILE) if args.landing else None
+    landing_path = find_special(LANDING_FILE) if args.landing and landing else None
 
     out_path = os.path.abspath(args.output)
     out_dir = os.path.dirname(out_path) or "."
@@ -413,7 +419,7 @@ def main(keep=keep_done, default_output: str = DEFAULT_OUTPUT,
         print(f"  left out {len(skipped)} unfinished page(s): "
               + ", ".join(sorted(skipped)))
 
-    if args.landing and not landing_path:
+    if args.landing and landing and not landing_path:
         warnings.insert(0, f"{LANDING_FILE} not found - left out")
     for name in missing:
         warnings.insert(0, f"{INDEX_FILE}: [[{name}]] has no matching note - skipped")

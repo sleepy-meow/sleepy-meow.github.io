@@ -75,7 +75,7 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
   - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
   - [motivation](#motivation)
 - **other things**
-  - [some pitfalls](#some-pitfalls)
+  - [the hidden cost of complexity](#the-hidden-cost-of-complexity)
   - [links & resource](#links-resource)
 
 ---
@@ -140,8 +140,6 @@ From the outside, it's easy to mistake silence for agreement, a lack of ideas, o
 In a psychologically safe environment, much less energy goes into making these calculations. Questions, disagreements, half-formed ideas, and admissions of mistakes become ordinary parts of working together.
 
 > This kind of fear cannot be directly seen. Silence - when voice was possible - rarely announces itself!
-
-
 
 
 #### what causes the fear
@@ -823,7 +821,7 @@ Sharing values can give us a foundation for working together, without requiring 
 
 #### creating the conditions
 
-> The gardener cannot actually “grow” tomatoes, squash, or beans - she can only foster an environment in which the plants do so.
+> It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
 Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
 
@@ -848,51 +846,122 @@ brene brown, braving the wilderness
 
 ### a learning mindset
 
-A learning mindset reframes *"did you do it right?"* to *"what did we learn?"*.
+A learning mindset reframes *"did you do it right?"* to *"what did we learn?"*
 
-Learning is essential in any complex work, simply because we are generally pretty bad at predicting things.
+Learning is essential in complex work, simply because we are generally pretty bad at predicting things.
 
-> ..we are not easily able to conceive of future inventions. If we were, they would have already been invented.
+> ?..we are not easily able to conceive of future inventions. If we were, they would have already been invented.
 
-In complex work, we rarely know every step in advance, and even the goal can change along the way. Learning and adapting are part of making progress. (Creativity and innovation are, by definition, messy and unpredictable, and so is the world around us)
+We rarely know every step in advance, and even the goal can change as we discover more about the problem we're trying to solve.
+
+In these circumstances, our ability to make progress depends in part on how quickly we can recognize mistaken assumptions, discover new possibilities and adapt our approach.
+
+**Learning is part of the work itself.**
 
 > What makes Pixar special is that we will acknowledge we will always have problems, many of them hidden from our view.
 
-#### The curiosity gap
+#### the curiosity gap
 
-> *"In the absence of data we will always make up stories - it’s how our brains function."*
+> *"In the absence of data we will always make up stories – it’s how our brains function."*
 
-Curiosity starts when we notice a gap between what we know and what we want to understand. A good question is what creates the gap that pulls people into learning.
+Curiosity arises when we notice a gap between what we know and what we want to understand. A good question can make that gap visible.
 
-We have to have some level of knowledge or awareness before we can get curious. *We aren't curious about something we are unaware of or know nothing about.*
+Interestingly, we need some knowledge of a subject before we can become curious about it. *We can't wonder about something we're entirely unaware of.*
 
-Deep curiosity requires courage and humility for the simple reason that choosing to be curious is choosing to be vulnerable. It's accepting the uncertainty. We have to ask questions, admit to not knowing, risk being told that we shouldn't be asking, and, sometimes, make discoveries that lead to discomfort.
+This is one reason why exposure to other people's work, problems and discoveries can be so valuable. It can spark questions we wouldn't otherwise have thought to ask.
 
-Questions cry out for answers; they create a vacuum that serves as a voice opportunity for someone.
+Curiosity also requires courage and humility. It involves admitting what we don't know, questioning what we think we know, and being open to discoveries that may make us uncomfortable.
 
-> [!EXAMPLE] article: [george leowenstein - the psychology of curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
+> [!EXAMPLE] [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
 
+#### from information to understanding
 
+How well something sticks depends in part on what we do with the information we encounter.
+
+The [ICAP framework](https://doi.org/10.1080/00461520.2014.965823) distinguishes between four modes of cognitive engagement:
+
+**Passive**: reading or listening.
+**Active**: highlighting or copying passages.
+**Constructive**: putting ideas into our own words and making connections.
+**Interactive**: building on and challenging each other's thinking.
+
+Sometimes the value of making notes is less in having the notes and more in the thinking that goes into making them.
+
+#### creating your own book index
+
+In the book the gifts of imperfection, Brené Brown introduces a lovely practice of *creating an alternative index for the books she reads*, using categories that are personally meaningful to her.
+
+As you read, you add page numbers under categories of your own choosing, adding new ones as you go.
+
+Some examples of categories Brené uses herself include:
+- Beautiful language
+- I had no idea!
+- Things I don't understand yet
+- Things to discuss over family dinner
+- Ideas for organizational change
+- Quotes worth remembering
+- More books to read
+- Research rabbit holes to go down
+- Things that hit a little too close to home and that I'll need to come back to later
+
+Part of the value of doing this is that it encourages you to pause and consider _why_ something caught your attention, how it relates to your own experiences and where else it might be useful.
+
+> [!EXAMPLE] _[Brené Brown – The Integration Index](https://brenebrown.com/integration-index/)_
+
+Two people reading the same book could end up with entirely different indexes.
+
+Bringing those people together to discuss what they found interesting might reveal things that neither would have discovered independently.
+
+Similarly, trying to explain something to someone else can reveal gaps in our own understanding.
+
+##### Sharing knowledge can itself be a powerful way of learning
+When designing for learning within organizations, it's worth considering how much room people have to make sense of information together, challenge each other's interpretations and put their discoveries into practice.
 
 #### organizing to execute vs organizing to learn
-(from amy edmondson: teaming)
 
-| Management Approach         | Organizing to Execute                                                             | Organizing to Learn                  |
-| --------------------------- | --------------------------------------------------------------------------------- | ------------------------------------ |
-| Hiring                      | Conformers, rule followers.                                                       | Problem solvers, experimenters.      |
-| Training                    | Learning before doing.                                                            | Learning from doing.                 |
-| Measuring performance       | Did YOU do it right?                                                              | Did WE learn?                        |
-| Structuring work            | Separate expertise.                                                               | Integrate expertise.                 |
-| Employee discretion allowed | Choose among options.                                                             | Experiment through trial and error.  |
-| Empowerment means           | Employees can deviate from the script if special circumstances make it necessary. | There is no script. Improvise!       |
-| Process goal                | Drive out variance.                                                               | Use variance to analyze and improve. |
-| Watercooler conversation    | About the weather                                                                 | About the work                       |
-| Business goal               | Make money now.                                                                   | Make money later.                    |
-| Works when                  | Path forward is clear.                                                            | *Path forward is not clear.*         |
-quote sources:
-The black Swan, nassim taleb
-brene brown, dare to lead
-ed catmull, creativity inc
+When we already know how to achieve a particular outcome, it makes sense to organize work around consistency, efficiency and the reduction of errors.
+
+When we're still figuring out how to achieve it, the same practices can get in the way of discovering better approaches.
+
+Amy Edmondson describes this distinction in *Teaming*:
+
+| Management approach | Organizing to execute | Organizing to learn |
+|---|---|---|
+| Hiring | Conformers, rule followers. | Problem solvers, experimenters. |
+| Training | Learning before doing. | Learning from doing. |
+| Measuring performance | Did YOU do it right? | Did WE learn? |
+| Structuring work | Separate expertise. | Integrate expertise. |
+| Employee discretion allowed | Choose among options. | Experiment through trial and error. |
+| Empowerment means | Employees can deviate from the script if special circumstances make it necessary. | There is no script. Improvise! |
+| Process goal | Drive out variance. | Use variance to analyze and improve. |
+| Watercooler conversation | About the weather. | About the work. |
+| Business goal | Make money now. | Make money later. |
+| Works when | Path forward is clear. | *Path forward is not clear.* |
+
+Most organizations need both approaches, often within the same team or project.
+
+*Game development, for example, is inherently complex work where the path forward is rarely clear*. Even with a well-defined vision, much of what makes a game enjoyable can only be discovered through iteration and playtesting.
+
+> The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity.
+
+Some aspects of development, such as build and deployment processes, benefit considerably from standardization and predictability. Much of the work involved, however, consists of figuring out how to automate routine tasks, which can itself be a highly exploratory undertaking.
+
+**Creating predictability can be highly unpredictable work.**
+
+An organization can encourage curiosity, experimentation and continuous learning while inadvertently structuring work, allocating time and measuring performance in ways that discourage all three.
+
+For example, if teams are evaluated primarily on their ability to deliver what they originally planned, discovering that something else would be more valuable can become a liability.
+
+*When exploratory work is managed as though the answers are already known, people may become better at demonstrating progress than at discovering whether they're heading in the right direction.*
+
+> What do our current measures of performance encourage people to learn, and what might they discourage people from discovering?
+
+
+Quote sources:
+
+- *The Black Swan*, Nassim Nicholas Taleb
+- *Dare to Lead*, Brené Brown
+- *Creativity, Inc.*, Ed Catmull
 
 ---
 
@@ -1183,8 +1252,6 @@ reid hoffman, masters of scale
 
 > ?The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
-
-
 In complex environments, we don't know in advance what information or expertise will turn out to be useful.
 
 An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know, and act on what it learns.
@@ -1192,6 +1259,16 @@ An organization's ability to adapt depends on how quickly it can notice changes,
 Designing for information flow can improve the speed and quality of decisions, enable innovation through unexpected connections, and help learnings accumulate organizational knowledge.
 
 The challenge is to enable information to travel across organizational boundaries without overwhelming our limited attention.
+
+#### efficiency vs adaptability
+
+When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
+
+> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
+
+Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [a learning mindset](#a-learning-mindset))
+
+Efficiency in terms of reducing unnecessary friction, can create more room for learning and experimentation. However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
 
 #### a team of teams
 
@@ -1206,16 +1283,6 @@ Rather than expecting a small number of people to integrate all the knowledge an
 An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
 
 > The most effective teams are those that can rapidly adapt to the ever-changing environment.
-
-#### efficiency vs adaptability
-
-When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
-
-> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
-
-Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [a learning mindset](#a-learning-mindset))
-
-Efficiency in terms of reducing unnecessary friction, can create more room for learning and experimentation. However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
 
 #### shared consciousness: autonomy requires context
 
@@ -1246,8 +1313,8 @@ See also: [distributed decision-making](#distributed-decision-making) & [logging
 
 <img src="pasted%20images/Pasted%20image%2020260627140901.png" alt="Pasted image 20260627140901.png" width="528">
 
-> [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
-
+> [!TIP] stanley mcchrystal - a team of teams: new rules of engagement in a complex world
+> [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 
 #### barriers to information flow
 
@@ -1311,12 +1378,39 @@ How discussions are facilitated, and how safe people feel contributing unfamilia
 
 &source: [Twenty-five years of hidden profiles in group decision making: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/21896790/)
 
-<img src="pasted%20images/Pasted%20image%2020260910163235.png" alt="Pasted image 20260910163235.png" width="472">
+<img src="pasted%20images/shared-information.svg" alt="shared-information.svg" width="472">
 
 The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
 
 > [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
+#### attention is a limited resource
+
+> A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
+
+When evaluating a communication process or information system, it's worth considering its collective attentional cost.
+
+A reporting process might save one person's time while requiring twenty others to spend time compiling information.
+
+> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
+
+**Attention is also about what we choose to ignore.**  
+Being selective about information becomes increasingly important as its abundance grows.
+
+**Making information accessible doesn't mean demanding everyone's attention.**  
+We can increase the amount of information available to people while reducing the demands on their attention.
+
+This requires distinguishing between information that may be useful to someone, information that someone needs to know, and information that requires someone to act.
+
+> No matter how quickly computers can process information, human attention remains a limiting factor.
+
+Rather than everyone independently navigating the same abundance of information, we can build on each other's discoveries, recommendations and connections between ideas.
+
+The attention one person invests in exploring and making sense of information can benefit many others.
+
+> [!TIP] Chris Hayes — The Sirens' Call: How Attention Became the World's Most Endangered Resource
+> 
+> _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
 
 #### the UX of information sharing
 
@@ -1350,30 +1444,6 @@ Small inconveniences in sharing and finding information, multiplied across an or
 An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
 
 Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
-#### attention is a limited resource
-
-> Information is abundant, but attention is scarce.
-
-When evaluating a communication process or information system, it's worth considering its collective attentional cost.
-
-A reporting process might save one person's time while requiring twenty others to spend time compiling information.
-
-> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
-
-**Attention is also about what we choose to ignore.**  
-Being selective about information becomes increasingly important as its abundance grows.
-
-**Making information accessible doesn't mean demanding everyone's attention.**  
-We can increase the amount of information available to people while reducing the demands on their attention.
-
-This requires distinguishing between information that may be useful to someone, information that someone needs to know, and information that requires someone to act.
-
-> No matter how quickly computers can process information, human attention remains a limiting factor.
-
-Rather than everyone independently navigating the same abundance of information, we can build on each other's discoveries, recommendations and connections between ideas.
-
-The attention one person invests in exploring and making sense of information can benefit many others.
-
 #### shared attention shapes culture
 
 > One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
@@ -1423,10 +1493,7 @@ Making it easy to keep information current and distinguish established guidance 
 Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
 
 ###### links & resources
-> [!TIP] stanley mcchrystal - a team of teams: New Rules of Engagement in a Complex World
-> [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
-
-> [!TIP] chris hayes - a sirens' call: How Attention Became the World's Most Endangered Resource
+> [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
 > [!TIP] Amy Edmondson - Teaming
 
@@ -1477,11 +1544,11 @@ amy edmondson, teaming
 
 ### cross team connectors
 
+> ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
+
 In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
 
 People differ in how they explore problems and make connections. Some approach problems through associations rather than linear sequences, following threads across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
-
-> ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
 #### what connectors make possible
 
 Connectors help turn distributed knowledge into collective intelligence by:
@@ -1569,6 +1636,8 @@ Sometimes the most valuable thing a connector can do is create a connection that
 
 ### developer user experience
 
+> ?The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
+
 Most of us understand the value of UX in the products we build. An often overlooked opportunity is to apply that same knowledge to the systems through which we build them: our tools, processes, and ways of working.
 #### the accumulating cost of friction
 
@@ -1598,6 +1667,8 @@ The same questions we ask about a user interface apply here: Is it clear what to
 | Consistency                    | Predictable expectations across teams         |
 
 #### UX as an organizational capability
+
+> The environment must be built by the people who live in it. (christopher alexander, the timeless way of building)
 
 Organizations may already possess considerable expertise in how people process information, learn, make decisions, and interact with systems, without necessarily making use of it when designing their own working environments.
 
@@ -1663,7 +1734,15 @@ If this work is something we only do when we have spare time, a sufficiently bus
 
 As friction accumulates, it consumes the very time and attention needed to address it, gradually reducing the organization's capacity to improve and adapt.
 
+#### the firefighting trap
 
+When everyone's time is fully allocated, even small unexpected problems can create delays elsewhere in the organization.
+
+As more time is spent firefighting, less time remains to address the underlying causes. Preventative work starts to look like a luxury, and successful prevention is often invisible: nobody notices the problem that didn't happen.
+
+Spare capacity allows people not only to respond to emerging problems, but to prevent them from recurring and improve how work is done.
+
+*An organization can become less effective precisely because it's trying to use everyone's time as efficiently as possible.*
 
 #### a culture of busyness
 
@@ -1677,9 +1756,10 @@ When designing tools and ways of working, it's worth asking whether we're reduci
 
 > [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
 
+An organization that allocates all of its capacity to executing its current plans leaves very little capacity for discovering how those plans could be improved.
 
 #### the cost of interrupted work
-_Spending 50% on one project and 50% on another does not necessarily add up to 100%._
+_Spending 50% on one project and 50% on another does not add up to 100%._
 
 When allocating people's time across projects, it's easy to account for the hours without accounting for the cognitive cost of switching between them.
 
@@ -1692,6 +1772,7 @@ The way we allocate people's time affects how effectively they can use it.
 > [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
 
 Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
+
 #### designing for different kinds of minds
 
 Just as there is no single user, there is no single developer.
@@ -1735,18 +1816,18 @@ the venture mindset
 
 ### understanding the problem
 
-> To make things hard is easy. To make things easy is hard.
+> ?It is easy to make things hard. It is hard to make things easy. (Alphonse Chapanis, a pioneer of human factors and ergonomics)
 
 In complex work, different people may experience different parts of the same problem, and have quite different ideas about what needs solving.
 
 Before trying to agree on a solution, it can be useful to explore whether we even have a shared understanding of the problem.
 
 > story
-> The better we understand the problem we're solving, the simpler the solution usually becomes.
+> In my experience, the better we understand the problem we're solving, the simpler the solution often becomes.
 > 
-> Jumping the gun and implementing a complicated solution can often be quite appealing, especially when the simpler answer isn't as interesting from a technical perspective.
+> Jumping the gun to implement a complicated solution can be appealing, especially when the simple answer isn't as interesting from a technical perspective.
 > 
-> The fastest way to unlearn this is to end up in maintenance hell supporting those complicated systems yourself.
+> The fastest way to unlearn this is to end up in maintenance hell supporting an overengineered system yourself.
 
 Here are some tools that can help make our different perspectives, assumptions and observations visible.
 
@@ -1782,7 +1863,7 @@ A way to explore what lies beneath an observable problem by repeatedly asking wh
 > [!EXAMPLE] [5 Whys](https://en.wikipedia.org/wiki/Five_whys)
 
 > story
-> In my experience, when going well beyond 5x whys, you eventually arrive at either "nobody knows anything" or "capitalism", which aren't very actionable. The point is to get somewhere that we can meaningfully change.
+> Maybe the reason there are just 5 whys and not more, is at some point you usually arrive at either "nobody knows anything" or "capitalism", which aren't very actionable. The point is to get somewhere that we can meaningfully change.
 
 **Systems mapping**  
 Making relationships, dependencies and feedback loops visible. Useful when addressing a problem in one part of a system may create unintended consequences elsewhere.  
@@ -2046,7 +2127,7 @@ Advice must be taken seriously, but it's only advice. Advice does not give someo
 
 ### logging decisions
 
-> Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
+> ?Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
 #### why to keep a log
 - Constraints that shaped a decision get lost over time. A good log captures what was decided, who decided, when, and why.
 - Improves problem solving, learning from mistakes, and future decisions
@@ -2274,7 +2355,7 @@ _Not a complete list, but a map of what matters to us as human beings._
 
 ### emergent facilitation
 
-> change begins in a shift in narrative (peter block, community: the structure of belonging)
+> ?Change begins in a shift in narrative. (peter block, community: the structure of belonging)
 
 Emergent facilitation is about helping a group discover its own direction, rather than guiding it towards a predetermined answer, letting solutions emerge organically.
 #### helping groups discover their own answers
@@ -2840,23 +2921,33 @@ Someone who has spent years in a hierarchical organization may instinctively see
 
 Rather than expecting people to simply behave differently, we may need to give them opportunities to experience, understand, and practise different ways of working.
 
-#### accountability without blame
+#### the cost of understanding
 
-Rather than holding people accountable for outcomes that may not have been entirely within their control, we can ask them to explain their reasoning, decisions, and actions. This requires both a willingness to give an honest account and a willingness to receive it with an open mind.
+> It is difficult to get a man to understand something, when his salary depends upon his not understanding it. (upton sinclair, .)
 
-If honesty is punished, people learn to construct defensible accounts of what happened rather than truthful ones.
+Sometimes understanding something comes at a cost.
 
-Blame tends to end the inquiry once we've found someone to hold responsible. Accountability should help us understand what happened, repair the harm, and identify what needs to change and who is in a position to change it.
+Acknowledging a problem may threaten not only our professional interests, but also relationships, our sense of belonging, or our understanding of an institution we depend on.
 
-> [!EXAMPLE] [accountability (psychsafety.org)](https://psychsafety.com/accountability/)
+Jennifer Freyd's research explores how remaining unaware of harmful experiences can serve a protective function when recognizing it might threaten a relationship we rely on.
 
-> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+This doesn't necessarily happen consciously. What we need to be true can influence what we're able to see.
 
-A leader may be under considerable pressure themselves, making their decisions understandable while still causing harm to others.
+When someone struggles to acknowledge a problem, it's worth considering not only what information they might be missing, but what accepting that information might mean for them.
 
+#### questioning our own understanding
 
+Rather than starting with what's wrong with someone, it can be useful to ask:
+- What might they be up against that I can't see?
+- What have their experiences taught them to expect?
+- What makes doing the right thing difficult?
+- How might I or the organization have contributed to these circumstances?
+- What might my own circumstances make difficult for me to see?
+- What might accepting a different interpretation mean for me?
 
-Being responsible for improving an outcome is different from being in control of it. Before holding someone accountable for an outcome, it's worth examining how much influence they actually had over it, and who else shaped the conditions that produced it.
+Understanding the circumstances helps distinguish between what needs to change in someone's behaviour and what needs to change in the environment around them.
+
+If we misdiagnose a problem of circumstances as a problem of character, we may end up putting pressure on someone to overcome the very obstacles we could be helping to remove.
 
 #### treating systemic problems as individual failures
 
@@ -2870,20 +2961,25 @@ If we repeatedly encounter similar problems with different people, it's worth qu
 
 Misdiagnosing systemic problems as individual failures can lead us to invest in coaching, performance management, or replacing people, while leaving the underlying problem intact.
 
-#### what would make this behaviour make sense?
 
-Rather than starting with what's wrong with someone, it can be useful to ask:
 
-- What might they be up against that I can't see?
-- What information or resources do they have available?
-- What have their current and previous environments taught them to expect?
-- What makes doing the right thing difficult?
-- What would I need if I were in their position?
-- How might I or the organization have contributed to these circumstances?
+#### accountability without blame
 
-Understanding the circumstances helps distinguish between what needs to change in someone's behaviour and what needs to change in the environment around them.
+Being responsible for improving an outcome is different from being in control of it. Rather than judging people solely by outcomes, we can ask them to explain their reasoning, decisions and actions.
 
-If we misdiagnose a problem of circumstances as a problem of character, we may end up putting pressure on someone to overcome the very obstacles we could be helping to remove.
+If honesty is punished, people learn to construct defensible accounts of what happened rather than truthful ones.
+
+Blame tends to end the inquiry once we've found someone to hold responsible. Accountability should help us understand what happened, repair the harm, and identify what needs to change and who is in a position to change it.
+
+*A leader may also be under considerable pressure themselves, and sometimes there are no easy answers.* A decision may be understandable given the circumstances while still causing harm to others.
+
+Understanding the circumstances doesn't mean accepting harmful behaviour, or that changing the circumstances will always be enough.
+
+
+> [!EXAMPLE] [accountability (psychsafety.org)](https://psychsafety.com/accountability/)
+
+> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+
 
 #### current performance isn't the same as potential
 
@@ -3020,25 +3116,46 @@ Mihaly Csikszentmihaly - Flow: The Psychology of Optimal Experience
 
 ## other things
 
-<!-- learnings/some pitfalls.md -->
+<!-- learnings/the hidden cost of complexity.md -->
 
-### some pitfalls
+### the hidden cost of complexity
 
-#### the vision getting blurry
-Even the most crystal clear projects can get muddled over time, to the point where nobody remembers the original point anymore. Simply following a vision is also different than actually understanding it. 
+Many problems emerge gradually, through a series of decisions that made perfect sense at the time.
 
-When things become unclear, there may be pressure to keep running without knowing whether you’re running in the right direction, but it's worth pausing an figuring out where to go.
+Hiring more people to speed up development, introducing metrics to improve performance, adding processes to prevent mistakes, or expanding the scope of a promising project.
+
+Some problems are also considerably easier to prevent than to recognize and address once they've become part of the way we work.
+
+The benefits of these decisions are often immediate, visible and concentrated in one place, while their cumulative costs may be delayed, difficult to measure and distributed across many others.
+
+#### losing sight of the original purpose
+Even the clearest vision can become blurry over time. People join, circumstances change, decisions accumulate, and the reasoning behind earlier choices gradually disappears.
+
+We may become increasingly proficient at executing a plan while becoming less certain about what the plan was originally supposed to achieve.
+
+Understanding a vision also gives people the ability to recognize when following the original plan no longer serves it.
 
 #### scope creep
+Very few projects become unnecessarily complicated through a single obviously unreasonable decision.
 
+Each individual addition may be useful, relatively inexpensive and easy to justify. Their combined effect can be considerably harder to anticipate.
+
+Adding a feature can introduce new interactions with existing systems, additional testing requirements, balancing considerations, onboarding complexity and ongoing maintenance.
+
+The cost of a feature includes everything that becomes more difficult because it exists.
 
 #### lines of communication
-Workflows that may be fine for a small team don't necessarily scale for a larger team. Growing a team too fast can slow everything down, and also reduces psychological safety.
+> The typical response to slow progress is to add more and more people to the teams.
 
-> Adding more people to a team increases the communication overhead ~~exponentially~~ quadratically
+But if people are waiting for decisions, struggling with unclear priorities, working around broken tools or spending much of their time coordinating dependencies, adding more people may amplify the very problems slowing them down.
+
+The number of potential communication channels increases quadratically with team size.
 
 ![Pasted image 20260627135045.png](pasted%20images/Pasted%20image%2020260627135045.png)
 
+Hiring also requires some of the capacity we're trying to increase. Existing team members need time to recruit, onboard, share context and establish new working relationships.
+
+Workflows that may be fine for a small team also don't necessarily scale for a larger team. Growing a team too fast can slow everything down, (and can also reduce psychological safety).
 
 > [!EXAMPLE] article: [lines of communication and team size - applying brooks law](https://www.liminalarc.co/2018/02/lines-of-communication-team-size-applying-brooks-law/)
 > 
@@ -3046,6 +3163,64 @@ Workflows that may be fine for a small team don't necessarily scale for a larger
 
 > [!EXAMPLE] article: [dunbar's number, psychological safety and team size](https://psychsafety.com/psychological-safety-82-dunbars-number-and-team-size/)
 
+#### Culture transfer rate
+> ?So goes the leader, so goes the culture. So goes the culture, so goes the company. (simon sinek, .)
+
+Much of what makes a team work well exists in shared experiences, relationships, unwritten agreements and habits developed over time.
+
+When an organization grows, new people bring with them ways of working that made sense in their previous environments. Existing employees have less time to demonstrate, explain and reinforce the practices that made the organization successful in the first place.
+
+> People will generally just work in the way they have previously done, simply because that's what they know. 
+
+Some ways of working may also have depended on conditions that no longer exist, such as everyone knowing each other or being able to participate in the same conversations.
+
+Preserving a culture through growth requires understanding which conditions made it possible, which practices are worth retaining and which need to evolve.
+
+Growth can also change the behaviour of existing employees. People who previously had time to mentor others, maintain relationships across teams and improve shared ways of working may find themselves increasingly occupied with coordination and onboarding.
+
+The organization may gradually lose the very behaviours it hopes new employees will adopt.
+
+#### changing the organizational blueprint
+
+In _Originals_, Adam Grant describes research into nearly 200 Silicon Valley technology startups, exploring how founders' assumptions about whom to hire, what motivates people and how work should be coordinated influenced the long-term development of their companies.
+
+Companies founded around strong emotional commitment and shared values were particularly successful in their early stages. As they grew, however, some of the characteristics that contributed to their initial success became potential obstacles to adaptability.
+
+Changing the fundamental relationship between an organization and its employees also came at a considerable cost. The researchers found that companies that departed from their founders' original employment model experienced higher employee turnover and a greater risk of failure.
+
+> Overall, changing the blueprint had a more negative impact than replacing the founder. (adam grant, originals)
+
+Interestingly, the negative effects of changing the organizational blueprint were most pronounced in companies originally built around commitment.
+
+People may have joined an organization precisely because of the characteristics it is now trying to change.
+
+> A new blueprint boosted turnover by more than 25 percent. Many employees who used to feel part of the team decided it was time to leave for greener pastures.
+
+_The challenge is figuring out how to evolve the organization without accidentally dismantling what made it worth joining in the first place._
+
+#### Solving problems by adding processes
+
+When something goes wrong, introducing a new approval step, checklist, meeting or reporting requirement can be a perfectly reasonable response.
+
+Each additional requirement may take only a few minutes. Over time, however, these requirements accumulate, often without anyone having visibility into their combined cost.
+
+The people introducing a process may experience its benefits directly, while the cost of following it is distributed across hundreds of people.
+
+Processes can also outlive the problems they were originally introduced to solve.
+
+Introducing a process usually requires identifying a problem and proposing a solution. Removing one may require challenging an established way of working, finding out who owns it and accepting responsibility for what happens without it.
+
+This makes it considerably easier for processes to accumulate than to disappear.
+
+##### finding the canary in the coal mine
+
+In _Originals_, Adam Grant describes how Google's People Operations team established a group of employees known as the Canaries. Selected for their diverse perspectives and willingness to speak their minds, they were consulted about proposed policy changes to help identify potential problems before implementation.
+
+Consulting a large number of people doesn't necessarily mean we've encountered a broad range of perspectives.
+
+People who are particularly sensitive to inefficiencies, inconsistencies or unintended consequences may be valuable contributors to the design of organizational processes, even when their observations are uncomfortable to hear.
+
+_The people most likely to object to a change may also be the people best positioned to help us improve it._
 #### "what isn't measured won't be done"
 
 > Goodhart's law: when a measure becomes a target, it can cease to be a good measure.
@@ -3056,35 +3231,85 @@ For example, user satisfaction can help us identify problems with a product. But
 
 Before using a metric to evaluate someone, we should understand what influences it, what it leaves out, and what behaviours rewarding it might encourage.
 
+When people are evaluated against a particular measure, they have an incentive to improve the measure. Whether this also improves the underlying outcome depends on how closely the two are connected.
+
+Measuring teams by their ability to deliver planned features may discourage them from discovering that some of those features aren't worth building.
+
+Measuring individuals by their visible output may discourage them from spending time helping others become more effective.
+
 Metrics are useful starting points for inquiry, but poor substitutes for understanding.
 
+#### leaving agreements implicit
+When everyone is aligned, it can feel unnecessary or even uncomfortable to discuss what happens when we disagree.
 
-#### missing structural guardrails / leaving agreements implicit
-These agreements are generally much easier to make _before_ they are actually needed. It may feel comfortable in the moment to avoid an awkward discussion, but it can be 100x more uncomfortable later down the road. 
+Agreements are generally much easier to make _before_ they're actually needed. Once someone has something to lose, you're negotiating instead of designing.
 
-Things like commitment level, IP ownership, exit expectations etc are cheap to talk about while everyone is aligned and nothing is at stake. Once it is needed, someone has something to lose, and you are negotiating instead of designing.
+This applies to things like commitment levels, IP ownership and exit expectations when founding a company, but also to everyday organizational questions.
+
+- Who makes the final decision when we can't agree?
+- What happens when two teams have conflicting priorities?
+- How do we raise concerns about someone with more authority?
+- Who is responsible for resolving problems that fall between teams?
+- Under what circumstances can an earlier decision be challenged?
 
 > [!TIP] Kim Nordström - Up Down Up (many useful tips for awkward conversation topics, including before founding a company)
 
 > [!TIP] Eric Ries - Incorruptible (practical things aimed more at established companies, good thoughts on why the timing matters)
 
+#### when principles collide
 
+An organization can have a clearly articulated set of values, and widespread agreement about their importance, while still having considerable disagreement about how to act.
+
+- What happens when autonomy conflicts with alignment?
+- When speed conflicts with quality?
+- When transparency conflicts with confidentiality?
+- When individual accountability conflicts with collective ownership?
+- When creative ambition conflicts with financial sustainability?
+
+The situations in which we most need our values to guide us are often precisely those in which several of them point in different directions.
+
+Without a shared understanding of how to navigate these trade-offs, people can make entirely different decisions while believing they're acting in accordance with the same organizational values.
+
+_What happens when two of our values are in conflict may tell us more about our culture than the values themselves._
+
+#### the cost of the ideas we never pursue
+
+When we invest in an unsuccessful idea, the cost is usually fairly visible. We know how much time, money and effort went into it.
+
+When we reject a promising idea, we may never discover what it could have become.
+
+This creates an asymmetry in how we evaluate the quality of our decisions. We have considerably more information about the mistakes we made by doing something than the mistakes we made by deciding against it.
+
+Over time, an organization may become increasingly effective at avoiding visible failures while becoming less effective at recognizing opportunities.
+
+_How would we know if we had become too good at saying no?_
 
 #### "This ship can never sink."
-> The state of mind one possesses when one becomes so successful, he/she disregards the inefficiencies and lost opportunities.
+
+> Success can be dangerous. It has a tendency to shut our eyes to opportunity and cover our ears to the ideas of others.
+
+Success provides us with convincing evidence that at least some of what we're doing works. It tells us considerably less about which parts are responsible for that success, what we might have achieved differently, or whether the same approach will continue to work.
+
+As organizations become successful, existing ways of working can become intertwined with their identity.
+
+Questioning a practice may begin to feel like questioning the very values that made the organization successful.
+
+There is also less immediate pressure to address inefficiencies, missed opportunities and emerging problems when the overall results remain good.
+
 
 > [!EXAMPLE] podcast episode: [worklife with adam grant: the creative power of misfits](https://www.ted.com/talks/worklife_with_adam_grant_the_creative_power_of_misfits)
 
 > [!EXAMPLE] article: [The fat cat syndrome prevents innovation and opens the door for disruption](https://medium.com/@arnoldbeekes/the-fat-cat-syndrome-prevents-innovation-and-opens-the-door-for-disruption-9a37643d38a4)
 
-#### throwing people at the problem
-> The typical response to slow progress is to add more and more people to the teams.
+When evaluating a proposed change, we tend to examine the risks associated with making it. The risks associated with continuing as we are may receive considerably less scrutiny.
 
-> We often think we can hire better and faster than we actually can. You need to create clear principles and Ways of Working around recruitment and hiring, and more importantly, constantly work with the teams so they don’t aim to “solve problems by throwing more people on them”.
-#### Culture transfer rate
-> People will generally just work in the way they have previously done, simply because that's what they know. 
+One way to explore these risks is to imagine ourselves in the position of a competitor.
 
-Learning and unlearning engrained habits takes time.
+- Which of our weaknesses would we take advantage of?
+- Which opportunities would we pursue that we're currently overlooking?
+- What would we do differently if we were starting the company today?
+
+_Some of the most difficult problems to recognize are the ones we can afford to live with._
 
 quote sources:
 kim nordström - up down up

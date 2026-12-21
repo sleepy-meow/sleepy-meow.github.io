@@ -9,7 +9,7 @@ But even seemingly minor inefficiencies add up, a lot. One person wasting 10 min
 
 And that's without accounting for the additional costs of interrupted focus, cognitive load, or frustration.
 
-A common response to slow progress is to hire more people, which in turn introduces additional communication and coordination overhead. This can create a self-reinforcing cycle where increasing production capacity also increases the friction that limits it.
+A common response to slow progress is to hire more people, which can introduce [[the hidden cost of complexity#lines of communication|additional coordination costs]], potentially amplifying the very friction that's slowing development down.
 
 _Optimizing how work gets done allows us to increase development capacity without necessarily increasing the size or complexity of the organization._
 # ways of working have a user experience

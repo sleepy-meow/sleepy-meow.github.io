@@ -1,3 +1,5 @@
+> ?There was, on the whole, an astounding absence of serious antagonisms, considering the conditions under which they were attempting to exist. Possibly it was because they were in a state of almost perpetual minor friction. (alfred lansing, endurance)
+
 Avoiding conflict can feel comfortable in the moment. Sometimes we call this being kind. Sometimes we're afraid of damaging the relationship, looking difficult, or making things worse.
 
 The concern doesn't go away, though; it just changes form. Other people may read our silence as agreement, while frustration builds around something they haven't had a chance to understand or address. 

@@ -2,7 +2,7 @@ An explanation can make perfect sense to us and still be missing something impor
 
 # assumptions
 
-> Assumptions is the mother of all fuckups.
+> ?Assumptions is the mother of all fuckups.
 > (a principle, from Paradox Interactive)
 
 We need assumptions to make progress. The problem isn't making them, but forgetting that we've made them and beginning to treat them as facts.
@@ -92,6 +92,7 @@ Even when asking it to make the strongest case against our conclusions, it's har
 > It's absolutely not comfortable, but being able to truly listen, even for a while, to someone who strongly disagrees on things, has been the best way to see the same underlying human needs in all of us.
 
 > How do I find the smartest people who disagree with me?
+
 
 
 

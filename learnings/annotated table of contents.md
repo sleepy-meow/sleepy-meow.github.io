@@ -52,6 +52,10 @@ Useful things to check before giving someone feedback.
 
 Some thoughts on what actually makes feedback useful, and all the other things we sometimes call feedback.
 
+**helping people grow**
+
+How do you tell someone they're not ready for a promotion yet, explain what you mean by “soft skills” and help them see how far they've come?
+
 **feedback without ownership**
 
 What happens to information (and responsibility) when feedback travels through other people.

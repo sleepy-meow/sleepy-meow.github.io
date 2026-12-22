@@ -1,9 +1,9 @@
+> ?Assumptions is the mother of all fuckups.
+> (a principle, from Paradox Interactive)
+
 An explanation can make perfect sense to us and still be missing something important. Questioning our thinking means asking: What am I assuming? What else could explain this? What would make me change my mind?
 
 # assumptions
-
-> ?Assumptions is the mother of all fuckups.
-> (a principle, from Paradox Interactive)
 
 We need assumptions to make progress. The problem isn't making them, but forgetting that we've made them and beginning to treat them as facts.
 

@@ -227,6 +227,9 @@ def find_note_index():
             # the page index match - title_from() would turn "decision-making"
             # into "decision making" and the link would never resolve.
             name = fn[:-3]
+            # Prefer the site copy over a draft with the same title.
+            if notes.get(name.lower(), {}).get("path", "").startswith("learnings/"):
+                continue
             notes[name.lower()] = {
                 "name": name,
                 "path": rel,

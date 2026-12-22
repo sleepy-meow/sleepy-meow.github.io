@@ -1,81 +1,70 @@
-A learning mindset reframes *"did you do it right?"* to *"what did we learn?"*
+A learning mindset reframes _“Did you do it right?”_ to _“What did we learn?”_
 
-Learning is essential in complex work, simply because we are generally pretty bad at predicting things.
-
-> ?..we are not easily able to conceive of future inventions. If we were, they would have already been invented.
+Many of the things we ask people to accomplish require knowledge they don't yet have. Sometimes that knowledge doesn't exist anywhere in the organization. Occasionally, it doesn't exist anywhere at all.
 
 We rarely know every step in advance, and even the goal can change as we discover more about the problem we're trying to solve.
+
+> ?We are not easily able to conceive of future inventions. If we were, they would have already been invented. (Nassim Nicholas Taleb, The Black Swan)
 
 In these circumstances, our ability to make progress depends in part on how quickly we can recognize mistaken assumptions, discover new possibilities and adapt our approach.
 
 **Learning is part of the work itself.**
+# creating opportunities for curiosity
 
-> What makes Pixar special is that we will acknowledge we will always have problems, many of them hidden from our view.
-
-# the curiosity gap
-
-> *"In the absence of data we will always make up stories – it’s how our brains function."*
+> In the absence of data we will always make up stories – it’s how our brains function. (brene brown, dare to lead)
 
 Curiosity arises when we notice a gap between what we know and what we want to understand. A good question can make that gap visible.
 
-Interestingly, we need some knowledge of a subject before we can become curious about it. *We can't wonder about something we're entirely unaware of.*
+Interestingly, we need some knowledge of a subject before we can become curious about it. _We can't wonder about something we're entirely unaware of._
 
-This is one reason why exposure to other people's work, problems and discoveries can be so valuable. It can spark questions we wouldn't otherwise have thought to ask.
+This has implications for how we organize work.
 
-Curiosity also requires courage and humility. It involves admitting what we don't know, questioning what we think we know, and being open to discoveries that may make us uncomfortable.
+When people's exposure is largely limited to their immediate responsibilities, they have fewer opportunities to discover what they might be missing. Seeing how another team works, hearing about an unexpected result or encountering a different approach to a familiar problem can spark questions we wouldn't otherwise have thought to ask.
+
+**How we distribute information also influences what people become curious about.**
+
+&&Related: [[designing for information flow]], [[cross team connectors]]
 
 > [!EXAMPLE] [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
 
-# from information to understanding
+# learning through sharing
 
-How well something sticks depends in part on what we do with the information we encounter.
+Sometimes it's only when we try to explain something to someone else that we realise how little we understand it ourselves.
 
-The [ICAP framework](https://doi.org/10.1080/00461520.2014.965823) distinguishes between four modes of cognitive engagement:
+Sharing what we've learned can itself be a great way of learning. *(which i guess is what i'm doing right now by putting this page together)*
 
-**Passive**: reading or listening.
-**Active**: highlighting or copying passages.
-**Constructive**: putting ideas into our own words and making connections.
-**Interactive**: building on and challenging each other's thinking.
+Sometimes this happens before we've shared anything at all. Writing down how we solved a problem can reveal how much of our reasoning we've taken for granted. We may know what worked, yet struggle to explain why it worked or when we'd recommend doing the same thing again.
 
-Sometimes the value of making notes is less in having the notes and more in the thinking that goes into making them.
+> [!TIP]- A practical example: creating your own book index
+> In *The Gifts of Imperfection*, Brené Brown introduces a lovely practice of creating an alternative index for the books she reads, using categories that are personally meaningful to her.
+>
+> As you read, you add page numbers under categories of your own choosing, adding new ones as you go.
+>
+> Some examples of categories Brené uses herself include:
+> - Beautiful language
+> - I had no idea!
+> - Things I don't understand yet
+> - Things to discuss over family dinner
+> - Ideas for organizational change
+> - Quotes worth remembering
+> - More books to read
+> - Research rabbit holes to go down
+> - Things that hit a little too close to home and that I'll need to come back to later
+>
+> Part of the value of doing this is that it encourages you to pause and consider *why* something caught your attention, how it relates to your own experiences and where else it might be useful.
+>
+> [Brené Brown – The Integration Index](https://brenebrown.com/integration-index/)
 
-# creating your own book index
+Two people attending the same presentation may walk away with entirely different insights. Bringing them together to discuss what they found interesting might reveal things that neither would have discovered independently.
 
-In the book the gifts of imperfection, Brené Brown introduces a lovely practice of *creating an alternative index for the books she reads*, using categories that are personally meaningful to her.
+Whether people have time to explore unfamiliar ideas, question existing assumptions, experiment with alternatives and reflect on what they've learned depends considerably on how their work is organized.
 
-As you read, you add page numbers under categories of your own choosing, adding new ones as you go.
-
-Some examples of categories Brené uses herself include:
-- Beautiful language
-- I had no idea!
-- Things I don't understand yet
-- Things to discuss over family dinner
-- Ideas for organizational change
-- Quotes worth remembering
-- More books to read
-- Research rabbit holes to go down
-- Things that hit a little too close to home and that I'll need to come back to later
-
-Part of the value of doing this is that it encourages you to pause and consider _why_ something caught your attention, how it relates to your own experiences and where else it might be useful.
-
-> [!EXAMPLE] _[Brené Brown – The Integration Index](https://brenebrown.com/integration-index/)_
-
-Two people reading the same book could end up with entirely different indexes.
-
-Bringing those people together to discuss what they found interesting might reveal things that neither would have discovered independently.
-
-Similarly, trying to explain something to someone else can reveal gaps in our own understanding.
-
-## Sharing knowledge can itself be a powerful way of learning
-When designing for learning within organizations, it's worth considering how much room people have to make sense of information together, challenge each other's interpretations and put their discoveries into practice.
-
-# organizing to execute vs organizing to learn
-
+# creating the conditions for learning
 When we already know how to achieve a particular outcome, it makes sense to organize work around consistency, efficiency and the reduction of errors.
 
 When we're still figuring out how to achieve it, the same practices can get in the way of discovering better approaches.
 
-Amy Edmondson describes this distinction in *Teaming*:
+In _Teaming_, Amy Edmondson explores this distinction between _organizing to execute_ and _organizing to learn_.
 
 | Management approach | Organizing to execute | Organizing to learn |
 |---|---|---|
@@ -92,26 +81,42 @@ Amy Edmondson describes this distinction in *Teaming*:
 
 Most organizations need both approaches, often within the same team or project.
 
-*Game development, for example, is inherently complex work where the path forward is rarely clear*. Even with a well-defined vision, much of what makes a game enjoyable can only be discovered through iteration and playtesting.
+# different kinds of work
 
-> The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity.
+In _Teaming_, Amy Edmondson describes a spectrum of work based on how much is already known about how to achieve a desired outcome.
 
-Some aspects of development, such as build and deployment processes, benefit considerably from standardization and predictability. Much of the work involved, however, consists of figuring out how to automate routine tasks, which can itself be a highly exploratory undertaking.
+|Type of work|Characteristics|Examples|
+|---|---|---|
+|**Routine**|Established procedures produce predictable results.|Working on an assembly line, preparing fast food, processing invoices.|
+|**Complex**|Established practices provide a foundation for responding to unpredictable circumstances and interactions.|Coordinating emergency care, managing a global supply chain, operating a nuclear power plant.|
+|**Innovative**|Much of the knowledge needed to achieve the desired outcome has yet to be discovered.|Developing a new vehicle technology, discovering a new medical treatment, creating a movie.|
 
-**Creating predictability can be highly unpredictable work.**
+These distinctions apply to the nature of the work itself. A single organization, team or individual may engage in all three.
 
-An organization can encourage curiosity, experimentation and continuous learning while inadvertently structuring work, allocating time and measuring performance in ways that discourage all three.
+> ?The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity. (amy edmondson, teaming)
 
-For example, if teams are evaluated primarily on their ability to deliver what they originally planned, discovering that something else would be more valuable can become a liability.
+# creating predictability can be highly unpredictable work
+In game development, we continuously learn both about the game we're making and how best to make it.
 
-*When exploratory work is managed as though the answers are already known, people may become better at demonstrating progress than at discovering whether they're heading in the right direction.*
+Some aspects of development, such as building and deploying the game, benefit from being predictable and repeatable. Often, the goal is to automate as much of the routine work as possible.
 
-> What do our current measures of performance encourage people to learn, and what might they discourage people from discovering?
+Figuring out how to do so reliably can itself involve considerable experimentation, problem-solving and collaboration across disciplines.
 
-# footer
+As technology advances, teams grow and the needs of the game change, even well-established practices may need revisiting.
 
-Quote sources:
+> One of the things I've noticed working in technical art is how much exploratory work can go into making something appear remarkably simple and predictable to everyone else.
 
-- *The Black Swan*, Nassim Nicholas Taleb
-- *Dare to Lead*, Brené Brown
-- *Creativity, Inc.*, Ed Catmull
+Improving the predictability of individual activities also gives us more opportunities to explore the aspects of development that remain uncertain.
+
+# what happens when we learn something?
+
+An organization can invest considerably in research, experimentation and knowledge sharing. How much it benefits from those investments depends partly on what happens when people discover something that challenges existing plans or assumptions.
+
+Learning sometimes means discovering that a different problem is worth solving, that an existing practice has outlived its usefulness, or that something we've invested considerable effort in developing isn't having the intended effect.
+
+Acting on those discoveries can be difficult. People have made commitments, other teams have planned around them, and considerable work may already be underway.
+
+This makes it particularly important to recognize the value of discovering when something is worth reconsidering, alongside the ability to deliver what we originally planned.
+
+**Part of creating the conditions for learning is leaving room for what we learn to influence what we do next.**
+

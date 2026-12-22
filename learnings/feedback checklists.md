@@ -1,56 +1,72 @@
-*These checklists help you prepare to give feedback aimed at helping someone learn or improve*
+_What would I like the other person to be able to do differently after this conversation?_
 
-> [!EXAMPLE] how-to guide: [giving feedback with psychological safety ](https://psychsafety.com/giving-feedback-with-psychological-safety/)
+These questions can help you prepare for a feedback conversation, examine your own assumptions and consider what the other person might need from you.
 
-# choosing the right moment
-Ask if they want to have the conversation now or some other time
+# before the conversation
 
-# am I ready to give feedback?
-Engaged feedback checklist:
-```
-**I know that I’m ready to give feedback when …**
-1. I’m ready to sit next to you rather than across from you.
-2. I’m willing to put the problem in front of us rather than between us (or sliding it toward you).
-3. I’m ready to listen, ask questions, and accept that I may not fully understand the issue.
-4. I’m ready to acknowledge what you do well instead of picking apart your mistakes.
-5. I recognize your strengths and how you can use them to address your challenges.
-6. I can hold you accountable without shaming or blaming.
-7. I am open to owning my part.
-8. I can genuinely thank someone for their efforts rather than criticize them for their failings.
-9. I can talk about how resolving these challenges will lead to growth and opportunity.
-10. I can model the vulnerability and openness that I expect to see from you.
-11. I am aware of power dynamics, implicit bias, and stereotypes.
-```
-[source](https://brenebrown.com/resources/the-engaged-feedback-checklist/)
+| Focus | Ask yourself |
+|---|---|
+| **Intent** | What am I hoping this conversation will accomplish? Who will benefit from it? |
+| **Timing** | Am I raising this while the other person still has an opportunity to do something about it? |
+| **Expectations** | Have we previously agreed on what good looks like? |
+| **Evidence** | What have I personally observed? What have I heard from others? |
+| **Interpretation** | What assumptions am I making about their intentions, abilities or motivation? |
+| **Context** | What might I be unaware of that would change my understanding of the situation? |
+| **Ownership** | What might I have contributed to the situation? |
+| **Power** | How might my position influence their willingness to disagree with me? |
+| **Readiness** | Am I genuinely prepared to discover that I'm wrong? |
 
-# is my feedback actually useful?
+# during the conversation
 
-> [!tip] John Amaechi - the promises of giants (chapter 9)
+| Focus | Ask yourself |
+|---|---|
+| **Clarity** | Have I explained what happened and why it matters? |
+| **Curiosity** | Am I giving them a genuine opportunity to influence my understanding? |
+| **Specificity** | Am I describing something they can change? |
+| **Standards** | Am I presenting a personal preference as an objective requirement? |
+| **Impact** | Have I explained the consequences without assuming intent? |
+| **Understanding** | Have we established what each of us understood from the conversation? |
+| **Support** | What can I do to make improvement possible? |
 
-The effective feedback model:
-```
-**What is the feedback's intent?**  
-If you can't clearly articulate what behavior you're addressing, that's a sign the feedback is suspect and needs more thought.
+# how could I phrase it?
 
-**Is the feedback contextual?**  
-Have you identified the mitigating factors that may be driving the behavior? This is why it matters to know your people. Without a basic understanding of the personal or professional challenges they're facing, you can't know how those challenges are shaping their performance.
+Sometimes it's easier to recognise what makes feedback useful by comparing different ways of expressing the same concern.
 
-**Who is benefiting from the feedback?**  
-There should be an obvious answer here. Feedback should benefit the organization, yes - but in the moment of delivery, it must benefit the recipient. Character assassinations aren't feedback. Frustrated outbursts aren't feedback, because the beneficiary isn't the recipient. Before delivering feedback, be sure you can say - with a sound mind - that the recipient is the primary beneficiary, and that none of this is driven by your own needs.
+| Instead of | Consider |
+|---|---|
+| “You need to communicate better.” | “After Tuesday's meeting, we had three different understandings of the deadline. Can we explore what happened?” |
+| “You're not proactive enough.” | “I was hoping you'd flag dependencies before they became blockers. Have we talked about that expectation before?” |
+| “People are finding you difficult to work with.” | “There's something I noticed in our last planning meeting that I'd like to understand better.” |
+| “You're overcomplicating things.” | “Which problems are we trying to solve with this additional complexity?” |
+| “You need to take more ownership.” | “Are there decisions you're waiting for me to make that you'd prefer to make yourself?” |
+| “You should have asked for help.” | “Was there anything that made it difficult to ask for help earlier?” |
+| “You need to be more open to feedback.” | “What parts of my feedback don't make sense from your perspective?” |
+| “We've already discussed this.” | “What have we learned since we last discussed this?” |
+| “You're being defensive.” | “Is there something you feel I haven't understood about the situation?” |
 
-**Is the feedback useful now?**  
-When you observe a notable behavior, follow up promptly - but that doesn't always mean delivering feedback on the spot. Some tense moments need to cool first. Still, don't let the moment pass entirely. Feedback loses impact with time and the association between act and consequence weakens.
+# after the conversation
 
-**Is the feedback real?**  
-Do you have an accurate, comprehensive understanding of the behavior you're targeting? Or have you made an assumption, inferred intent, skipped the benefit of the doubt? You may not have the full picture in advance, but feedback should avoid supposition and conjecture as much as possible.
+| Focus | Ask yourself |
+|---|---|
+| **Shared understanding** | Do we agree on what needs to change, even if we disagree about what happened? |
+| **Action** | Does each of us know what we're going to do next? |
+| **Commitments** | Have I followed through on the support I offered? |
+| **Progress** | How will we recognise improvement? |
+| **Feedback loop** | Have I given them an opportunity to tell me how the conversation went for them? |
+| **Repair** | Is there anything I need to clarify, correct or apologise for? |
 
-**Is the feedback cruel?**  
-You're not obligated to make feedback feel good - critical feedback often doesn't. It can dent the ego and wound. But it should never be cruel, never delivered with harm as the intent. There's a difference between tough feedback that hurts but develops, and feedback meant to leave a permanent scar.
+_Would the way I handled this conversation make it easier or harder for this person to raise a concern with me in the future?_
 
-**Is the feedback shared?**  
-Would your assessment come as no surprise to others familiar with the situation? Or are you alone in it? An outside opinion is a valuable sanity check - and if others are directly affected, it may be worth consulting them too.
-```
+## further reading
 
-# other relevant topics
+These checklists draw on ideas explored throughout this collection, particularly [[clear is kind]], [[feedback without ownership]] and [[building psychological safety]].
 
-> [!EXAMPLE] [all feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)
+> [!EXAMPLE] [Giving feedback with psychological safety](https://psychsafety.com/giving-feedback-with-psychological-safety/)
+
+> [!EXAMPLE] [The Engaged Feedback Checklist](https://brenebrown.com/resources/the-engaged-feedback-checklist/) — Brené Brown
+
+> [!TIP] [The Promises of Giants](https://www.hachette.co.uk/titles/john-amaechi/the-promises-of-giants/9781529345902/), chapter 9 — John Amaechi
+
+> [!EXAMPLE] [12 Feedback Phrases Great Leaders Use](https://www.linkedin.com/feed/update/urn:li:activity:7540400639160246272/) — Amy Gibson
+
+> [!EXAMPLE] [All feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)

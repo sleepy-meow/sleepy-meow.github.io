@@ -61,12 +61,8 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
-## the other side of speaking up
-Feeling safe isn't just about being able to speak up ourselves, but also trusting that others will tell us when something is wrong.
+> [!TODO] link to the other side of speaking up
 
-This goes both ways, but greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
-
-Discovering that concerns have been accumulating without our knowledge can undermine that trust. Even when motivated by conflict avoidance rather than ill intent, silence can make the interpersonal consequences of our actions less predictable.
 %%
 A gap between stated values and everyday behaviour can also affect this. When people's lived experiences contradict those principles, it becomes harder to navigate what they can safely do or say.
 
@@ -154,8 +150,6 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 ![[Pasted image 20261203211720.png]]
 
-> [!TODO]-
-> add something about fear can get in the way of articulating the concern clearly especially when you don't have all the information, and how much the words we choose matter during a conversation to signal that you are safe here) (maybe link empathy misses)
 
 %%
 # psychological safety on a larger scale

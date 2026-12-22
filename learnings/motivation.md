@@ -121,6 +121,8 @@ This is another reason why [[designing for information flow]] matters. People ma
 
 Someone whose suggestions repeatedly go unanswered may gradually stop making them, without having stopped caring about the outcome.
 
+Related: [[helping people grow#making progress visible between promotions|making progress visible between promotions]]
+
 # commitment vs compliance
 
 Someone who understands and cares about the outcome may notice when a plan no longer serves its purpose, look for a better approach, or seek help from others.

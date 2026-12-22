@@ -1,17 +1,22 @@
-*A simple process for distributed decision making*
+_How do we give people the autonomy to make decisions while benefiting from the collective knowledge of the organization?_
 
-There are many ways to make decisions, and different situations call for different approaches. During an emergency, for example, you may need to make a quick call with limited consultation (and explain their reasoning to those affected once the emergency has passed). The advice process is useful when there is time to seek input and people close to the work have the authority to act on it.
-# the advice process
-People closest to a problem often have useful knowledge about how to solve it. But they may not see every consequence, constraint, or connection to someone else’s work.
+People closest to a problem are often particularly well positioned to recognize it, understand its implications and identify possible solutions.
 
-The advice process lets them act while drawing on what others know. It avoids sending every decision up a hierarchy, while keeping responsibility for the choice clear.
+Yet the consequences of their decisions may extend well beyond their own area of expertise or responsibility.
 
-# how it works
+Requiring every decision to travel up the hierarchy introduces delays and can separate decision-making authority from the knowledge needed to make good decisions. Requiring everyone to agree introduces its own difficulties.
+## the advice process
 
-any person (when the organization has actually delegated that authority) can make any decision after seeking advice from
+One approach to distributing decision-making authority is the _advice process_.
 
-1) everyone who will be meaningfully affected, and
-2) people with expertise in the matter.
+The underlying idea is simple. A person can take responsibility for making a decision while drawing on the knowledge and experience of others, without requiring their approval.
+
+## how it works
+
+Within the boundaries of their decision-making authority, anyone can make a decision after seeking advice from:
+
+1. People who will be meaningfully affected by the decision.
+2. People with relevant expertise.
 
 Sometimes it's useful to include in the first group people who have different perspectives as well as people who have expertise from a single specialist perspective.
 

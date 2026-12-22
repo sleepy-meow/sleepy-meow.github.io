@@ -1,0 +1,279 @@
+<!doctype html><title>WIP colour comparison</title><meta name="viewport" content="width=device-width, initial-scale=1"><meta charset="utf-8"><style>
+  /* ───────────────────────────────────────────────────────
+     Field Notes · Warm Graphite.
+     Dark is the default; light follows the OS
+     preference. Every colour in the page comes from a token
+     here - there is no bare hex below this block.
+     ────────────────────────────────────────────────────── */
+  .sample {
+    /* surfaces, darkest → lightest */
+    --bg:             #242424;  /* page background            */
+    --sidebar:        #1d1d1c;  /* nav background             */
+    --bg-soft:        var(--panel);  /* table header               */
+    --code-bg:        var(--sidebar);  /* code                       */
+    --panel:          #30302f;  /* inputs, hover              */
+    --border:         #494845;  /* dividing lines             */
+    --success:        #a1c9c0;
+    --danger:         var(--story);
+    --comparison-text: color-mix(in srgb, var(--text) 70%, white);
+    --comparison-neutral: var(--emph);
+    --comparison-cool: var(--success);
+    --starter-bg:     var(--panel);
+    --starter-border: var(--border);
+    --control-border: color-mix(in srgb, var(--muted) 70%, var(--bg));
+
+    /* text, brightest → faintest */
+    --heading:        #f0ede8;  /* h1–h6 + the page title     */
+    --text:           #d8d5cf;  /* body                       */
+    --muted:          #b6b1a9;  /* secondary                  */
+    --faint:          var(--muted);  /* tertiary                   */
+
+    /* accents */
+    --accent:         #e6bfa9;  /* links                      */
+    --accent-hover:   #f3d4c2;
+    --ring:           color-mix(in srgb, var(--accent) 55%, transparent);  /* focus ring */
+    --quote:          #efb88f;  /* peach                      */
+    --warning:        #d3b99c;
+    --story:          #c6ac90;  /* "> story" quotes            */
+    --emph:           #eae6df;  /* **bold** and *italic*      */
+    --orange:         var(--emph);  /* **bold** inside a fence    */
+    --highlight:      color-mix(in srgb, var(--accent) 23%, transparent);
+
+
+    /* sidebar chrome */
+    --nav:            var(--muted);  /* idle nav link              */
+    --nav-heading:    var(--emph);  /* folder titles, WIP toggle  */
+    --nav-draft:      var(--muted);  /* "?" drafts                 */
+    --nav-wip:        var(--muted);  /* WIP toggle label           */
+    --wip-on:         #e59a5c;  /* WIP toggle on + draft links */
+    --nav-selected-text: #dbb49e;
+    --nav-active:     #464341;  /* selected item background   */
+    --nav-active-dim: var(--panel);  /* selected "?" draft         */
+    --nav-active-tx:  var(--heading);  /* selected item text         */
+    --nav-active-tx-dim: var(--muted);
+
+    --radius:         8px;
+    --radius-s:       4px;
+    --sidebar-w:      290px;
+
+    /* The disclosure triangle - an SVG mask rather than a "▸" glyph, so it
+       sits exactly on its row's vertical centre and can have rounded corners
+       (round stroke joins). Used by the TOC and foldable callouts. */
+    --tri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
+    --font-title:     "IBM Plex Sans", -apple-system, "Segoe UI", sans-serif;
+    --font-heading:   "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+
+    /* The single hue used when monochrome mode is on (set from the "<" panel). */
+    --mono-h:         210;
+  }
+  /* Light palette. The toggle (or the OS, when nothing was chosen) stamps
+     data-theme on <html> before the first paint. */
+  .sample[data-theme="light"] {
+    /* Shell in daylight. Derived colours follow the same tokens as dark mode. */
+    --bg:             #faf9f4;
+    --sidebar:        #e9f0ee;
+    --panel:          #edf3f1;
+    --border:         #c9d8d5;
+
+    --heading:        #18343b;
+    --text:           #32494f;
+    --muted:          #526a70;
+    --emph:           #213c42;
+
+    --accent:         #146961;
+    --success:        var(--accent);
+    --accent-hover:   #084b45;
+    --quote:          #984c2c;
+    --warning:        var(--quote);
+    --story:          #865916;
+    --nav-active:     #cce5df;
+    --comparison-text: var(--text);
+    --wip-on:         #b45a12;
+  }
+
+  * { box-sizing: border-box; }
+*{box-sizing:border-box}body{margin:0}  .wip-toggle {
+    display: flex; align-items: center; gap: 8px;
+    padding: 2px 10px 0; cursor: pointer; user-select: none;
+    font-size: .72rem; text-transform: uppercase; letter-spacing: .08em;
+    font-weight: 700; color: var(--nav-wip);
+    transition: color .12s;
+    /* Grey, label and switch alike, whatever the palette's colours. */
+    filter: grayscale(1);
+  }
+  .wip-toggle:hover { color: var(--muted); }
+  .wip-toggle[hidden] { display: none; }
+  .wip-toggle input, .tp-toggle input { position: absolute; opacity: 0; width: 0; height: 0; }
+  .wip-switch {
+    position: relative; flex: 0 0 auto;
+    width: 26px; height: 15px; border-radius: 999px;
+    background: var(--panel); border: 1px solid var(--border);
+    transition: background .14s, border-color .14s;
+  }
+  .wip-switch::after {
+    content: ""; position: absolute; top: 2px; left: 2px;
+    width: 9px; height: 9px; border-radius: 50%;
+    background: var(--nav-wip); transition: transform .14s, background .14s;
+  }
+  .wip-toggle input:checked + .wip-switch, .tp-toggle input:checked + .wip-switch {
+    background: var(--nav-active); border-color: var(--nav-active);
+  }
+  .wip-toggle input:checked + .wip-switch::after,
+  .tp-toggle input:checked + .wip-switch::after {
+    transform: translateX(11px); background: var(--nav-active-tx);
+  }
+  .wip-toggle input:focus-visible + .wip-switch,
+  .tp-toggle input:focus-visible + .wip-switch { box-shadow: 0 0 0 2px var(--ring); }
+  /* Switched on, the WIP toggle turns orange - the colour of the drafts it
+     reveals. The grey filter has to go, or the orange would be greyed out. */
+  .wip-toggle:has(input:checked) { filter: none; color: var(--wip-on); }
+  .wip-toggle input:checked + .wip-switch {
+    background: color-mix(in srgb, var(--wip-on) 28%, var(--sidebar));
+    border-color: var(--wip-on);
+  }
+  .wip-toggle input:checked + .wip-switch::after { background: var(--wip-on); }
+
+  .folder { margin-bottom: 20px; }
+  .folder > .folder-title {
+    font-size: .75rem; text-transform: uppercase; letter-spacing: .08em;
+    color: var(--nav-heading); font-weight: 700;
+    padding: 6px 10px 8px; display: flex; align-items: center; gap: 7px;
+  }
+  .sample[data-theme] nav .folder > .folder-title {
+    color: var(--heading);
+  }
+  .folder-title::before { content: "▸"; font-size: .7em; opacity: .9; }
+  nav a {
+    text-decoration: none; color: var(--nav);
+    padding: 5px 10px 5px 22px; border-radius: var(--radius-s);
+    font-size: .875rem; line-height: 1.4; transition: background .12s, color .12s;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+    overflow: hidden; overflow-wrap: anywhere;
+  }
+  nav a:hover { background: var(--panel); color: var(--text); }
+  /* Pages marked "?" in the page index - grey, whatever else they're marked.
+     Listed before .active so a selected draft still highlights normally. */
+  nav a.draft { color: var(--nav-draft); }
+  nav a.draft:hover { color: var(--muted); }
+  .sample[data-theme="dark"] #sidebar nav a.active:not(.draft) { color: var(--nav-selected-text); }
+  nav a.active {
+    background: var(--nav-active);
+    color: var(--nav-active-tx); font-weight: 500;
+  }
+  /* A selected "?" draft keeps the muted look: darker blue, dimmer text. */
+  nav a.draft.active {
+    background: var(--nav-active-dim);
+    color: var(--nav-active-tx-dim);
+  }
+  /* While the WIP toggle shows them, drafts are orange, like the toggle -
+     selected or not. A selected draft is orange even with the toggle off,
+     matching the banner on its page. */
+  body.show-wip nav a.draft,
+  body.show-wip nav a.draft:hover,
+  nav a.draft.active { color: var(--wip-on); }
+  /* Sidebar link to the network page, under the brand. */
+  .md .callout {
+    --cl: 217;
+    overflow-wrap: anywhere;
+    /* --cs scales every saturation below, so the hues keep their relative
+       strengths. Callouts are muted by default; the warning family opts
+       back up to full colour so it still carries urgency. */
+    --cs: .22;
+    /* Slightly more bottom padding: the title's line-height pads the top
+       optically, so equal values read as bottom-tight. */
+    margin: 1.2em 0; padding: .8em 1em 1em;
+    border-radius: var(--radius);
+    background: hsl(var(--cl) calc(70% * var(--cs)) 50% / .1);
+    border: 1px solid hsl(var(--cl) calc(70% * var(--cs)) 50% / .22);
+    font-style: normal;
+  }
+  .md .callout[data-callout="warning"],
+  .md .callout[data-callout="caution"],
+  .md .callout[data-callout="attention"] { --cs: 1; }
+  .md .callout-title {
+    display: flex; align-items: center; gap: .5em;
+    font-weight: 600; line-height: 1.4; color: hsl(var(--cl) calc(75% * var(--cs)) 68%);
+  }
+  .md .callout-title .dim-paren {
+    font-weight: 400; color: hsl(var(--cl) calc(45% * var(--cs)) 55%);
+  }
+  .md .callout-icon { width: 1.1em; height: 1.1em; flex: 0 0 auto; }
+  /* Foldable callouts ("[!x]-" / "[!x]+") are <details>: the title toggles
+     the body, with the disclosure triangle after it, as in Obsidian. */
+  .md details.callout:not([open]) { padding-block: .625em; }
+  .md details.callout > summary { list-style: none; cursor: pointer; user-select: none; }
+  .md details.callout > summary::-webkit-details-marker { display: none; }
+  .md details.callout > summary::after {
+    content: ""; flex: 0 0 auto; width: .45em; height: .65em;
+    background: currentColor; -webkit-mask: var(--tri); mask: var(--tri);
+    opacity: .7; transition: transform .14s;
+  }
+  .md details.callout[open] > summary::after { transform: rotate(90deg); }
+  .md details.callout > summary:focus-visible {
+    outline: none; box-shadow: 0 0 0 2px var(--ring); border-radius: var(--radius-s);
+  }
+  .md .callout-body { margin-top: .75rem; }
+  .md .callout-body > :first-child { margin-top: 0; }
+  .md .callout-body > :last-child { margin-bottom: 0; }
+  .sample[data-theme] .md .callout {
+    --tone: var(--accent);
+    background: color-mix(in srgb, var(--tone) 7%, var(--bg));
+    border-color: color-mix(in srgb, var(--tone) 24%, var(--bg));
+  }
+  .sample:not(.mono) .md .callout:is(
+    [data-callout="warning"], [data-callout="attention"], [data-callout="caution"],
+    [data-callout="question"], [data-callout="help"], [data-callout="faq"]) { --tone: var(--warning); }
+  .sample:not(.mono) .md .callout:is(
+    [data-callout="quote"], [data-callout="cite"]) { --tone: var(--quote); }
+  .sample:not(.mono) .md .callout:is(
+    [data-callout="success"], [data-callout="check"], [data-callout="done"]) { --tone: var(--success); }
+  .sample:not(.mono) .md .callout:is(
+    [data-callout="danger"], [data-callout="error"], [data-callout="bug"],
+    [data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) { --tone: var(--danger); }
+  /* The banner on draft pages: orange, like the WIP toggle and draft links,
+     and more saturated than other callouts so it isn't missed. */
+  .sample:not(.mono) .md .callout.wip-banner { --tone: var(--wip-on); }
+  .sample[data-theme] .md .callout-title {
+    color: color-mix(in srgb, var(--tone) 75%, var(--heading));
+  }
+  .sample[data-theme] .md .callout.wip-banner {
+    background: color-mix(in srgb, var(--tone) 18%, var(--bg));
+    border-color: color-mix(in srgb, var(--tone) 60%, var(--bg));
+  }
+  .sample[data-theme] .md .callout.wip-banner .callout-title { color: var(--tone); }
+  .sample[data-theme] .md .callout-title .dim-paren { color: var(--muted); }
+  /* Keep the starter list neutral so its links carry the seafoam accent. */
+  .sample[data-theme] .welcome .callout[data-callout="tip"] {
+    background: var(--starter-bg);
+    border-color: var(--starter-border);
+  }
+  .sample[data-theme] .welcome .callout[data-callout="tip"] .callout-title {
+    color: var(--heading);
+  }
+  .sample[data-theme] .md details.callout:has(> summary:is(:hover, :focus-visible)) {
+    background: color-mix(in srgb, var(--tone) 12%, var(--bg));
+    border-color: color-mix(in srgb, var(--tone) 65%, var(--bg));
+  }
+  /* Editorial reminders follow the same switch as draft pages. */
+  body:not(.show-wip) .md .wip-todo { display: none; }
+  .sample[data-theme] .md .callout.wip-todo {
+    --todo-accent: #edc35e;
+    background: rgb(236 177 32 / 12%);
+    border-color: rgb(215 155 23 / 32%);
+  }
+  .sample[data-theme="light"] .md .callout.wip-todo {
+    --todo-accent: #805500;
+  }
+  .sample[data-theme] .md .wip-todo > .callout-title {
+    color: var(--todo-accent);
+  }
+body{display:grid;grid-template-columns:repeat(2,minmax(545px,1fr));font:16px -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+.sample{min-height:196px;background:var(--bg);color:var(--text);display:grid;grid-template-columns:222px 1fr;border-bottom:1px solid var(--border)}
+.left{background:var(--sidebar);padding:19px 13px}
+.right{padding:21px 22px}
+.sample .md .callout{font-size:14px;padding:12px 14px;margin:12px 0}
+.wip-toggle{margin-top:16px}
+.name{font-size:19px;color:var(--heading);font-weight:600}
+small{float:right;color:var(--muted);font:13px monospace;line-height:24px}
+@media(max-width:1090px){body{grid-template-columns:1fr}}@media(max-width:550px){.sample{grid-template-columns:1fr}} </style><body class="show-wip"><div class="sample" data-theme="dark" style="--wip-on:#e59a5c"><div class="left"><nav><a>how to fail</a><a class="draft active">how to listen</a><a>what makes a good question</a></nav><label class="wip-toggle"><input type="checkbox" checked><span class="wip-switch"></span>Show WIP notes</label></div><div class="right md"><small>#E59A5C</small><div class="name">Current orange</div><div class="callout wip-banner" data-callout="warning"><div class="callout-title">⚠︎ &nbsp; this page is still very work in progress</div></div><div class="callout wip-todo"><div class="callout-title">☐ &nbsp; TODO</div></div></div></div><div class="sample" data-theme="light" style="--wip-on:#b45a12"><div class="left"><nav><a>how to fail</a><a class="draft active">how to listen</a><a>what makes a good question</a></nav><label class="wip-toggle"><input type="checkbox" checked><span class="wip-switch"></span>Show WIP notes</label></div><div class="right md"><small>#B45A12</small><div class="name">Current orange</div><div class="callout wip-banner" data-callout="warning"><div class="callout-title">⚠︎ &nbsp; this page is still very work in progress</div></div><div class="callout wip-todo"><div class="callout-title">☐ &nbsp; TODO</div></div></div></div><div class="sample" data-theme="dark" style="--wip-on:#bca9df"><div class="left"><nav><a>how to fail</a><a class="draft active">how to listen</a><a>what makes a good question</a></nav><label class="wip-toggle"><input type="checkbox" checked><span class="wip-switch"></span>Show WIP notes</label></div><div class="right md"><small>#BCA9DF</small><div class="name">Dusty lavender</div><div class="callout wip-banner" data-callout="warning"><div class="callout-title">⚠︎ &nbsp; this page is still very work in progress</div></div><div class="callout wip-todo"><div class="callout-title">☐ &nbsp; TODO</div></div></div></div><div class="sample" data-theme="light" style="--wip-on:#69518c"><div class="left"><nav><a>how to fail</a><a class="draft active">how to listen</a><a>what makes a good question</a></nav><label class="wip-toggle"><input type="checkbox" checked><span class="wip-switch"></span>Show WIP notes</label></div><div class="right md"><small>#69518C</small><div class="name">Dusty lavender</div><div class="callout wip-banner" data-callout="warning"><div class="callout-title">⚠︎ &nbsp; this page is still very work in progress</div></div><div class="callout wip-todo"><div class="callout-title">☐ &nbsp; TODO</div></div></div></div><div class="sample" data-theme="dark" style="--wip-on:#91bce1"><div class="left"><nav><a>how to fail</a><a class="draft active">how to listen</a><a>what makes a good question</a></nav><label class="wip-toggle"><input type="checkbox" checked><span class="wip-switch"></span>Show WIP notes</label></div><div class="right md"><small>#91BCE1</small><div class="name">Soft blue</div><div class="callout wip-banner" data-callout="warning"><div class="callout-title">⚠︎ &nbsp; this page is still very work in progress</div></div><div class="callout wip-todo"><div class="callout-title">☐ &nbsp; TODO</div></div></div></div><div class="sample" data-theme="light" style="--wip-on:#335e89"><div class="left"><nav><a>how to fail</a><a class="draft active">how to listen</a><a>what makes a good question</a></nav><label class="wip-toggle"><input type="checkbox" checked><span class="wip-switch"></span>Show WIP notes</label></div><div class="right md"><small>#335E89</small><div class="name">Soft blue</div><div class="callout wip-banner" data-callout="warning"><div class="callout-title">⚠︎ &nbsp; this page is still very work in progress</div></div><div class="callout wip-todo"><div class="callout-title">☐ &nbsp; TODO</div></div></div></div><div class="sample" data-theme="dark" style="--wip-on:#a2c2a0"><div class="left"><nav><a>how to fail</a><a class="draft active">how to listen</a><a>what makes a good question</a></nav><label class="wip-toggle"><input type="checkbox" checked><span class="wip-switch"></span>Show WIP notes</label></div><div class="right md"><small>#A2C2A0</small><div class="name">Muted sage</div><div class="callout wip-banner" data-callout="warning"><div class="callout-title">⚠︎ &nbsp; this page is still very work in progress</div></div><div class="callout wip-todo"><div class="callout-title">☐ &nbsp; TODO</div></div></div></div><div class="sample" data-theme="light" style="--wip-on:#406747"><div class="left"><nav><a>how to fail</a><a class="draft active">how to listen</a><a>what makes a good question</a></nav><label class="wip-toggle"><input type="checkbox" checked><span class="wip-switch"></span>Show WIP notes</label></div><div class="right md"><small>#406747</small><div class="name">Muted sage</div><div class="callout wip-banner" data-callout="warning"><div class="callout-title">⚠︎ &nbsp; this page is still very work in progress</div></div><div class="callout wip-todo"><div class="callout-title">☐ &nbsp; TODO</div></div></div></div>

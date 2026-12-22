@@ -15,11 +15,20 @@ Before deciding how to respond to a failure, we need to understand what kind it 
 	- it pursues a worthwhile opportunity
 	- it's informed by what we already know (a hypothesis, not a gamble)
 	- it's as small as possible while still teaching us something
-%%
-4. **Intelligent:**  Useful when it tests a worthwhile idea and gives us information we can act on
-%%
 
-## Framing the work as learning experiments
+
+# good decisions can have bad outcomes
+
+We usually have considerably more information when we evaluate a decision than the people making it had at the time. Once we know how things turned out, the warning signs can seem obvious.
+
+In *Creativity, Inc.*, Ed Catmull describes how easily we assume that success confirms we did things right and failure proves we did something wrong.
+
+A game might become commercially successful despite considerable dysfunction in its development. Another might be cancelled after a team makes a well-informed decision to test its most uncertain assumption early.
+
+**Success can conceal weaknesses in how we work just as easily as failure can obscure what we did well.**
+
+One reason to [[logging decisions|record the reasoning behind a decision]] is that it gives us a chance to revisit what we knew, what we expected and which risks we considered worth taking before we knew the outcome.
+# Framing the work as learning experiments
 
 Rather than treating every decision as a commitment to a solution, we can often treat it as an experiment. We don't need to know in advance whether something will work, but we should know what we're hoping to learn.
 
@@ -35,19 +44,22 @@ It's basically _a continuous learning cycle_:
 Involving the people doing the work throughout the experiment, rather than just asking them to evaluate the result, makes it possible to draw on their understanding as the solution evolves.
 
 The goal isn't to find the perfect way of working once, but to continually adapt it based on what we learn.
-# Making it safer to experiment
 
-> Trust doesn't mean that you trust that someone won't screw up—it means you trust them even when they do screw up.
+# making it safer to experiment
+
+> Trust doesn't mean that you trust that someone won't screw up—it means you trust them even when they do screw up. (Ed Catmull, Creativity, Inc.)
 
 Reducing avoidable failures can give us more room to try new things. When a small mistake is less likely to cause serious harm, we can spend less energy worrying about what might go wrong and more on exploring what might work.
 
-One approach is to layer safeguards. The Swiss cheese model illustrates this: every layer has gaps, but another layer can catch what slips through. The layers reduce the chance that a mistake turns into a larger failure.
+We can design our ways of working so that mistakes are easier to detect, their consequences are limited, and changes are easier to reverse.
 
-![[Pasted image 20260820092041.png|384]]
+Automated tests, isolated development environments, gradual rollouts and the ability to revert changes can all make experimentation safer without requiring people to get everything right the first time.
 
-The aim is to provide enough protection for people to explore, without making experimentation unnecessarily difficult.
+**We can make an experiment technically safe to run while making it professionally risky to be associated with an unsuccessful outcome.**
 
-Failing well means being thoughtful about what we try, limiting the potential downside, and using what we learn to decide what to do next.
+_How much more willing would we be to try something new if we knew how easy it would be to recover if it didn't work?_
+
+Related: [[feeling safe and trusted]], [[belonging vs fitting in]]
 
 # learning from failures
 
@@ -68,86 +80,38 @@ The aim is not just to understand why something went wrong, but to understand ho
 
 We don't need to wait for something to go seriously wrong to learn from it. Near misses, everyday friction, unexpected successes and things that turned out differently than anticipated can all reveal something useful about the way we work.
 
+> [!TIP]- Approaches to learning from incidents
+> - **Blameless postmortems** examine the conditions that shaped people's actions and how those actions contributed to the outcome.
+> - **After-action reviews** compare what we expected to happen with what actually happened.
+> - **Learning reviews** explore how the work unfolded from the perspectives of those involved.
+> - **Safety-II** examines how people adapt to changing circumstances to make everyday work go well.
+> - **Near-miss reporting** makes it possible to investigate situations where harm was narrowly avoided.
+> 
+> > [!QUOTE]+ A short postmortem template
+> >- What happened, who was affected and how?
+> >- What conditions contributed to the outcome?
+> >- How did we respond? What helped us recover?
+> >- Which fixes are temporary, and what still needs attention?
+> >- How could we detect a similar problem earlier or limit its impact?
+> >- What will we change, who will follow up and how will we know whether it helped?
+> >- Who else could benefit from what we learned? Where can they find the relevant decisions, data and resources?
+>
+
 **Closing the learning loop**
 
 A retrospective that produces a list of action items isn't necessarily a successful retrospective. The value comes from what we learn, what changes as a result, and whether those changes actually help.
-
-Making learnings accessible beyond the people who participated, helps avoid other teams have shit hit the fan separately.
-
-**Blameless postmortems**
-learning from incidents without making individuals the explanation for systemic failures.
-
-**After-action reviews**
-comparing what we expected to happen with what actually happened.
-
-**Learning reviews**
-exploring how work unfolds through the perspectives of those involved.
-
-**Safety-II**
-learning from how things go right, not just how they go wrong.
-
-**Near-miss reporting**
-learning from failures before they have significant consequences.
-
-> [!QUOTE]- postmortem short
-> # What happened  
-> - Why did it happen (digging for the root cause) 
-> - How did you fix it?  
-> - Was it a permanent fix or a temporary one
-> - How can we detect this earlier in the future if it happens again  
-> - How can we prevent this from happening again
-> - links and resources
-
-> [!QUOTE]- postmortem template long
-> **leadup**
-> list sequence of events that led to the incident
-> 
-> **fault**
-> describe how the change was implemented didn't work as expected. if possible, include relevant data visualizations
-> 
->**impact**
->describe how internal and external users were impacted during the incident. include how many support cases were raised
->
->**detection**
->report when the team detected the incident and how they knew it was happening. describe how the team could've improved the time to detection
->
->**response**
->report who responded to the incident and describe what they did at what times. include any delays or obstacles to responding
->
->**recovery**
->report how the user impact was mitigated and when the incident was deemed resolved. describe how the team could've improved time to mitigation
->
->**timeline**
->detail the incident timeline (using utc) include lead-up events, post-impact event, and any decisions or changes made
->
->**five whys root cause identification**
->run a 5 whys analysis https://en.wikipedia.org/wiki/Five_whys to understand the true causes of the incident
->
->**blameless root cause**
->note the final root cause and describe what needs to change without placing blame to prevent this class of incident recurring
->
->**backlog check**
->review the engineering backlog to find out if there was unplanned work that could've prevented the incident or reduced its impact
->
->**related incidents**
->check if any past incidents could've had the same root cause. note what mitigation was attempted in those incidents and ask why this incident occurred again
->
->**lessons learned**
->describe what you learned, what went well, and how you can improve
->
->**follow-up tasks**
->list the jira issues created to prevent this class of incident in the future. note who is responsible, when they have to complete the work, and where that work is being tracked.
 
 # identifying patterns over time
 An individual incident may seem like an isolated event, but looking at several incidents together can help idenfify recurring patterns that aren't obvious when examining them separately.
 
 ### links & resources
 
-> [!TIP] amy edmondson - the right kind of wrong: the science of failing well
+> [!TIP] Amy Edmondson – Right Kind of Wrong: The Science of Failing Well
+
+> [!TIP] Ed Catmull – Creativity, Inc., Chapter 10, particularly the section on postmortems
 
 > [!EXAMPLE] video: [It doesn’t matter if you fail. It matters *how* you fail](https://www.youtube.com/watch?v=Gb9tjnJWu5g)
 
-> [!EXAMPLE] podcast: [how to succeed at failing ](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
+> [!EXAMPLE] podcast: [how to succeed at failing](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
 
 > [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
-

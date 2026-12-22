@@ -60,7 +60,7 @@ Leaders were reluctant to delegate important work to people who never asked for 
 
 > When we refuse to ask for help, we will find that we keep getting the same projects that leaders know we can do.
 
-This connects to [[how to psychological safety#simple everyday behaviours|modeling openness]]: "I need help" is both a trust-building behaviour and something that makes it easier for others to do the same.
+This connects to [[building psychological safety#simple everyday behaviours|modeling openness]]: "I need help" is both a trust-building behaviour and something that makes it easier for others to do the same.
 
 # going first
 > To earn the trust of people, the leaders of an organization must first treat them like people. To earn trust, he must extend trust.
@@ -105,7 +105,7 @@ What matters is what happens next:
 
 See also [[conflict avoidance#screwing up and trying again|screwing up and trying again]].
 
-Rebuilding trust takes longer than losing it. Like [[how to psychological safety#making safety predictable|making safety predictable]], reassurance alone is unlikely to undo what people have learned from experience.
+Rebuilding trust takes longer than losing it. Like [[building psychological safety#making safety predictable|making safety predictable]], reassurance alone is unlikely to undo what people have learned from experience.
 
 # trust is not the same as naivety
 Extending trust doesn't mean ignoring evidence. Trust is a bet, and a bet can be updated as we learn more.

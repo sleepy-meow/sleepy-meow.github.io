@@ -10,20 +10,20 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
 > [!tip|wand] Some favourites to start with
 > The topics are interconnected, but there's no specific reading order. Pick something that resonates with you.
 > 
-> **Psychological safety:** the hidden cost of a quiet room.
-> → [[feeling safe and trusted]]
-> 
-> **Collective intelligence:** how information flow enables adaptability.
-> → [[designing for information flow]]
->
 > **Workflow design:** ways of working have a user experience.
 > → [[developer user experience]]
 >
-> **Behind behaviour:** we see what people do, not what they're up against.
-> → [[people are doing the best they can with what they have]]
+> **Collective intelligence:** how information flow enables adaptability.
+> → [[designing for information flow]]
 > 
+> **Psychological safety:** the hidden cost of a quiet room.
+> → [[feeling safe and trusted]]
+>
 > **Cross-team collaboration:** the invisible glue between teams.
 > → [[cross team connectors]]
+>
+> **Behind behaviour:** we see what people do, not what they're up against.
+> → [[people are doing the best they can with what they have]]
 
 
 > story

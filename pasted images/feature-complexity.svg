@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="244" viewBox="0 0 360 244">
+<title>How interactions between features can increase complexity</title>
+<rect width="360" height="244" fill="#30302f"/>
+<g font-family="system-ui, sans-serif" font-weight="500" stroke-linecap="round" stroke-linejoin="round">
+<text x="12" y="21" text-anchor="start" font-size="17" fill="#efe9df">Complexity</text>
+<path d="M20 39V204H345M15 45L20 39L25 45M339 199L345 204L339 209" stroke="#b9b8b2" stroke-width="1.5" fill="none" />
+<text x="183" y="232" text-anchor="middle" font-size="17" fill="#efe9df">Number of features</text>
+<path d="M20 204L317 111" stroke="#b9b8b2" stroke-width="2.5" fill="none" stroke-dasharray="6 6"/>
+<path d="M20 204C146 164 266 147 317 21" stroke="#e9ad91" stroke-width="3.5" fill="none" />
+<circle cx="317" cy="21" r="4" fill="#30302f" stroke="#e9ad91" stroke-width="2.5"/>
+</g>
+</svg>

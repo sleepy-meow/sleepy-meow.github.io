@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="248" viewBox="0 0 528 248">
+<title>How frequent feedback can reduce the size of course corrections</title>
+<rect width="528" height="248" fill="#30302f"/>
+<g font-family="system-ui, sans-serif" font-weight="500" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(10 0)">
+<text x="120" y="23" text-anchor="middle" font-size="16" fill="#efe9df">Large, infrequent changes</text>
+<path d="M7 111H235" stroke="#495e59" stroke-width="19" fill="none" />
+<path d="M7 111H235" stroke="#93c7c0" stroke-width="1.2" fill="none" stroke-dasharray="3 5"/>
+<path d="M7 43V183H237M231 178L237 183L231 188" stroke="#b9b8b2" stroke-width="1.5" fill="none" />
+<text x="119" y="205" text-anchor="middle" font-size="15" fill="#b9b8b2">Time</text>
+<path d="M7,55L100,165L188,70L235,111" stroke="#e9ad91" stroke-width="2.6" fill="none" />
+<circle cx="7" cy="55" r="4" fill="#30302f" stroke="#e9ad91" stroke-width="2.5"/>
+<circle cx="100" cy="165" r="4" fill="#30302f" stroke="#e9ad91" stroke-width="2.5"/>
+<circle cx="188" cy="70" r="4" fill="#30302f" stroke="#e9ad91" stroke-width="2.5"/>
+<circle cx="235" cy="111" r="4" fill="#30302f" stroke="#e9ad91" stroke-width="2.5"/>
+</g>
+<g transform="translate(277 0)">
+<text x="120" y="23" text-anchor="middle" font-size="16" fill="#efe9df">Small, frequent changes</text>
+<path d="M7 111H235" stroke="#495e59" stroke-width="19" fill="none" />
+<path d="M7 111H235" stroke="#93c7c0" stroke-width="1.2" fill="none" stroke-dasharray="3 5"/>
+<path d="M7 43V183H237M231 178L237 183L231 188" stroke="#b9b8b2" stroke-width="1.5" fill="none" />
+<text x="119" y="205" text-anchor="middle" font-size="15" fill="#b9b8b2">Time</text>
+<path d="M7,55L26,155L44,79L63,135L81,95L100,121L118,111" stroke="#93c7c0" stroke-width="2.6" fill="none" />
+<circle cx="7" cy="55" r="4" fill="#30302f" stroke="#93c7c0" stroke-width="2.5"/>
+<circle cx="26" cy="155" r="4" fill="#30302f" stroke="#93c7c0" stroke-width="2.5"/>
+<circle cx="44" cy="79" r="4" fill="#30302f" stroke="#93c7c0" stroke-width="2.5"/>
+<circle cx="63" cy="135" r="4" fill="#30302f" stroke="#93c7c0" stroke-width="2.5"/>
+<circle cx="81" cy="95" r="4" fill="#30302f" stroke="#93c7c0" stroke-width="2.5"/>
+<circle cx="100" cy="121" r="4" fill="#30302f" stroke="#93c7c0" stroke-width="2.5"/>
+<circle cx="118" cy="111" r="4" fill="#30302f" stroke="#93c7c0" stroke-width="2.5"/>
+</g>
+<path d="M181 230H211" stroke="#495e59" stroke-width="13" fill="none" />
+<path d="M181 230H211" stroke="#93c7c0" stroke-width="1.2" fill="none" stroke-dasharray="3 5"/>
+<text x="226" y="235" text-anchor="start" font-size="16" fill="#efe9df">Target range</text>
+</g>
+</svg>

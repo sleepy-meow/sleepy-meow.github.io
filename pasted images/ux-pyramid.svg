@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="354" height="202" viewBox="0 0 354 202">
+<title>The foundations of user experience</title>
+<rect width="354" height="202" fill="#30302f"/>
+<g font-family="system-ui, sans-serif" font-weight="500" stroke-linecap="round" stroke-linejoin="round">
+<path d="M115 6L149 65H81Z" stroke="#dbbd79" stroke-width="1" fill="#dbbd79" />
+<path d="M148 44H238" stroke="#dbbd79" stroke-width="1.5" fill="none" />
+<text x="251" y="50" text-anchor="start" font-size="19" fill="#efe9df">Desirable</text>
+<path d="M78 71H152L186 130H44Z" stroke="#e9ad91" stroke-width="1" fill="#e9ad91" />
+<path d="M185 109H238" stroke="#e9ad91" stroke-width="1.5" fill="none" />
+<text x="251" y="115" text-anchor="start" font-size="19" fill="#efe9df">Usable</text>
+<path d="M41 136H189L223 195H7Z" stroke="#93c7c0" stroke-width="1" fill="#93c7c0" />
+<path d="M222 174H238" stroke="#93c7c0" stroke-width="1.5" fill="none" />
+<text x="251" y="180" text-anchor="start" font-size="19" fill="#efe9df">Useful</text>
+</g>
+</svg>

@@ -135,7 +135,7 @@ The distance between contexts matters as well. An artist interrupted by a techni
 
 The way we allocate people's time affects how effectively they can use it.
 
-![[Pasted image 20260831150953.png|425]]
+![[context-switching.svg|528]]
 
 > [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
 

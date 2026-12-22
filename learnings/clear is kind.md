@@ -1,18 +1,96 @@
-*Good feedback is specific, actionable, contextual, and open to dialogue.*
+> [!TODO]-
+> add something about fear can get in the way of articulating the concern clearly especially when you don't have all the information, and how much the words we choose matter during a conversation to signal that you are safe here) (maybe link empathy misses)
 
-> Clear is kind. Unclear is unkind. 
+_Good feedback is specific, actionable, contextual, and open to dialogue._
+
+Sometimes all we have is an observation, a concern, or a sense that something isn't working. Fear and uncertainty can make it particularly difficult to articulate what's wrong.
+
+We don't need all the details or a ready-made solution before starting a conversation. Clarity can emerge through the conversation itself.
+
+**What isn't fair is requiring someone to improve while leaving them to guess what improvement means.**
+
+> ?Clear is kind. Unclear is unkind. 
 > 
 > Most of us avoid clarity because we tell ourselves that we're being kind, when what we're actually doing is being unkind and unfair. Feeding people half-truths or bullshit to make them feel better - which is almost always about making ourselves feel more comfortable - is unkind. 
 > 
-> Not getting clear with a colleague about your expectations because it feels too hard, yet holding them accountable or blaming them for not delivering is unkind. (brene brown, dare to lead)
+> Not getting clear with a colleague about your expectations because it feels too hard, yet holding them accountable or blaming them for not delivering is unkind.
+> (brene brown, dare to lead)
 
-An observation, a concern, or a sense that something isn’t working can open a conversation. The person raising it doesn’t need all the details or a ready-made solution.
+Part of feeling safe is being able to speak up ourselves. Another part is trusting that others will tell us when something is wrong, while we still have an opportunity to do something about it.
 
-The test isn’t whether the conversation starts out vague, but whether the person giving it is willing to examine it and help make it clear. What isn’t fair is requiring someone to improve while leaving them to guess what improvement means.
+This goes both ways, but greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
 
+Discovering that concerns have been accumulating without our knowledge can undermine that trust, even when withholding feedback was motivated by discomfort or conflict avoidance.
+
+Once that trust is damaged, the absence of negative feedback may no longer be reassuring.
 
 > [!INFO] BS Disclaimers, Invisible Armies, and the Importance of the Words We Choose (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/11pvNbFqM2T5woIbFtFn7h?si=P3z90f1xQ8m272KRr5Kbpg&utm_source=copy-link)
+# communicating confidence in someone's ability to grow
 
+> I'm giving you these comments because I have very high expectations and I know that you can reach them.
+
+In _The Culture Code_, Daniel Coyle describes an experiment where students receiving critical feedback accompanied by this message were more willing to revise their work.
+
+Interestingly, the sentence itself contains no information about how to improve.
+
+Coyle suggests that it communicates three things:
+
+- You belong here.
+- We have high standards.
+- I believe you're capable of meeting them.
+
+When receiving difficult feedback, someone may simultaneously be trying to understand what's wrong with their work, what the person giving the feedback thinks of them, and what the implications are for their future.
+
+A conversation intended to help someone improve their work can easily become a conversation in which they're trying to establish whether they still belong. (Related: [[belonging vs fitting in#how do we know we belong?|belonging cues]])
+
+Helping someone understand where they're falling short is only part of helping them improve. It can be equally important to communicate why we believe they're capable of getting there.
+
+Of course, that confidence becomes considerably more credible when we're also willing to invest our own time and effort in helping them develop.
+
+# how vague feedback creates shame and uncertainty
+
+*"You need to get better at communicating”* makes a broad judgment about someone’s ability without explaining what happened, what expectation wasn't met, or what they might do differently.
+
+Without specifics, we may find ourselves filling in the blanks. Instead of asking _“What should I do differently?”_, we may start asking _“What is wrong with me?”_, which can lead to hiding, defensiveness, and rumination.
+
+When expectations are unclear and feedback is inconsistent, people may find themselves constantly trying to anticipate how their work will be judged.
+
+What looks like exceptionally high motivation or attention to detail may sometimes be an attempt to protect oneself from the consequences of getting something wrong.
+
+**How do you know when your work is good enough if you don't know how it's being evaluated?**
+
+Consider how differently the same concern could be expressed:
+
+> “After Tuesday’s meeting, two people understood the deadline as Friday and another understood it as next week. Can we look at how the deadline was communicated?”
+
+This identifies a particular misunderstanding without assuming what caused it. It gives both people something they can examine.
+
+Clear feedback makes it possible to establish what happened, question our interpretations, and explore what might need to change. It also makes it possible to examine whether the expectations themselves are clear and reasonable.
+
+# giving feedback substance
+Feedback can sound meaningful or authoritative without giving the recipient much information to work with.
+
+Calling something feedback doesn't turn an assumption into evidence, a personal preference into a requirement, or a judgment into guidance.
+
+**“I prefer shorter updates”** and **“Your updates are too long”** may sound like slightly different ways of saying the same thing. Yet one communicates a personal preference, while the other implies that someone is falling short of a standard.
+
+Particularly when feedback comes from someone in a position of authority, the distinction matters.
+
+There is also a difference between communicating expectations to help someone succeed and communicating them retrospectively to explain why they haven't succeeded.
+
+When feedback makes a consequential claim about someone’s work or behaviour, some useful questions to explore are:
+- What happened?
+- What led us to that interpretation?
+- What effect did it have?
+- What expectation or standard are we applying?
+- What might improvement look like?
+
+We don't necessarily need to have all the answers before starting a conversation. These questions can help us develop a shared understanding of the issue, examine our assumptions, and identify what might need to change.
+
+The goal is to make the reasoning behind the feedback accessible to the recipient, rather than asking them to act on a conclusion they have no way of examining.
+
+
+%%
 # not everything we call feedback is feedback
 The word *feedback* is often used for almost any reaction to someone’s work or behaviour. Developmental feedback means information offered to help someone understand their work or behaviour, its effects, and what they might continue or change.
 
@@ -48,19 +126,9 @@ Feedback aimed at improvement needs to give the recipient something they can und
 
 Other conversations have legitimate purposes of their own. Someone raising a concern, describing harm, or setting a boundary does not have to turn their experience into a development opportunity for the person they are addressing.
 
-# giving feedback substance
-Feedback can sound meaningful or authoritative without giving the recipient much information to work with.
+%%
 
-When feedback makes a consequential claim about someone’s work or behaviour, some useful questions to explore are:
-- What happened?
-- What led us to that interpretation?
-- What effect did it have?
-- What expectation or standard are we applying?
-- What might improvement look like?
 
-We don't necessarily need to have all the answers before starting a conversation. These questions can help us develop a shared understanding of the issue, examine our assumptions, and identify what might need to change.
-
-The goal is to make the reasoning behind the feedback accessible to the recipient, rather than asking them to act on a conclusion they have no way of examining.
 
 # Separating observation from interpretation
 Good feedback separates what happened from the story we tell ourselves about why it happened.
@@ -73,11 +141,19 @@ Interpretations are not forbidden. They simply need to be presented as interpret
 
 > “When you missed those meetings without letting us know, I started to wonder whether this project was still a priority for you. Can you help me understand what happened?”
 
-This makes the interpretation visible while leaving room for it to be corrected. The further feedback moves from observable behaviour toward inferred motives, personality, or character, the easier it becomes to mistake an explanation for a fact.
+This makes the interpretation visible while leaving room for it to be corrected.
+
+We might also discover that we don't need to introduce our interpretation at all.
+
+> “I noticed you missed the last three project meetings. We've had to postpone a couple of decisions because we were missing your input. Is there something making it difficult for you to attend?”
+
+The further feedback moves from observable behaviour toward inferred motives, personality, or character, the easier it becomes to mistake an explanation for a fact.
 
 Understanding the circumstances behind a behaviour helps us determine what actually needs to change, and whether feedback, support, or a change to the environment would be most useful.
 
 See also: [[people are doing the best they can with what they have]]
+
+
 %%
 Someone missing meetings might be disengaged. They might also be overloaded, unclear about which priority takes precedence, dealing with conflicting responsibilities, or operating under constraints you do not know about. The behaviour may still need to change, but understanding why it happened helps identify what change or support is actually needed.
 
@@ -97,24 +173,7 @@ Clear expectations also give people an opportunity to question their feasibility
 Clarity alone isn't enough if the expectations themselves are unrealistic.
 %%
 
-# how vague feedback creates shame
-Feedback needs enough concrete detail for the person to understand what is being assessed, check whether the account is accurate, and discuss what needs to change.
 
-Without specifics, you may find yourself filling in the blanks. Instead of asking _“What should I do differently?”_, you may start asking _“What is wrong with me?”_ This can lead to hiding, defensiveness, and rumination rather than curiosity, repair, and learning.
-
-Compare these two examples:
-
-> “After Tuesday’s meeting, two people understood the deadline as Friday and another understood it as next week. Can we look at how the deadline was communicated?”
-
-This identifies a particular misunderstanding without assuming what caused it. It gives both people something they can examine.
-
-By comparison:
-
-> “You need to get better at communicating.”
-
-This makes a broad judgment about someone’s ability without explaining what happened, what standard was not met, or what they should do differently.
-
-Clear feedback gives the recipient something to understand, question, repair, and practise. It also makes it possible to examine whether the expectations themselves are clear and reasonable.
 
 # footer
 quote sources:

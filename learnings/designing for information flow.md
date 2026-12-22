@@ -14,7 +14,7 @@ When the path forward is known, we can focus on executing tasks as efficiently a
 
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
 
-Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [[a learning mindset#organizing to execute vs organizing to learn|a learning mindset]])
+Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [[a learning mindset#creating the conditions for learning|a learning mindset]])
 
 Efficiency in terms of reducing unnecessary friction, can create more room for learning and experimentation. However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
 
@@ -59,11 +59,38 @@ Not everyone needs to know everyone or everything, but there need to be enough c
 
 See also: [[distributed decision-making]] & [[logging decisions]]
 
-![[Pasted image 20260627140901.png|528]]
+![[team-of-teams.svg|528]]
 
 > [!TIP] stanley mcchrystal - a team of teams: new rules of engagement in a complex world
 > [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 
+# when different ways of organizing meet
+
+Different parts of the same organization may operate according to considerably different assumptions about how decisions are made, who can communicate with whom, and where responsibility begins and ends.
+
+What one team considers initiative, another may consider overstepping. What one considers efficient collaboration, another may experience as bypassing leadership.
+
+|One team's interpretation|Another team's interpretation|
+|---|---|
+|Taking ownership|Overstepping responsibilities|
+|Collaborating directly|Bypassing the appropriate channels|
+|Seeking alignment|Introducing unnecessary approvals|
+|Respecting decision-making authority|Waiting to be told what to do|
+|Challenging assumptions|Interfering with another team's work|
+
+People may be behaving entirely consistently with what's expected of them within their own teams, while repeatedly frustrating the people they need to collaborate with.
+
+![[mixed-team-structures.svg|355]]
+
+This can be a particularly challenging environment for [[cross team connectors|cross-team connectors]] to navigate in, whose work depends on moving between teams with different, often unspoken expectations. 
+
+This introduces another source of ambiguity. Even when people understand what's expected of them within their own team, they may have little idea how the same behaviour will be received elsewhere in the organization.
+
+**Psychological safety within individual teams doesn't necessarily translate into psychological safety between them.**
+
+When the boundaries of acceptable behaviour are unclear, people may learn to err on the side of caution, even when nobody has explicitly discouraged them from speaking up.
+
+Related: [[feeling safe and trusted#Ambiguity and predictability|ambiguity and predictability]], [[distributed decision-making]], [[the hidden cost of complexity]]
 # barriers to information flow
 
 Information doesn't necessarily flow freely just because channels for sharing it exist.

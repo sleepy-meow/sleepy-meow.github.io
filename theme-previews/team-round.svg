@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="528" height="364" viewBox="0 0 528 364">
+  <title>From command to a team of teams</title>
+  <desc>A hierarchy becomes a set of internally connected teams. Direct connections between teams then allow information to travel without going through a central manager.</desc>
+  <defs>
+    <g id="branch">
+      <path d="M0 0V22M-19.5 38V22H19.5V38M-6.5 22V38M6.5 22V38" fill="none" stroke="#bab8b0" stroke-width="1.5"/>
+      <circle r="6"/><circle cx="-19.5" cy="38" r="4.3"/><circle cx="-6.5" cy="38" r="4.3"/>
+      <circle cx="6.5" cy="38" r="4.3"/><circle cx="19.5" cy="38" r="4.3"/>
+    </g>
+    <g id="command">
+      <path d="M0 0V24M-81 43V24H81V43M-27 24V43M27 24V43" stroke="#bab8b0" stroke-width="1.7" fill="none"/>
+      <circle r="8" fill="#efe9df"/>
+    </g>
+  </defs>
+  <rect width="528" height="364" fill="#30302f"/>
+  <g transform="translate(127 23)">
+    <use href="#command"/>
+    <use href="#branch" x="-81" y="43" fill="#93c7c0"/>
+    <use href="#branch" x="-27" y="43" fill="#e9ad91"/>
+    <use href="#branch" x="27" y="43" fill="#dbbd79"/>
+    <use href="#branch" x="81" y="43" fill="#adb9e4"/>
+  </g>
+  <g transform="translate(401 23)">
+    <use href="#command"/>
+    <g fill="#93c7c0" transform="translate(-81 43)">
+      <path d="M0,0L18,13L10,37L-17,29L-5,17ZM18,13L-5,17M10,37L-5,17" fill="none" stroke="#93c7c0" stroke-width="1.5" stroke-opacity=".85"/>
+      <circle cx="0" cy="0" r="4.5"/><circle cx="18" cy="13" r="4.5"/><circle cx="10" cy="37" r="4.5"/><circle cx="-17" cy="29" r="4.5"/><circle cx="-5" cy="17" r="4.5"/>
+    </g>
+    <g fill="#e9ad91" transform="translate(-27 43)">
+      <path d="M0,0L16,22L-1,41L-19,16L-4,25ZM16,22L-4,25M-19,16L-4,25" fill="none" stroke="#e9ad91" stroke-width="1.5" stroke-opacity=".85"/>
+      <circle cx="0" cy="0" r="4.5"/><circle cx="16" cy="22" r="4.5"/><circle cx="-1" cy="41" r="4.5"/><circle cx="-19" cy="16" r="4.5"/><circle cx="-4" cy="25" r="4.5"/>
+    </g>
+    <g fill="#dbbd79" transform="translate(27 43)">
+      <path d="M0,0L19,9L14,31L-12,39L-18,15ZM0,0L14,31M14,31L-18,15M19,9L-12,39" fill="none" stroke="#dbbd79" stroke-width="1.5" stroke-opacity=".85"/>
+      <circle cx="0" cy="0" r="4.5"/><circle cx="19" cy="9" r="4.5"/><circle cx="14" cy="31" r="4.5"/><circle cx="-12" cy="39" r="4.5"/><circle cx="-18" cy="15" r="4.5"/>
+    </g>
+    <g fill="#adb9e4" transform="translate(81 43)">
+      <path d="M0,0L16,20L4,36L-18,31L-14,9ZM0,0L-18,31M16,20L-14,9" fill="none" stroke="#adb9e4" stroke-width="1.5" stroke-opacity=".85"/>
+      <circle cx="0" cy="0" r="4.5"/><circle cx="16" cy="20" r="4.5"/><circle cx="4" cy="36" r="4.5"/><circle cx="-18" cy="31" r="4.5"/><circle cx="-14" cy="9" r="4.5"/>
+    </g>
+  </g>
+  <path d="M246 68H282M275 61L282 68 275 75M457 163Q457 212 358 212m8 -8l-8 8 8 8" stroke="#bab8b0" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(183 172)">
+    <path d="M48,19L89,5M48,19L68,33M57,54L68,33M57,54L112,57M57,54L73,69M11,76L45,78M11,76L22,106M32,51L45,78M126,23L145,50M112,57L145,50M112,57L112,76M112,57L73,69M112,76L73,69M91,91L80,113M123,121L80,113M91,91L45,78" stroke="#d4d1c9" stroke-width="1.45" stroke-opacity="0.68" fill="none"/>
+    <path d="M12,40L48,19M48,19L57,54M57,54L11,76M11,76L32,51M32,51L12,40M48,19L32,51M57,54L32,51M12,40L11,76" stroke="#93c7c0" stroke-width="1.8" stroke-opacity="0.87" fill="none"/>
+    <circle cx="12" cy="40" r="5" fill="#93c7c0"/>
+    <circle cx="48" cy="19" r="5" fill="#93c7c0"/>
+    <circle cx="57" cy="54" r="5" fill="#93c7c0"/>
+    <circle cx="11" cy="76" r="5" fill="#93c7c0"/>
+    <circle cx="32" cy="51" r="5" fill="#93c7c0"/>
+    <path d="M89,5L126,23M126,23L112,57M112,57L68,33M68,33L94,34M94,34L89,5M126,23L94,34M112,57L94,34" stroke="#e9ad91" stroke-width="1.8" stroke-opacity="0.87" fill="none"/>
+    <circle cx="89" cy="5" r="5" fill="#e9ad91"/>
+    <circle cx="126" cy="23" r="5" fill="#e9ad91"/>
+    <circle cx="112" cy="57" r="5" fill="#e9ad91"/>
+    <circle cx="68" cy="33" r="5" fill="#e9ad91"/>
+    <circle cx="94" cy="34" r="5" fill="#e9ad91"/>
+    <path d="M145,50L151,87M151,87L123,121M123,121L91,91M91,91L112,76M112,76L145,50M145,50L123,121M123,121L112,76M151,87L91,91" stroke="#dbbd79" stroke-width="1.8" stroke-opacity="0.87" fill="none"/>
+    <circle cx="145" cy="50" r="5" fill="#dbbd79"/>
+    <circle cx="151" cy="87" r="5" fill="#dbbd79"/>
+    <circle cx="123" cy="121" r="5" fill="#dbbd79"/>
+    <circle cx="91" cy="91" r="5" fill="#dbbd79"/>
+    <circle cx="112" cy="76" r="5" fill="#dbbd79"/>
+    <path d="M45,78L73,69M73,69L80,113M80,113L49,135M49,135L22,106M22,106L45,78M45,78L49,135M73,69L22,106" stroke="#adb9e4" stroke-width="1.8" stroke-opacity="0.87" fill="none"/>
+    <circle cx="45" cy="78" r="5" fill="#adb9e4"/>
+    <circle cx="73" cy="69" r="5" fill="#adb9e4"/>
+    <circle cx="80" cy="113" r="5" fill="#adb9e4"/>
+    <circle cx="49" cy="135" r="5" fill="#adb9e4"/>
+    <circle cx="22" cy="106" r="5" fill="#adb9e4"/>
+  </g>
+  <g text-anchor="middle" fill="#efe9df" style="font:600 17px system-ui, sans-serif">
+    <text x="127" y="145">Command</text>
+    <text x="401" y="145">Command of teams</text>
+    <text x="264" y="343">Team of teams</text>
+  </g>
+</svg>

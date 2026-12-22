@@ -1,50 +1,54 @@
 #index
 
 [[why this exists]] !!
+# learning & creativity
 [[how to come up with big ideas]] !!
+[[a learning mindset]] !!
+[[how to fail]] !!
+[[how to question your own thinking]] !! ?
 # psychological safety
-[[feeling safe and trusted]] !! <3
-[[how to psychological safety]] !!
+[[feeling safe and trusted]] !!
+[[belonging vs fitting in]] !! ?
+[[building psychological safety]] !!
 [[lowering the bar for participation]] !!
-[[why to thank the messenger]] !! ?
 [[courage is contagious]] !!
+
+# feedback
+[[clear is kind]] !!
+[[feedback without ownership]] !!
+[[feedback checklists]] !!
+[[receiving feedback]] !! ?
 # designing ways of working
-[[developer user experience]] !! <3
+[[developer user experience]] !!
 [[understanding the problem]] !!
+[[emergent facilitation]] !!
 [[start with the users]] !!
-[[distributed decision-making]] !!
-[[logging decisions]] !!
 # breaking down silos
 [[designing for information flow]] !!
 [[rigid teams vs teaming]] !!
 [[cross team connectors]] !!
-# learning & thinking
-
-[[a learning mindset]] !!
-[[how to fail]] !!
-[[how to question your own thinking]] !!
-# conversations & facilitation
-[[how to listen]] !!
-[[what makes a good question]] !!
-[[universal human needs]] !!
-[[emergent facilitation]] !!
-[[conflict avoidance]] !!
-# feedback
-[[clear is kind]] !!
-[[feedback checklists]] !!
-[[feedback without ownership]] !!
-[[receiving feedback]] !!
-%%[[empathy misses]] !! %%
-
-# understanding behavior
-[[people are doing the best they can with what they have]] !! <3
-[[motivation]] !!
-# other things
-
-%%[[hope is not an emotion]] !! ?%%
-%%[[leadership approaches]] !! ? %%
-
 [[the hidden cost of complexity]] !!
 
-%%[[bad advice books]] !! ? %%
+# leadership & decision-making
+[[the goal of leadership]] !!
+[[distributed decision-making]] !!
+[[logging decisions]] !!
+
+
+
+# understanding behavior
+[[people are doing the best they can with what they have]] !!
+[[motivation]] !!
+[[conflict avoidance]] !!
+# conversations & facilitation
+[[how to listen]] !! ?
+[[what makes a good question]] !! ?
+[[universal human needs]] !! ?
+
+
+
+
+
+
+# resources
 [[links & resource]] !!

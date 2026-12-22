@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="160" viewBox="0 0 400 160">
+  <title>Different team structures under one lead</title>
+  <desc>The first and third teams communicate through their leads. The second and fourth have direct connections between members. All four report to the same person.</desc>
+  <rect width="400" height="160" fill="#30302f"/>
+  <path d="M200 20V50M53 78V50H347V78M151 50V78M249 50V78" fill="none" stroke="#bab8b0" stroke-width="2"/>
+  <circle cx="200" cy="20" r="10" fill="#efe9df"/>
+  <g transform="translate(53 78)" fill="#93c7c0">
+    <path d="M0 0V35M-33 60V35H33V60M-11 35V60M11 35V60" fill="none" stroke="#bab8b0" stroke-width="2"/>
+    <circle r="8.5"/><circle cx="-33" cy="60" r="6.5"/><circle cx="-11" cy="60" r="6.5"/><circle cx="11" cy="60" r="6.5"/><circle cx="33" cy="60" r="6.5"/>
+  </g>
+  <g transform="translate(151 78)" fill="#e9ad91">
+    <path d="M0 0L30 26L4 63L-31 31ZM0 0L-5 34L4 63M-31 31L-5 34L30 26" stroke="#e9ad91" stroke-width="2" fill="none" stroke-opacity=".85"/>
+    <circle r="6.5"/><circle cx="30" cy="26" r="6.5"/><circle cx="4" cy="63" r="6.5"/><circle cx="-31" cy="31" r="6.5"/><circle cx="-5" cy="34" r="6.5"/>
+  </g>
+  <g transform="translate(249 78)" fill="#dbbd79">
+    <path d="M0 0V35M-33 60V35H33V60M-11 35V60M11 35V60" fill="none" stroke="#bab8b0" stroke-width="2"/>
+    <circle r="8.5"/><circle cx="-33" cy="60" r="6.5"/><circle cx="-11" cy="60" r="6.5"/><circle cx="11" cy="60" r="6.5"/><circle cx="33" cy="60" r="6.5"/>
+  </g>
+  <g transform="translate(347 78)" fill="#adb9e4">
+    <path d="M0 0L32 32L11 62L-29 51L-23 15ZM0 0L-29 51M-23 15L32 32M-23 15L11 62" stroke="#adb9e4" stroke-width="2" fill="none" stroke-opacity=".85"/>
+    <circle r="6.5"/><circle cx="32" cy="32" r="6.5"/><circle cx="11" cy="62" r="6.5"/><circle cx="-29" cy="51" r="6.5"/><circle cx="-23" cy="15" r="6.5"/>
+  </g>
+</svg>

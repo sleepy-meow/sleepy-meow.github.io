@@ -6,7 +6,7 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 
 > [!SUCCESS] Defining user experience
 > User experience refers to how a user interacts with and operates a product, system, or service, including perceptions of utility, ease of use, and efficiency.
-> ![[Pasted image 20260827141054.png|314]]
+> ![[ux-pyramid.svg|354]]
 
 > [!SUCCESS] the importance of watching users work
 > _**what people say they do vs what they actually do is often quite different**_
@@ -33,7 +33,7 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 
 > [!SUCCESS] Finding the right balance
 > maintaining balance between user, developer, and stakeholder requirements.
-> ![[Pasted image 20260827141415.png]]
+> ![[ux-balance.svg|624]]
 
 > [!SUCCESS]  estimating return on investment
 > A rough estimate of the value of an improvement can help decide what's worth investing in.
@@ -62,7 +62,7 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > [!SUCCESS] Features vs goals
 > More features do not always make a better tool, adding more features can introduce disproportionate complexity
 > 
-> ![[Pasted image 20260827141400.png]]
+> ![[feature-complexity.svg|360]]
 > every additional feature needs to be developed & maintained, and istime away from other things
 
 > [!SUCCESS] do one thing really well
@@ -103,7 +103,9 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > 
 > analyze the situation → design 1+ focused improvements → evaluate impact on user experience
 > 
-> the goal of one iteration is to learn something out of it.![[Pasted image 20260827141154.png]]
+> the goal of one iteration is to learn something out of it.
+>
+> ![[iteration-size.svg|528]]
 > 
 > The typical steps of iterative design in user interfaces:
  >    1. Create an initial interface design

@@ -14,7 +14,9 @@ site shows before you flip its "very WIP" switch. Entries commented out with
 (For the WIP pages as well, run build-combined-wip.py, which reuses this one.)
 
 A copy goes next to it as plain text (combined.txt), for the landing page's
-"paste the entire collection" link.
+"paste the entire collection" link, and a dated one into "combined archive/"
+("combined 2026-12-22 v1.md", then v2, v3… on the same day), so earlier
+versions are kept.
 
 Each page is separated from the next by a horizontal rule, its own heading,
 and an HTML comment naming the note it came from.
@@ -28,6 +30,7 @@ and an HTML comment naming the note it came from.
 Nothing here touches files.json or the site - run build-index.py for that.
 """
 import argparse
+import datetime
 import os
 import re
 import urllib.parse
@@ -43,6 +46,9 @@ INDEX_FILE = "page index.md"
 
 TITLE = "learnings.team"
 DEFAULT_OUTPUT = "combined.md"
+# Every run also keeps a dated copy here ("combined 2026-12-22 v1.md"), so
+# older versions stay around. Each run on the same day adds the next version.
+ARCHIVE_DIR = "combined archive"
 # Horizontal rule between pages, so one note visibly ends before the next
 # begins. Needs a blank line on either side to stay a rule and not turn the
 # line above it into a heading.
@@ -116,7 +122,10 @@ def find_notes() -> dict:
                 continue
             if fn in (LANDING_FILE, INDEX_FILE):
                 continue
-            notes[title_from(fn).lower()] = os.path.join(dirpath, fn)
+            key = title_from(fn).lower()
+            # Match the site index when a draft has the same title.
+            if key not in notes or dirpath == os.path.join(ROOT, "learnings"):
+                notes[key] = os.path.join(dirpath, fn)
     return notes
 
 
@@ -398,8 +407,8 @@ def main(keep=keep_done, default_output: str = DEFAULT_OUTPUT,
 
     out_path = os.path.abspath(args.output)
     out_dir = os.path.dirname(out_path) or "."
-    text, warnings = build(sections, find_assets(), out_dir, args.toc,
-                           landing_path)
+    assets = find_assets()
+    text, warnings = build(sections, assets, out_dir, args.toc, landing_path)
 
     # The same text again as .txt, which the landing page links to: a browser
     # shows it as plain text, ready to copy and paste into an AI assistant.
@@ -409,12 +418,26 @@ def main(keep=keep_done, default_output: str = DEFAULT_OUTPUT,
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(text)
 
+    # The dated archive copy is built again rather than copied: image paths
+    # are relative to the file, and the archive sits in its own folder.
+    stem = os.path.splitext(os.path.basename(out_path))[0]
+    archive_dir = os.path.join(ROOT, ARCHIVE_DIR)
+    os.makedirs(archive_dir, exist_ok=True)
+    base = f"{stem} {datetime.date.today().isoformat()}"
+    version_re = re.compile(re.escape(base) + r" v(\d+)\.md$")
+    taken = [int(m.group(1)) for fn in os.listdir(archive_dir)
+             if (m := version_re.match(fn))]
+    archive_path = os.path.join(archive_dir, f"{base} v{max(taken, default=0) + 1}.md")
+    with open(archive_path, "w", encoding="utf-8") as fh:
+        fh.write(build(sections, assets, archive_dir, args.toc, landing_path)[0])
+
     pages = sum(len(p) for _, p in sections)
     words = len(text.split())
     rel = os.path.relpath(out_path, ROOT)
     lead = " + the landing page" if landing_path else ""
     print(f"Wrote {rel} (+ {os.path.relpath(txt_path, ROOT)}) - {len(sections)} section(s), "
           f"{pages} page(s){lead}, {words} words.")
+    print(f"  archived as {os.path.relpath(archive_path, ROOT)}")
     if skipped:
         print(f"  left out {len(skipped)} unfinished page(s): "
               + ", ".join(sorted(skipped)))

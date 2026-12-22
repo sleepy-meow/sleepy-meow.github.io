@@ -75,6 +75,7 @@
     --nav-heading:    var(--emph);  /* folder titles, WIP toggle  */
     --nav-draft:      var(--muted);  /* "?" drafts                 */
     --nav-wip:        var(--muted);  /* WIP toggle label           */
+    --wip-on:         #91bce1;  /* WIP toggle, drafts and TODOs */
     --nav-selected-text: #dbb49e;
     --nav-active:     #464341;  /* selected item background   */
     --nav-active-dim: var(--panel);  /* selected "?" draft         */
@@ -118,6 +119,7 @@
     --story:          #865916;
     --nav-active:     #cce5df;
     --comparison-text: var(--text);
+    --wip-on:         #335e89;
   }
 
   * { box-sizing: border-box; }
@@ -226,6 +228,13 @@
   }
   .wip-toggle input:focus-visible + .wip-switch,
   .tp-toggle input:focus-visible + .wip-switch { box-shadow: 0 0 0 2px var(--ring); }
+  /* Show the draft colour on the active toggle. */
+  .wip-toggle:has(input:checked) { filter: none; color: var(--wip-on); }
+  .wip-toggle input:checked + .wip-switch {
+    background: color-mix(in srgb, var(--wip-on) 28%, var(--sidebar));
+    border-color: var(--wip-on);
+  }
+  .wip-toggle input:checked + .wip-switch::after { background: var(--wip-on); }
 
   .folder { margin-bottom: 20px; }
   .folder > .folder-title {
@@ -248,7 +257,6 @@
   /* Pages marked "?" in the page index - grey, whatever else they're marked.
      Listed before .active so a selected draft still highlights normally. */
   nav a.draft { color: var(--nav-draft); }
-  nav a.draft:hover { color: var(--muted); }
   :root[data-theme="dark"] #sidebar nav a.active:not(.draft) { color: var(--nav-selected-text); }
   nav a.active {
     background: var(--nav-active);
@@ -259,6 +267,9 @@
     background: var(--nav-active-dim);
     color: var(--nav-active-tx-dim);
   }
+  /* Selected drafts keep the WIP colour even with the toggle off. */
+  body.show-wip nav a.draft,
+  nav a.draft.active { color: var(--wip-on); }
   /* Sidebar link to the network page, under the brand. */
   .side-link {
     display: block; text-decoration: none; color: var(--nav);
@@ -267,8 +278,13 @@
   }
   .side-link:hover { background: var(--panel); color: var(--text); }
   .side-link.active { background: var(--nav-active); color: var(--nav-active-tx); font-weight: 500; }
-  :root[data-theme] :is(nav a, .side-link):not(.active):hover {
+  :root[data-theme] :is(nav a, .side-link):not(.active, .draft):hover {
     color: var(--accent-hover);
+  }
+
+  :root[data-theme] nav a.draft:hover {
+    color: var(--wip-on);
+    background: color-mix(in srgb, var(--wip-on) 12%, var(--sidebar));
   }
 
   /* ---------- Network page ("#network") ---------- */
@@ -549,9 +565,17 @@
   :root:not(.mono) .md .callout:is(
     [data-callout="danger"], [data-callout="error"], [data-callout="bug"],
     [data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) { --tone: var(--danger); }
+  /* The banner on draft pages: blue, like the WIP toggle and draft links,
+     and more saturated than other callouts so it isn't missed. */
+  :root:not(.mono) .md .callout.wip-banner { --tone: var(--wip-on); }
   :root[data-theme] .md .callout-title {
     color: color-mix(in srgb, var(--tone) 75%, var(--heading));
   }
+  :root[data-theme] .md .callout.wip-banner {
+    background: color-mix(in srgb, var(--tone) 18%, var(--bg));
+    border-color: color-mix(in srgb, var(--tone) 60%, var(--bg));
+  }
+  :root[data-theme] .md .callout.wip-banner .callout-title { color: var(--tone); }
   :root[data-theme] .md .callout-title .dim-paren { color: var(--muted); }
   /* Keep the starter list neutral so its links carry the seafoam accent. */
   :root[data-theme] .welcome .callout[data-callout="tip"] {
@@ -564,6 +588,19 @@
   :root[data-theme] .md details.callout:has(> summary:is(:hover, :focus-visible)) {
     background: color-mix(in srgb, var(--tone) 12%, var(--bg));
     border-color: color-mix(in srgb, var(--tone) 65%, var(--bg));
+  }
+  /* Editorial reminders follow the same switch as draft pages. */
+  body:not(.show-wip) .md .wip-todo { display: none; }
+  :root[data-theme] .md .callout.wip-todo {
+    background: color-mix(in srgb, var(--wip-on) 12%, var(--bg));
+    border-color: color-mix(in srgb, var(--wip-on) 32%, var(--bg));
+  }
+  :root[data-theme] .md .wip-todo > .callout-title {
+    color: var(--wip-on);
+  }
+  :root[data-theme] .md details.callout.wip-todo:has(> summary:is(:hover, :focus-visible)) {
+    background: color-mix(in srgb, var(--wip-on) 17%, var(--bg));
+    border-color: var(--wip-on);
   }
   .md hr { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
   .md blockquote {
@@ -651,6 +688,20 @@
     color: var(--comparison-text);
   }
   .md .comparison :is(th, td) { border: 0; overflow-wrap: anywhere; }
+  .md .comparison.numbered thead th:first-child { width: 3.75rem; }
+  .md .comparison.numbered :is(th, td):first-child { text-align: center; }
+  .md .comparison.questions:not(.checklist) thead th:first-child { width: 31%; }
+  .md .comparison.phrasing col:first-child { width: 36%; }
+  @media (max-width: 600px) {
+    .md .comparison.phrasing col:first-child { width: 40%; }
+    .md .comparison.checklist colgroup { display: none; }
+    .md table.comparison.questions,
+    .md .comparison.questions :is(tbody, tr, td) { display: block; }
+    .md .comparison.questions thead {
+      position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+    }
+    .md .comparison.questions tbody tr td + td { border-top: 0; padding-top: 0; }
+  }
   .md table.comparison.boundaries { table-layout: auto; }
   .md .comparison.boundaries :is(th, td):first-child {
     width: 25%;
@@ -713,10 +764,6 @@
     isolation: isolate;
   }
   .md .graphite-image img { margin: 0; box-shadow: none; }
-  .md .graphite-image.team-network img {
-    filter: invert(1) sepia(.24) brightness(1.35);
-    mix-blend-mode: screen;
-  }
   .md .ivory-image {
     display: block;
     width: fit-content;
@@ -1076,6 +1123,7 @@
       ['--nav-heading',        'Headings'],
       ['--nav-wip',            'WIP toggle'],
       ['--nav-draft',          'Drafts'],
+      ['--wip-on',             'WIP, drafts + TODOs'],
       ['--nav-active',         'Selected bg'],
       ['--nav-active-dim',     'Selected bg (draft)'],
       ['--nav-active-tx',      'Selected text'],
@@ -1723,7 +1771,7 @@
       <label class="wip-toggle" hidden>
         <input id="wip-check" type="checkbox" autocomplete="off" />
         <span class="wip-switch" aria-hidden="true"></span>
-        <span>Show very WIP pages</span>
+        <span>Show WIP notes</span>
       </label>
     </div>
   </aside>
@@ -1748,8 +1796,13 @@ let manifest   = { folders: [] };
 // While the switch itself is hidden, a remembered "on" is ignored too, so no
 // one is left seeing drafts with no way to turn them off.
 const WIP_KEY  = 'sleepy-meow:show-wip';
+const wipToggle = wipCheck.closest('.wip-toggle');
+// Make the author switch available in local previews only.
+if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+  wipToggle.hidden = false;
+}
 let showWip    = false;
-if (!wipCheck.closest('.wip-toggle').hidden) {
+if (!wipToggle.hidden) {
   try { showWip = localStorage.getItem(WIP_KEY) === '1'; } catch {}
 }
 
@@ -1950,19 +2003,22 @@ marked.use({ extensions: [
   },
   renderer(token) {
     const meta = CALLOUTS[token.kind] || CALLOUTS.note;
+    const isTodo = token.kind === 'todo' ||
+      (token.kind === 'warning' && /^todo\s*:/i.test(token.title));
+    const classes = isTodo ? 'callout wip-todo' : 'callout';
     const titleText = token.titleTokens
       ? dimParens(this.parser.parseInline(token.titleTokens))
       : meta.label;
     const body = this.parser.parse(token.tokens);
     if (token.fold) {
-      return '<details class="callout" data-callout="' + token.kind + '" style="--cl:' + meta.hue + '"' +
+      return '<details class="' + classes + '" data-callout="' + token.kind + '" style="--cl:' + meta.hue + '"' +
         (token.fold === '+' ? ' open' : '') + '>' +
         '<summary class="callout-title">' + calloutIconSvg(token.icon || meta.icon) +
         '<span>' + titleText + '</span></summary>' +
         (body ? '<div class="callout-body">' + body + '</div>' : '') +
         '</details>';
     }
-    return '<div class="callout" data-callout="' + token.kind + '" style="--cl:' + meta.hue + '">' +
+    return '<div class="' + classes + '" data-callout="' + token.kind + '" style="--cl:' + meta.hue + '">' +
       '<div class="callout-title">' + calloutIconSvg(token.icon || meta.icon) +
       '<span>' + titleText + '</span></div>' +
       (body ? '<div class="callout-body">' + body + '</div>' : '') +
@@ -2013,16 +2069,21 @@ marked.use({ extensions: [
   },
   renderer(token) {
     const src = 'pasted images/' + token.file;
-    const alt = token.file === 'shared-information.svg'
-      ? 'Mary, Peter and Luka each have unique information. The overlap shows what all three know.'
-      : token.file === 'Pasted image 20260627140901.png'
-      ? 'Command, Command of Teams and Team of Teams, showing how connections spread across teams.'
-      : token.file.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+    const diagrams = {
+      'ux-pyramid.svg': 'A pyramid with usefulness at its base, usability in the middle and desirability at the top.',
+      'ux-balance.svg': 'Three examples favour users, stakeholders or developers individually. The fourth balances all three perspectives.',
+      'feature-complexity.svg': 'Complexity can rise faster than a linear estimate as more features interact.',
+      'iteration-size.svg': 'Small, frequent changes reach the target range sooner in this example, with smaller corrections along the way.',
+      'shared-information.svg': 'Mary, Peter and Luka each have unique information. The overlap shows what all three know.',
+      'team-of-teams.svg': 'A hierarchy evolves into connected teams, then a network where people communicate directly across teams.',
+      'mixed-team-structures.svg': 'Four teams report to one lead. Two communicate through team leads and two have direct connections between members.',
+      'context-switching.svg': 'Over the same period, three task switches break up focused work and take time to regain focus. Durations are illustrative.'
+    };
+    const isDiagram = Object.hasOwn(diagrams, token.file);
+    const alt = isDiagram ? diagrams[token.file] : token.file.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
     const w = /^\d+$/.test(token.opt) ? ' width="' + token.opt + '"' : '';
     const img = '<img src="' + encodeURI(src) + '" alt="' + alt + '"' + w + ' />';
-    if (token.file === 'Pasted image 20260627140901.png')
-      return '<span class="graphite-image team-network">' + img + '</span>';
-    if (token.file === 'shared-information.svg')
+    if (isDiagram)
       return '<span class="graphite-image">' + img + '</span>';
     if (token.file === 'Pasted image 20260908202819.png')
       return '<span class="ivory-image brain-capacity">' + img + '</span>';
@@ -2097,7 +2158,11 @@ function buildNav(folders) {
       a.href = '#' + encodeURIComponent(slugFor(file.path));
       a.textContent = file.name;
       a.dataset.path = file.path;
-      if (file.draft) a.classList.add('draft');
+      // Drafts are only listed while the WIP toggle is on; "(wip)" marks them.
+      if (file.draft) {
+        a.classList.add('draft');
+        a.textContent += ' (wip)';
+      }
       a.dataset.tags = (file.tags || []).join(' ');
       a.dataset.search = (folder.name + ' ' + file.name + ' ' + a.dataset.tags).toLowerCase();
       wrap.appendChild(a);
@@ -2140,13 +2205,30 @@ function formatComparisons(root) {
     const headers = table.tHead?.rows[0]?.cells;
     if (headers?.length === 2) {
       table.classList.add('comparison');
+      if (headers[0].textContent.trim() === '#') table.classList.add('numbered');
+      const [first, second] = Array.from(headers, h => h.textContent.trim());
+      if (first === 'Question' && second === 'What to consider') table.classList.add('questions');
+      const checklist = first === 'Focus' && second === 'Ask yourself';
+      const phrasing = first === 'Instead of' && second === 'Consider';
+      if (checklist || phrasing) {
+        const columns = document.createElement('colgroup');
+        columns.append(document.createElement('col'), document.createElement('col'));
+        if (checklist) {
+          table.classList.add('questions', 'checklist');
+          columns.children[0].style.width = '28%';
+          columns.children[1].style.width = '72%';
+        } else {
+          table.classList.add('phrasing');
+        }
+        table.prepend(columns);
+      }
       if (headers[0].textContent.trim() === 'Boundary') table.classList.add('boundaries');
       continue;
     }
     if (headers?.length !== 3 || table.tBodies.length !== 1) continue;
     const topic = headers[0].textContent.trim();
     // A blank corner or category heading identifies the row-label column.
-    if (!/^(management approach|dimension)?$/i.test(topic)) continue;
+    if (!/^(management approach|dimension|type of work|type of failure)?$/i.test(topic)) continue;
     const body = table.tBodies[0];
     if (!body.rows.length || Array.from(body.rows).some(row => row.cells.length !== 3)) continue;
     table.classList.add('comparison', 'grouped');
@@ -2194,8 +2276,12 @@ async function loadFile(path, anchor) {
     document.title = title + ' · ' + (manifest.title || 'Notes');
     const heading = '<h1 class="page-title">' +
       title.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</h1>';
-    const html = heading + DOMPurify.sanitize(marked.parse(stripComments(raw)));
+    // A draft ("?" in the page index) opens with a warning that it's unfinished.
+    const draft = isDraft(path);
+    const md = (draft ? '> [!WARNING] ' + WIP_BANNER + '\n\n' : '') + stripComments(raw);
+    const html = heading + DOMPurify.sanitize(marked.parse(md));
     content.innerHTML = html;
+    if (draft) content.querySelector('.page-title + .callout')?.classList.add('wip-banner');
     formatComparisons(content);
     // Fences in these notes hold prose, not code, so only highlight the ones
     // that explicitly name a language - auto-detection colours random words.
@@ -2438,6 +2524,8 @@ function loadNetworkLibs() {
 
 // Drafts are only linked while the WIP switch is on - otherwise their idea
 // still shows, just without a page behind it.
+const WIP_BANNER = 'this page is still very work in progress';
+
 function isDraft(path) {
   return manifest.folders.some(f => f.files.some(x => x.path === path && x.draft));
 }
@@ -2755,6 +2843,7 @@ function buildTags(folders) {
 }
 
 function applyFilter() {
+  body.classList.toggle('show-wip', showWip);
   const q = search.value.trim().toLowerCase();
   document.querySelectorAll('nav a').forEach(a => {
     const matchQ = !q || a.dataset.search.includes(q);

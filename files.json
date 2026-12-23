@@ -706,50 +706,13 @@
       "name": "leadership & decision-making",
       "files": [
         {
-          "name": "the goal of leadership",
-          "path": "learnings/the goal of leadership.md",
+          "name": "leadership without authority",
+          "path": "learnings/leadership without authority.md",
           "tags": [],
           "headings": [
             {
-              "title": "leadership without authority"
-            },
-            {
-              "title": "providing direction without having all the answers"
-            },
-            {
-              "title": "developing independent judgement"
-            },
-            {
-              "title": "where do we learn how to lead?",
-              "sub": [
-                "the Peter Principle",
-                "learning while being evaluated"
-              ]
-            },
-            {
-              "title": "helping peers grow"
-            },
-            {
-              "title": "the limitations of leadership without authority",
-              "sub": [
-                "what happens when someone gets it wrong?",
-                "distributing responsibility"
-              ]
-            },
-            {
-              "title": "making yourself redundant"
-            },
-            {
-              "title": "what does a leader leave behind?"
+              "title": "learning while being evaluated"
             }
-          ],
-          "links": [
-            "learnings/designing for information flow.md",
-            "learnings/a learning mindset.md",
-            "learnings/logging decisions.md",
-            "learnings/how to fail.md",
-            "learnings/emergent facilitation.md",
-            "learnings/distributed decision-making.md"
           ],
           "done": true
         },

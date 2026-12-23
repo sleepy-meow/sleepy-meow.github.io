@@ -1,15 +1,3 @@
-> ?I start with the premise that the function of leadership is to produce more leaders, not more followers. (Ralph Nader, 1976)
-
-As organizations grow, they quickly become too complex for any one person to understand everything that's happening, let alone make all the decisions.
-
-Much of the knowledge needed to recognize problems, discover opportunities and make good decisions is [[designing for information flow|distributed across the organization]]. Our ability to act on that knowledge depends partly on how many people are willing and able to take responsibility for what happens around them.
-
-*How much of an organization's leadership capacity remains unused simply because people don't consider themselves leaders?*
-
-Leadership isn't some mystical quality that some people have and others don't. Some people may have a greater natural inclination towards it, but the skills and behaviours that constitute leadership can be learned and developed.
-
-# leadership without authority
-
 > ?What I hope is clear at this point is that you don't have to be the boss to be a leader. The leader's job is to create and nurture the culture we all need to do our best work. And so anytime you play a role in doing that, you are exercising leadership. (amy edmondson, the fearless organization)
 
 Most of us have probably worked with someone who made a considerable difference to how well a team worked together, despite having no formal authority over anyone.
@@ -27,6 +15,25 @@ Someone who:
 We might exercise leadership in one situation and benefit from someone else's leadership in the next. Who is best positioned to lead something can change considerably depending on the problem we're trying to solve.
 
 One of the more unfortunate consequences of associating leadership primarily with management positions is that we may inadvertently discourage people from exercising it elsewhere.
+
+
+
+> ?Let us all be the leaders we wish we had. (Simon Sinek, Leaders Eat Last)
+
+%%
+
+
+> ?I start with the premise that the function of leadership is to produce more leaders, not more followers. (Ralph Nader, 1976)
+
+As organizations grow, they quickly become too complex for any one person to understand everything that's happening, let alone make all the decisions.
+
+Much of the knowledge needed to recognize problems, discover opportunities and make good decisions is [[designing for information flow|distributed across the organization]]. Our ability to act on that knowledge depends partly on how many people are willing and able to take responsibility for what happens around them.
+
+# leadership without authority
+
+> ?What I hope is clear at this point is that you don't have to be the boss to be a leader. The leader's job is to create and nurture the culture we all need to do our best work. And so anytime you play a role in doing that, you are exercising leadership. (amy edmondson, the fearless organization)
+
+
 
 _If we want more people to exercise leadership, it helps to recognize it when they're already doing it._
 
@@ -99,15 +106,6 @@ Leadership practices can reproduce themselves across generations of leaders, inc
 
 This creates an interesting problem. The environments most in need of different approaches to leadership may also provide the fewest opportunities to learn them.
 
-## learning while being evaluated
-
-Someone taking on their first leadership role may simultaneously be trying to learn how to do the job and demonstrate that they were the right person to be trusted with it.
-
-In *Teaming*, Edmondson describes how differently we can approach the same task depending on whether we see it as an opportunity to learn or a test of our competence.
-
-Imagine having a difficult conversation coming up and wanting to ask your own lead to practise it with you. How comfortable would you feel doing that if you knew they were still making up their mind about whether you could handle difficult conversations?
-
-In *The Culture Code*, Daniel Coyle suggests keeping performance reviews and professional development conversations separate. How we respond the first time someone asks for help probably tells them quite a bit about how separate the two actually are.
 
 # helping peers grow
 

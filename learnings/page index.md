@@ -30,7 +30,7 @@
 [[the hidden cost of complexity]] !!
 
 # leadership & decision-making
-[[the goal of leadership]] !!
+[[leadership without authority]] !!
 [[distributed decision-making]] !!
 [[logging decisions]] !!
 

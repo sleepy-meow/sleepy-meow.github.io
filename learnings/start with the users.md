@@ -166,10 +166,11 @@ The goal isn't to build better tools for their own sake, but to make the work ea
 
 %%
 ### Resources
-> [!TIP] Reid Hoffman - Masters of Scale
+> [!BOOK] Reid Hoffman - Masters of Scale
 
-> [!TIP]  Designing the User Experience of Game Development Tools - David Lightbown. (A practical approach to observing how people work, understanding their goals, and testing improvements to their tools.)
+> [!BOOK] David Lightbown - Designing the User Experience of Game Development Tools
+> A practical approach to observing how people work, understanding their goals, and testing improvements to their tools.
 
-> [!EXAMPLE] [10 usability heuristics for user interface design](https://www.nngroup.com/articles/ten-usability-heuristics/)  
+> [!LINK] Article · Nielsen Norman Group: [10 usability heuristics for user interface design](https://www.nngroup.com/articles/ten-usability-heuristics/)
 
-> [!EXAMPLE] [https://growth.design/psychology](https://growth.design/psychology)
+> [!LINK] Guide · Growth.Design: [The psychology of design](https://growth.design/psychology)

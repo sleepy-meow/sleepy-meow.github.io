@@ -29,11 +29,9 @@ The number of potential communication channels increases quadratically with team
 
 Hiring also requires some of the capacity we're trying to increase. Existing team members need time to recruit, onboard, share context and establish new working relationships.
 
-> [!EXAMPLE] article: [lines of communication and team size - applying brooks law](https://www.liminalarc.co/2018/02/lines-of-communication-team-size-applying-brooks-law/)
-> 
-> 
+> [!LINK] Article · Liminal Arc: [Lines of communication and team size – applying Brooks’ law](https://www.liminalarc.co/2018/02/lines-of-communication-team-size-applying-brooks-law/)
 
-> [!EXAMPLE] article: [dunbar's number, psychological safety and team size](https://psychsafety.com/psychological-safety-82-dunbars-number-and-team-size/)
+> [!LINK] Article · Psychological Safety: [Dunbar’s number, psychological safety and team size](https://psychsafety.com/psychological-safety-82-dunbars-number-and-team-size/)
 
 # Culture transfer rate
 %%
@@ -69,6 +67,23 @@ Interestingly, the negative effects of changing the organizational blueprint wer
 
 _The challenge is figuring out how to evolve the organization without accidentally dismantling what made it worth joining in the first place._
 
+# looking at different time horizons
+
+We can agree that a problem is worth fixing and still disagree about when to fix it.
+
+This is sometimes called a _horizon conflict_.
+
+> [!EXAMPLE]
+> Suppose artists have to adjust settings by hand every time they import a model. Two weeks before release, changing the importer may seem too risky. The tools team is looking at how often artists across several projects will repeat those steps over the next three years.
+>
+> The more teams share the importer, the more likely it is that _someone_ is always two weeks away from release.
+
+We can meet every individual deadline while gradually making it harder to meet the next one.
+
+> As human beings we are naturally inclined to seek out immediate solutions to uncomfortable problems and prioritize quick wins to advance our ambitions. (simon sinek, the infinite game)
+
+_Over what period of time does this decision make sense?_
+
 # leaving agreements implicit
 As an organization grows, agreements that once existed implicitly between a handful of people become increasingly difficult to rely on. What used to be common knowledge may never have been communicated to anyone who joined later.
 
@@ -84,9 +99,11 @@ This applies to things like commitment levels, IP ownership and exit expectation
 - Who is responsible for resolving problems that fall between teams?
 - Under what circumstances can an earlier decision be challenged?
 
-> [!TIP] Kim Nordström - Up Down Up (many useful tips for awkward conversation topics, including before founding a company)
+> [!BOOK] Kim Nordström - Up Down Up
+> Many useful tips for awkward conversations, including those worth having before founding a company.
 
-> [!TIP] Eric Ries - Incorruptible (practical things aimed more at established companies, good thoughts on why the timing matters)
+> [!BOOK] Eric Ries - Incorruptible
+> Practical advice for more established companies, with some good thoughts on why timing matters.
 
 # Solving problems by adding processes
 
@@ -154,9 +171,9 @@ Questioning a practice may begin to feel like questioning the very values that m
 There is also less immediate pressure to address inefficiencies, missed opportunities and emerging problems when the overall results remain good.
 
 
-> [!EXAMPLE] podcast episode: [worklife with adam grant: the creative power of misfits](https://www.ted.com/talks/worklife_with_adam_grant_the_creative_power_of_misfits)
+> [!LINK] Podcast · WorkLife with Adam Grant: [The creative power of misfits](https://www.ted.com/talks/worklife_with_adam_grant_the_creative_power_of_misfits)
 
-> [!EXAMPLE] article: [The fat cat syndrome prevents innovation and opens the door for disruption](https://medium.com/@arnoldbeekes/the-fat-cat-syndrome-prevents-innovation-and-opens-the-door-for-disruption-9a37643d38a4)
+> [!LINK] Article · Medium: [The fat cat syndrome prevents innovation and opens the door for disruption](https://medium.com/@arnoldbeekes/the-fat-cat-syndrome-prevents-innovation-and-opens-the-door-for-disruption-9a37643d38a4)
 
 When evaluating a proposed change, we tend to examine the risks associated with making it. The risks associated with continuing as we are may receive considerably less scrutiny.
 

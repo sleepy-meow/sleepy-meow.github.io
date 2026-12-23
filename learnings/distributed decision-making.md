@@ -58,9 +58,9 @@ We can disagree with the choice of building and still take responsibility for th
 *How much autonomy do people actually have if they need to be certain we'd agree with their decision before making it?*
 
 ### further reading
-> [!EXAMPLE] [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
+> [!LINK] Article · Medium: [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
 
-> [!EXAMPLE] [https://reinventingorganizationswiki.com/en/theory/decision-making/](https://reinventingorganizationswiki.com/en/theory/decision-making/#:~:text=In%20Practice)
+> [!LINK] Wiki · Reinventing Organizations Wiki: [Decision-making](https://reinventingorganizationswiki.com/en/theory/decision-making/#:~:text=In%20Practice)
 
 
 

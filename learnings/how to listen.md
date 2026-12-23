@@ -4,19 +4,19 @@ It's surprisingly easy to spend a conversation preparing our response, interpret
 
 Learning to listen better is as much about noticing our own habits as it is about learning new techniques. Here are some resources I've found useful from different angles.
 
-> [!TIP] say what you mean (oren jay sofer)
+> [!BOOK] Oren Jay Sofer - Say What You Mean
 > a guide on mindful active listening, lots of useful exercises..
 
 > story
 > ..that i tend to procrastinate and then regret not doing when ending up in a train wreck of a conversation
 
-> [!TIP] you're not listening (kate murphy)
+> [!BOOK] Kate Murphy - You’re Not Listening
 > what gets in the way of listening and what to do about it
 
-> [!TIP]  how to know a person (david brooks)
+> [!BOOK] David Brooks - How to Know a Person
 > more focused on the why - from a relationship perspective
 
-> [!TIP]  dare to lead (brene brown)
+> [!BOOK] Brené Brown - Dare to Lead
 > how to difficult conversations at work and courage building
 
 > story

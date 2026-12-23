@@ -8,7 +8,7 @@ We often organize work by assembling a team with the skills we expect to need, t
 
 Amy Edmondson uses _teaming_ to shift attention from the structure of a team to the activity of working together: coordinating, sharing knowledge, and learning with the people needed for the task, even when they don’t normally work together. 
 
-> [!EXAMPLE] video: [amy edmondson on building high performing teams](https://www.youtube.com/watch?v=21iTX70R0V0)
+> [!LINK] Video · YouTube: [Amy Edmondson on building high performing teams](https://www.youtube.com/watch?v=21iTX70R0V0)
 
 # recognizing interdependence
 We can be willing to collaborate with others without realizing that we need to.
@@ -87,9 +87,10 @@ An artist, programmer and designer may understand quite different things when di
 
 **Sometimes the most useful thing we can do to help people understand each other is to give them something they can explore together.**
 
-> [!tip] amy edmondson - teaming (a practical guide for collaboration and learning)
+> [!BOOK] Amy Edmondson - Teaming
+> A practical guide for collaboration and learning
 
-> [!EXAMPLE] article: [how teams grow organically](https://frederickvanbrabant.com/blog/2025-08-22-how-teams-grow-organically/)
+> [!LINK] Article · Frederick Vanbrabant: [How teams grow organically](https://frederickvanbrabant.com/blog/2025-08-22-how-teams-grow-organically/)
 
 # footer
 quote sources:

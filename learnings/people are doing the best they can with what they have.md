@@ -20,7 +20,7 @@ The principle of local rationality asks us to understand people's actions from t
 
 Rather than asking _"why would anyone do that?"_, we can ask _"what made this a reasonable thing to do from where they were standing?"_.
 
-> [!EXAMPLE] [The local rationality principle](https://psychsafety.com/local-rationality/)
+> [!LINK] Article · Psychological Safety: [The local rationality principle](https://psychsafety.com/local-rationality/)
 
 # we work in the ways we know
 
@@ -87,9 +87,9 @@ Blame tends to end the inquiry once we've found someone to hold responsible. Acc
 Understanding the circumstances doesn't mean accepting harmful behaviour, or that changing the circumstances will always be enough.
 
 
-> [!EXAMPLE] [accountability (psychsafety.org)](https://psychsafety.com/accountability/)
+> [!LINK] Article · Psychological Safety: [Accountability](https://psychsafety.com/accountability/)
 
-> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+> [!LINK] Video · YouTube: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
 
 
 # current performance isn't the same as potential

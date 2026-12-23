@@ -29,7 +29,7 @@ When someone comes to us with a concern, shares a difficult experience or asks f
 > 
 > If you're reading this and know what I'm talking about, thank you.
 
-> [!EXAMPLE] [Empathy misses — Brené Brown](https://brenebrown.com/resources/empathy-misses/)
+> [!LINK] Article · Brené Brown: [Empathy misses](https://brenebrown.com/resources/empathy-misses/)
 
 Even when we're genuinely trying to help, our responses can leave someone feeling dismissed, misunderstood or regretting having said anything at all.
 
@@ -200,11 +200,12 @@ _Improving psychological safety within a team may therefore require looking beyo
 
 ### links & resources
 
-> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
+> [!LINK] Article · Psychological Safety: [Top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/)
 
-> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
+> [!LINK] Article · Psychological Safety: [A very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/)
 
-> [!TIP] Daniel Coyle - the culture playbook (lots of bite sized practical advice)
+> [!BOOK] Daniel Coyle - The Culture Playbook
+> Lots of bite sized practical advice
 
 
 # footer

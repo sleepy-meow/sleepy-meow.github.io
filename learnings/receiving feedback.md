@@ -93,11 +93,12 @@ And, somewhat inconveniently, we need to be prepared to hear the answers.
 
 ### links and resources
 
-> [!TIP] douglas stone & sheila heen - thanks for the feedback (a whole book dedicated to the receiving side of feedback)
+> [!BOOK] Douglas Stone & Sheila Heen - Thanks for the Feedback
+> A whole book dedicated to the receiving side of feedback
 
-> [!TIP] brene brown - dare to lead
+> [!BOOK] Brené Brown - Dare to Lead
 
-> [!EXAMPLE] [all feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)
+> [!LINK] Article · Psychological Safety: [All feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)
 
 quote sources:  
 brené brown, dare to lead  

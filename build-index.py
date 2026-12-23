@@ -394,7 +394,7 @@ def write_links_section(folders) -> None:
                 total += len(rows)
 
     body = "\n\n".join(groups)
-    callout = (f"> [!example]- {total} links from {len(groups)} pages\n" +
+    callout = (f"> [!LINK]- {total} links from {len(groups)} pages\n" +
                "\n".join(("> " + ln) if ln else ">" for ln in body.splitlines()))
     new = text[:at.end()] + "\n\n" + callout + "\n"
     if new != text:

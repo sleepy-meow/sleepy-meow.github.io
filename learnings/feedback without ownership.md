@@ -50,14 +50,15 @@ Rather than removing the option of anonymity, the more interesting challenge is 
 
 ### links and resources
 
-> [!EXAMPLE] [anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
+> [!LINK] Article · Tom Geraghty: [Anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
 
 %%
-> [!EXAMPLE] article: [Ditch Annual Performance Reviews. Here's How Netflix Did It.](https://www.corporate-rebels.com/blog/annual-performance-reviews)
+> [!LINK] Article · Corporate Rebels: [Ditch Annual Performance Reviews. Here's How Netflix Did It.](https://www.corporate-rebels.com/blog/annual-performance-reviews)
 
 %%
 
-> [!TIP] Peter Block, Peter Koestenbaum - Confronting Our Freedom (A good take on 360 reviews, anonymous surveys, and accountability)
+> [!BOOK] Peter Block & Peter Koestenbaum - Confronting Our Freedom
+> A good take on 360 reviews, anonymous surveys, and accountability
 
 # footer
 quote sources:

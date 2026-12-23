@@ -53,7 +53,7 @@ Paradoxically, the more successful someone becomes at masking, the less apparent
 
 What feels like an entirely effortless workplace culture to one person may require constant adaptation from another.
 
-> [!EXAMPLE] [ADHD, Accountability, and Shame: Why “Just Try Harder” Never Works](https://adhdreimagined.substack.com/p/adhd-accountability-and-shame-why)
+> [!LINK] Article · ADHD Reimagined: [ADHD, Accountability, and Shame: Why “Just Try Harder” Never Works](https://adhdreimagined.substack.com/p/adhd-accountability-and-shame-why)
 
 
 

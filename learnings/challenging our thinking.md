@@ -41,7 +41,7 @@ Questioning assumptions isn't just a way to avoid mistakes. It can also be a cre
 
 An assumption made by one person can become the starting point for someone else's work. By the time several teams have made decisions based on it, it may be difficult to trace where it came from, let alone recognise that it was ever an assumption.
 
-> [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
+> [!LINK] Article · Think Jar Collective: [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
 
 # how silence reinforces itself
@@ -171,14 +171,15 @@ It's also worth considering what we recognise and reward. Someone who prevents u
 **How much of the critical thinking we're already paying for are we actually benefiting from?**
 
 ### links & resources
-> [!TIP] adam grant - think again
+> [!BOOK] Adam Grant - Think Again
 > For a list of actionable stuff, check chapter 13: actions for impact
 
-> [!TIP] celia hodent - the gamer's brain
+> [!BOOK] Celia Hodent - The Gamer’s Brain
 
-> [!TIP] david marquet - leadership is language
+> [!BOOK] David Marquet - Leadership Is Language
 
 > [!example]- Lists of biases & other thinking errors
+> - https://thedecisionlab.com/biases
 > - cognitive biases [wiki](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
 > - anti-patterns [wiki](https://en.wikipedia.org/wiki/Anti-pattern)
 > - fallacies [wiki](https://en.wikipedia.org/wiki/List_of_fallacies)

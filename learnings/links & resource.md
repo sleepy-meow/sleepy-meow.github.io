@@ -3,17 +3,25 @@
 my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd), books that seemed most useful are in the <3 category
 
 # toolkits
-> [!EXAMPLE] [reinventingorganizationswiki.com](https://reinventingorganizationswiki.com/en/) (a reference library for self-managing organizations)
+> [!LINK] Wiki · Reinventing Organizations Wiki: [Self-managing organizations](https://reinventingorganizationswiki.com/en/)
+> A reference library for self-managing organizations
 
-> [!EXAMPLE] https://explore.psychologicalsafety.com (a nice network diagram to explore psychological safety related topics)
+> [!LINK] Interactive map · Psychological Safety: [Explore psychological safety](https://explore.psychologicalsafety.com)
+> A nice network diagram to explore psychological safety related topics
 
-> [!EXAMPLE] [Corporate Rebels – The 8 Trends](https://www.corporate-rebels.com/bucketlist/the-8-trends) (trends identified through research into 200+ progressive organizations, with practical examples, practices, and case studies.)
+> [!LINK] Research · Corporate Rebels: [The 8 Trends](https://www.corporate-rebels.com/bucketlist/the-8-trends)
+> Trends identified through research into 200+ progressive organizations, with practical examples, practices, and case studies.
 
-> [!EXAMPLE] [designed learning - checklists and worksheets](https://designedlearning.com/helpful-checklists-and-worksheets/) (A collection of practical checklists and worksheets designed to help plan, facilitate, and evaluate meetings, consulting engagements, and organizational change processes.)
+> [!LINK] Resources · Designed Learning: [Checklists and worksheets](https://designedlearning.com/helpful-checklists-and-worksheets/)
+> A collection of practical checklists and worksheets designed to help plan, facilitate, and evaluate meetings, consulting engagements, and organizational change processes.
 
-> [!EXAMPLE]  [sessionlab](https://www.sessionlab.com/library) / [facilitator.school](https://www.facilitator.school/templates) (a gazillion facilitation methods)
+> [!LINK] Library · SessionLab: [Facilitation methods](https://www.sessionlab.com/library)
 
-> [!EXAMPLE] [brene brown guides & resources](https://brenebrown.com/resources/) (Guides, exercises, and other resources exploring vulnerability, courage, empathy, trust, and leadership.)
+> [!LINK] Library · Facilitator School: [Facilitation templates](https://www.facilitator.school/templates)
+> A gazillion facilitation methods
+
+> [!LINK] Resources · Brené Brown: [Guides and resources](https://brenebrown.com/resources/)
+> Guides, exercises, and other resources exploring vulnerability, courage, empathy, trust, and leadership.
 
 # books
 
@@ -73,7 +81,8 @@ my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b2
 
 
 %%
-> [!EXAMPLE] [sociocracy 3.0](https://sociocracy30.org/) (a toolkit for how people work and make decisions together)
+> [!LINK] Toolkit · Sociocracy 3.0: [Sociocracy 3.0](https://sociocracy30.org/)
+> A toolkit for how people work and make decisions together
 
 %%
 

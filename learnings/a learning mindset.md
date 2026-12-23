@@ -25,7 +25,7 @@ When people's exposure is largely limited to their immediate responsibilities, t
 
 &&Related: [[designing for information flow]], [[cross team connectors]]
 
-> [!EXAMPLE] [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
+> [!LINK] Paper · Carnegie Mellon University: [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
 
 # learning through sharing
 

@@ -106,12 +106,13 @@ An individual incident may seem like an isolated event, but looking at several i
 
 ### links & resources
 
-> [!TIP] Amy Edmondson – Right Kind of Wrong: The Science of Failing Well
+> [!BOOK] Amy Edmondson - Right Kind of Wrong: The Science of Failing Well
 
-> [!TIP] Ed Catmull – Creativity, Inc., Chapter 10, particularly the section on postmortems
+> [!BOOK] Ed Catmull - Creativity, Inc.
+> Chapter 10, particularly the section on postmortems.
 
-> [!EXAMPLE] video: [It doesn’t matter if you fail. It matters *how* you fail](https://www.youtube.com/watch?v=Gb9tjnJWu5g)
+> [!LINK] Video · YouTube: [It doesn’t matter if you fail. It matters *how* you fail](https://www.youtube.com/watch?v=Gb9tjnJWu5g)
 
-> [!EXAMPLE] podcast: [how to succeed at failing](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
+> [!LINK] Podcast · Freakonomics: [How to succeed at failing](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
 
-> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+> [!LINK] Video · YouTube: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)

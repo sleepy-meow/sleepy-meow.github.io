@@ -67,22 +67,22 @@ a self-organising format where participants build the agenda around what they mo
 a structured large-group planning method that brings diverse stakeholders together to explore their shared past, present, and desired future, then identify common ground and agree on practical next steps. Its agenda is predefined, while the ideas and actions come from participants.
 
 ### links and resources
-> [!TIP] peter block - community
+> [!BOOK] Peter Block - Community
 
-> [!EXAMPLE] [peter block - the six conversations](https://www.peterblock.com/the-six-conversations/)
+> [!LINK] Article · Peter Block: [The six conversations](https://www.peterblock.com/the-six-conversations/)
 
-> [!EXAMPLE] [open space method](https://www.mind.org.uk/media/4924/open-space-method.pdf)
+> [!LINK] Guide · Mind: [Open space method](https://www.mind.org.uk/media/4924/open-space-method.pdf)
 
-> [!EXAMPLE] [lean coffee](https://psychsafety.com/psychological-safety-93-lean-coffee/)
+> [!LINK] Method · Psychological Safety: [Lean coffee](https://psychsafety.com/psychological-safety-93-lean-coffee/)
 
-> [!EXAMPLE] [liberating structures](https://www.liberatingstructures.com/)
+> [!LINK] Toolkit · Liberating Structures: [Liberating Structures](https://www.liberatingstructures.com/)
 
-> [!EXAMPLE] [future search](https://participedia.net/method/future-search)
+> [!LINK] Method · Participedia: [Future search](https://participedia.net/method/future-search)
 
-> [!EXAMPLE] [**Facilitator School – Glossary**](https://www.facilitator.school/glossary)
+> [!LINK] Glossary · Facilitator School: [Facilitation glossary](https://www.facilitator.school/glossary)
 > more of a reference guide to facilitation concepts, frameworks, and techniques. useful for learning what a method is, why it works, and when to use it.
 
-> [!EXAMPLE] [**SessionLab – Library**](https://www.sessionlab.com/library)
+> [!LINK] Library · SessionLab: [Facilitation methods and activities](https://www.sessionlab.com/library)
 > a practical activity library. It's useful for finding specific exercises to run in workshops or meetings, often with instructions, timing, and group sizes.
 
 # footer

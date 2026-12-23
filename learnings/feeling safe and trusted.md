@@ -59,7 +59,7 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs.
 
-> [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
+> [!LINK] Article · Psychological Safety: [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
 > [!TODO] link to the other side of speaking up
 
@@ -146,7 +146,7 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 > We can't ask the people we're protecting to be braver than we're willing to be.
 
-> [!EXAMPLE] [psychological bravery](https://psychsafety.com/psychological-bravery/)
+> [!LINK] Article · Psychological Safety: [Psychological bravery](https://psychsafety.com/psychological-bravery/)
 
 ![[Pasted image 20261203211720.png]]
 
@@ -155,19 +155,22 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 # psychological safety on a larger scale
 A "team climate" is not an isolated bubble, but affected by the organization around it (and by the broader environment, etc.) 
 
-> [!EXAMPLE]  [the organisational fabric of psychological safety](https://psychsafety.com/the-organisational-fabric-of-psychological-safety/)
+> [!LINK] Article · Psychological Safety: [The organisational fabric of psychological safety](https://psychsafety.com/the-organisational-fabric-of-psychological-safety/)
 
 %%
 
 ### links and resources
 
-> [!EXAMPLE] [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0) (the basics explained in 3 minutes)
+> [!LINK] Video · YouTube: [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0)
+> The basics explained in 3 minutes
 
-> [!EXAMPLE] [explore.psychsafety.com](https://explore.psychsafety.com/) (a cool network diagram to demonstrate the actual complexity of the topic) 
+> [!LINK] Interactive map · Psychological Safety: [Explore psychological safety](https://explore.psychsafety.com/)
+> A cool network diagram to demonstrate the actual complexity of the topic
 
-> [!EXAMPLE] article: [the circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
+> [!LINK] Article · Simon Sinek: [The circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
 
-> [!TIP] amy edmondson - the fearless organization (one of those books that makes you wish everyone had read it. based on how often it comes up in other books, i'm probably not alone)
+> [!BOOK] Amy Edmondson - The Fearless Organization
+> One of those books that makes you wish everyone had read it. based on how often it comes up in other books, i'm probably not alone
 
 
 

@@ -159,7 +159,7 @@ Someone missing meetings might be disengaged. They might also be overloaded, unc
 
 Difficulty can reflect a gap in skill or commitment. It can also reflect unclear expectations, competing priorities, missing information, inadequate support, or adversity outside the observer’s view. Good feedback therefore anchors itself in what can be observed, explains the impact, and stays curious about the explanation.
 
-> [!EXAMPLE] [local rationality](https://psychsafety.com/local-rationality/)
+> [!LINK] Article · Psychological Safety: [Local rationality](https://psychsafety.com/local-rationality/)
 
 %%
 

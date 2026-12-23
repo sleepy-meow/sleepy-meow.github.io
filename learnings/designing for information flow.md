@@ -61,7 +61,7 @@ See also: [[distributed decision-making]] & [[logging decisions]]
 
 ![[team-of-teams.svg|528]]
 
-> [!TIP] stanley mcchrystal - a team of teams: new rules of engagement in a complex world
+> [!BOOK] Stanley McChrystal - Team of Teams: New Rules of Engagement in a Complex World
 > [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 
 # when different ways of organizing meet
@@ -157,7 +157,7 @@ How discussions are facilitated, and how safe people feel contributing unfamilia
 
 The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
 
-> [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
+> [!LINK] Article · Medium: [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
 # attention is a limited resource
 
@@ -183,7 +183,7 @@ Rather than everyone independently navigating the same abundance of information,
 
 The attention one person invests in exploring and making sense of information can benefit many others.
 
-> [!TIP] Chris Hayes — The Sirens' Call: How Attention Became the World's Most Endangered Resource
+> [!BOOK] Chris Hayes - The Sirens' Call: How Attention Became the World's Most Endangered Resource
 > 
 > _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
 
@@ -268,9 +268,9 @@ Making it easy to keep information current and distinguish established guidance 
 Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
 
 ### links & resources
-> [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
+> [!LINK] Article · Frederick Vanbrabant: [People, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
-> [!TIP] Amy Edmondson - Teaming
+> [!BOOK] Amy Edmondson - Teaming
 
 Related pages: [[cross team connectors]], [[rigid teams vs teaming]], [[developer user experience]], [[a learning mindset]]
 # footer

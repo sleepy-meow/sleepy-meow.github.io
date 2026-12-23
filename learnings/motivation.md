@@ -78,7 +78,7 @@ when all participants play an equal role in the collective creation of the final
 
 Many of these conditions are also conditions for psychological safety and effective collaboration.
 
-> [!EXAMPLE] [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
+> [!LINK] Article · Troy Erstling: [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
 
 %%
 # seeing that our work makes a difference
@@ -149,15 +149,15 @@ We won't always be able to make work interesting or meaningful for everyone. But
 
 ### links and resources
 
-> [!TIP] daniel pink - drive
+> [!BOOK] Daniel Pink - Drive
 
-> [!TIP] mihaly csikszentmihalyi - flow
+> [!BOOK] Mihaly Csikszentmihalyi - Flow
 
-> [!TIP] simon sinek - leaders eat last
+> [!BOOK] Simon Sinek - Leaders Eat Last
 
-> [!TIP] daniel coyle - flourish
+> [!BOOK] Daniel Coyle - Flourish
 
-> [!TIP] peter block & peter koestenbaum - confronting our freedom
+> [!BOOK] Peter Block & Peter Koestenbaum - Confronting Our Freedom
 
 # footer
 quote sources:

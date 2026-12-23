@@ -61,12 +61,13 @@ _Would the way I handled this conversation make it easier or harder for this per
 
 These checklists draw on ideas explored throughout this collection, particularly [[clear is kind]], [[feedback without ownership]] and [[building psychological safety]].
 
-> [!EXAMPLE] [Giving feedback with psychological safety](https://psychsafety.com/giving-feedback-with-psychological-safety/)
+> [!LINK] Article · Psychological Safety: [Giving feedback with psychological safety](https://psychsafety.com/giving-feedback-with-psychological-safety/)
 
-> [!EXAMPLE] [The Engaged Feedback Checklist](https://brenebrown.com/resources/the-engaged-feedback-checklist/) — Brené Brown
+> [!LINK] Checklist · Brené Brown: [The Engaged Feedback Checklist](https://brenebrown.com/resources/the-engaged-feedback-checklist/)
 
-> [!TIP] [The Promises of Giants](https://www.hachette.co.uk/titles/john-amaechi/the-promises-of-giants/9781529345902/), chapter 9 — John Amaechi
+> [!BOOK] John Amaechi - [The Promises of Giants](https://www.hachette.co.uk/titles/john-amaechi/the-promises-of-giants/9781529345902/)
+> Chapter 9.
 
-> [!EXAMPLE] [12 Feedback Phrases Great Leaders Use](https://www.linkedin.com/feed/update/urn:li:activity:7540400639160246272/) — Amy Gibson
+> [!LINK] Post · Amy Gibson: [12 Feedback Phrases Great Leaders Use](https://www.linkedin.com/feed/update/urn:li:activity:7540400639160246272/)
 
-> [!EXAMPLE] [All feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)
+> [!LINK] Article · Psychological Safety: [All feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)

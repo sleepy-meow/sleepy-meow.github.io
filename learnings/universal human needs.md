@@ -22,5 +22,6 @@ _Not a complete list, but a map of what matters to us as human beings._
 
 ![[Pasted image 20260629205535.png]]
 
-> [!TIP] oren jay sofer - say what you mean (mindul nonviolent communication + some other stuff)
+> [!BOOK] Oren Jay Sofer - Say What You Mean
+> Mindful nonviolent communication + some other stuff
 > a bit different to the original nvc book by rosenberg, it actually explains the context, many good active listening exercises

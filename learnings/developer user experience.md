@@ -83,7 +83,7 @@ when all participants play an equal role in the collective creation of the final
 
 Many of these conditions are also conditions for psychological safety and effective collaboration.
 
-> [!EXAMPLE] [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
+> [!LINK] Article · Troy Erstling: [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
 
 
 # the invisible work behind visible results
@@ -116,7 +116,7 @@ Creativity requires space to think. While being busy all the time can feel produ
 
 When designing tools and ways of working, it's worth asking whether we're reducing the demands on the organization's collective attention or simply moving them from one person to another.
 
-> [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
+> [!LINK] Article · Megan Reitz: [Spaciousness](https://www.meganreitz.com/spaciousness)
 
 An organization that allocates all of its capacity to executing its current plans leaves very little capacity for discovering how those plans could be improved.
 
@@ -137,7 +137,7 @@ The way we allocate people's time affects how effectively they can use it.
 
 ![[context-switching.svg|528]]
 
-> [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
+> [!LINK] Article · Taskade: [Context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
 
 Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments. 
 
@@ -155,7 +155,7 @@ The goal is not necessarily to standardize how people work, but to make it easie
 
 > No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.
 
-> [!EXAMPLE] [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
+> [!LINK] Article · Ubisoft: [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 
 
 
@@ -180,15 +180,17 @@ Put simply, bureaucracy is just bad UX applied to processes.
 
 ### links and resources
 
-> [!TIP] [Designing the User Experience of Game Development Tools](https://uxofgametools.com/) (the best book ever on this topic, very condensed and practical advice)
+> [!BOOK] David Lightbown - [Designing the User Experience of Game Development Tools](https://uxofgametools.com/)
+> The best book ever on this topic, very condensed and practical advice
 
-> [!TIP] Reid Hoffman - Masters of Scale (the book, not the podcast)
+> [!BOOK] Reid Hoffman - Masters of Scale
+> The book, not the podcast
 
-> [!EXAMPLE] article: [the process police](https://52weeksofux.com/post/531355908/the-process-police)
+> [!LINK] Article · 52 Weeks of UX: [The process police](https://52weeksofux.com/post/531355908/the-process-police)
 
-> [!EXAMPLE] [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
+> [!LINK] Article · Nielsen Norman Group: [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
 
-> [!EXAMPLE] [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
+> [!LINK] Article · Nielsen Norman Group: [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
 
 
 # footer

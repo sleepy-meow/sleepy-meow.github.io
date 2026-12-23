@@ -39,7 +39,8 @@ The level of directness also depends on individual preferences, and on the exist
 
 # cultural differences
 
-> [!TIP] Erin Meyer - the culture map (practical advice for global teamwork, with real-life stories from around the world)
+> [!BOOK] Erin Meyer - The Culture Map
+> Practical advice for global teamwork, with real-life stories from around the world
 
 > story
 > for some reason these types of books often use dutch people as a bad example for being too direct...  ...they might have a point, but it goes both ways
@@ -66,16 +67,18 @@ Owning a mistake and repairing it can give people evidence that a difficult mome
 
 
 
-> [!TIP] Priya Parker - The Art of Fighting: The Transformative Power of Conflict
+> [!BOOK] Priya Parker - The Art of Fighting: The Transformative Power of Conflict
 
 
-> [!TIP] Patterson, Grenny, McMillan & Switzler - [Crucial Conversations: Tools for Talking When Stakes Are High](https://cruciallearning.com/books/crucial-conversations-book/)
+> [!BOOK] Patterson, Grenny, McMillan & Switzler - [Crucial Conversations: Tools for Talking When Stakes Are High](https://cruciallearning.com/books/crucial-conversations-book/)
 
-> [!TIP] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book) (mindful nonviolent communication, active listening, and common humanity)
+> [!BOOK] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book)
+> Mindful nonviolent communication, active listening, and common humanity
 
-> [!TIP] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) (many useful things about tough conversations at work)
+> [!BOOK] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/)
+> Many useful things about tough conversations at work
 
-> [!EXAMPLE] [conflict resolution - reinventing organizations wiki](https://reinventingorganizationswiki.com/en/theory/conflict-resolution/)
+> [!LINK] Wiki · Reinventing Organizations Wiki: [Conflict resolution](https://reinventingorganizationswiki.com/en/theory/conflict-resolution/)
 # footer
 quote sources:
 brene brown, dare to lead
@@ -161,13 +164,15 @@ Make disagreement part of ordinary work: compare approaches, invite objections, 
 
 # useful books
 
-> [!TIP] Priya Parker - [The Art of Fighting: The Transformative Power of Conflict](https://www.penguin.co.uk/books/482052/the-art-of-fighting-by-parker-priya/9780241830956)
+> [!BOOK] Priya Parker - [The Art of Fighting: The Transformative Power of Conflict](https://www.penguin.co.uk/books/482052/the-art-of-fighting-by-parker-priya/9780241830956)
 
-> [!TIP] Patterson, Grenny, McMillan & Switzler - [Crucial Conversations: Tools for Talking When Stakes Are High](https://cruciallearning.com/books/crucial-conversations-book/)
+> [!BOOK] Patterson, Grenny, McMillan & Switzler - [Crucial Conversations: Tools for Talking When Stakes Are High](https://cruciallearning.com/books/crucial-conversations-book/)
 
-> [!TIP] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book) (mindful nonviolent communication, active listening, and common humanity)
+> [!BOOK] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book)
+> Mindful nonviolent communication, active listening, and common humanity
 
-> [!TIP] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) (courage, vulnerability, and the tools quoted above)
+> [!BOOK] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/)
+> Courage, vulnerability, and the tools quoted above
 
 
 separate needs (see [[universal human needs]]) vs wants

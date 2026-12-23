@@ -200,9 +200,9 @@ The goal isn't to create a culture where everyone constantly needs to be brave. 
 
 ### links & resources
 
-> [!TIP] [brene brown - which book do i read first?](https://brenebrown.com/articles/2019/04/26/book-read-first/) 
+> [!LINK] Article · Brené Brown: [Which book do I read first?](https://brenebrown.com/articles/2019/04/26/book-read-first/)
 > "If you’re looking for a 'I was brave and got my heart broken or my ass kicked' book—well, first, thanks for being brave. Courage is contagious even when there are hard endings."
 
-> [!EXAMPLE] [Center for Institutional Courage – steps to promote institutional courage](https://www.institutionalcourage.org/resources-for-changemakers)
+> [!LINK] Guide · Center for Institutional Courage: [Steps to promote institutional courage](https://www.institutionalcourage.org/resources-for-changemakers)
 
 

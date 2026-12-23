@@ -125,7 +125,7 @@ Having different kinds of expertise is not the same as being able to use them to
 
 It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
 
-> [!EXAMPLE] article: [associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
+> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
 > Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
 
@@ -154,14 +154,14 @@ This also matters when designing products for diverse audiences. The more divers
 
 This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
 
-> [!EXAMPLE] [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
+> [!LINK] Resources · Stephanie Walter: [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
 
 A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
 
 > story
 > The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
 
-> [!EXAMPLE]  [how to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+> [!LINK] Article · Atlassian: [How to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
 
 A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
 
@@ -173,7 +173,7 @@ Sharing values can give us a foundation for working together, without requiring 
 > When we default to “culture fit,” we’re not just choosing teammates—we’re choosing the boundaries of belonging. And too often, those boundaries exclude people who would challenge, stretch, and _transform_ us for the better.
 
 
-> [!EXAMPLE]  [the problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+> [!LINK] Article · Dr. Victoria Verlezza: [The problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
 
 #### the cost of the ideas we never pursue
 
@@ -240,7 +240,7 @@ When people's exposure is largely limited to their immediate responsibilities, t
 
 &&Related: [designing for information flow](#designing-for-information-flow), [cross team connectors](#cross-team-connectors)
 
-> [!EXAMPLE] [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
+> [!LINK] Paper · Carnegie Mellon University: [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
 
 #### learning through sharing
 
@@ -449,15 +449,16 @@ An individual incident may seem like an isolated event, but looking at several i
 
 ###### links & resources
 
-> [!TIP] Amy Edmondson – Right Kind of Wrong: The Science of Failing Well
+> [!BOOK] Amy Edmondson - Right Kind of Wrong: The Science of Failing Well
 
-> [!TIP] Ed Catmull – Creativity, Inc., Chapter 10, particularly the section on postmortems
+> [!BOOK] Ed Catmull - Creativity, Inc.
+> Chapter 10, particularly the section on postmortems.
 
-> [!EXAMPLE] video: [It doesn’t matter if you fail. It matters *how* you fail](https://www.youtube.com/watch?v=Gb9tjnJWu5g)
+> [!LINK] Video · YouTube: [It doesn’t matter if you fail. It matters *how* you fail](https://www.youtube.com/watch?v=Gb9tjnJWu5g)
 
-> [!EXAMPLE] podcast: [how to succeed at failing](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
+> [!LINK] Podcast · Freakonomics: [How to succeed at failing](https://freakonomics.com/podcast-tag/how-to-succeed-at-failing/)
 
-> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+> [!LINK] Video · YouTube: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
 
 ---
 
@@ -508,7 +509,7 @@ Questioning assumptions isn't just a way to avoid mistakes. It can also be a cre
 
 An assumption made by one person can become the starting point for someone else's work. By the time several teams have made decisions based on it, it may be difficult to trace where it came from, let alone recognise that it was ever an assumption.
 
-> [!EXAMPLE] [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
+> [!LINK] Article · Think Jar Collective: [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
 
 #### how silence reinforces itself
@@ -638,14 +639,15 @@ It's also worth considering what we recognise and reward. Someone who prevents u
 **How much of the critical thinking we're already paying for are we actually benefiting from?**
 
 ###### links & resources
-> [!TIP] adam grant - think again
+> [!BOOK] Adam Grant - Think Again
 > For a list of actionable stuff, check chapter 13: actions for impact
 
-> [!TIP] celia hodent - the gamer's brain
+> [!BOOK] Celia Hodent - The Gamer’s Brain
 
-> [!TIP] david marquet - leadership is language
+> [!BOOK] David Marquet - Leadership Is Language
 
 > [!example]- Lists of biases & other thinking errors
+> - https://thedecisionlab.com/biases
 > - cognitive biases [wiki](https://en.wikipedia.org/wiki/List_of_cognitive_biases)
 > - anti-patterns [wiki](https://en.wikipedia.org/wiki/Anti-pattern)
 > - fallacies [wiki](https://en.wikipedia.org/wiki/List_of_fallacies)
@@ -711,7 +713,7 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs.
 
-> [!EXAMPLE] [ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
+> [!LINK] Article · Psychological Safety: [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
 > [!TODO] link to the other side of speaking up
 
@@ -793,7 +795,7 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 > We can't ask the people we're protecting to be braver than we're willing to be.
 
-> [!EXAMPLE] [psychological bravery](https://psychsafety.com/psychological-bravery/)
+> [!LINK] Article · Psychological Safety: [Psychological bravery](https://psychsafety.com/psychological-bravery/)
 
 ![Pasted image 20261203211720.png](pasted%20images/Pasted%20image%2020261203211720.png)
 
@@ -802,13 +804,16 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 ###### links and resources
 
-> [!EXAMPLE] [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0) (the basics explained in 3 minutes)
+> [!LINK] Video · YouTube: [The importance of psychological safety](https://www.youtube.com/watch?v=eP6guvRt0U0)
+> The basics explained in 3 minutes
 
-> [!EXAMPLE] [explore.psychsafety.com](https://explore.psychsafety.com/) (a cool network diagram to demonstrate the actual complexity of the topic) 
+> [!LINK] Interactive map · Psychological Safety: [Explore psychological safety](https://explore.psychsafety.com/)
+> A cool network diagram to demonstrate the actual complexity of the topic
 
-> [!EXAMPLE] article: [the circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
+> [!LINK] Article · Simon Sinek: [The circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
 
-> [!TIP] amy edmondson - the fearless organization (one of those books that makes you wish everyone had read it. based on how often it comes up in other books, i'm probably not alone)
+> [!BOOK] Amy Edmondson - The Fearless Organization
+> One of those books that makes you wish everyone had read it. based on how often it comes up in other books, i'm probably not alone
 
 
 
@@ -856,7 +861,7 @@ When someone comes to us with a concern, shares a difficult experience or asks f
 > 
 > If you're reading this and know what I'm talking about, thank you.
 
-> [!EXAMPLE] [Empathy misses — Brené Brown](https://brenebrown.com/resources/empathy-misses/)
+> [!LINK] Article · Brené Brown: [Empathy misses](https://brenebrown.com/resources/empathy-misses/)
 
 Even when we're genuinely trying to help, our responses can leave someone feeling dismissed, misunderstood or regretting having said anything at all.
 
@@ -1027,11 +1032,12 @@ _Improving psychological safety within a team may therefore require looking beyo
 
 ###### links & resources
 
-> [!EXAMPLE] [top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/) 
+> [!LINK] Article · Psychological Safety: [Top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/)
 
-> [!EXAMPLE] [a very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/) (psychsafety.org)
+> [!LINK] Article · Psychological Safety: [A very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/)
 
-> [!TIP] Daniel Coyle - the culture playbook (lots of bite sized practical advice)
+> [!BOOK] Daniel Coyle - The Culture Playbook
+> Lots of bite sized practical advice
 
 
 quote sources:
@@ -1299,10 +1305,10 @@ The goal isn't to create a culture where everyone constantly needs to be brave. 
 
 ###### links & resources
 
-> [!TIP] [brene brown - which book do i read first?](https://brenebrown.com/articles/2019/04/26/book-read-first/) 
+> [!LINK] Article · Brené Brown: [Which book do I read first?](https://brenebrown.com/articles/2019/04/26/book-read-first/)
 > "If you’re looking for a 'I was brave and got my heart broken or my ass kicked' book—well, first, thanks for being brave. Courage is contagious even when there are hard endings."
 
-> [!EXAMPLE] [Center for Institutional Courage – steps to promote institutional courage](https://www.institutionalcourage.org/resources-for-changemakers)
+> [!LINK] Guide · Center for Institutional Courage: [Steps to promote institutional courage](https://www.institutionalcourage.org/resources-for-changemakers)
 
 ---
 
@@ -1492,11 +1498,12 @@ Rather than removing the option of anonymity, the more interesting challenge is 
 
 ###### links and resources
 
-> [!EXAMPLE] [anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
+> [!LINK] Article · Tom Geraghty: [Anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
 
 
 
-> [!TIP] Peter Block, Peter Koestenbaum - Confronting Our Freedom (A good take on 360 reviews, anonymous surveys, and accountability)
+> [!BOOK] Peter Block & Peter Koestenbaum - Confronting Our Freedom
+> A good take on 360 reviews, anonymous surveys, and accountability
 
 quote sources:
 brene brown, dare to lead
@@ -1571,15 +1578,16 @@ _Would the way I handled this conversation make it easier or harder for this per
 
 These checklists draw on ideas explored throughout this collection, particularly [clear is kind](#clear-is-kind), [feedback without ownership](#feedback-without-ownership) and [building psychological safety](#building-psychological-safety).
 
-> [!EXAMPLE] [Giving feedback with psychological safety](https://psychsafety.com/giving-feedback-with-psychological-safety/)
+> [!LINK] Article · Psychological Safety: [Giving feedback with psychological safety](https://psychsafety.com/giving-feedback-with-psychological-safety/)
 
-> [!EXAMPLE] [The Engaged Feedback Checklist](https://brenebrown.com/resources/the-engaged-feedback-checklist/) — Brené Brown
+> [!LINK] Checklist · Brené Brown: [The Engaged Feedback Checklist](https://brenebrown.com/resources/the-engaged-feedback-checklist/)
 
-> [!TIP] [The Promises of Giants](https://www.hachette.co.uk/titles/john-amaechi/the-promises-of-giants/9781529345902/), chapter 9 — John Amaechi
+> [!BOOK] John Amaechi - [The Promises of Giants](https://www.hachette.co.uk/titles/john-amaechi/the-promises-of-giants/9781529345902/)
+> Chapter 9.
 
-> [!EXAMPLE] [12 Feedback Phrases Great Leaders Use](https://www.linkedin.com/feed/update/urn:li:activity:7540400639160246272/) — Amy Gibson
+> [!LINK] Post · Amy Gibson: [12 Feedback Phrases Great Leaders Use](https://www.linkedin.com/feed/update/urn:li:activity:7540400639160246272/)
 
-> [!EXAMPLE] [All feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)
+> [!LINK] Article · Psychological Safety: [All feedback is subjective](https://psychsafety.com/all-feedback-is-subjective/)
 
 ---
 
@@ -1674,7 +1682,7 @@ when all participants play an equal role in the collective creation of the final
 
 Many of these conditions are also conditions for psychological safety and effective collaboration.
 
-> [!EXAMPLE] [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
+> [!LINK] Article · Troy Erstling: [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
 
 
 #### the invisible work behind visible results
@@ -1707,7 +1715,7 @@ Creativity requires space to think. While being busy all the time can feel produ
 
 When designing tools and ways of working, it's worth asking whether we're reducing the demands on the organization's collective attention or simply moving them from one person to another.
 
-> [!EXAMPLE]  [spaciousness](https://www.meganreitz.com/spaciousness)
+> [!LINK] Article · Megan Reitz: [Spaciousness](https://www.meganreitz.com/spaciousness)
 
 An organization that allocates all of its capacity to executing its current plans leaves very little capacity for discovering how those plans could be improved.
 
@@ -1728,7 +1736,7 @@ The way we allocate people's time affects how effectively they can use it.
 
 <img src="pasted%20images/context-switching.svg" alt="context-switching.svg" width="528">
 
-> [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
+> [!LINK] Article · Taskade: [Context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
 
 Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments. 
 
@@ -1746,7 +1754,7 @@ The goal is not necessarily to standardize how people work, but to make it easie
 
 > No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.
 
-> [!EXAMPLE] [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
+> [!LINK] Article · Ubisoft: [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 
 
 
@@ -1758,15 +1766,17 @@ The goal is not necessarily to standardize how people work, but to make it easie
 
 ###### links and resources
 
-> [!TIP] [Designing the User Experience of Game Development Tools](https://uxofgametools.com/) (the best book ever on this topic, very condensed and practical advice)
+> [!BOOK] David Lightbown - [Designing the User Experience of Game Development Tools](https://uxofgametools.com/)
+> The best book ever on this topic, very condensed and practical advice
 
-> [!TIP] Reid Hoffman - Masters of Scale (the book, not the podcast)
+> [!BOOK] Reid Hoffman - Masters of Scale
+> The book, not the podcast
 
-> [!EXAMPLE] article: [the process police](https://52weeksofux.com/post/531355908/the-process-police)
+> [!LINK] Article · 52 Weeks of UX: [The process police](https://52weeksofux.com/post/531355908/the-process-police)
 
-> [!EXAMPLE] [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
+> [!LINK] Article · Nielsen Norman Group: [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
 
-> [!EXAMPLE] [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
+> [!LINK] Article · Nielsen Norman Group: [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
 
 
 quote sources:
@@ -1798,7 +1808,7 @@ Here are some tools that can help make our different perspectives, assumptions a
 
 **Lean Product Canvas (formerly Lean UX Canvas)**  
 A tool for bringing together different perspectives, making assumptions explicit and identifying what we need to learn before committing to a solution.  
-> [!EXAMPLE] [The Lean Product Canvas](https://jeffgothelf.com/blog/the-lean-product-canvas/)
+> [!LINK] Template · Jeff Gothelf: [The Lean Product Canvas](https://jeffgothelf.com/blog/the-lean-product-canvas/)
 
 > story
 > the biggest benefit from this canvas has been to explicitly spend some time thinking of each topic separately, and trying to restrain ourselves from jumping straight to suggesting solutions before understanding the problem. 
@@ -1809,34 +1819,34 @@ A tool for bringing together different perspectives, making assumptions explicit
 
 **Contextual inquiry**  
 Observing and talking to people in the context in which they experience the problem. Particularly useful for discovering friction that people have become accustomed to and no longer think to mention.  
-> [!EXAMPLE] [Contextual inquiry](https://www.nngroup.com/articles/contextual-inquiry/)
+> [!LINK] Article · Nielsen Norman Group: [Contextual inquiry](https://www.nngroup.com/articles/contextual-inquiry/)
 
 **Journey mapping**  
 Mapping someone's experience over time to reveal friction, dependencies, and gaps that are difficult to see when looking at individual steps in isolation.  
-> [!EXAMPLE] [Journey mapping 101](https://www.nngroup.com/articles/journey-mapping-101/)
+> [!LINK] Article · Nielsen Norman Group: [Journey mapping 101](https://www.nngroup.com/articles/journey-mapping-101/)
 
 **Stakeholder mapping**  
 Identifying who is affected by a situation, who has relevant knowledge, and whose perspective might be missing from the conversation.  
-> [!EXAMPLE] [Stakeholder mapping](https://www.csps-efpc.gc.ca/tools/jobaids/stakeholder-mapping-eng.aspx)
+> [!LINK] Guide · Canada School of Public Service: [Stakeholder mapping](https://www.csps-efpc.gc.ca/tools/jobaids/stakeholder-mapping-eng.aspx)
 
 #### understanding what's contributing to the problem
 
 **5 Whys**  
 A way to explore what lies beneath an observable problem by repeatedly asking why. In complex systems, it's worth exploring multiple branches rather than assuming there is a single root cause.  
-> [!EXAMPLE] [5 Whys](https://en.wikipedia.org/wiki/Five_whys)
+> [!LINK] Article · Wikipedia: [5 Whys](https://en.wikipedia.org/wiki/Five_whys)
 
 > story
 > Maybe the reason there are just 5 whys and not more, is at some point you usually arrive at either "nobody knows anything" or "capitalism", which aren't very actionable. The point is to get somewhere that we can meaningfully change.
 
 **Systems mapping**  
 Making relationships, dependencies and feedback loops visible. Useful when addressing a problem in one part of a system may create unintended consequences elsewhere.  
-> [!EXAMPLE] [Systems Practice Toolkit](https://www.thinknpc.org/resource-hub/systems-practice-toolkit/systems-mapping/)  
+> [!LINK] Toolkit · NPC: [Systems Practice Toolkit](https://www.thinknpc.org/resource-hub/systems-practice-toolkit/systems-mapping/)
 
 #### questioning our understanding
 
 **Problem reframing**  
 Exploring different ways of defining the same problem. This can involve looking beyond a requested solution and asking what it would enable someone to do. How we frame a problem determines which solutions we are likely to consider.  
-> [!EXAMPLE]  [Reframing – Human-Centered Design Guide](https://digital.gov/guides/hcd/discovery-operations/reframing)  
+> [!LINK] Guide · Digital.gov: [Reframing – Human-Centered Design Guide](https://digital.gov/guides/hcd/discovery-operations/reframing)
 
 
 
@@ -1844,7 +1854,7 @@ Exploring different ways of defining the same problem. This can involve looking 
 **Appreciative inquiry**  
 Exploring when things already work well and understanding the conditions that make those experiences possible. Not every improvement needs to start with a problem.  
 
-> [!EXAMPLE] [Appreciative inquiry: root causes of success](https://www.sessionlab.com/methods/appreciative-inquiry-root-causes-of-success)
+> [!LINK] Exercise · SessionLab: [Appreciative inquiry: root causes of success](https://www.sessionlab.com/methods/appreciative-inquiry-root-causes-of-success)
 
 #### understanding enough to move forward
 
@@ -1931,22 +1941,22 @@ a self-organising format where participants build the agenda around what they mo
 a structured large-group planning method that brings diverse stakeholders together to explore their shared past, present, and desired future, then identify common ground and agree on practical next steps. Its agenda is predefined, while the ideas and actions come from participants.
 
 ###### links and resources
-> [!TIP] peter block - community
+> [!BOOK] Peter Block - Community
 
-> [!EXAMPLE] [peter block - the six conversations](https://www.peterblock.com/the-six-conversations/)
+> [!LINK] Article · Peter Block: [The six conversations](https://www.peterblock.com/the-six-conversations/)
 
-> [!EXAMPLE] [open space method](https://www.mind.org.uk/media/4924/open-space-method.pdf)
+> [!LINK] Guide · Mind: [Open space method](https://www.mind.org.uk/media/4924/open-space-method.pdf)
 
-> [!EXAMPLE] [lean coffee](https://psychsafety.com/psychological-safety-93-lean-coffee/)
+> [!LINK] Method · Psychological Safety: [Lean coffee](https://psychsafety.com/psychological-safety-93-lean-coffee/)
 
-> [!EXAMPLE] [liberating structures](https://www.liberatingstructures.com/)
+> [!LINK] Toolkit · Liberating Structures: [Liberating Structures](https://www.liberatingstructures.com/)
 
-> [!EXAMPLE] [future search](https://participedia.net/method/future-search)
+> [!LINK] Method · Participedia: [Future search](https://participedia.net/method/future-search)
 
-> [!EXAMPLE] [**Facilitator School – Glossary**](https://www.facilitator.school/glossary)
+> [!LINK] Glossary · Facilitator School: [Facilitation glossary](https://www.facilitator.school/glossary)
 > more of a reference guide to facilitation concepts, frameworks, and techniques. useful for learning what a method is, why it works, and when to use it.
 
-> [!EXAMPLE] [**SessionLab – Library**](https://www.sessionlab.com/library)
+> [!LINK] Library · SessionLab: [Facilitation methods and activities](https://www.sessionlab.com/library)
 > a practical activity library. It's useful for finding specific exercises to run in workshops or meetings, often with instructions, timing, and group sizes.
 
 quote sources:
@@ -2123,13 +2133,14 @@ The goal isn't to build better tools for their own sake, but to make the work ea
 
 
 ###### Resources
-> [!TIP] Reid Hoffman - Masters of Scale
+> [!BOOK] Reid Hoffman - Masters of Scale
 
-> [!TIP]  Designing the User Experience of Game Development Tools - David Lightbown. (A practical approach to observing how people work, understanding their goals, and testing improvements to their tools.)
+> [!BOOK] David Lightbown - Designing the User Experience of Game Development Tools
+> A practical approach to observing how people work, understanding their goals, and testing improvements to their tools.
 
-> [!EXAMPLE] [10 usability heuristics for user interface design](https://www.nngroup.com/articles/ten-usability-heuristics/)  
+> [!LINK] Article · Nielsen Norman Group: [10 usability heuristics for user interface design](https://www.nngroup.com/articles/ten-usability-heuristics/)
 
-> [!EXAMPLE] [https://growth.design/psychology](https://growth.design/psychology)
+> [!LINK] Guide · Growth.Design: [The psychology of design](https://growth.design/psychology)
 
 ---
 
@@ -2202,7 +2213,7 @@ See also: [distributed decision-making](#distributed-decision-making) & [logging
 
 <img src="pasted%20images/team-of-teams.svg" alt="team-of-teams.svg" width="528">
 
-> [!TIP] stanley mcchrystal - a team of teams: new rules of engagement in a complex world
+> [!BOOK] Stanley McChrystal - Team of Teams: New Rules of Engagement in a Complex World
 > [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 
 #### when different ways of organizing meet
@@ -2298,7 +2309,7 @@ How discussions are facilitated, and how safe people feel contributing unfamilia
 
 The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
 
-> [!EXAMPLE] [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
+> [!LINK] Article · Medium: [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
 #### attention is a limited resource
 
@@ -2324,7 +2335,7 @@ Rather than everyone independently navigating the same abundance of information,
 
 The attention one person invests in exploring and making sense of information can benefit many others.
 
-> [!TIP] Chris Hayes — The Sirens' Call: How Attention Became the World's Most Endangered Resource
+> [!BOOK] Chris Hayes - The Sirens' Call: How Attention Became the World's Most Endangered Resource
 > 
 > _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
 
@@ -2409,9 +2420,9 @@ Making it easy to keep information current and distinguish established guidance 
 Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
 
 ###### links & resources
-> [!EXAMPLE] [people, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
+> [!LINK] Article · Frederick Vanbrabant: [People, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
-> [!TIP] Amy Edmondson - Teaming
+> [!BOOK] Amy Edmondson - Teaming
 
 Related pages: [cross team connectors](#cross-team-connectors), [rigid teams vs teaming](#rigid-teams-vs-teaming), [developer user experience](#developer-user-experience), [a learning mindset](#a-learning-mindset)
 
@@ -2439,7 +2450,7 @@ We often organize work by assembling a team with the skills we expect to need, t
 
 Amy Edmondson uses _teaming_ to shift attention from the structure of a team to the activity of working together: coordinating, sharing knowledge, and learning with the people needed for the task, even when they don’t normally work together. 
 
-> [!EXAMPLE] video: [amy edmondson on building high performing teams](https://www.youtube.com/watch?v=21iTX70R0V0)
+> [!LINK] Video · YouTube: [Amy Edmondson on building high performing teams](https://www.youtube.com/watch?v=21iTX70R0V0)
 
 #### recognizing interdependence
 We can be willing to collaborate with others without realizing that we need to.
@@ -2518,9 +2529,10 @@ An artist, programmer and designer may understand quite different things when di
 
 **Sometimes the most useful thing we can do to help people understand each other is to give them something they can explore together.**
 
-> [!tip] amy edmondson - teaming (a practical guide for collaboration and learning)
+> [!BOOK] Amy Edmondson - Teaming
+> A practical guide for collaboration and learning
 
-> [!EXAMPLE] article: [how teams grow organically](https://frederickvanbrabant.com/blog/2025-08-22-how-teams-grow-organically/)
+> [!LINK] Article · Frederick Vanbrabant: [How teams grow organically](https://frederickvanbrabant.com/blog/2025-08-22-how-teams-grow-organically/)
 
 quote sources:
 amy edmondson, teaming
@@ -2659,11 +2671,9 @@ The number of potential communication channels increases quadratically with team
 
 Hiring also requires some of the capacity we're trying to increase. Existing team members need time to recruit, onboard, share context and establish new working relationships.
 
-> [!EXAMPLE] article: [lines of communication and team size - applying brooks law](https://www.liminalarc.co/2018/02/lines-of-communication-team-size-applying-brooks-law/)
-> 
-> 
+> [!LINK] Article · Liminal Arc: [Lines of communication and team size – applying Brooks’ law](https://www.liminalarc.co/2018/02/lines-of-communication-team-size-applying-brooks-law/)
 
-> [!EXAMPLE] article: [dunbar's number, psychological safety and team size](https://psychsafety.com/psychological-safety-82-dunbars-number-and-team-size/)
+> [!LINK] Article · Psychological Safety: [Dunbar’s number, psychological safety and team size](https://psychsafety.com/psychological-safety-82-dunbars-number-and-team-size/)
 
 #### Culture transfer rate
 
@@ -2696,6 +2706,23 @@ Interestingly, the negative effects of changing the organizational blueprint wer
 
 _The challenge is figuring out how to evolve the organization without accidentally dismantling what made it worth joining in the first place._
 
+#### looking at different time horizons
+
+We can agree that a problem is worth fixing and still disagree about when to fix it.
+
+This is sometimes called a _horizon conflict_.
+
+> [!EXAMPLE]
+> Suppose artists have to adjust settings by hand every time they import a model. Two weeks before release, changing the importer may seem too risky. The tools team is looking at how often artists across several projects will repeat those steps over the next three years.
+>
+> The more teams share the importer, the more likely it is that _someone_ is always two weeks away from release.
+
+We can meet every individual deadline while gradually making it harder to meet the next one.
+
+> As human beings we are naturally inclined to seek out immediate solutions to uncomfortable problems and prioritize quick wins to advance our ambitions. (simon sinek, the infinite game)
+
+_Over what period of time does this decision make sense?_
+
 #### leaving agreements implicit
 As an organization grows, agreements that once existed implicitly between a handful of people become increasingly difficult to rely on. What used to be common knowledge may never have been communicated to anyone who joined later.
 
@@ -2711,9 +2738,11 @@ This applies to things like commitment levels, IP ownership and exit expectation
 - Who is responsible for resolving problems that fall between teams?
 - Under what circumstances can an earlier decision be challenged?
 
-> [!TIP] Kim Nordström - Up Down Up (many useful tips for awkward conversation topics, including before founding a company)
+> [!BOOK] Kim Nordström - Up Down Up
+> Many useful tips for awkward conversations, including those worth having before founding a company.
 
-> [!TIP] Eric Ries - Incorruptible (practical things aimed more at established companies, good thoughts on why the timing matters)
+> [!BOOK] Eric Ries - Incorruptible
+> Practical advice for more established companies, with some good thoughts on why timing matters.
 
 #### Solving problems by adding processes
 
@@ -2764,9 +2793,9 @@ Questioning a practice may begin to feel like questioning the very values that m
 There is also less immediate pressure to address inefficiencies, missed opportunities and emerging problems when the overall results remain good.
 
 
-> [!EXAMPLE] podcast episode: [worklife with adam grant: the creative power of misfits](https://www.ted.com/talks/worklife_with_adam_grant_the_creative_power_of_misfits)
+> [!LINK] Podcast · WorkLife with Adam Grant: [The creative power of misfits](https://www.ted.com/talks/worklife_with_adam_grant_the_creative_power_of_misfits)
 
-> [!EXAMPLE] article: [The fat cat syndrome prevents innovation and opens the door for disruption](https://medium.com/@arnoldbeekes/the-fat-cat-syndrome-prevents-innovation-and-opens-the-door-for-disruption-9a37643d38a4)
+> [!LINK] Article · Medium: [The fat cat syndrome prevents innovation and opens the door for disruption](https://medium.com/@arnoldbeekes/the-fat-cat-syndrome-prevents-innovation-and-opens-the-door-for-disruption-9a37643d38a4)
 
 When evaluating a proposed change, we tend to examine the risks associated with making it. The risks associated with continuing as we are may receive considerably less scrutiny.
 
@@ -2805,8 +2834,6 @@ Someone who:
 
 We might exercise leadership in one situation and benefit from someone else's leadership in the next. Who is best positioned to lead something can change considerably depending on the problem we're trying to solve.
 
-As organizations grow, it becomes increasingly unlikely that any one person will know enough to spot every problem or opportunity. Often the people who first notice that something needs attention are the ones [closest to the work](#designing-for-information-flow).
-
 #### the leadership we don't notice
 
 In _The Culture Code_, Daniel Coyle describes an experiment in which an actor was introduced into different groups to deliberately undermine their performance through disruptive behaviour.
@@ -2822,12 +2849,11 @@ Whenever the actor behaved dismissively or aggressively, Jonathan would respond 
 Some of the most valuable contributions to a team's ability to work together can be remarkably difficult to see.
 
 - A misunderstanding that was cleared up before it became a conflict.
-- A mistake someone [felt comfortable admitting](#building-psychological-safety) early enough to address it.
 - An idea that might otherwise have remained unspoken.
-- A problem two teams discovered they could solve together.
 - A colleague who gradually developed the confidence to take on something more challenging.
 
 _How do we recognize the contribution of someone whose presence makes everyone else more effective?_
+
 
 #### being the first follower
 
@@ -2845,7 +2871,6 @@ We don't even have to agree with someone's proposed solution to support their ef
 
 > _"I'm not entirely convinced this would work, but I think you're onto something with the problem you've identified. Could we look into it together?"_
 
-Sometimes the most useful way to exercise leadership is to make it easier for someone else to lead.
 
 #### leading without taking charge
 
@@ -2855,21 +2880,13 @@ In _Creativity, Inc._, Ed Catmull describes one of the deliberate design choices
 
 We can have a considerable influence on the quality of a decision without being responsible for making it.
 
-Sometimes the most useful contribution we can make is helping someone:
-
-- [Understand a problem from a different perspective](#understanding-the-problem).
-- Recognize an assumption they haven't had reason to question.
-- Discover alternatives they hadn't considered.
-- Get in touch with someone with relevant experience.
-- Understand the consequences of different trade-offs.
-- Find a relatively inexpensive way to test an idea.
-- [Work through their own thinking](#emergent-facilitation) by listening and asking questions.
+One of the advantages of having no authority over someone is that they may feel considerably more comfortable disagreeing with us.
 
 Suppose we're discussing where to put a minimap. Someone asks, _“Have we seen what happens when players try to find their way through the level without one?”_ Suddenly the level designer, the lighting artist and the person running the next playtest have a question they can explore together.
 
-One of the advantages of having no authority over someone is that they may feel considerably more comfortable disagreeing with us.
-
 _How can we help someone make a better decision while respecting that the decision is theirs to make?_
+
+
 
 #### learning from each other
 
@@ -2887,16 +2904,12 @@ Much of the work happens in private conversations or in the thinking that goes i
 
 We can make more of this work visible to each other.
 
-- Discuss difficult situations with peers while respecting confidentiality.
 - Practise challenging conversations together. Swap roles and compare what each of you understood you'd agreed on.
-- Observe how others [facilitate discussions](#emergent-facilitation) and handle disagreements. Ask afterwards about a moment that puzzled you.
-- Ask colleagues how they'd approach a situation before deciding what to do.
+- Observe how others [facilitate discussions](#emergent-facilitation) and handle disagreements. Ask afterwards about a moment that puzzled you
 - Revisit situations we could have handled better while everyone still remembers what happened.
 - [Share the reasoning behind a decision](#logging-decisions), including what we were uncertain about.
 
-If our own lead struggles with something we'd like to get better at, it's particularly useful to have people outside that relationship we can learn from. We might even be able to help each other develop the same skill.
-
-If every decision we've ever made has needed someone else's approval, where would we have seen a team coordinate its work without a central decision-maker?
+Much of what we learn about leadership comes from observing how it's practised around us.
 
 The environments most in need of different approaches to leadership may also provide the fewest opportunities to learn them.
 
@@ -2910,8 +2923,6 @@ We might encourage people to think beyond their own team's interests while evalu
 
 We might encourage people to challenge established practices while interpreting disagreement as a lack of alignment.
 
-We might expect someone to demonstrate leadership before giving them a leadership position, while being considerably more receptive to the same behaviour once they have one.
-
 Of course, it's quite possible to overstep. Inviting an artist from another team to help investigate a problem is one thing. Promising your team a week of that artist's time without asking them is another.
 
 When [teams have different expectations](#designing-for-information-flow) about who can approach whom, even the invitation can cause friction. What concerned us about our colleague's initiative? Was it the commitment they made, or did we expect them to ask permission before starting the conversation?
@@ -2921,11 +2932,8 @@ _If we want more people to exercise leadership, it helps to recognize it when th
 Some questions worth considering:
 
 - What happens when someone identifies a problem outside their area of responsibility?
-- How much freedom do people have to bring others together to explore it?
-- Who gets invited into conversations about how the organization works?
 - Do we make time available for work that improves other people's ability to do theirs?
 - How do we respond when someone takes initiative and gets it wrong?
-- Do we recognize leadership in people who have no interest in becoming managers?
 
 _Would we interpret someone's behaviour differently if they had a different job title?_
 
@@ -2948,16 +2956,11 @@ Sometimes the people who make everyone else more effective also make it harder t
 Imagine two teams whose plans change frequently. One colleague has made a habit of checking in with both teams and letting people know when a change affects their work. Everyone gets the information they need, so it might never occur to either team that their plans are only in sync because one person keeps checking.
 
 _What would become apparent if they stopped doing it?_
-
-We could start by asking that colleague which changes are hardest to keep track of and agreeing on how the two teams could share that responsibility.
-
 _Which responsibilities have we deliberately distributed, and which ones have we simply left for someone to pick up?_
 
 #### acknowledging the limits of our role
 
 Everyone can contribute to creating a better working environment, but people have considerably different abilities to change the conditions they're working under.
-
-Someone might recognize a systemic problem without having access to the information, resources or decision-making authority needed to address it.
 
 An artist might be asked to take responsibility for the performance of a level, for example, while every decision about what can be changed, how much time can be spent on it and which visual compromises are acceptable still belongs to someone else.
 
@@ -2976,8 +2979,6 @@ Think about some of the things you've particularly appreciated about places you'
 Perhaps people were generous with their time, shared unfinished work, openly discussed mistakes, challenged each other's thinking or made a particular effort to make newcomers feel welcome.
 
 At some point, someone started doing those things. Other people responded in ways that encouraged them to continue. Eventually, they became part of how people worked together.
-
-It's quite easy to take these things for granted once they've become familiar.
 
 > ?A culture isn’t something that we should just assume will always be there. It doesn’t happen just automatically. A strong culture is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
 
@@ -3014,7 +3015,7 @@ Perhaps the artist would like to get better at explaining what they see. Perhaps
 
 There's a fairly easy way to find out.
 
-> “What would you like me to pay attention to? And if I notice you reaching for the pen, do you want me to say something or shall we talk about it afterwards?”
+> “What would you like me to pay attention to? Is there anything you'd like me to point out during the review, or would you prefer to compare notes afterwards?”
 
 Sometimes someone else recognizes a capability in us long before we recognize it ourselves. Being asked to take the lead on something we wouldn't have thought to volunteer for can change our understanding of what we're capable of.
 
@@ -3032,24 +3033,20 @@ Suppose the two of you are preparing for a review of Mia's work. You're looking 
 
 That might be all the artist needs. If they're curious about how you spotted the problem, there's quite a bit more you could show them.
 
-| What you did | What the artist gets to see |
-|---|---|
-| Asked where the player was supposed to look first | How you worked out what mattered in this particular scene |
+| What you did                                                   | What the artist gets to see                                                           |
+| -------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Asked where the player was supposed to look first              | How you worked out what mattered in this particular scene                             |
 | Shrunk the screenshot until you could barely make anything out | A quick way to see what still draws your attention when most of the detail disappears |
-| Tried darkening the sign and then lighting the stairs instead | Two ways of drawing attention to the same place |
-| Watched someone play through the room | Whether the stairs were still easy to miss when the camera was moving |
+| Tried darkening the sign and then lighting the stairs instead  | Two ways of drawing attention to the same place                                       |
+| Watched someone play through the room                          | Whether the stairs were still easy to miss when the camera was moving                 |
 
-One of the difficulties with learning from other people's decisions is that we usually get to see what they decided. We have considerably less visibility into which alternatives they considered, what they were uncertain about or what might have changed their mind.
-
-This is one of the benefits of [keeping a record of the reasoning behind decisions](#logging-decisions). It gives us something to come back to once we've found out how things actually turned out.
+One of the difficulties with learning from other people's decisions is that we usually get to see what they decided. We have considerably less visibility into [the reasoning behind those decisions], which alternatives they considered or what might have changed their mind.
 
 Sometimes picking up the pen and drawing something together is an excellent way to help someone develop their judgement.
 
 *It would be unfortunate if the lesson someone took away from all this was to stop picking up pens.*
 
 #### where do we learn how to lead?
-
-A considerable part of what we learn about leadership comes from observing the people who've led us.
 
 Someone who's only experienced feedback as criticism may have very little idea of what a useful development conversation looks like. Someone who's never seen a lead openly acknowledge a mistake may have learned that admitting uncertainty undermines authority.
 
@@ -3101,11 +3098,11 @@ People learn who has the answers. Decisions start accumulating around that perso
 The more indispensable someone becomes, the less time they have to help others become less dependent on them.
 
 > story
-> I recently got myself a boat, possibly partly inspired by reading Alfred Lansing's *Endurance*. Maybe reading about people surviving all kinds of miserable conditions made sitting at home feel a little too comfortable.
+> So I recently got myself a boat (and I don't mean a fancy yacht. It floats and isn't full of mold, which seemed good enough to learn the ropes).
+> 
+> But it quite quickly came with the realization that _“well shit, this means I'm completely responsible for the safety of everyone on board”_, followed quite naturally by _“well, I'd better get my shit together.”_
 >
-> It was only after experiencing the whole *“well shit, this means I'm actually responsible for the safety of everyone on board”* that quite a few things in the book started making intuitive sense to me.
->
-> One of the more obvious reasons to make yourself redundant as a captain is that someone else on board should probably know how to fish you out of the water if you fall overboard.
+> One of the other obvious reasons to make yourself redundant as a captain is that someone else on board should probably know how to fish you out of the water if you fall overboard.
 
 Being responsible for something can be a particularly good reason to make sure other people know how to do it too.
 
@@ -3189,9 +3186,9 @@ We can disagree with the choice of building and still take responsibility for th
 *How much autonomy do people actually have if they need to be certain we'd agree with their decision before making it?*
 
 ###### further reading
-> [!EXAMPLE] [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
+> [!LINK] Article · Medium: [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
 
-> [!EXAMPLE] [https://reinventingorganizationswiki.com/en/theory/decision-making/](https://reinventingorganizationswiki.com/en/theory/decision-making/#:~:text=In%20Practice)
+> [!LINK] Wiki · Reinventing Organizations Wiki: [Decision-making](https://reinventingorganizationswiki.com/en/theory/decision-making/#:~:text=In%20Practice)
 
 ---
 
@@ -3293,7 +3290,7 @@ The principle of local rationality asks us to understand people's actions from t
 
 Rather than asking _"why would anyone do that?"_, we can ask _"what made this a reasonable thing to do from where they were standing?"_.
 
-> [!EXAMPLE] [The local rationality principle](https://psychsafety.com/local-rationality/)
+> [!LINK] Article · Psychological Safety: [The local rationality principle](https://psychsafety.com/local-rationality/)
 
 #### we work in the ways we know
 
@@ -3360,9 +3357,9 @@ Blame tends to end the inquiry once we've found someone to hold responsible. Acc
 Understanding the circumstances doesn't mean accepting harmful behaviour, or that changing the circumstances will always be enough.
 
 
-> [!EXAMPLE] [accountability (psychsafety.org)](https://psychsafety.com/accountability/)
+> [!LINK] Article · Psychological Safety: [Accountability](https://psychsafety.com/accountability/)
 
-> [!EXAMPLE] video: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
+> [!LINK] Video · YouTube: [Sidney Dekker: Learning from mistakes: No-blame management and accountable teams.](https://www.youtube.com/watch?v=5SsFOwtCYzY)
 
 
 #### current performance isn't the same as potential
@@ -3485,15 +3482,15 @@ We won't always be able to make work interesting or meaningful for everyone. But
 
 ###### links and resources
 
-> [!TIP] daniel pink - drive
+> [!BOOK] Daniel Pink - Drive
 
-> [!TIP] mihaly csikszentmihalyi - flow
+> [!BOOK] Mihaly Csikszentmihalyi - Flow
 
-> [!TIP] simon sinek - leaders eat last
+> [!BOOK] Simon Sinek - Leaders Eat Last
 
-> [!TIP] daniel coyle - flourish
+> [!BOOK] Daniel Coyle - Flourish
 
-> [!TIP] peter block & peter koestenbaum - confronting our freedom
+> [!BOOK] Peter Block & Peter Koestenbaum - Confronting Our Freedom
 
 quote sources:
 simon sinek, start with why
@@ -3547,7 +3544,8 @@ The level of directness also depends on individual preferences, and on the exist
 
 #### cultural differences
 
-> [!TIP] Erin Meyer - the culture map (practical advice for global teamwork, with real-life stories from around the world)
+> [!BOOK] Erin Meyer - The Culture Map
+> Practical advice for global teamwork, with real-life stories from around the world
 
 > story
 > for some reason these types of books often use dutch people as a bad example for being too direct...  ...they might have a point, but it goes both ways
@@ -3574,16 +3572,18 @@ Owning a mistake and repairing it can give people evidence that a difficult mome
 
 
 
-> [!TIP] Priya Parker - The Art of Fighting: The Transformative Power of Conflict
+> [!BOOK] Priya Parker - The Art of Fighting: The Transformative Power of Conflict
 
 
-> [!TIP] Patterson, Grenny, McMillan & Switzler - [Crucial Conversations: Tools for Talking When Stakes Are High](https://cruciallearning.com/books/crucial-conversations-book/)
+> [!BOOK] Patterson, Grenny, McMillan & Switzler - [Crucial Conversations: Tools for Talking When Stakes Are High](https://cruciallearning.com/books/crucial-conversations-book/)
 
-> [!TIP] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book) (mindful nonviolent communication, active listening, and common humanity)
+> [!BOOK] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book)
+> Mindful nonviolent communication, active listening, and common humanity
 
-> [!TIP] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/) (many useful things about tough conversations at work)
+> [!BOOK] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/)
+> Many useful things about tough conversations at work
 
-> [!EXAMPLE] [conflict resolution - reinventing organizations wiki](https://reinventingorganizationswiki.com/en/theory/conflict-resolution/)
+> [!LINK] Wiki · Reinventing Organizations Wiki: [Conflict resolution](https://reinventingorganizationswiki.com/en/theory/conflict-resolution/)
 quote sources:
 brene brown, dare to lead
 
@@ -3600,17 +3600,25 @@ brene brown, dare to lead
 my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd), books that seemed most useful are in the <3 category
 
 #### toolkits
-> [!EXAMPLE] [reinventingorganizationswiki.com](https://reinventingorganizationswiki.com/en/) (a reference library for self-managing organizations)
+> [!LINK] Wiki · Reinventing Organizations Wiki: [Self-managing organizations](https://reinventingorganizationswiki.com/en/)
+> A reference library for self-managing organizations
 
-> [!EXAMPLE] https://explore.psychologicalsafety.com (a nice network diagram to explore psychological safety related topics)
+> [!LINK] Interactive map · Psychological Safety: [Explore psychological safety](https://explore.psychologicalsafety.com)
+> A nice network diagram to explore psychological safety related topics
 
-> [!EXAMPLE] [Corporate Rebels – The 8 Trends](https://www.corporate-rebels.com/bucketlist/the-8-trends) (trends identified through research into 200+ progressive organizations, with practical examples, practices, and case studies.)
+> [!LINK] Research · Corporate Rebels: [The 8 Trends](https://www.corporate-rebels.com/bucketlist/the-8-trends)
+> Trends identified through research into 200+ progressive organizations, with practical examples, practices, and case studies.
 
-> [!EXAMPLE] [designed learning - checklists and worksheets](https://designedlearning.com/helpful-checklists-and-worksheets/) (A collection of practical checklists and worksheets designed to help plan, facilitate, and evaluate meetings, consulting engagements, and organizational change processes.)
+> [!LINK] Resources · Designed Learning: [Checklists and worksheets](https://designedlearning.com/helpful-checklists-and-worksheets/)
+> A collection of practical checklists and worksheets designed to help plan, facilitate, and evaluate meetings, consulting engagements, and organizational change processes.
 
-> [!EXAMPLE]  [sessionlab](https://www.sessionlab.com/library) / [facilitator.school](https://www.facilitator.school/templates) (a gazillion facilitation methods)
+> [!LINK] Library · SessionLab: [Facilitation methods](https://www.sessionlab.com/library)
 
-> [!EXAMPLE] [brene brown guides & resources](https://brenebrown.com/resources/) (Guides, exercises, and other resources exploring vulnerability, courage, empathy, trust, and leadership.)
+> [!LINK] Library · Facilitator School: [Facilitation templates](https://www.facilitator.school/templates)
+> A gazillion facilitation methods
+
+> [!LINK] Resources · Brené Brown: [Guides and resources](https://brenebrown.com/resources/)
+> Guides, exercises, and other resources exploring vulnerability, courage, empathy, trust, and leadership.
 
 #### books
 

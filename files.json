@@ -680,6 +680,9 @@
               "title": "changing the organizational blueprint"
             },
             {
+              "title": "looking at different time horizons"
+            },
+            {
               "title": "leaving agreements implicit"
             },
             {
@@ -737,12 +740,10 @@
           ],
           "links": [
             "learnings/helping others grow.md",
-            "learnings/designing for information flow.md",
-            "learnings/building psychological safety.md",
             "learnings/courage is contagious.md",
-            "learnings/understanding the problem.md",
             "learnings/emergent facilitation.md",
             "learnings/logging decisions.md",
+            "learnings/designing for information flow.md",
             "learnings/distributed decision-making.md"
           ],
           "done": true
@@ -775,7 +776,6 @@
             }
           ],
           "links": [
-            "learnings/logging decisions.md",
             "learnings/leadership without authority.md",
             "learnings/distributed decision-making.md",
             "learnings/clear is kind.md"

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading layouts · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#151515;color:#efede9;font:13px system-ui}
+header{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;padding:10px;border-bottom:1px solid #494845}
+button,select{font:inherit;color:inherit;background:#262625;padding:8px 11px;border:1px solid #464543;border-radius:7px;cursor:pointer}
+button:hover,select:hover{border-color:#a1c9c0}
+[aria-pressed=true]{color:#ceece6;background:#203d36;border-color:#65978e}
+main{position:relative;flex:1;min-height:0;overflow:hidden}
+iframe{position:absolute;left:50%;transform-origin:top center;border:0;background:#242424}
+@media(max-width:680px){header{gap:4px;padding:6px}button,select{font-size:12px;padding:7px}}
+</style>
+<header><button data-mode="swap">A · Chapters first</button><button data-mode="bar">B · Top buttons</button><button data-mode="strip">C · Slim sidebar</button><button data-mode="topics">D · Categories</button>
+<select aria-label="Width"><option value="0">Actual width</option><option value="1280">Laptop · 1280</option><option value="1440">Desktop · 1440</option><option value="390">Phone · 390</option></select>
+<button id="start">Back to top</button></header>
+<main><iframe title="Reading preview"></iframe></main>
+<template><style>
+#sidebar #page-outline,#sidebar #outline-row button,#menu-toggle,#backdrop{display:none!important}
+#sidebar #outline-row a.active{padding-right:10px;border-radius:var(--radius-s);font-weight:500}
+body{--left:0px;--panel-width:290px;--ink:var(--success)}
+:root[data-theme=light] body{--ink:var(--accent)}
+body[data-layout=swap]{--left:var(--panel-width)}
+body[data-layout=strip]{--left:82px}
+body main{margin-left:var(--left)}
+body #sidebar, #chapters-panel{
+ display:none;position:fixed;inset:0 auto 0 0;width:var(--panel-width);height:100dvh;
+ background:var(--sidebar);border-right:1px solid var(--border);padding:76px 12px 0;
+ flex-direction:column;z-index:25;transform:none;transition:none;overflow:auto;scrollbar-width:thin
+}
+#sidebar .brand{display:none}
+body[data-panel=pages] #sidebar,body[data-panel=chapters] #chapters-panel{display:flex}
+body:not([data-layout=swap])[data-panel] :is(#sidebar,#chapters-panel){box-shadow:8px 10px 24px #0001}
+#reader-controls{position:fixed;top:16px;left:18px;display:flex;gap:4px;align-items:center;z-index:28}
+#reader-controls button{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:9px 12px;font:500 13px Inter,sans-serif;cursor:pointer}
+#reader-controls button:disabled{display:none}
+#reader-controls button:hover,#reader-controls button[aria-expanded=true]{background:var(--panel);color:var(--heading)}
+#reader-controls svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+#reader-controls button:focus-visible{outline:2px solid var(--accent)}
+#chapters-panel .brand{padding-bottom:22px}
+#chapters-panel .page-name{font:600 19px/1.3 var(--font-heading);color:var(--heading);margin:2px 12px 16px}
+#chapters-panel .page-name::first-letter,#chapters-panel .chapter::first-letter{text-transform:uppercase}
+#chapters-panel .chapter{display:block;color:var(--muted);font:400 14px/1.45 Inter,sans-serif;text-decoration:none;padding:8px 10px 8px 15px;margin-left:12px;border-left:1px solid var(--border)}
+#chapters-panel .chapter:hover{color:var(--heading);background:var(--panel)}
+#chapters-panel .chapter[aria-current]{color:var(--ink);font-weight:500;border-color:currentColor;box-shadow:inset 1px 0 currentColor}
+#chapters-panel .chapter:last-child{margin-bottom:26px}
+body[data-layout=swap] #reader-controls{top:18px;left:16px;right:auto;width:calc(var(--panel-width) - 32px)}
+body[data-layout=swap] #reader-controls button{width:100%;justify-content:flex-start;background:var(--bg);padding:11px 12px}
+body[data-layout=swap] #reader-controls button:after{content:"";margin-left:auto;width:6px;height:6px;border:solid var(--muted);border-width:0 1.5px 1.5px 0;transform:rotate(-45deg)}
+body[data-layout=swap] #reader-controls button[aria-expanded=true]{display:none}
+body[data-layout=swap] #chapters-panel{background:var(--bg);border:none;padding-top:88px}
+body[data-layout=swap] #chapters-panel .page-name{font-size:18px;margin-bottom:18px}
+body[data-layout=swap] #chapters-panel .chapter{font-size:13px}
+body[data-layout=bar] main{padding-top:90px}
+body[data-layout=bar] #content [id]{scroll-margin-top:78px}
+body[data-layout=bar] #reader-controls{top:14px;left:14px;padding:3px;border-radius:10px;background:var(--bg);border:1px solid var(--border);gap:0}
+body[data-layout=bar] #reader-controls button{border:0;padding:7px 10px}
+body[data-layout=bar] #reader-controls button:not([aria-expanded=true]):not(:hover){background:none}
+body[data-layout=bar] #reader-controls:after{content:"";position:absolute;left:90px;height:15px;width:1px;background:var(--border)}
+body[data-layout=strip] #reader-controls{left:0;top:0;width:82px;height:100dvh;background:var(--sidebar);border-right:1px solid var(--border);flex-direction:column;padding-top:22px;gap:8px}
+body[data-layout=strip] #reader-controls button{width:70px;flex-direction:column;gap:6px;background:transparent;border:none;font-size:11px;padding:11px 0}
+body[data-layout=strip] #reader-controls button:is(:hover,[aria-expanded=true]){background:var(--nav-active);color:var(--nav-active-tx)}
+body[data-layout=strip] #reader-controls svg{width:20px;height:20px}
+body[data-layout=strip] :is(#sidebar,#chapters-panel){left:82px;padding-top:24px}
+body[data-layout=strip] #sidebar .brand{display:flex}
+body.is-welcome #reader-controls button:first-child,body.is-network #reader-controls button:first-child{display:flex}
+@media(max-width:820px){
+ body #sidebar,#chapters-panel{padding-top:76px}
+ #chapters-panel .chapter{padding-block:12px}
+ body main{padding-inline:21px}
+}
+
+#topics{display:none}
+body[data-layout=topics]{--left:var(--panel-width)}
+body[data-layout=topics] #topics{display:flex;position:fixed;inset:0 0 auto;height:62px;padding:0 62px 0 16px;align-items:center;background:var(--sidebar);border-bottom:1px solid var(--border);z-index:29;gap:3px}
+#topics button{cursor:pointer;white-space:nowrap;color:var(--muted);background:none;border:0;border-bottom:2px solid transparent;font:500 13px Inter,sans-serif;height:100%;padding:0 11px}
+#topics button::after{content:"";display:inline-block;width:5px;height:5px;margin:0 1px 3px 9px;border:solid currentColor;border-width:0 1px 1px 0;transform:rotate(45deg)}
+#topics button:is(:hover,[aria-expanded=true]){color:var(--heading);background:var(--panel)}
+#topics button.current{color:var(--ink);border-color:currentColor}
+#topics .dropdown{position:absolute;top:56px;width:min(314px,94vw);max-height:calc(100dvh - 75px);overflow:auto;background:var(--sidebar);padding:8px;border:1px solid var(--border);border-radius:11px;box-shadow:0 14px 32px #0003}
+#topics .dropdown a{padding:10px 12px;font-size:14px;line-height:1.4;color:var(--text);white-space:normal}
+#topics .dropdown a::first-letter{text-transform:uppercase}
+#topics .dropdown a.active{color:var(--ink);background:var(--panel)}
+#topics .dropdown a.section-start{margin-top:5px;border-top:1px solid var(--border);padding-top:14px}
+#topics strong{display:block;color:var(--ink);padding:12px 12px 5px;font:600 14px var(--font-heading)}
+body[data-layout=topics] main{padding-top:112px}
+body[data-layout=topics] #content [id]{scroll-margin-top:85px}
+body[data-layout=topics] #reader-controls{display:none}
+body[data-layout=topics] #chapters-panel{top:62px;height:calc(100dvh - 62px);padding-top:48px;background:var(--bg);border:none;box-shadow:none}
+body[data-layout=topics]:has(#chapters-panel:empty){--left:0px}
+@media(max-width:820px){
+ body[data-layout=topics]{--left:0px}
+ body[data-layout=topics] #reader-controls{display:flex;left:auto;right:60px;top:12px;z-index:30}
+ body[data-layout=topics] #reader-controls button:first-child{display:none}
+ body[data-layout=topics] #chapters-panel{padding-top:24px;border-right:1px solid var(--border)}
+}
+</style></template>
+<script>
+const frame=document.querySelector('iframe'),stage=document.querySelector('main'),picker=document.querySelector('select');
+const choices=[...document.querySelectorAll('[data-mode]')];
+let chosen=choices.find(b=>b.dataset.mode===location.hash.slice(1))?.dataset.mode||'swap';
+let topics,d,w,controls,pages,chapters,panel,sidebar,layout,sourceFirst;
+function fit(){
+ const width=+picker.value||stage.clientWidth,k=Math.min(1,stage.clientWidth/width);
+ frame.style.cssText='width:'+width+'px;height:'+Math.floor(stage.clientHeight/k)+'px;transform:translateX(-50%) scale('+k+')';
+ choices.forEach(b=>b.setAttribute('aria-pressed',chosen===b.dataset.mode));
+ const next=width<=820&&chosen!=='topics'?'bar':chosen;
+ if(d&&layout!==next){layout=next;d.body.dataset.layout=layout;show(null)}
+ if(d&&layout==="topics"){show(null);buildTopics()}else if(topics)dismiss();
+}
+new ResizeObserver(fit).observe(stage);picker.onchange=fit;fit();
+choices.forEach(b=>b.onclick=()=>{
+ chosen=b.dataset.mode;history.replaceState(null,'','#'+chosen);
+ if(!['bar','topics'].includes(chosen)&&(+picker.value||stage.clientWidth)<=820)picker.value='1280';
+ fit();
+});
+window.onhashchange=()=>choices.find(b=>'#'+b.dataset.mode===location.hash)?.click();
+document.querySelector('#start').onclick=()=>w.scrollTo(0,0);
+function show(which){
+ if(layout==='topics'&&w.innerWidth>820)which=chapters.disabled?null:'chapters';
+ if(!which&&layout==='swap')which=chapters.disabled?'pages':'chapters';
+ if(which)d.body.dataset.panel=which;else delete d.body.dataset.panel;
+ pages.setAttribute('aria-expanded',which==='pages');chapters.setAttribute('aria-expanded',which==='chapters');
+ pages.lastChild.data=layout==='swap'?'All pages':'Pages';
+ chapters.lastChild.data=layout==='swap'?'Back to chapters':'Chapters';
+ if(which==='pages'){
+  const active=sidebar.querySelector('a.active'),pane=d.getElementById('sidebar-scroll');
+  if(active&&(active.getBoundingClientRect().top<pane.getBoundingClientRect().top||active.getBoundingClientRect().bottom>pane.getBoundingClientRect().bottom))pane.scrollTop=active.offsetTop-pane.offsetTop-70;
+ }
+}
+function sync(){
+ const source=d.querySelector('#page-outline:not(:empty)');
+ if(sourceFirst!==source?.firstChild){
+  sourceFirst=source?.firstChild;chapters.disabled=!source;panel.replaceChildren();
+  if(source){
+   for(const a of source.querySelectorAll('a')){
+    const link=a.cloneNode(true);link.className='chapter';
+    link.onclick=e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();show(null);a.click()}};
+    panel.append(link);
+   }
+  }
+  show(null);
+ }
+ const active=source?.querySelector('[aria-current]')?.hash;
+ for(const link of panel.querySelectorAll('a')) {
+  if(link.hash===active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');
+ }
+}
+function dismiss(){
+ topics.querySelector('.dropdown')?.remove();
+ topics.querySelector('[aria-expanded=true]')?.setAttribute('aria-expanded','false');
+}
+function buildTopics(){
+ if(layout!=='topics')return;
+ const categories={
+  'Start here':['start here','resources'],
+  'Learning & creativity':['learning & creativity'],
+  'Psychological safety':['psychological safety'],
+  'Ways of working':['designing ways of working','breaking down silos'],
+  'Leadership':['leadership & decision-making','understanding behavior'],
+  'Conversations':['conversations & facilitation','feedback']
+ };
+ const groups=Object.entries(categories).map(([label,names])=>({label,names,sections:[]}));
+ for(const folder of sidebar.querySelectorAll('.folder')){
+  const name=folder.querySelector('.folder-title')?.textContent.trim().toLowerCase()||'start here';
+  const group=groups.find(g=>g.names.includes(name))||groups[0];
+  for(const a of folder.querySelectorAll('a[data-path]')){
+   if(a.style.display==='none')continue;
+   const move=['#how-to-listen','#conflict-avoidance','#emergent-facilitation'].includes(a.hash);
+   const target=move?groups.find(g=>g.label==='Conversations'):group;
+   const section=move?'conversations & facilitation':name;
+   let part=target.sections.find(s=>s.name===section);
+   if(!part){part={name:section,links:[]};target.sections.push(part)}
+   part.links.push(a);
+  }
+ }
+ for(const g of groups){
+  g.sections.sort((a,b)=>g.names.indexOf(a.name)-g.names.indexOf(b.name));
+  g.links=g.sections.flatMap(s=>s.links);
+ }
+ const visible=groups.filter(g=>g.links.length);
+ const key=JSON.stringify([w.innerWidth,visible.map(g=>[g.label,g.links.map(a=>[a.hash,a.textContent,a.className])])]);
+ if(topics.dataset.key===key)return;
+ topics.dataset.key=key;
+ topics.replaceChildren();
+ function add(label,list){
+  const b=d.createElement('button');b.textContent=label;b.setAttribute('aria-expanded','false');
+  if(list.some(g=>g.links.some(a=>a.classList.contains('active'))))b.className='current';
+  topics.append(b);
+  b.onclick=()=>{
+   const open=b.getAttribute('aria-expanded')==='true';dismiss();show(null);if(open)return;
+   b.setAttribute('aria-expanded','true');
+   const menu=d.createElement('div');menu.className='dropdown';
+   for(const g of list){
+    if(list.length>1){const title=d.createElement('strong');title.textContent=g.label;menu.append(title)}
+    for(const a of g.links){
+     const link=a.cloneNode(true);
+     if(a!==g.links[0]&&g.sections.some(s=>s.links[0]===a))link.classList.add('section-start');
+     link.onclick=()=>dismiss();menu.append(link);
+    }
+   }
+   b.after(menu);menu.style.left=Math.max(6,Math.min(b.offsetLeft,w.innerWidth-menu.offsetWidth-10))+'px';
+  };
+  return b;
+ }
+ if(w.innerWidth<=820){add('Topics',visible);return}
+ for(const [i,g] of visible.entries()){
+  const b=add(g.label,[g]);
+  if(b.offsetLeft+b.offsetWidth>w.innerWidth-65-(i<visible.length-1?90:0)){
+   b.remove();add('More',visible.slice(i));break;
+  }
+ }
+}
+frame.onload=()=>{
+ d=frame.contentDocument;w=frame.contentWindow;layout=null;sourceFirst=null;
+ d.head.append(document.querySelector('template').content.cloneNode(true));
+ sidebar=d.querySelector('#sidebar');
+ panel=d.createElement('aside');panel.id='chapters-panel';panel.setAttribute('aria-label','Chapters');
+ controls=d.createElement('div');controls.id='reader-controls';
+ controls.innerHTML='<button aria-controls="sidebar"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>Pages</button><button aria-controls="chapters-panel"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h1m4 0h11M2 10h1m4 0h11M2 15h1m4 0h8"/></svg>Chapters</button>';
+ [pages,chapters]=controls.children;
+ topics=d.createElement('nav');topics.id='topics';topics.setAttribute('aria-label','Topics');
+ sidebar.before(controls,panel,topics);
+ d.addEventListener('keydown',e=>{if(e.key==='Escape'){topics.querySelector('[aria-expanded=true]')?.focus();dismiss()}});
+ d.addEventListener('pointerdown',e=>{if(!topics.contains(e.target))dismiss()});
+ topics.addEventListener('focusout',e=>{if(e.relatedTarget&&!topics.contains(e.relatedTarget))dismiss()});
+ new MutationObserver(buildTopics).observe(d.getElementById('nav'),{childList:true,subtree:true,attributes:true,attributeFilter:['class','style']});
+ w.addEventListener('resize',()=>{if(layout==='topics'){show(null);buildTopics()}});
+ d.fonts.ready.then(()=>{delete topics.dataset.key;buildTopics()});
+ for(const [button,key] of [[pages,'pages'],[chapters,'chapters']])button.onclick=()=>show(d.body.dataset.panel===key?null:key);
+ d.addEventListener('keydown',e=>{if(e.key==='Escape')show(null)});
+ d.addEventListener('pointerdown',e=>{if(layout!=='swap'&&d.body.dataset.panel&&!controls.contains(e.target)&&!sidebar.contains(e.target)&&!panel.contains(e.target))show(null)});
+ sidebar.addEventListener('click',e=>{if(e.target.closest('a'))show(null)});
+ new MutationObserver(sync).observe(d.getElementById('page-outline'),{childList:true,subtree:true,attributes:true,attributeFilter:['aria-current']});
+ fit();sync();
+};
+frame.src='../index.html#building-psychological-safety';
+</script></html>

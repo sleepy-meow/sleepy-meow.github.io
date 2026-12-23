@@ -20,7 +20,7 @@
 [[receiving feedback]] !! ?
 # designing ways of working
 [[developer user experience]] !!
-[[helping others solve problems]] !!
+[[helping others solve problems]] !! ?
 [[understanding the problem]] !!
 [[emergent facilitation]] !!
 [[start with the users]] !!
@@ -42,8 +42,8 @@
 [[people are doing the best they can with what they have]] !!
 [[motivation]] !!
 [[conflict avoidance]] !!
-# conversations & facilitation
 [[how to listen]] !! ?
+# conversations & facilitation
 [[what makes a good question]] !! ?
 [[universal human needs]] !! ?
 

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chapter counts · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#151515;color:#efede9;font:13px system-ui}
+header{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;padding:10px;border-bottom:1px solid #494845}
+button,select{font:inherit;color:inherit;background:#262625;padding:8px 11px;border:1px solid #464543;border-radius:7px;cursor:pointer}
+button:hover,select:hover{border-color:#a1c9c0}
+[aria-pressed=true]{color:#ceece6;background:#203d36;border-color:#65978e}
+main{position:relative;flex:1;min-height:0;overflow:hidden}
+iframe{position:absolute;left:50%;transform-origin:top center;border:0;background:#242424}
+@media(max-width:680px){header{gap:4px;padding:6px}button,select{font-size:12px;padding:7px}}
+</style>
+<header>
+<button data-mode="badge">A · Badge</button><button data-mode="sup">B · Superscript</button>
+<button data-mode="dots">C · Dots</button><button data-mode="pages">D · Page counts</button>
+<select aria-label="Sample article">
+<option value="why-this-exists">Why this exists · No chapters</option>
+<option value="how-to-listen">How to listen · Short</option>
+<option selected value="building-psychological-safety">Building psychological safety · Long</option>
+</select></header>
+<main><iframe title="Sidebar preview"></iframe></main>
+<template><style>
+#switch-list{display:none!important}
+#sidebar .brand{margin-bottom:20px}
+#choose{display:none;margin:0 6px 16px;flex:none}
+#choose{display:flex}
+#choose button{background:transparent;color:var(--muted);font:500 13px/1.4 Inter,sans-serif;border:none;cursor:pointer;padding:9px 12px}
+#choose button{flex:1;white-space:nowrap}
+#choose .count{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:400}
+#choose button:disabled{opacity:.65;cursor:default;background:none;color:var(--muted)}
+#choose button:enabled:hover{color:var(--heading);background:var(--panel)}
+#choose button[aria-pressed=true]{color:var(--heading);font-weight:600}
+#choose{border-bottom:1px solid var(--border)}
+#choose button[aria-pressed=true]{box-shadow:inset 0 -2px var(--accent)}
+
+body[data-demo] #sidebar.reading{background:var(--sidebar);border-color:var(--border)}
+#choose button{position:relative;padding:11px 6px}
+#choose .count:empty{display:none}
+[data-demo=badge] .count{display:inline-block;margin-left:3px;padding:0 5px;min-width:19px;border-radius:7px;background:color-mix(in srgb,var(--text) 10%,transparent);font:600 11px/19px Inter,sans-serif;vertical-align:1px}
+[data-demo=sup] .count{font-size:10px;position:relative;top:-5px;margin-left:-2px}
+[data-demo=dots] .count{display:flex;position:absolute;bottom:5px;left:50%;transform:translateX(-50%);gap:3px}
+.count i{width:3px;height:3px;border-radius:50%;background:currentColor}
+[data-demo=pages] #nav a[data-total]{position:relative;padding-right:32px}
+[data-demo=pages] #nav a[data-total]::after{content:attr(data-total);position:absolute;right:10px;top:8px;font:400 12px/1.5 Inter,sans-serif;color:var(--muted);font-variant-numeric:tabular-nums}
+</style></template>
+<script>
+const frame=document.querySelector('iframe'),stage=document.querySelector('main'),picker=document.querySelector('select'),choices=[...document.querySelectorAll('[data-mode]')];
+function fit(){
+ const width=Math.max(1000,stage.clientWidth),scale=stage.clientWidth/width;
+ frame.style.cssText='width:'+width+'px;height:'+Math.floor(stage.clientHeight/scale)+'px;transform:translateX(-50%) scale('+scale+')';
+}
+new ResizeObserver(fit).observe(stage);fit();
+
+let mode,d,sidebar,outline,chooser,reading=false;
+function selectMode(){
+ mode=choices.find(b=>b.dataset.mode===location.hash.slice(1))?.dataset.mode||'badge';
+ choices.forEach(b=>b.setAttribute('aria-pressed',mode===b.dataset.mode));
+ if(mode==='pages')reading=false;
+ if(d)render();
+}
+choices.forEach(b=>b.onclick=()=>location.hash=b.dataset.mode);
+window.onhashchange=selectMode;selectMode();
+picker.onchange=()=>frame.contentWindow.location.hash=picker.value;
+function sync(){
+ const show=reading&&outline.childElementCount>1;
+ if(sidebar.classList.contains('reading')!==show)sidebar.classList.toggle('reading',show);
+ chooser.children[0].setAttribute('aria-pressed',!show);
+ chooser.children[1].setAttribute('aria-pressed',show);
+}
+function render(){
+ d.body.dataset.demo=mode;
+ loadTotals();
+ const n=Math.max(0,outline.childElementCount-1),button=chooser.children[1],count=button.querySelector('span');
+ count.replaceChildren();
+ if(n&&mode==='dots')for(let i=0;i<n;i++)count.append(d.createElement('i'));
+ else if(n&&mode!=='pages')count.textContent=n;
+ button.disabled=!n;
+ button.title=n===1?'1 chapter':n+' chapters';
+ button.setAttribute('aria-label','Chapters, '+button.title);
+ picker.value=frame.contentWindow.location.hash.slice(1).split(':')[0];
+ sync();
+ const active=d.querySelector('#nav a.active');
+ if(!active||!outline.childElementCount)return;
+ if(n)active.dataset.total=n;else delete active.dataset.total;
+ if(!reading){
+  const pane=d.getElementById('sidebar-scroll'),rect=active.getBoundingClientRect(),bounds=pane.getBoundingClientRect();
+  if(rect.top<bounds.top||rect.bottom>bounds.bottom)pane.scrollTop+=rect.top-bounds.top-80;
+ }
+}
+const totals=new Map();
+async function loadTotals(){
+ if(mode!=='pages')return;
+ const w=frame.contentWindow;
+ for(const a of d.querySelectorAll('#nav a[data-path]')){
+  if(a.style.display==='none')continue;
+  const path=a.dataset.path;
+  if(!totals.has(path))totals.set(path,fetch(new URL(encodeURI(path),d.baseURI)).then(async r=>{
+   if(!r.ok)return 0;
+   const tpl=d.createElement('template');
+   tpl.innerHTML=w.DOMPurify.sanitize(w.marked.parse(w.stripComments(await r.text())));
+   let n=0;
+   for(const h of tpl.content.querySelectorAll('h1,h2,h3,h4,h5,h6')){
+    if(h.textContent.trim().toLowerCase()==='footer')break;
+    if(h.parentNode===tpl.content&&(h.tagName==='H1'||(h.tagName==='H3'&&/^links-(and-)?resources$/.test(w.slugify(h.textContent)))))n++;
+   }
+   return n;
+  }));
+  const n=await totals.get(path);
+  if(n)a.dataset.total=n;
+ }
+}
+frame.onload=()=>{
+ d=frame.contentDocument;sidebar=d.querySelector('#sidebar');outline=d.getElementById('page-outline');
+ d.head.append(document.querySelector('template').content.cloneNode(true));
+ chooser=d.createElement('div');chooser.id='choose';chooser.innerHTML='<button>Pages</button><button>Chapters <span class="count"></span></button>';
+ sidebar.querySelector('.brand').after(chooser);
+ [...chooser.children].forEach((b,i)=>b.onclick=()=>{reading=!!i;render()});
+ new MutationObserver(render).observe(outline,{childList:true});
+ new MutationObserver(sync).observe(sidebar,{attributes:true,attributeFilter:['class']});
+ new MutationObserver(sync).observe(outline,{subtree:true,attributes:true,attributeFilter:['aria-current']});
+
+ new MutationObserver(loadTotals).observe(d.getElementById('nav'),{childList:true,subtree:true,attributes:true,attributeFilter:['style']});
+ render();
+};
+frame.src='../index.html#building-psychological-safety';
+</script></html>

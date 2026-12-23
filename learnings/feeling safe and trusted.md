@@ -1,10 +1,12 @@
-%%
+
 
 > ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. 
 
 %%
 
 > ?We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results—the results of feeling safe and trusted among the people with whom we work. (simon sinek, leaders eat last)
+
+%%
 # why it matters
 It's hard for anyone to do their best work when they're afraid.
 
@@ -12,7 +14,7 @@ It's hard for anyone to do their best work when they're afraid.
 
 In other words, low psychological safety *(i.e. the fear of being thrown under the bus for speaking your mind)* can get in the way of nearly every aspect of getting work done.
 
-![[Pasted image 20260908202819.png|426]]
+![[brain-capacity-charcoal.png|426]]
 
 Fear limits both what people are capable of contributing and what they're willing to contribute, and much of that lost potential remains invisible.
 > No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
@@ -148,7 +150,7 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 > [!LINK] Article · Psychological Safety: [Psychological bravery](https://psychsafety.com/psychological-bravery/)
 
-![[Pasted image 20261203211720.png]]
+![[courage-charcoal.png|498]]
 
 
 %%

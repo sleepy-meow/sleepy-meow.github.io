@@ -2,7 +2,23 @@
 
 It's surprisingly easy to spend a conversation preparing our response, interpreting what someone is saying through our own experiences, or trying to solve a problem before we've understood it.
 
-Learning to listen better is as much about noticing our own habits as it is about learning new techniques. Here are some resources I've found useful from different angles.
+Learning to listen better is as much about noticing our own habits as it is about learning new techniques.
+
+# sitting with someone’s discomfort
+
+> _"Listen with the same passion with which we want to be heard."_
+
+How others respond when you share your story matters enormously, and can be the difference between it healing or wounding again.
+
+Being fully present - sitting with someone's pain without rushing to fix it, reframe it, or move them past it - is one of the hardest forms of compassion to learn.
+
+[Equanimity](https://en.wikipedia.org/wiki/Equanimity) = Clear calm attention in the face of immovable truth. When something can't be changed the enlightened response is to pay attention. To feel it. To turn toward it and say, _I see you_.
+
+# resources
+
+Here are some resources I've found useful from different angles.
+
+> [!LINK] Article · Brené Brown: [Empathy misses](https://brenebrown.com/resources/empathy-misses/)
 
 > [!BOOK] Oren Jay Sofer - Say What You Mean
 > a guide on mindful active listening, lots of useful exercises..

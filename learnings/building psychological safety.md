@@ -20,22 +20,20 @@ A good starting point is to make sure we're not inadvertently reinforcing these 
 
 When someone comes to us with a concern, shares a difficult experience or asks for help, the words we choose can matter enormously.
 
-> story
-> After experiencing a series of textbook empathy misses, I can't quite put into words how much even a single empathetic response can mean.
-> 
-> Sometimes it's as simple as a few sententces.
-> 
-> I could almost recognize the book this person had probably read to know what to say in that particular situation. Knowing that didn't make their response any less meaningful.
-> 
-> If you're reading this and know what I'm talking about, thank you.
-
-> [!LINK] Article · Brené Brown: [Empathy misses](https://brenebrown.com/resources/empathy-misses/)
-
 Even when we're genuinely trying to help, our responses can leave someone feeling dismissed, misunderstood or regretting having said anything at all.
 
 Sometimes, in our eagerness to help, we jump to offering solutions, reassuring someone that things aren't that bad, sharing a similar experience of our own, or explaining why someone else might have acted the way they did.
 
 All of these can get in the way of understanding what the person is actually trying to tell us.
+
+> [!LINK] Article · Brené Brown: [Empathy misses](https://brenebrown.com/resources/empathy-misses/)
+
+> story
+> After experiencing a series of textbook empathy misses, I can't quite put into words how much even a single empathetic response can mean.
+> 
+> Sometimes it's as simple as a few sentences.
+> 
+> If you're reading this and know what I'm talking about, I really don't care if you just looked up what to say in a book. Thank you.
 
 **Things that can help**
 - Acknowledging what they've shared before offering your perspective.
@@ -44,38 +42,57 @@ All of these can get in the way of understanding what the person is actually try
 - Checking what kind of support they're looking for.
 - Being willing to sit with discomfort without trying to make it go away.
 
-We can acknowledge someone's experience without necessarily agreeing with their interpretation of events.
+We can acknowledge someone's experience without necessarily agreeing with their interpretation of events. 
 
 _How we respond to someone speaking up today helps determine what they'll be willing to tell us tomorrow._
 
+> _"Listen with the same passion with which we want to be heard."_
+
+Being fully present — sitting with someone's pain without rushing to fix it, reframe it, or move them past it — is one of the hardest forms of compassion to learn.
+
+It requires a certain degree of [equanimity](https://en.wikipedia.org/wiki/Equanimity) — the ability to remain calm and attentive in the face of something we cannot change.
+
+Sometimes the most compassionate thing we can do is pay attention. To feel it. To turn toward someone and say, _I see you._
+
 # simple everyday behaviours
 
-**Modeling openness**
-Acknowledging that you are a fallible human being gives others permission to do the same:
+<div class="description-list">
 
-_"I don't know."_
-_"I need help."_
-_"I made a mistake."_
-_"I'm sorry."_
+- **Simple things anyone can say**
 
-**Showing curiosity**
-Asking questions with a genuine interest in the answer:
+  > A few simple, uncommon, powerful phrases that anyone can utter to make the workplace feel just a tiny bit more psychologically safe:
+  >
+  *I don't know.*
+  *I need help.*
+  *I made a mistake.*
+  *I'm sorry.*
+  > Each of these is an expression of vulnerability. By being willing to acknowledge that you are a fallible human being, you give permission to others to do likewise. Removing your mask helps others remove theirs. Of course, this means acting as if you feel psychologically safe, even if you might not be fully there yet.
 
-_"What am I missing?"_
-_"What are you up against?"_
-_"What can I do to help?"_
+- **Words of interest and availability**
 
-**Being the second voice**
-Saying so when someone raises a concern you share. A simple "I noticed that too" can break the impression that they are alone.
+  > Similarly powerful in shaping the climate even if you are not the boss are words of interest and availability. For example, most of us face many opportunities to say things like these:
+  >
+  *What can I do to help?*
+  *What are you up against?*
+  *What are your concerns?*
 
-**Sharing unfinished thinking**
-Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
+- **Being the second voice**
 
-**Building connections and sharing context**
-Maintaining relationships across teams and making important discussions and decisions accessible to the people affected.
+  Saying so when someone raises a concern you share. A simple "I noticed that too" can break the impression that they are alone.
 
-**Making disagreement ordinary**
-Demonstrating that people can disagree about ideas without it affecting their relationships or requiring special courage or preparation. (see [[conflict avoidance]])
+- **Sharing unfinished thinking**
+
+  Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
+
+- **Building connections and sharing context**
+
+  Maintaining relationships across teams and making important discussions and decisions accessible to the people affected.
+
+- **Making disagreement ordinary**
+
+  Demonstrating that people can disagree about ideas without it affecting their relationships or requiring special courage or preparation. (see [[conflict avoidance]])
+
+</div>
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
@@ -111,52 +128,75 @@ When thinking about participation, it can help to distinguish between four quest
 
 ## what makes it safe to speak up
 
-**Responding well**
-When someone raises a concern in front of others, everyone watching learns something about what happens when people speak up.
+<div class="description-list" data-open-first>
 
-Even when we disagree with what's being said, we can acknowledge the effort it took to say it.
+- **Responding well**
 
-> What feels like an ordinary conversation to someone in a position of authority may represent a considerable interpersonal risk to the person speaking up.
+  When someone raises a concern in front of others, everyone watching learns something about what happens when people speak up.
 
-![[topic-spiciness-peach.png|297]]
-€The more difficult of a topic, the more thank yous may be needed. 
+  Even when we disagree with what's being said, we can acknowledge the effort it took to say it.
 
-**Protecting the messenger**
-Making sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
+  > What feels like an ordinary conversation to someone in a position of authority may represent a considerable interpersonal risk to the person speaking up.
 
-**Treating mistakes and bad news as information first**
-Understanding what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
+  *(The more difficult of a topic, the more thank yous may be needed.)*
 
-**Applying standards consistently**
-Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued. 
+- **Protecting the messenger**
 
-**Owning your mistakes**
-Acknowledging when you were wrong or handled something badly, and repairing what can be repaired.
+  Making sure raising a concern doesn't lead to retaliation, exclusion, or damage to someone's reputation or opportunities.
+
+- **Treating mistakes and bad news as information first**
+
+  Understanding what happened, what people knew at the time, and what conditions contributed to it before assigning blame.
+
+- **Applying standards consistently**
+
+  Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued.
+
+- **Owning your mistakes**
+
+  Acknowledging when you were wrong or handled something badly, and repairing what can be repaired.
+
+</div>
 
 ## what makes it easy to participate
 
-**Inviting input before decisions are final**
-Asking specific questions and making space for less senior and less outspoken people before the most powerful voices shape the discussion.
+<div class="description-list">
 
-**Lowering the bar for participation**
-Welcoming rough ideas, incomplete questions, and concerns without ready-made solutions.
+- **Inviting input before decisions are final**
 
-**Building regular opportunities for input**
-Not relying on people finding the courage or the right moment to raise something, but making participation a routine part of the work.
+  Asking specific questions and making space for less senior and less outspoken people before the most powerful voices shape the discussion.
 
-**Reducing ambiguity**
-Clarifying expectations, priorities, constraints, and decision rights, and explaining what is open for discussion and what isn't.
+- **Lowering the bar for participation**
+
+  Welcoming rough ideas, incomplete questions, and concerns without ready-made solutions.
+
+- **Building regular opportunities for input**
+
+  Not relying on people finding the courage or the right moment to raise something, but making participation a routine part of the work.
+
+- **Reducing ambiguity**
+
+  Clarifying expectations, priorities, constraints, and decision rights, and explaining what is open for discussion and what isn't.
+
+</div>
 
 ## what makes participation worthwhile
 
-**Following up**
-Letting people know what happened to their input, and explaining the reasoning even when no action is taken.
+<div class="description-list">
 
-**Being willing to change your mind**
-Inviting input is more meaningful when people can see that it sometimes changes decisions.
+- **Following up**
 
-**Explaining the purpose and nature of the work**
-What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
+  Letting people know what happened to their input, and explaining the reasoning even when no action is taken.
+
+- **Being willing to change your mind**
+
+  Inviting input is more meaningful when people can see that it sometimes changes decisions.
+
+- **Explaining the purpose and nature of the work**
+
+  What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
+
+</div>
 
 ## what makes safety predictable
 

@@ -520,6 +520,7 @@
             "learnings/understanding the problem.md",
             "learnings/building psychological safety.md"
           ],
+          "draft": true,
           "done": true
         },
         {
@@ -985,20 +986,27 @@
             "learnings/feeling safe and trusted.md"
           ],
           "done": true
+        },
+        {
+          "name": "how to listen",
+          "path": "learnings/how to listen.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "sitting with someone’s discomfort"
+            },
+            {
+              "title": "resources"
+            }
+          ],
+          "draft": true,
+          "done": true
         }
       ]
     },
     {
       "name": "conversations & facilitation",
       "files": [
-        {
-          "name": "how to listen",
-          "path": "learnings/how to listen.md",
-          "tags": [],
-          "headings": [],
-          "draft": true,
-          "done": true
-        },
         {
           "name": "what makes a good question",
           "path": "learnings/what makes a good question.md",

@@ -56,7 +56,7 @@ It's hard for anyone to do their best work when they're afraid.
 
 In other words, low psychological safety *(i.e. the fear of being thrown under the bus for speaking your mind)* can get in the way of nearly every aspect of getting work done.
 
-<img src="pasted%20images/Pasted%20image%2020260908202819.png" alt="Pasted image 20260908202819.png" width="426">
+<img src="pasted%20images/brain-capacity-charcoal.png" alt="brain-capacity-charcoal.png" width="426">
 
 Fear limits both what people are capable of contributing and what they're willing to contribute, and much of that lost potential remains invisible.
 > No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
@@ -184,7 +184,7 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 > [!EXAMPLE] [psychological bravery](https://psychsafety.com/psychological-bravery/)
 
-![Pasted image 20261203211720.png](pasted%20images/Pasted%20image%2020261203211720.png)
+<img src="pasted%20images/courage-charcoal.png" alt="courage-charcoal.png" width="498">
 
 > [!TODO]-
 > add something about fear can get in the way of articulating the concern clearly especially when you don't have all the information, and how much the words we choose matter during a conversation to signal that you are safe here) (maybe link empathy misses)

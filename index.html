@@ -101,23 +101,24 @@
      data-theme on <html> before the first paint. */
   :root[data-theme="light"] {
     /* Shell in daylight. Derived colours follow the same tokens as dark mode. */
-    --bg:             #faf9f4;
-    --sidebar:        #e9f0ee;
-    --panel:          #edf3f1;
-    --border:         #c9d8d5;
+    --bg:             #fbf9f6;
+    --sidebar:        #f1ede8;
+    --panel:          #eae5df;
+    --border:         #d8d1c9;
 
-    --heading:        #18343b;
-    --text:           #32494f;
-    --muted:          #526a70;
-    --emph:           #213c42;
+    --heading:        #292624;
+    --text:           #403c38;
+    --muted:          #655f59;
+    --emph:           #332f2c;
 
-    --accent:         #146961;
-    --success:        var(--accent);
-    --accent-hover:   #084b45;
+    --accent:         #89492f;
+    --success:        #30665d;
+    --accent-hover:   #62311e;
     --quote:          #984c2c;
     --warning:        var(--quote);
     --story:          #865916;
-    --nav-active:     #cce5df;
+    --nav-active:     #e7d9ce;
+    --nav-active-tx:  #743e29;
     --comparison-text: var(--text);
     --wip-on:         #335e89;
   }
@@ -155,7 +156,7 @@
   /* Only this middle band scrolls, so search and the WIP switch stay put at
      the bottom however long the note list gets. min-height:0 lets a flex
      child shrink below its content and actually overflow. */
-  #sidebar-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
+  #sidebar-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-anchor: none; }
   #sidebar-foot {
     flex: 0 0 auto;
     margin-top: 10px;
@@ -170,7 +171,7 @@
     font-size: 1.05rem; font-weight: 700; letter-spacing: .2px;
     color: var(--text);
     text-decoration: none; cursor: pointer;
-    padding: 4px 10px 18px;
+    padding: 4px 4px 0; margin-bottom: 20px;
   }
   .brand > span {
     font: 700 19px/1.1 Nunito, Inter, sans-serif;
@@ -254,6 +255,47 @@
     overflow: hidden; overflow-wrap: anywhere;
   }
   nav a:hover { background: var(--panel); color: var(--text); }
+  nav .folder > a { font-weight: 500; padding-block: 7px; }
+  nav .folder > a:not(.draft, .active) { color: var(--text); }
+  #chapter-pane, #mobile-chapters, #list-tabs { display: none; }
+  @media (min-width: 821px) {
+    body:not([data-layout],[data-demo]) #list-tabs {
+      display: flex; flex: none; margin: 0 6px 16px; border-bottom: 1px solid var(--border);
+    }
+  }
+  #list-tabs button {
+    flex: 1; background: transparent; color: var(--muted); font: 500 13px/1.4 Inter,sans-serif;
+    border: none; cursor: pointer; padding: 11px 6px; white-space: nowrap;
+  }
+  #list-tabs button:enabled:hover { background: var(--panel); color: var(--heading); }
+  #list-tabs button[aria-pressed=true] {
+    color: var(--heading); font-weight: 600; box-shadow: inset 0 -2px var(--accent);
+  }
+  #list-tabs button:disabled { opacity: .65; cursor: default; }
+  .chapter-count:not(:empty) {
+    display: inline-block; margin-left: 6px; padding: 0 5px; min-width: 19px;
+    background: color-mix(in srgb,var(--text) 10%,transparent); color: var(--muted);
+    border-radius: 7px; font: 600 11px/19px Inter,sans-serif;
+    font-variant-numeric: tabular-nums; vertical-align: 1px;
+  }
+  body:not([data-layout]) #sidebar.reading > :is(#sidebar-scroll,#sidebar-foot) { display:none; }
+  body:not([data-layout]) #sidebar.reading #chapter-pane {
+    display: block; overflow-y: auto; padding: 7px 0 26px; scrollbar-width: thin;
+  }
+  #page-outline a::first-letter { text-transform: uppercase; }
+  #page-outline a {
+    display: block; color: var(--muted); font: 400 13px/1.45 Inter,sans-serif;
+    text-decoration: none; padding: 8px 10px 8px 15px; margin-left: 12px;
+    border-left: 1px solid var(--border);
+  }
+  :root[data-theme="light"] #page-outline { --outline-color: var(--accent); }
+  #page-outline a[aria-current] {
+    color: var(--outline-color, var(--success)); font-weight: 500;
+    border-color: currentColor; box-shadow: inset 1px 0 currentColor;
+  }
+  #page-outline a:first-child { font-weight: 700; }
+  #page-outline a:hover { color: var(--heading); background: var(--panel); }
+  #content :is(h1,h2,h3,h4,h5,h6)[id] { scroll-margin-top: 24px; }
   /* Pages marked "?" in the page index - grey, whatever else they're marked.
      Listed before .active so a selected draft still highlights normally. */
   nav a.draft { color: var(--nav-draft); }
@@ -431,6 +473,9 @@
   .md h1 { font-size: 1.75rem; margin: 4rem 0 .75rem; }
   .md h2 { font-size: 1.3125rem; margin: 2.25rem 0 .75rem; }
   .md h3 { font-size: 1.125rem; }
+  .md h3:is(#h-links-and-resources, #h-links-resources) {
+    margin-top: 4rem;
+  }
   .md h4 { font-size: 1.0625rem; }
   .md h5 { font-size: 1rem; }
   .md h6 { font-size: .9375rem; }
@@ -973,10 +1018,6 @@
     box-shadow: none;
     mix-blend-mode: darken;
   }
-  .md .brain-capacity img {
-    filter: url(#brain-capacity-lettering);
-    clip-path: inset(2px 0);
-  }
   .md img[src$="topic-spiciness-peach.png"] {
     background: #242424;
     border-radius: 10px;
@@ -1006,6 +1047,31 @@
     border-radius: 50%;
   }
 
+  .md .description-list ul { margin-top: 0; padding: 0; list-style: none; }
+  .md .description-list li, .md .description-list li p { margin: 0; }
+  .md .description-list ul > li::before { content: none; }
+  .md .description-list li > p:not(:first-child) { padding: 0 0 14px 24px; }
+  .md .description-list li > blockquote { margin: 0 0 14px 24px; }
+  .description-item {
+    display: flex; align-items: baseline; gap: 14px; cursor: pointer;
+    width: 100%; padding: 8px 0; text-align: left; font: inherit;
+    border: 0; border-radius: 6px; background: none; color: var(--emph);
+  }
+  .description-item::before {
+    content: ""; flex: none; width: 7px; height: 7px;
+    border: solid var(--success); border-width: 0 2px 2px 0;
+    transform: translate(1px,-2px) rotate(-45deg);
+  }
+  .description-item[aria-expanded="true"]::before { transform: translate(2px,-4px) rotate(45deg); }
+  .description-item:hover { background: color-mix(in srgb, var(--success) 8%, transparent); }
+  .description-item:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px;
+  }
+  @media print {
+    .description-item::before { display: none; }
+    .md .description-list li > [hidden] { display: block; }
+  }
+
   /* Both reading surfaces share the same link, focus and secondary text colours. */
   :root[data-theme] #search::placeholder { color: var(--muted); }
   :root[data-theme] :is(a, summary):focus-visible {
@@ -1026,6 +1092,27 @@
     text-decoration-color: color-mix(in srgb, currentColor 60%, transparent);
   }
   :root[data-theme] .md a:not(.tag):hover { text-decoration-color: currentColor; }
+  #content a.note-link {
+    color: var(--success);
+    background: color-mix(in srgb, currentColor 11%, transparent);
+    font-weight: 500; text-decoration: none;
+    padding: .06em .22em; border-radius: 4px;
+    -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  }
+  #content a.note-link:is(:hover, :focus-visible) {
+    background: color-mix(in srgb, currentColor 22%, transparent);
+    text-decoration: underline;
+  }
+  #content a.related-reading {
+    display: block; width: fit-content; margin-top: 10px;
+    color: var(--success); font-weight: 600; text-decoration: none;
+    padding-left: 1.5em; position: relative;
+  }
+  #content a.related-reading::before {
+    content: "→"; position: absolute; left: 0;
+  }
+  #content a.related-reading::first-letter { text-transform: uppercase; }
+  #content a.related-reading:is(:hover, :focus-visible) { text-decoration: underline; }
   :root[data-theme] .md mark { color: var(--heading); }
 
   /* ---------- Tags (Obsidian-style pills) ---------- */
@@ -1105,7 +1192,15 @@
   :root[data-theme="dark"] #scheme-toggle .icon-sun { display: block; }
   :root[data-theme="dark"] #scheme-toggle .icon-moon { display: none; }
   @media (max-width: 820px) {
-    #menu-toggle { display: block; }
+    #menu-toggle { display: flex; gap: 2px; padding: 3px; }
+    #menu-toggle button {
+      background: none; color: inherit; font: 500 13px Inter,sans-serif;
+      border: none; border-radius: 6px; padding: 8px 11px; cursor: pointer;
+    }
+    #menu-toggle button[aria-expanded=true] { background: var(--nav-active); color: var(--nav-active-tx); }
+    body:has(#page-outline a + a) #mobile-chapters { display: block; }
+    body:not(.nav-open) #sidebar { visibility:hidden; }
+    body #sidebar { padding-top: 70px; }
     #sidebar {
       position: fixed; z-index: 25; left: 0; top: 0;
       transform: translateX(-100%); transition: transform .22s ease;
@@ -1118,10 +1213,13 @@
     }
     main { margin-left: 0; padding: 70px 22px 40vh; }
     body.is-welcome main { padding-top: 84px; }
-    nav a, .side-link { min-height: 44px; padding-block: 12px; }
+    nav .folder > a, .side-link { min-height: 44px; padding-block: 12px; }
+    #page-outline a { padding-block: 12px; min-height: 44px; }
+    #content :is(h1,h2,h3,h4,h5,h6)[id] { scroll-margin-top: 68px; }
     .md .page-title { font-size: 1.75rem; }
     .md h1:not(.page-title) { font-size: 1.5rem; margin-top: 3rem; }
     .md h2 { font-size: 1.1875rem; margin-top: 1.875rem; }
+    .md h3:is(#h-links-and-resources, #h-links-resources) { margin-top: 3rem; }
     .md table { font-size: .9375rem; }
     .md table.comparison { --cell-space: .625rem; }
   }
@@ -1925,21 +2023,10 @@
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <!-- Lighten only the two text bands in the original 858 × 808 meme. -->
-      <filter id="brain-capacity-lettering" primitiveUnits="objectBoundingBox" color-interpolation-filters="sRGB">
-        <feFlood x="0" y="0.01" width="1" height="0.21" flood-color="white" flood-opacity=".12" result="topText"/>
-        <feFlood x="0" y="0.57" width="1" height=".105" flood-color="white" flood-opacity=".12" result="bottomText"/>
-        <feMerge>
-          <feMergeNode in="SourceGraphic"/>
-          <feMergeNode in="topText"/>
-          <feMergeNode in="bottomText"/>
-        </feMerge>
-      </filter>
-    </defs>
-  </svg>
-  <button id="menu-toggle" aria-label="Toggle menu">☰</button>
+  <div id="menu-toggle">
+    <button id="mobile-pages" aria-controls="sidebar-scroll" aria-expanded="false">Pages</button>
+    <button id="mobile-chapters" aria-controls="chapter-pane" aria-expanded="false">Chapters<span class="chapter-count" aria-hidden="true"></span></button>
+  </div>
   <button id="scheme-toggle" type="button" aria-label="Switch colour scheme">
     <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
          stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1955,6 +2042,13 @@
 
   <aside id="sidebar">
     <a class="brand" href="#"><img class="brand-icon" src="icon.png" alt="" /><span id="brand-title">learnings.team</span></a>
+    <div id="list-tabs" role="group" aria-label="Sidebar view">
+      <button id="pages-tab" aria-controls="sidebar-scroll" aria-pressed="true">Pages</button>
+      <button id="chapters-tab" aria-controls="chapter-pane" aria-pressed="false" disabled>Chapters<span class="chapter-count" aria-hidden="true"></span></button>
+    </div>
+    <div id="chapter-pane" role="navigation" aria-label="Chapters">
+      <div id="page-outline"></div>
+    </div>
     <!-- Hidden for now: <a class="side-link" id="network-link" href="#network">network of topics</a> -->
     <div id="sidebar-scroll">
       <nav id="nav"></nav>
@@ -2331,10 +2425,9 @@ marked.use({ extensions: [
     const img = '<img src="' + encodeURI(src) + '" alt="' + alt + '"' + w + ' />';
     if (isDiagram)
       return '<span class="graphite-image">' + img + '</span>';
-    if (token.file === 'Pasted image 20260908202819.png')
-      return '<span class="ivory-image brain-capacity">' + img + '</span>';
-    if (token.file === 'Pasted image 20260908202757.png' ||
-        token.file === 'Pasted image 20261203211720.png')
+    if (token.file === 'brain-capacity-charcoal.png' ||
+        token.file === 'Pasted image 20260908202757.png' ||
+        token.file === 'courage-charcoal.png')
       return '<span class="ivory-image">' + img + '</span>';
     return img;
   }
@@ -2383,9 +2476,70 @@ function stripComments(md) {
   return md.replace(/%%[\s\S]*?%%/g, '').replace(/%%[\s\S]*$/, '');
 }
 
-function closeNav() { body.classList.remove('nav-open'); }
-document.getElementById('menu-toggle').onclick = () => body.classList.toggle('nav-open');
+const sidebar = document.getElementById('sidebar');
+const pagesTab = document.getElementById('pages-tab');
+const chaptersTab = document.getElementById('chapters-tab');
+const listKey = 'learnings.sidebarView';
+let preferChapters = false;
+try { preferChapters = localStorage.getItem(listKey) === 'chapters'; } catch {}
+
+function updateCount() {
+  const count = chapters.length;
+  chaptersTab.disabled = !count;
+  for (const button of [chaptersTab, mobileChapters]) {
+    button.querySelector('.chapter-count').textContent = count || '';
+    button.setAttribute('aria-label', count ? 'Chapters (' + count + ')' : 'Chapters');
+  }
+}
+
+const mobilePages = document.getElementById('mobile-pages');
+const mobileChapters = document.getElementById('mobile-chapters');
+const narrow = matchMedia('(max-width: 820px)');
+
+function showList(reading) {
+  reading = reading && chapters.length > 0;
+  sidebar.classList.toggle('reading', reading);
+  pagesTab.setAttribute('aria-pressed', !reading);
+  chaptersTab.setAttribute('aria-pressed', reading);
+  const open = body.classList.contains('nav-open');
+  mobilePages.setAttribute('aria-expanded', open && !reading);
+  mobileChapters.setAttribute('aria-expanded', open && reading);
+}
+function closeNav() {
+  body.classList.remove('nav-open');
+  showList(preferChapters);
+}
+function openList(reading) {
+  if (narrow.matches) body.classList.add('nav-open');
+  showList(reading);
+  if (!reading) {
+    const active = nav.querySelector('a.active');
+    const pane = document.getElementById('sidebar-scroll');
+    if (!active || !active.offsetHeight) return;
+    const rect = active.getBoundingClientRect(), bounds = pane.getBoundingClientRect();
+    if (rect.top < bounds.top || rect.bottom > bounds.bottom)
+      pane.scrollTop += rect.top - bounds.top - 70;
+  }
+}
+function chooseList(reading) {
+  preferChapters = reading;
+  try { localStorage.setItem(listKey, reading ? 'chapters' : 'pages'); } catch {}
+  openList(reading);
+}
+pagesTab.onclick = () => chooseList(false);
+chaptersTab.onclick = () => chooseList(true);
+mobilePages.onclick = () => mobilePages.getAttribute('aria-expanded') === 'true' ? closeNav() : openList(false);
+mobileChapters.onclick = () => mobileChapters.getAttribute('aria-expanded') === 'true' ? closeNav() : openList(true);
 document.getElementById('backdrop').onclick = closeNav;
+narrow.addEventListener('change', closeNav);
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return;
+  if (body.classList.contains('nav-open')) {
+    const trigger = sidebar.classList.contains('reading') ? mobileChapters : mobilePages;
+    closeNav();
+    trigger.focus();
+  }
+});
 
 function buildNav(folders) {
   nav.innerHTML = '';
@@ -2418,9 +2572,15 @@ function buildNav(folders) {
 }
 
 function setActive(path) {
-  document.querySelectorAll('nav a').forEach(a =>
+  nav.querySelectorAll('a[data-path]').forEach(a =>
     a.classList.toggle('active', a.dataset.path === path));
-  // The active note is exempt from the WIP filter, so re-run it here.
+  if (outline.dataset.path !== path) {
+    outline.replaceChildren();
+    delete outline.dataset.path;
+    chapters = [];
+    updateCount();
+    closeNav();
+  }
   applyFilter();
 }
 
@@ -2443,6 +2603,57 @@ function scrollToHeading(anchor) {
 }
 
 let currentPath = null;
+const outline = document.getElementById('page-outline');
+let chapters = [];
+
+function buildOutline(path) {
+  const page = nav.querySelector('a.active');
+  if (!page || page.dataset.path !== path) return;
+  const headings = content.querySelectorAll(
+    ':scope > h1[id], :scope > h3#h-links-and-resources, :scope > h3#h-links-resources'
+  );
+  outline.dataset.path = path;
+  const start = document.createElement('a');
+  start.href = page.hash;
+  start.textContent = titleFor(path);
+  start.onclick = e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    closeNav();
+    if (location.hash !== start.hash) history.pushState(null, '', start.hash);
+    window.scrollTo(0, 0);
+    updateChapter();
+  };
+  outline.replaceChildren(start);
+  chapters = Array.from(headings, heading => {
+    const link = document.createElement('a');
+    link.href = page.hash + ':' + encodeURIComponent(heading.id.slice(2));
+    link.textContent = heading.textContent.trim();
+    link.onclick = e => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      closeNav();
+      if (location.hash === link.hash) heading.scrollIntoView();
+    };
+    outline.append(link);
+    return {heading, link};
+  });
+  updateCount();
+  document.getElementById('chapter-pane').scrollTop = 0;
+  closeNav();
+  updateChapter();
+}
+
+function updateChapter() {
+  if (!outline.firstElementChild) return;
+  const active = chapters.findLast(item => item.heading.getBoundingClientRect().top <= 110);
+  const previous = outline.querySelector('[aria-current]');
+  const current = active?.link ?? outline.firstElementChild;
+  if (previous === current) return;
+  previous?.removeAttribute('aria-current');
+  current.setAttribute('aria-current', 'location');
+}
+window.addEventListener('scroll', updateChapter, { passive: true });
+window.addEventListener('resize', updateChapter);
 
 // Local review uses the same rendered Markdown as the article. Compare visible
 // passages so a previously commented-out section counts as new text.
@@ -2638,6 +2849,61 @@ function formatResponsibility(table) {
   }
 }
 
+// Only lift a complete trailing reading suggestion out of the prose.
+// Keep the original anchors so section targets and hover previews still work.
+function formatNoteLinks(root) {
+  for (const link of root.querySelectorAll('a[href^="#"]:not([href="#"], .tag)')) {
+    if (link.closest('.note-footer, .toc, .resource, .resource-row') || link.querySelector('img')) continue;
+    link.classList.add('note-link');
+  }
+  for (const first of root.querySelectorAll('p > a.note-link, li > a.note-link')) {
+    const prefix = first.previousSibling;
+    if (prefix?.nodeType !== Node.TEXT_NODE) continue;
+    const intro = /(?:(\()|^|(?<=[.!?])\s+)see(?: also)?\s+$/i.exec(prefix.data);
+    if (!intro) continue;
+    const links = [first];
+    let tail = first.nextSibling;
+    while (tail?.nodeType === Node.TEXT_NODE && /^\s*and\s*$/i.test(tail.data)
+           && tail.nextSibling?.matches?.('a.note-link')) {
+      links.push(tail.nextSibling);
+      tail = tail.nextSibling.nextSibling;
+    }
+    const end = intro[1] ? /^\.?\)\.?$/ : /^\.?$/;
+    if (tail && (tail.nextSibling || tail.nodeType !== Node.TEXT_NODE)) continue;
+    if (!end.test(tail?.data.trim() ?? '')) continue;
+    prefix.data = prefix.data.slice(0, intro.index).trimEnd();
+    tail?.remove();
+    for (const link of links) {
+      if (link !== first) link.previousSibling.remove();
+      link.classList.replace('note-link', 'related-reading');
+    }
+  }
+}
+
+// The first paragraph is the label. Toggle all remaining blocks together.
+function formatDescriptionLists(root) {
+  let id = 0;
+  for (const list of root.querySelectorAll('.description-list')) {
+    for (const li of list.querySelectorAll(':scope > ul > li')) {
+      const [title, ...blocks] = li.children;
+      if (!title || !blocks.length) continue;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'description-item';
+      button.append(...title.childNodes);
+      title.append(button);
+      const ids = blocks.map(block => block.id ||= 'description-' + id++);
+      button.setAttribute('aria-controls', ids.join(' '));
+      function setExpanded(show) {
+        button.setAttribute('aria-expanded', String(show));
+        blocks.forEach(block => { block.hidden = !show; });
+      }
+      setExpanded(list.hasAttribute('data-open-first') && li.matches(':first-child'));
+      button.onclick = () => setExpanded(button.getAttribute('aria-expanded') !== 'true');
+    }
+  }
+}
+
 // Keep the Markdown comparison readable as three columns in the source.
 // Each topic heads its own pair of values in the rendered table.
 function formatComparisons(root) {
@@ -2709,11 +2975,11 @@ function formatComparisons(root) {
 
 async function loadFile(path, anchor) {
   // Same note, different section - just scroll, don't re-fetch.
+  closeNav();
   if (path === currentPath && !body.classList.contains('is-welcome') &&
       scrollToHeading(anchor)) return;
   currentPath = path;
   setActive(path);
-  closeNav();
   body.classList.remove('is-welcome');
   leaveNetwork();
   content.innerHTML = '<div class="welcome"><h1>Loading…</h1></div>';
@@ -2721,6 +2987,7 @@ async function loadFile(path, anchor) {
     const res = await fetch(encodeURI(path), { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.status);
     const raw = await res.text();
+    if (path !== currentPath) return;
     const title = titleFor(path);
     document.title = title + ' · ' + (manifest.title || 'Notes');
     const heading = '<h1 class="page-title">' +
@@ -2732,6 +2999,7 @@ async function loadFile(path, anchor) {
     content.innerHTML = html;
     if (draft) content.querySelector('.page-title + .callout')?.classList.add('wip-banner');
     formatResources(content);
+    formatDescriptionLists(content);
     formatComparisons(content);
     // Fences in these notes hold prose, not code, so only highlight the ones
     // that explicitly name a language - auto-detection colours random words.
@@ -2750,6 +3018,7 @@ async function loadFile(path, anchor) {
     wrapFooter(content);
     markStories(content);
     formatQuoteCredits(content);
+    formatNoteLinks(content);
     // Give headings ids so "#note:heading" routes can scroll to them. Prefixed
     // so they can't clash with the page's own element ids.
     const seen = new Set();
@@ -2762,6 +3031,7 @@ async function loadFile(path, anchor) {
     });
     highlightReview(content, path);
     if (!scrollToHeading(anchor)) window.scrollTo(0, 0);
+    buildOutline(path);
   } catch (e) {
     content.innerHTML = '<div class="welcome"><h1>Couldn’t load that note</h1>' +
       '<p>' + path + '</p></div>';
@@ -3296,7 +3566,7 @@ function buildTags(folders) {
 function applyFilter() {
   body.classList.toggle('show-wip', showWip);
   const q = search.value.trim().toLowerCase();
-  document.querySelectorAll('nav a').forEach(a => {
+  nav.querySelectorAll('a[data-path]').forEach(a => {
     const matchQ = !q || a.dataset.search.includes(q);
     const matchTag = !activeTag || a.dataset.tags.split(' ').includes(activeTag);
     // WIP ("?") pages are hidden unless the toggle is on - but the note you're
@@ -3306,7 +3576,7 @@ function applyFilter() {
     a.style.display = matchQ && matchTag && matchWip ? '' : 'none';
   });
   document.querySelectorAll('#nav .folder').forEach(f => {
-    const anyVisible = [...f.querySelectorAll('a')].some(a => a.style.display !== 'none');
+    const anyVisible = [...f.querySelectorAll('a[data-path]')].some(a => a.style.display !== 'none');
     f.style.display = anyVisible ? '' : 'none';
   });
   document.querySelectorAll('#tags .tag').forEach(el =>
@@ -3323,7 +3593,7 @@ function toggleTag(t) {
 function selectTag(t) {
   activeTag = t;
   applyFilter();
-  if (window.matchMedia('(max-width: 820px)').matches) body.classList.add('nav-open');
+  openList(false);
   const scroller = document.getElementById('sidebar-scroll');
   scroller.scrollTo({ top: scroller.scrollHeight });
 }

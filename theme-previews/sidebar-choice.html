@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choosing pages and chapters · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#151515;color:#efede9;font:13px system-ui}
+header{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;padding:10px;border-bottom:1px solid #494845}
+button,select{font:inherit;color:inherit;background:#262625;padding:8px 11px;border:1px solid #464543;border-radius:7px;cursor:pointer}
+button:hover,select:hover{border-color:#a1c9c0}
+[aria-pressed=true]{color:#ceece6;background:#203d36;border-color:#65978e}
+main{position:relative;flex:1;min-height:0;overflow:hidden}
+iframe{position:absolute;left:50%;transform-origin:top center;border:0;background:#242424}
+@media(max-width:680px){header{gap:4px;padding:6px}button,select{font-size:12px;padding:7px}}
+</style>
+<header>
+<button data-mode="tabs">A · Tabs</button><button data-mode="inline">B · Expand inline</button>
+<button data-mode="switch">C · Switch</button><button data-mode="menu">D · Dropdown</button>
+<select aria-label="Sample article">
+<option value="why-this-exists">Why this exists · No chapters</option>
+<option value="how-to-listen">How to listen · Short</option>
+<option value="building-psychological-safety">Building psychological safety · Long</option>
+</select></header>
+<main><iframe title="Sidebar preview"></iframe></main>
+<template><style>
+#switch-list{display:none!important}
+#sidebar .brand{margin-bottom:20px}
+#choose{display:none;margin:0 6px 16px;flex:none}
+:is([data-demo=tabs],[data-demo=switch]) #choose{display:flex}
+#choose button,.toggle-demo{background:transparent;color:var(--muted);font:500 13px/1.4 Inter,sans-serif;border:none;cursor:pointer;padding:9px 12px}
+#choose button{flex:1;white-space:nowrap}
+#choose .count{font-variant-numeric:tabular-nums;color:var(--muted);font-weight:400}
+#choose button:disabled{opacity:.65;cursor:default;background:none;color:var(--muted)}
+#choose button:hover,.toggle-demo:hover{color:var(--heading);background:var(--panel)}
+#choose button[aria-pressed=true]{color:var(--heading);font-weight:600}
+[data-demo=tabs] #choose{border-bottom:1px solid var(--border)}
+[data-demo=tabs] #choose button[aria-pressed=true]{box-shadow:inset 0 -2px var(--accent)}
+[data-demo=switch] #choose{padding:3px;border-radius:10px;background:var(--bg);border:1px solid var(--border)}
+[data-demo=switch] #choose button{border-radius:7px;padding-block:7px}
+[data-demo=switch] #choose button[aria-pressed=true]{background:var(--nav-active)}
+body[data-demo] #sidebar.reading{background:var(--sidebar);border-color:var(--border)}
+.toggle-demo{border:1px solid var(--border);border-radius:8px;display:inline-flex;align-items:center;gap:12px}
+.toggle-demo:after{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg)}
+.toggle-demo[aria-expanded=true]:after{transform:translateY(2px) rotate(225deg)}
+#nav .folder{position:relative}
+#nav .toggle-demo{position:absolute;right:0;width:38px;justify-content:center;border:none;color:var(--heading)}
+#nav a.active:has(+button){padding-right:40px}
+.demo-links{padding:6px 0 8px 12px}
+.demo-links[hidden]{display:none}
+body .demo-links a{display:block;color:var(--muted);border-left:1px solid var(--border);border-radius:0;padding:8px 12px;font:400 13px/1.45 Inter,sans-serif;text-decoration:none}
+.demo-links a::first-letter{text-transform:uppercase}
+body .demo-links a:is(:hover,[aria-current]){color:var(--heading);background:var(--panel);border-color:var(--accent)}
+#demo-menu{position:relative;float:right;margin:8px 0 10px 20px;z-index:5}
+#demo-menu .demo-links{position:absolute;right:0;top:calc(100% + 6px);width:290px;max-height:60vh;overflow:auto;background:var(--sidebar);border:1px solid var(--border);border-radius:10px;box-shadow:0 10px 26px #0002;padding:10px}
+#demo-menu a{border:none;border-radius:5px}
+</style></template>
+<script>
+const frame=document.querySelector('iframe'),stage=document.querySelector('main'),picker=document.querySelector('select'),choices=[...document.querySelectorAll('[data-mode]')];
+function fit(){
+ const width=Math.max(1000,stage.clientWidth),scale=stage.clientWidth/width;
+ frame.style.cssText='width:'+width+'px;height:'+Math.floor(stage.clientHeight/scale)+'px;transform:translateX(-50%) scale('+scale+')';
+}
+new ResizeObserver(fit).observe(stage);fit();
+let mode,d,sidebar,outline,chooser,links,toggle;
+let reading=sessionStorage.getItem('preview-reading')==='yes';
+function selectMode(){
+ mode=choices.find(b=>b.dataset.mode===location.hash.slice(1))?.dataset.mode||'tabs';
+ choices.forEach(b=>b.setAttribute('aria-pressed',mode===b.dataset.mode));
+ if(d)render();
+}
+choices.forEach(b=>b.onclick=()=>location.hash=b.dataset.mode);
+window.onhashchange=selectMode;selectMode();
+picker.onchange=()=>frame.contentWindow.location.hash=picker.value;
+function sync(){
+ const show=reading&&['tabs','switch'].includes(mode)&&outline.childElementCount>1;
+ if(sidebar.classList.contains('reading')!==show)sidebar.classList.toggle('reading',show);
+ chooser.children[0].setAttribute('aria-pressed',!show);
+ chooser.children[1].setAttribute('aria-pressed',show);
+ if(links)for(const a of links.children){
+  if(a.hash===outline.querySelector('[aria-current]')?.hash)a.setAttribute('aria-current','location');
+  else a.removeAttribute('aria-current');
+ }
+}
+function render(){
+ d.body.dataset.demo=mode;
+ const count=Math.max(0,outline.childElementCount-1);
+ chooser.querySelector('.count').textContent='('+count+')';
+ chooser.children[1].disabled=count===0;
+ d.getElementById('demo-menu')?.remove();toggle?.remove();links?.remove();links=toggle=null;
+ sync();
+ const slug=frame.contentWindow.location.hash.slice(1).split(':')[0];
+ picker.value=slug;
+ const active=d.querySelector('#nav a.active');
+ if(!active||!outline.firstElementChild)return;
+ if(!sidebar.classList.contains('reading')){
+  const pane=d.getElementById('sidebar-scroll'),rect=active.getBoundingClientRect(),bounds=pane.getBoundingClientRect();
+  if(rect.top<bounds.top||rect.bottom>bounds.bottom)pane.scrollTop+=rect.top-bounds.top-80;
+ }
+ if(outline.childElementCount<2||!['inline','menu'].includes(mode))return;
+ links=d.createElement('div');links.className='demo-links';links.id='sample-links';
+ toggle=d.createElement('button');toggle.className='toggle-demo';toggle.setAttribute('aria-controls',links.id);
+ toggle.setAttribute('aria-label','Chapters');
+ for(const a of [...outline.children].slice(1)){
+  const copy=a.cloneNode(true);
+  copy.onclick=e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){e.preventDefault();a.click();if(mode==='menu')expand(false)}};
+  links.append(copy);
+ }
+ toggle.onclick=()=>expand(links.hidden);
+ if(mode==='inline'){
+  active.after(toggle,links);
+  toggle.style.top=active.offsetTop+'px';toggle.style.height=active.offsetHeight+'px';
+ }else{
+  const box=d.createElement('div');box.id='demo-menu';toggle.textContent='Chapters';box.append(toggle,links);
+  d.querySelector('#content .page-title')?.before(box);
+ }
+ expand(mode==='inline');
+}
+function expand(open){links.hidden=!open;toggle.setAttribute('aria-expanded',open)}
+frame.onload=()=>{
+ d=frame.contentDocument;sidebar=d.querySelector('#sidebar');outline=d.getElementById('page-outline');
+ d.head.append(document.querySelector('template').content.cloneNode(true));
+ chooser=d.createElement('div');chooser.id='choose';chooser.innerHTML='<button>Pages</button><button>Chapters <span class="count"></span></button>';
+ sidebar.querySelector('.brand').after(chooser);
+ [...chooser.children].forEach((b,i)=>b.onclick=()=>{reading=!!i;sessionStorage.setItem('preview-reading',reading?'yes':'no');render()});
+ new MutationObserver(render).observe(outline,{childList:true});
+ new MutationObserver(sync).observe(sidebar,{attributes:true,attributeFilter:['class']});
+ new MutationObserver(sync).observe(outline,{subtree:true,attributes:true,attributeFilter:['aria-current']});
+ d.addEventListener('keydown',e=>{if(e.key==='Escape'&&toggle&&!links.hidden){expand(false);toggle.focus()}});
+ d.addEventListener('pointerdown',e=>{if(mode==='menu'&&toggle&&!e.target.closest('#demo-menu'))expand(false)});
+ render();
+};
+frame.src='../index.html#why-this-exists';
+</script></html>

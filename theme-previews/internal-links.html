@@ -1,0 +1,149 @@
+<!doctype html><html lang="en" data-theme="dark"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Internal links · learnings.team</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Kalam&family=IBM+Plex+Sans:wght@500&family=Source+Sans+3:wght@500;600&family=Nunito:wght@700&display=swap" />
+<style>
+  /* ───────────────────────────────────────────────────────
+     Field Notes · Warm Graphite.
+     Dark is the default; light follows the OS
+     preference. Every colour in the page comes from a token
+     here - there is no bare hex below this block.
+     ────────────────────────────────────────────────────── */
+  :root {
+    /* surfaces, darkest → lightest */
+    --bg:             #242424;  /* page background            */
+    --sidebar:        #1d1d1c;  /* nav background             */
+    --bg-soft:        var(--panel);  /* table header               */
+    --code-bg:        var(--sidebar);  /* code                       */
+    --panel:          #30302f;  /* inputs, hover              */
+    --border:         #494845;  /* dividing lines             */
+    --success:        #a1c9c0;
+    --danger:         var(--story);
+    --comparison-text: color-mix(in srgb, var(--text) 70%, white);
+    --comparison-neutral: var(--emph);
+    --comparison-cool: var(--success);
+    --starter-bg:     var(--panel);
+    --starter-border: var(--border);
+    --control-border: color-mix(in srgb, var(--muted) 70%, var(--bg));
+
+    /* text, brightest → faintest */
+    --heading:        #f0ede8;  /* h1–h6 + the page title     */
+    --text:           #d8d5cf;  /* body                       */
+    --muted:          #b6b1a9;  /* secondary                  */
+    --faint:          var(--muted);  /* tertiary                   */
+
+    /* accents */
+    --accent:         #e6bfa9;  /* links                      */
+    --accent-hover:   #f3d4c2;
+    --ring:           color-mix(in srgb, var(--accent) 55%, transparent);  /* focus ring */
+    --quote:          #efb88f;  /* peach                      */
+    --warning:        #d3b99c;
+    --story:          #c6ac90;  /* "> story" quotes            */
+    --emph:           #eae6df;  /* **bold** and *italic*      */
+    --orange:         var(--emph);  /* **bold** inside a fence    */
+    --highlight:      color-mix(in srgb, var(--accent) 23%, transparent);
+
+
+    /* sidebar chrome */
+    --nav:            var(--muted);  /* idle nav link              */
+    --nav-heading:    var(--emph);  /* folder titles, WIP toggle  */
+    --nav-draft:      var(--muted);  /* "?" drafts                 */
+    --nav-wip:        var(--muted);  /* WIP toggle label           */
+    --wip-on:         #91bce1;  /* WIP toggle, drafts and TODOs */
+    --nav-selected-text: #dbb49e;
+    --nav-active:     #464341;  /* selected item background   */
+    --nav-active-dim: var(--panel);  /* selected "?" draft         */
+    --nav-active-tx:  var(--heading);  /* selected item text         */
+    --nav-active-tx-dim: var(--muted);
+
+    --radius:         8px;
+    --radius-s:       4px;
+    --sidebar-w:      290px;
+
+    /* The disclosure triangle - an SVG mask rather than a "▸" glyph, so it
+       sits exactly on its row's vertical centre and can have rounded corners
+       (round stroke joins). Used by the TOC and foldable callouts. */
+    --tri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
+    --font-title:     "IBM Plex Sans", -apple-system, "Segoe UI", sans-serif;
+    --font-heading:   "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+
+    /* The single hue used when monochrome mode is on (set from the "<" panel). */
+    --mono-h:         210;
+  }
+  /* Light palette. The toggle (or the OS, when nothing was chosen) stamps
+     data-theme on <html> before the first paint. */
+  :root[data-theme="light"] {
+    /* Shell in daylight. Derived colours follow the same tokens as dark mode. */
+    --bg:             #faf9f4;
+    --sidebar:        #e9f0ee;
+    --panel:          #edf3f1;
+    --border:         #c9d8d5;
+
+    --heading:        #18343b;
+    --text:           #32494f;
+    --muted:          #526a70;
+    --emph:           #213c42;
+
+    --accent:         #146961;
+    --success:        var(--accent);
+    --accent-hover:   #084b45;
+    --quote:          #984c2c;
+    --warning:        var(--quote);
+    --story:          #865916;
+    --nav-active:     #cce5df;
+    --comparison-text: var(--text);
+    --wip-on:         #335e89;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.5 "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Helvetica, Arial, sans-serif;
+    /* Match Obsidian's rendering: default (subpixel) smoothing reads heavier
+       than forced grayscale antialiasing, plus proper kerning/ligatures. */
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    min-height: 100vh;
+  }
+
+  
+body{line-height:1.6}
+header,main{max-width:740px;margin:auto;padding:20px 24px}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--bg);position:sticky;top:0;z-index:2;border-bottom:1px solid var(--border)}
+header strong{margin-right:auto;font-size:15px;color:var(--heading)}
+button,select{padding:8px 12px;color:var(--text);background:var(--panel);border:1px solid var(--border);border-radius:8px;font:500 14px Inter,sans-serif;cursor:pointer}
+main{padding-top:0}
+article{padding:24px 0;border-bottom:1px solid var(--border)}
+h2{font:500 14px/1.5 Inter,sans-serif;color:var(--muted);margin:0 0 14px}
+p{margin:0 0 1em}p:last-child{margin:0}
+a{color:var(--accent);text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 60%,transparent);text-underline-offset:2px}
+a:hover,a:focus-visible{color:var(--accent-hover);text-decoration-color:currentColor;text-decoration-thickness:2px}
+.tint .internal{color:var(--success);background:color-mix(in srgb,var(--success) 11%,transparent);font-weight:500;padding:.06em .22em;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone;text-decoration:none}
+.tint .internal:is(:hover,:focus-visible){background:color-mix(in srgb,var(--success) 22%,transparent);text-decoration:underline}
+.arrows a:after{display:inline-block;content:"↗";font:500 .94em system-ui;margin-left:.18em}
+.arrows .internal:after{content:"→"}
+.related{display:table;margin-top:10px;font-weight:600;text-decoration:none}
+.related:before{content:"→";display:inline-block;margin-right:9px}
+.related:is(:hover,:focus-visible){text-decoration:underline}
+.tint .related{color:var(--success)}
+:focus-visible{outline:2px solid var(--success);outline-offset:3px}
+body[data-example="reference"] .inline,body[data-example="inline"] .reference{display:none}
+body[data-example="reference"] .reference{margin:0}
+@media(min-width:1050px){body.wide main,body.wide header{max-width:1420px}body.wide main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
+@media(max-width:1049px){#width{display:none}}
+@media(max-width:560px){header strong{width:100%}header{gap:6px;padding:12px 20px}main{padding:0 20px}}
+</style><body class="wide" data-example="both"><header><strong>Internal links</strong>
+<select aria-label="Examples"><option value="both">Both examples</option><option value="reference">Reading suggestion</option><option value="inline">In a sentence</option></select>
+<button id="width">Single column</button><button id="scheme">Light mode</button></header><main><article class=""><h2>Current</h2><p class="reference">We can acknowledge someone's experience without necessarily agreeing with their interpretation of events. (See <a class="internal" href="http://localhost:8000/#how-to-listen" target="_blank" rel="noopener">how to listen</a>.)</p><p class="inline">Learning <a class="internal" href="http://localhost:8000/#how-to-listen" target="_blank" rel="noopener">how to listen</a> is one way to <a href="https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/" target="_blank" rel="noopener">foster psychological safety</a>.</p></article><article class="tint"><h2>A · Teal highlight</h2><p class="reference">We can acknowledge someone's experience without necessarily agreeing with their interpretation of events. (See <a class="internal" href="http://localhost:8000/#how-to-listen" target="_blank" rel="noopener">how to listen</a>.)</p><p class="inline">Learning <a class="internal" href="http://localhost:8000/#how-to-listen" target="_blank" rel="noopener">how to listen</a> is one way to <a href="https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/" target="_blank" rel="noopener">foster psychological safety</a>.</p></article><article class="arrows"><h2>B · Directional arrows</h2><p class="reference">We can acknowledge someone's experience without necessarily agreeing with their interpretation of events. (See <a class="internal" href="http://localhost:8000/#how-to-listen" target="_blank" rel="noopener">how to listen</a>.)</p><p class="inline">Learning <a class="internal" href="http://localhost:8000/#how-to-listen" target="_blank" rel="noopener">how to listen</a> is one way to <a href="https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/" target="_blank" rel="noopener">foster psychological safety</a>.</p></article><article class=""><h2>C · Related reading</h2><p class="reference">We can acknowledge someone's experience without necessarily agreeing with their interpretation of events.<a class="related" href="http://localhost:8000/#how-to-listen" target="_blank" rel="noopener">How to listen</a></p><p class="inline">Learning <a class="internal" href="http://localhost:8000/#how-to-listen" target="_blank" rel="noopener">how to listen</a> is one way to <a href="https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/" target="_blank" rel="noopener">foster psychological safety</a>.</p></article><article class="tint"><h2>A + C · Highlight in sentences, separate reading suggestions</h2><p class="reference">We can acknowledge someone's experience without necessarily agreeing with their interpretation of events.<a class="related" href="http://localhost:8000/#how-to-listen" target="_blank" rel="noopener">How to listen</a></p><p class="inline">Learning <a class="internal" href="http://localhost:8000/#how-to-listen" target="_blank" rel="noopener">how to listen</a> is one way to <a href="https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/" target="_blank" rel="noopener">foster psychological safety</a>.</p></article></main><script>
+const scheme=document.querySelector('#scheme'),widthButton=document.querySelector('#width');
+scheme.onclick=()=>{
+ const root=document.documentElement, light=root.dataset.theme==='dark';
+ root.dataset.theme=light?'light':'dark';
+ scheme.textContent=light?'Dark mode':'Light mode';
+};
+widthButton.onclick=()=>{widthButton.textContent=document.body.classList.toggle('wide')?'Single column':'Side by side'};
+document.querySelector('select').onchange=e=>document.body.dataset.example=e.target.value;
+</script></body></html>

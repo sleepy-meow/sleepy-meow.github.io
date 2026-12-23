@@ -1,0 +1,276 @@
+<!doctype html><html lang="en" data-theme="light"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sidebar hierarchy · learnings.team</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Kalam&family=IBM+Plex+Sans:wght@500&family=Source+Sans+3:wght@500;600&family=Nunito:wght@700&display=swap" />
+<style>
+  /* ───────────────────────────────────────────────────────
+     Field Notes · Warm Graphite.
+     Dark is the default; light follows the OS
+     preference. Every colour in the page comes from a token
+     here - there is no bare hex below this block.
+     ────────────────────────────────────────────────────── */
+  :root {
+    /* surfaces, darkest → lightest */
+    --bg:             #242424;  /* page background            */
+    --sidebar:        #1d1d1c;  /* nav background             */
+    --bg-soft:        var(--panel);  /* table header               */
+    --code-bg:        var(--sidebar);  /* code                       */
+    --panel:          #30302f;  /* inputs, hover              */
+    --border:         #494845;  /* dividing lines             */
+    --success:        #a1c9c0;
+    --danger:         var(--story);
+    --comparison-text: color-mix(in srgb, var(--text) 70%, white);
+    --comparison-neutral: var(--emph);
+    --comparison-cool: var(--success);
+    --starter-bg:     var(--panel);
+    --starter-border: var(--border);
+    --control-border: color-mix(in srgb, var(--muted) 70%, var(--bg));
+
+    /* text, brightest → faintest */
+    --heading:        #f0ede8;  /* h1–h6 + the page title     */
+    --text:           #d8d5cf;  /* body                       */
+    --muted:          #b6b1a9;  /* secondary                  */
+    --faint:          var(--muted);  /* tertiary                   */
+
+    /* accents */
+    --accent:         #e6bfa9;  /* links                      */
+    --accent-hover:   #f3d4c2;
+    --ring:           color-mix(in srgb, var(--accent) 55%, transparent);  /* focus ring */
+    --quote:          #efb88f;  /* peach                      */
+    --warning:        #d3b99c;
+    --story:          #c6ac90;  /* "> story" quotes            */
+    --emph:           #eae6df;  /* **bold** and *italic*      */
+    --orange:         var(--emph);  /* **bold** inside a fence    */
+    --highlight:      color-mix(in srgb, var(--accent) 23%, transparent);
+
+
+    /* sidebar chrome */
+    --nav:            var(--muted);  /* idle nav link              */
+    --nav-heading:    var(--emph);  /* folder titles, WIP toggle  */
+    --nav-draft:      var(--muted);  /* "?" drafts                 */
+    --nav-wip:        var(--muted);  /* WIP toggle label           */
+    --wip-on:         #91bce1;  /* WIP toggle, drafts and TODOs */
+    --nav-selected-text: #dbb49e;
+    --nav-active:     #464341;  /* selected item background   */
+    --nav-active-dim: var(--panel);  /* selected "?" draft         */
+    --nav-active-tx:  var(--heading);  /* selected item text         */
+    --nav-active-tx-dim: var(--muted);
+
+    --radius:         8px;
+    --radius-s:       4px;
+    --sidebar-w:      290px;
+
+    /* The disclosure triangle - an SVG mask rather than a "▸" glyph, so it
+       sits exactly on its row's vertical centre and can have rounded corners
+       (round stroke joins). Used by the TOC and foldable callouts. */
+    --tri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
+    --font-title:     "IBM Plex Sans", -apple-system, "Segoe UI", sans-serif;
+    --font-heading:   "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+
+    /* The single hue used when monochrome mode is on (set from the "<" panel). */
+    --mono-h:         210;
+  }
+  /* Light palette. The toggle (or the OS, when nothing was chosen) stamps
+     data-theme on <html> before the first paint. */
+  :root[data-theme="light"] {
+    /* Shell in daylight. Derived colours follow the same tokens as dark mode. */
+    --bg:             #fbf9f6;
+    --sidebar:        #f1ede8;
+    --panel:          #eae5df;
+    --border:         #d8d1c9;
+
+    --heading:        #292624;
+    --text:           #403c38;
+    --muted:          #655f59;
+    --emph:           #332f2c;
+
+    --accent:         #89492f;
+    --success:        #30665d;
+    --accent-hover:   #62311e;
+    --quote:          #984c2c;
+    --warning:        var(--quote);
+    --story:          #865916;
+    --nav-active:     #e7d9ce;
+    --nav-active-tx:  #743e29;
+    --comparison-text: var(--text);
+    --wip-on:         #335e89;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.5 "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Helvetica, Arial, sans-serif;
+    /* Match Obsidian's rendering: default (subpixel) smoothing reads heavier
+       than forced grayscale antialiasing, plus proper kerning/ligatures. */
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    min-height: 100vh;
+  }
+
+  .folder { margin-bottom: 20px; }
+  .folder > .folder-title {
+    font-size: .75rem; text-transform: uppercase; letter-spacing: .08em;
+    color: var(--nav-heading); font-weight: 700;
+    padding: 6px 10px 8px; display: flex; align-items: center; gap: 7px;
+  }
+  :root[data-theme] nav .folder > .folder-title {
+    color: var(--heading);
+  }
+  .folder-title::before { content: "▸"; font-size: .7em; opacity: .9; }
+  nav a {
+    text-decoration: none; color: var(--nav);
+    padding: 5px 10px 5px 22px; border-radius: var(--radius-s);
+    font-size: .875rem; line-height: 1.4; transition: background .12s, color .12s;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+    overflow: hidden; overflow-wrap: anywhere;
+  }
+  nav a:hover { background: var(--panel); color: var(--text); }
+  :is(#page-outline,.sample-outline) { margin: 5px 0 10px 24px; }
+  :is(#page-outline,.sample-outline) summary {
+    display: flex; align-items: center; gap: 10px; cursor: pointer;
+    padding: 4px 10px 6px 12px; color: var(--outline-color, var(--success));
+    list-style: none; font-size: .75rem; font-weight: 500;
+  }
+  :is(#page-outline,.sample-outline) summary::-webkit-details-marker { display: none; }
+  :is(#page-outline,.sample-outline) summary::after {
+    content: ""; width: 6px; height: 6px; margin: -3px 4px 0 auto;
+    border: solid var(--muted); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+  }
+  :is(#page-outline,.sample-outline)[open] summary::after { transform: rotate(225deg); margin-top: 4px; }
+  :is(#page-outline,.sample-outline) small { color: var(--muted); font: inherit; font-weight: 400; }
+  :is(#page-outline,.sample-outline) a {
+    display: block; color: var(--muted); font-size: .8125rem; line-height: 1.42;
+    border-left: 1px solid var(--border); border-radius: 0; padding: 6px 10px 6px 13px;
+  }
+  :is(#page-outline,.sample-outline) a::first-letter { text-transform: uppercase; }
+  :root[data-theme="light"] :is(#page-outline,.sample-outline) { --outline-color: var(--accent); }
+  :is(#page-outline,.sample-outline) a[aria-current] {
+    color: var(--outline-color, var(--success)); font-weight: 500; border-color: currentColor;
+    box-shadow: inset 1px 0 currentColor;
+    background: color-mix(in srgb, currentColor 6%, transparent);
+  }
+  #content :is(h1,h2,h3,h4,h5,h6)[id] { scroll-margin-top: 24px; }
+  /* Pages marked "?" in the page index - grey, whatever else they're marked.
+     Listed before .active so a selected draft still highlights normally. */
+  nav a.draft { color: var(--nav-draft); }
+  :root[data-theme="dark"] #sidebar nav a.active:not(.draft) { color: var(--nav-selected-text); }
+  nav a.active {
+    background: var(--nav-active);
+    color: var(--nav-active-tx); font-weight: 500;
+  }
+  /* A selected "?" draft keeps the muted look: darker blue, dimmer text. */
+  nav a.draft.active {
+    background: var(--nav-active-dim);
+    color: var(--nav-active-tx-dim);
+  }
+  /* Selected drafts keep the WIP colour even with the toggle off. */
+  body.show-wip nav a.draft,
+  nav a.draft.active { color: var(--wip-on); }
+
+body{height:auto}
+header{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;padding:16px;border-bottom:1px solid var(--border)}
+header strong{font:600 19px var(--font-heading);color:var(--heading);margin-right:14px}
+button,select{font:500 13px Inter,sans-serif;cursor:pointer;background:var(--panel);color:var(--heading);border:1px solid var(--border);padding:8px 12px;border-radius:8px}
+button:hover,select:hover{border-color:var(--accent)}
+main{display:flex;gap:16px;padding:20px 10px 24px;flex-wrap:wrap;justify-content:center}
+section{width:290px;display:flex;flex-direction:column}
+section button{width:100%;text-align:left;background:none;border:none;padding:7px 4px 12px;font-size:15px;font-weight:600}
+section button:after{content:"View in article →";float:right;color:var(--accent);font-size:12px;font-weight:500;line-height:19px}
+section button:hover{text-decoration:underline}
+section aside{flex:1;background:var(--sidebar);padding:14px 12px 0;border-radius:10px;border:1px solid var(--border)}
+section a{cursor:pointer}
+:root[data-theme="dark"] section nav a.active{color:var(--nav-selected-text)}
+section p{font-size:13px;margin:12px 3px;color:var(--muted)}
+[hidden]{display:none!important}
+iframe{width:100%;display:block;border:0;flex:1}
+body.full{display:flex;flex-direction:column;height:100dvh}
+@media(max-width:920px){main{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;scroll-snap-type:x mandatory}section{flex:none;scroll-snap-align:center}}
+</style>
+<style id="choices">
+/* A */
+[data-look="a"] nav .folder > a{font-weight:550;color:var(--text);padding-block:7px}
+[data-look="a"] :is(#page-outline,.sample-outline){margin:8px 0 16px 34px}
+[data-look="a"] :is(#page-outline,.sample-outline) summary{font-weight:600;font-size:.8125rem;padding-bottom:8px}
+[data-look="a"] :is(#page-outline,.sample-outline) a{padding-block:5px}
+/* B */
+[data-look="b"] nav .folder > a{font-weight:500;color:var(--text);padding-block:7px}
+[data-look="b"] nav .folder > a.active:has(+ :is(#page-outline,.sample-outline)){border-radius:8px 8px 0 0;font-weight:600}
+[data-look="b"] :is(#page-outline,.sample-outline){margin:0 0 10px;background:var(--bg);border:1px solid var(--border);border-top:none;border-radius:0 0 8px 8px;padding:9px 10px 10px 12px}
+[data-look="b"] :is(#page-outline,.sample-outline) summary{font-size:.8125rem;font-weight:600;padding:2px 6px 3px 9px}
+[data-look="b"] :is(#page-outline,.sample-outline)[open] summary{padding-bottom:9px}
+[data-look="b"] :is(#page-outline,.sample-outline) a{border:0;box-shadow:none;padding:5px 8px 5px 10px;border-radius:5px}
+[data-look="b"] :is(#page-outline,.sample-outline) a[aria-current]{background:color-mix(in srgb,currentColor 10%,transparent)}
+/* C */
+[data-look="c"] nav .folder > a{padding-left:31px;position:relative;font-weight:500;color:var(--text);padding-block:7px}
+[data-look="c"] nav .folder > a:before{content:"";position:absolute;left:9px;top:10px;width:13px;height:15px;background:currentColor;opacity:.8;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 18' fill='none' stroke='black' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M2 1h8l4 4v12H2z M9 1v5h5 M5 10h6 M5 13h5'/%3E%3C/svg%3E") center/contain no-repeat}
+[data-look="c"] :is(#page-outline,.sample-outline){margin:9px 0 15px 20px;counter-reset:section}
+[data-look="c"] :is(#page-outline,.sample-outline) summary{font-size:.8125rem;font-weight:600;padding-bottom:8px}
+[data-look="c"] :is(#page-outline,.sample-outline) a{position:relative;padding-left:34px;padding-block:5px;counter-increment:section;border:none;box-shadow:none;border-radius:5px}
+[data-look="c"] :is(#page-outline,.sample-outline) a:before{content:counter(section,decimal-leading-zero);font-size:11px;position:absolute;left:9px;top:7px;font-variant-numeric:tabular-nums;color:var(--outline-color,var(--success))}
+[data-look] nav .folder > a.active{color:var(--nav-active-tx)}
+[data-look] nav .folder > a:hover{color:var(--accent-hover)}
+[data-look] :is(#page-outline,.sample-outline) a:hover{color:var(--accent-hover);background:var(--panel)}
+@media(max-width:820px){#sidebar :is(#page-outline,.sample-outline) a{padding-block:12px}#sidebar :is(#page-outline,.sample-outline) a:before{top:14px}}
+</style>
+<header><strong>Sidebar hierarchy</strong><select aria-label="Layout"><option value="all">Compare options</option><option value="base">Current</option><option value="a">A · Type and spacing</option><option value="b">B · Grouped chapters</option><option value="c">C · Icons and numbers</option></select><button id="baseline">Show current</button><button id="theme">Dark mode</button></header>
+<main></main><iframe hidden title="Article preview"></iframe>
+<template><aside><nav><div class="folder"><div class="folder-title">Psychological safety</div>
+<a href="#feeling-safe-and-trusted">feeling safe and trusted</a>
+<a href="#building-psychological-safety" class="active">building psychological safety</a>
+<details open class="sample-outline"><summary>On this page <small>7 sections</small></summary><a href="#0" >the unwritten rules of speaking up</a><a href="#1" >the importance of the words we choose</a><a href="#2" >simple everyday behaviours</a><a href="#3" >judging vs enabling performance</a><a href="#4" aria-current="location">conditions leaders can help create</a><a href="#9" >psychological safety across the hierarchy</a><a href="#10" >links & resources</a></details>
+<a href="#lowering-the-bar-for-participation">lowering the bar for participation</a>
+<a href="#courage-is-contagious">courage is contagious</a>
+</div></nav></aside></template>
+<script>
+const main=document.querySelector('main'),frame=document.querySelector('iframe'),picker=document.querySelector('select'),theme=document.querySelector('#theme'),baseline=document.querySelector('#baseline');
+const article='#building-psychological-safety:conditions-leaders-can-help-create';
+const options=[['base','Current'],['a','A · Typography'],['b','B · Grouped'],['c','C · Numbered']];
+for(const [id,title] of options){
+ const section=document.createElement('section');
+ section.dataset.look=id;
+ section.innerHTML='<button>'+title+'</button>';
+ section.append(document.querySelector('template').content.cloneNode(true));
+ section.querySelector('button').onclick=()=>choose(id);
+ section.querySelectorAll('a').forEach(a=>a.onclick=e=>{
+  e.preventDefault();
+  const chapter=!!a.closest('details');
+  const hash=chapter?'#building-psychological-safety:'+a.textContent.toLowerCase().replace(/[^a-z]+/g,'-'):a.hash;
+  choose(id,hash);
+ });
+ main.append(section);
+}
+const current=main.firstChild;
+current.hidden=true;
+baseline.onclick=()=>{current.hidden=!current.hidden;baseline.textContent=current.hidden?'Show current':'Hide current';main.scrollLeft=0};
+function paint(){
+ const d=frame.contentDocument;
+ if(!d?.body)return;
+ d.documentElement.dataset.theme=document.documentElement.dataset.theme;
+ d.body.dataset.look=picker.value;
+}
+frame.onload=()=>{
+ const d=frame.contentDocument;
+ const style=d.createElement('style');style.textContent=document.querySelector('#choices').textContent+'#scheme-toggle{display:none}';
+ d.head.append(style);paint();
+};
+function choose(id,hash){
+ picker.value=id;
+ const all=id==='all';
+ main.hidden=!all;baseline.hidden=!all;frame.hidden=all;document.body.classList.toggle('full',!all);
+ if(!all){
+  if(!frame.hasAttribute('src')||hash)frame.src='../index.html'+(hash||article);
+  paint();
+ }
+ history.replaceState(null,'','#'+id);
+}
+theme.onclick=()=>{
+ const light=document.documentElement.dataset.theme==='light';
+ document.documentElement.dataset.theme=light?'dark':'light';
+ theme.textContent=light?'Light mode':'Dark mode';paint();
+};
+picker.onchange=()=>choose(picker.value);
+choose(options.some(([id])=>location.hash==='#'+id)?location.hash.slice(1):'all');
+</script></html>

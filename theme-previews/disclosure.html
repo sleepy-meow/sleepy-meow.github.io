@@ -1,0 +1,177 @@
+<!doctype html><html lang="en" data-theme="dark"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Building psychological safety · learnings.team</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Kalam&family=IBM+Plex+Sans:wght@500&family=Source+Sans+3:wght@500;600&family=Nunito:wght@700&display=swap" />
+<style>
+  /* ───────────────────────────────────────────────────────
+     Field Notes · Warm Graphite.
+     Dark is the default; light follows the OS
+     preference. Every colour in the page comes from a token
+     here - there is no bare hex below this block.
+     ────────────────────────────────────────────────────── */
+  :root {
+    /* surfaces, darkest → lightest */
+    --bg:             #242424;  /* page background            */
+    --sidebar:        #1d1d1c;  /* nav background             */
+    --bg-soft:        var(--panel);  /* table header               */
+    --code-bg:        var(--sidebar);  /* code                       */
+    --panel:          #30302f;  /* inputs, hover              */
+    --border:         #494845;  /* dividing lines             */
+    --success:        #a1c9c0;
+    --danger:         var(--story);
+    --comparison-text: color-mix(in srgb, var(--text) 70%, white);
+    --comparison-neutral: var(--emph);
+    --comparison-cool: var(--success);
+    --starter-bg:     var(--panel);
+    --starter-border: var(--border);
+    --control-border: color-mix(in srgb, var(--muted) 70%, var(--bg));
+
+    /* text, brightest → faintest */
+    --heading:        #f0ede8;  /* h1–h6 + the page title     */
+    --text:           #d8d5cf;  /* body                       */
+    --muted:          #b6b1a9;  /* secondary                  */
+    --faint:          var(--muted);  /* tertiary                   */
+
+    /* accents */
+    --accent:         #e6bfa9;  /* links                      */
+    --accent-hover:   #f3d4c2;
+    --ring:           color-mix(in srgb, var(--accent) 55%, transparent);  /* focus ring */
+    --quote:          #efb88f;  /* peach                      */
+    --warning:        #d3b99c;
+    --story:          #c6ac90;  /* "> story" quotes            */
+    --emph:           #eae6df;  /* **bold** and *italic*      */
+    --orange:         var(--emph);  /* **bold** inside a fence    */
+    --highlight:      color-mix(in srgb, var(--accent) 23%, transparent);
+
+
+    /* sidebar chrome */
+    --nav:            var(--muted);  /* idle nav link              */
+    --nav-heading:    var(--emph);  /* folder titles, WIP toggle  */
+    --nav-draft:      var(--muted);  /* "?" drafts                 */
+    --nav-wip:        var(--muted);  /* WIP toggle label           */
+    --wip-on:         #91bce1;  /* WIP toggle, drafts and TODOs */
+    --nav-selected-text: #dbb49e;
+    --nav-active:     #464341;  /* selected item background   */
+    --nav-active-dim: var(--panel);  /* selected "?" draft         */
+    --nav-active-tx:  var(--heading);  /* selected item text         */
+    --nav-active-tx-dim: var(--muted);
+
+    --radius:         8px;
+    --radius-s:       4px;
+    --sidebar-w:      290px;
+
+    /* The disclosure triangle - an SVG mask rather than a "▸" glyph, so it
+       sits exactly on its row's vertical centre and can have rounded corners
+       (round stroke joins). Used by the TOC and foldable callouts. */
+    --tri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
+    --font-title:     "IBM Plex Sans", -apple-system, "Segoe UI", sans-serif;
+    --font-heading:   "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+
+    /* The single hue used when monochrome mode is on (set from the "<" panel). */
+    --mono-h:         210;
+  }
+  /* Light palette. The toggle (or the OS, when nothing was chosen) stamps
+     data-theme on <html> before the first paint. */
+  :root[data-theme="light"] {
+    /* Shell in daylight. Derived colours follow the same tokens as dark mode. */
+    --bg:             #faf9f4;
+    --sidebar:        #e9f0ee;
+    --panel:          #edf3f1;
+    --border:         #c9d8d5;
+
+    --heading:        #18343b;
+    --text:           #32494f;
+    --muted:          #526a70;
+    --emph:           #213c42;
+
+    --accent:         #146961;
+    --success:        var(--accent);
+    --accent-hover:   #084b45;
+    --quote:          #984c2c;
+    --warning:        var(--quote);
+    --story:          #865916;
+    --nav-active:     #cce5df;
+    --comparison-text: var(--text);
+    --wip-on:         #335e89;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.5 "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Helvetica, Arial, sans-serif;
+    /* Match Obsidian's rendering: default (subpixel) smoothing reads heavier
+       than forced grayscale antialiasing, plus proper kerning/ligatures. */
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    min-height: 100vh;
+  }
+
+  
+body{line-height:1.6}
+header{position:sticky;top:0;background:var(--sidebar);border-bottom:1px solid var(--border);z-index:1}
+nav,main{max-width:684px;margin:auto;padding:16px 22px}
+nav,.bar,.label{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.label,.bar{justify-content:space-between}
+.label{width:100%;font-size:14px;color:var(--muted);margin-bottom:6px}
+button{color:var(--success);font:500 14px/1.5 Inter,sans-serif;background:none;border:0;padding:6px 0;cursor:pointer}
+button:hover{text-decoration:underline}
+nav button[data-mode]{border:1px solid var(--border);border-radius:8px;flex:auto;padding:8px;color:var(--text)}
+nav button[aria-pressed=true]{background:var(--nav-active);color:var(--heading);border-color:var(--success)}
+h2{font:600 1.3125rem/1.3 var(--font-heading);margin:0;color:var(--heading)}
+.bar{margin-bottom:12px}
+section{margin:36px 0}
+section:first-child{margin-top:16px}
+summary,strong{font-weight:600;color:var(--emph)}
+summary{display:flex;align-items:baseline;gap:14px;cursor:pointer;padding:8px 6px;margin:0 -6px;border-radius:6px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"";flex:none;width:7px;height:7px;border:solid var(--success);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(-45deg)}
+details[open] summary:before{transform:translateY(-4px) rotate(45deg)}
+summary:hover{background:color-mix(in srgb,var(--success) 8%,transparent)}
+details p{margin:0 0 14px 23px}
+ul{padding-left:23px;margin:0}
+li{padding:7px 0}
+li::marker{color:var(--success)}
+li p{margin:4px 0 8px}
+:focus-visible{outline:2px solid var(--success);outline-offset:2px}
+@media(max-width:820px){h2{font-size:1.1875rem}}
+@media(max-width:550px){nav button[data-mode]{font-size:12px;padding:7px 4px}nav{padding:9px 10px}.bar{gap:0}section{margin:30px 0}}
+</style><header><nav aria-label="Compare layouts"><div class="label">Building psychological safety<button id="scheme">Light mode</button></div>
+<button data-mode="A" aria-pressed="true">A · Individual</button><button data-mode="B" aria-pressed="false">B · Section</button><button data-mode="C" aria-pressed="false">C · Both</button></nav></header><main><div id="A"><section><div class="bar"><h2>what makes it safe to speak up</h2></div><div id="A0"><details><summary>Protecting the messenger</summary><p>Making sure raising a concern doesn&#x27;t lead to retaliation, exclusion, or damage to someone&#x27;s reputation or opportunities.</p></details><details><summary>Treating mistakes and bad news as information first</summary><p>Understanding what happened, what people knew at the time, and what conditions contributed to it before assigning blame.</p></details><details><summary>Applying standards consistently</summary><p>Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued. </p></details><details><summary>Owning your mistakes</summary><p>Acknowledging when you were wrong or handled something badly, and repairing what can be repaired.</p></details></div></section><section><div class="bar"><h2>what makes it easy to participate</h2></div><div id="A1"><details><summary>Inviting input before decisions are final</summary><p>Asking specific questions and making space for less senior and less outspoken people before the most powerful voices shape the discussion.</p></details><details><summary>Lowering the bar for participation</summary><p>Welcoming rough ideas, incomplete questions, and concerns without ready-made solutions.</p></details><details><summary>Building regular opportunities for input</summary><p>Not relying on people finding the courage or the right moment to raise something, but making participation a routine part of the work.</p></details><details><summary>Reducing ambiguity</summary><p>Clarifying expectations, priorities, constraints, and decision rights, and explaining what is open for discussion and what isn&#x27;t.</p></details></div></section><section><div class="bar"><h2>what makes participation worthwhile</h2></div><div id="A2"><details><summary>Following up</summary><p>Letting people know what happened to their input, and explaining the reasoning even when no action is taken.</p></details><details><summary>Being willing to change your mind</summary><p>Inviting input is more meaningful when people can see that it sometimes changes decisions.</p></details><details><summary>Explaining the purpose and nature of the work</summary><p>What&#x27;s uncertain? What do we need to learn? Who benefits, and what&#x27;s at stake? This helps people understand why their observations matter.</p></details></div></section></div><div id="B" hidden><section><div class="bar"><h2>what makes it safe to speak up</h2><button aria-controls="B0" aria-expanded="false">Show descriptions</button></div><ul id="B0"><li><strong>Protecting the messenger</strong><p hidden>Making sure raising a concern doesn&#x27;t lead to retaliation, exclusion, or damage to someone&#x27;s reputation or opportunities.</p></li><li><strong>Treating mistakes and bad news as information first</strong><p hidden>Understanding what happened, what people knew at the time, and what conditions contributed to it before assigning blame.</p></li><li><strong>Applying standards consistently</strong><p hidden>Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued. </p></li><li><strong>Owning your mistakes</strong><p hidden>Acknowledging when you were wrong or handled something badly, and repairing what can be repaired.</p></li></ul></section><section><div class="bar"><h2>what makes it easy to participate</h2><button aria-controls="B1" aria-expanded="false">Show descriptions</button></div><ul id="B1"><li><strong>Inviting input before decisions are final</strong><p hidden>Asking specific questions and making space for less senior and less outspoken people before the most powerful voices shape the discussion.</p></li><li><strong>Lowering the bar for participation</strong><p hidden>Welcoming rough ideas, incomplete questions, and concerns without ready-made solutions.</p></li><li><strong>Building regular opportunities for input</strong><p hidden>Not relying on people finding the courage or the right moment to raise something, but making participation a routine part of the work.</p></li><li><strong>Reducing ambiguity</strong><p hidden>Clarifying expectations, priorities, constraints, and decision rights, and explaining what is open for discussion and what isn&#x27;t.</p></li></ul></section><section><div class="bar"><h2>what makes participation worthwhile</h2><button aria-controls="B2" aria-expanded="false">Show descriptions</button></div><ul id="B2"><li><strong>Following up</strong><p hidden>Letting people know what happened to their input, and explaining the reasoning even when no action is taken.</p></li><li><strong>Being willing to change your mind</strong><p hidden>Inviting input is more meaningful when people can see that it sometimes changes decisions.</p></li><li><strong>Explaining the purpose and nature of the work</strong><p hidden>What&#x27;s uncertain? What do we need to learn? Who benefits, and what&#x27;s at stake? This helps people understand why their observations matter.</p></li></ul></section></div><div id="C" hidden><section><div class="bar"><h2>what makes it safe to speak up</h2><button aria-controls="C0" aria-expanded="false">Expand all</button></div><div id="C0"><details><summary>Protecting the messenger</summary><p>Making sure raising a concern doesn&#x27;t lead to retaliation, exclusion, or damage to someone&#x27;s reputation or opportunities.</p></details><details><summary>Treating mistakes and bad news as information first</summary><p>Understanding what happened, what people knew at the time, and what conditions contributed to it before assigning blame.</p></details><details><summary>Applying standards consistently</summary><p>Addressing contempt, bullying, and retaliation even when the person responsible is senior or highly valued. </p></details><details><summary>Owning your mistakes</summary><p>Acknowledging when you were wrong or handled something badly, and repairing what can be repaired.</p></details></div></section><section><div class="bar"><h2>what makes it easy to participate</h2><button aria-controls="C1" aria-expanded="false">Expand all</button></div><div id="C1"><details><summary>Inviting input before decisions are final</summary><p>Asking specific questions and making space for less senior and less outspoken people before the most powerful voices shape the discussion.</p></details><details><summary>Lowering the bar for participation</summary><p>Welcoming rough ideas, incomplete questions, and concerns without ready-made solutions.</p></details><details><summary>Building regular opportunities for input</summary><p>Not relying on people finding the courage or the right moment to raise something, but making participation a routine part of the work.</p></details><details><summary>Reducing ambiguity</summary><p>Clarifying expectations, priorities, constraints, and decision rights, and explaining what is open for discussion and what isn&#x27;t.</p></details></div></section><section><div class="bar"><h2>what makes participation worthwhile</h2><button aria-controls="C2" aria-expanded="false">Expand all</button></div><div id="C2"><details><summary>Following up</summary><p>Letting people know what happened to their input, and explaining the reasoning even when no action is taken.</p></details><details><summary>Being willing to change your mind</summary><p>Inviting input is more meaningful when people can see that it sometimes changes decisions.</p></details><details><summary>Explaining the purpose and nature of the work</summary><p>What&#x27;s uncertain? What do we need to learn? Who benefits, and what&#x27;s at stake? This helps people understand why their observations matter.</p></details></div></section></div><section><h2>what makes safety predictable</h2><p>A single good response cannot outweigh a long pattern of defensiveness or punishment.</p></section></main>
+<script>
+const modes=document.querySelectorAll('[data-mode]');
+function selectMode(id){
+ for(const b of modes){
+  const show=b.dataset.mode===id;
+  b.setAttribute('aria-pressed',show);
+  document.getElementById(b.dataset.mode).hidden=!show;
+ }
+}
+for(const b of modes)b.onclick=()=>selectMode(b.dataset.mode);
+if(/^#[ABC]$/.test(location.hash))selectMode(location.hash.slice(1));
+const scheme=document.querySelector('#scheme');
+scheme.onclick=()=>{
+ const root=document.documentElement,light=root.dataset.theme==='dark';
+ root.dataset.theme=light?'light':'dark';
+ scheme.textContent=light?'Dark mode':'Light mode';
+};
+for(const b of document.querySelectorAll('button[aria-controls]')){
+ const group=document.getElementById(b.getAttribute('aria-controls'));
+ const bySection=group.tagName==='UL';
+ const items=[...group.querySelectorAll(bySection?'p':'details')];
+ const allOpen=()=>items.every(el=>bySection?!el.hidden:el.open);
+ function update(){
+  const open=allOpen();
+  b.setAttribute('aria-expanded',open);
+  b.textContent=bySection?(open?'Hide descriptions':'Show descriptions'):(open?'Collapse all':'Expand all');
+ }
+ b.onclick=()=>{
+  const show=!allOpen();
+  for(const el of items)if(bySection)el.hidden=!show;else el.open=show;
+  update();
+ };
+ if(!bySection)for(const el of items)el.ontoggle=update;
+}
+</script></html>

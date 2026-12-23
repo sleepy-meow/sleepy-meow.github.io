@@ -101,21 +101,35 @@
           "done": true
         },
         {
-          "name": "how to question your own thinking",
-          "path": "learnings/how to question your own thinking.md",
+          "name": "challenging our thinking",
+          "path": "learnings/challenging our thinking.md",
           "tags": [],
           "headings": [
             {
+              "title": "find people who challenge your thinking"
+            },
+            {
               "title": "assumptions"
+            },
+            {
+              "title": "how silence reinforces itself"
             },
             {
               "title": "cognitive biases"
             },
             {
               "title": "cognitive biases & AI"
+            },
+            {
+              "title": "practical techniques"
+            },
+            {
+              "title": "creating the conditions for critical thinking"
             }
           ],
-          "draft": true,
+          "links": [
+            "learnings/logging decisions.md"
+          ],
           "done": true
         }
       ]
@@ -214,6 +228,9 @@
               "title": "simple everyday behaviours"
             },
             {
+              "title": "judging vs enabling performance"
+            },
+            {
               "title": "conditions leaders can help create",
               "sub": [
                 "what makes it safe to speak up",
@@ -221,9 +238,6 @@
                 "what makes participation worthwhile",
                 "what makes safety predictable"
               ]
-            },
-            {
-              "title": "judging vs enabling performance"
             },
             {
               "title": "psychological safety across the hierarchy"

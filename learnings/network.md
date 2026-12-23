@@ -25,9 +25,9 @@ Trust & predictability: Structural guardrails, Implicit agreements
 
 # learning & thinking
 
-[[a learning mindset|Learning mindset]]: [[how to fail|Intelligent failure]], Learning experiments, Curiosity, [[how to question your own thinking|Questioning assumptions]], [[distributed decision-making|Distributed decisions]]
+[[a learning mindset|Learning mindset]]: [[how to fail|Intelligent failure]], Learning experiments, Curiosity, [[challenging our thinking|Questioning assumptions]], [[distributed decision-making|Distributed decisions]]
 [[how to fail|Intelligent failure]]: Learning experiments, Accountability without blame
-[[how to question your own thinking|Questioning assumptions]]: Cognitive biases, Curiosity, [[what makes a good question|Good questions]], Diversity of thought
+[[challenging our thinking|Questioning assumptions]]: Cognitive biases, Curiosity, [[what makes a good question|Good questions]], Diversity of thought
 [[how to come up with big ideas|Big ideas]]: Diversity of thought, Culture contribution, Collective intelligence, [[group flow|Group flow]]
 Diversity of thought: Culture contribution, Groupthink, Cognitive biases, Collective intelligence
 Groupthink: Common information effect, Power & hierarchy
@@ -69,4 +69,4 @@ Commitment vs compliance: Ownership, [[emergent facilitation|Emergent facilitati
 [[what makes a good question|Good questions]]: Curiosity, [[emergent facilitation|Emergent facilitation]], [[empathy misses|Empathy]]
 [[emergent facilitation|Emergent facilitation]]: Ownership, Speaking up
 [[empathy misses|Empathy]]: Vague feedback, Local rationality
-Observation vs interpretation: Attribution error, [[how to question your own thinking|Questioning assumptions]]
+Observation vs interpretation: Attribution error, [[challenging our thinking|Questioning assumptions]]

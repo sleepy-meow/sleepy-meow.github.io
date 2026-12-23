@@ -5,7 +5,7 @@
 [[how to come up with big ideas]] !!
 [[a learning mindset]] !!
 [[how to fail]] !!
-[[how to question your own thinking]] !! ?
+[[challenging our thinking]] !!
 # psychological safety
 [[feeling safe and trusted]] !!
 [[belonging vs fitting in]] !! ?

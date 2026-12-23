@@ -40,6 +40,10 @@ To not end up doing things a certain way because nobody remembers why we started
 
 Applying the same UX principles to our ways of working as we do to the products we're building
 
+**helping others solve problems**
+
+When someone asks for our help, how do we find out what we're each expecting the other person to do?
+
 **helping others grow**
 
 How do we help someone develop their own judgement when it would be quicker to pick up the pen and fix the problem ourselves?

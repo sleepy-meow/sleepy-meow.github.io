@@ -56,6 +56,7 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
   - [feedback checklists](#feedback-checklists)
 - **designing ways of working**
   - [developer user experience](#developer-user-experience)
+  - [helping others solve problems](#helping-others-solve-problems)
   - [understanding the problem](#understanding-the-problem)
   - [emergent facilitation](#emergent-facilitation)
   - [start with the users](#start-with-the-users)
@@ -1089,6 +1090,10 @@ Not everyone does their best thinking on the spot.
 
 "What would have to be true for this to fail?" makes identifying risks part of the task rather than an act of disloyalty.
 
+“I'm still working on the tutorial. If you get stuck, could you talk me through what you were expecting to happen? That's the bit I need your help with.”
+
+There's a subtle difference between letting someone know they're allowed to point out problems and letting them know you're counting on them to spot something you've missed.
+
 See also what makes a good question.
 
 **lowering the bar on understanding**
@@ -1440,9 +1445,43 @@ See also: [people are doing the best they can with what they have](#people-are-d
 
 
 
+#### giving people a chance to succeed
 
+There is a difference between communicating expectations to help someone succeed and communicating them retrospectively to explain why they haven't succeeded.
 
+Knowing what's expected of us gives us a chance to question whether it's feasible, point out conflicting priorities and ask for the support we need.
 
+The timing of feedback matters for much the same reason.
+
+Suppose you've been running a weekly meeting for six months. At your performance review, you learn that several colleagues have been struggling to get a word in because the same two people tend to dominate the conversation.
+
+Your lead may have seen this happen twenty times. You're hearing about it for the first time.
+
+**How many opportunities have you had to act on that feedback?**
+
+When a concern is likely to influence a decision about someone's career, it's worth asking ourselves a few questions.
+
+- When did we first notice it? When did we tell them?
+- Did we agree on what needed to change?
+- What support did we offer, and did they get it?
+- Since then, how often have they had a chance to try a different approach?
+- What have we seen or heard that might change our original assessment?
+
+> Getting fired should never come as a surprise. (Mike Monteiro, Design Is a Job)
+
+#### what is still open to change?
+
+Monteiro had been on the receiving end of just such a surprise. By his own account, he'd become difficult to work with. When his boss gave him two weeks to improve his behaviour, he took the warning seriously and did everything asked of him.
+
+He was fired at the end of the fortnight. Looking back, he came to believe the decision had already been made when he received the warning.
+
+When we ask someone to improve, we're giving them reason to believe that what they do next can influence the outcome.
+
+**What would we need to see to change our minds?**
+
+Can we describe that to the person involved? Is it achievable in the time available? Is the person who'll make the decision still willing to reconsider?
+
+If the decision has already been made, we owe it to them to say so. They might have quite different plans for those two weeks if they knew.
 
 quote sources:
 brene brown, dare to lead
@@ -1785,6 +1824,216 @@ the venture mindset
 
 ---
 
+<!-- learnings/helping others solve problems.md -->
+
+### helping others solve problems
+
+“Could you improve the UX on this tool?”
+
+A technical artist spends a week watching artists use the team's export tool, figures out where they're getting stuck and sends the tools team a list of suggested changes.
+
+A month later, the tool still looks and works exactly as it did before.
+
+The team is wondering when the technical artist will have time to make the changes.
+
+The technical artist is wondering why nobody's done anything with the recommendations they seemed so excited about.
+
+**At what point did we agree on what helping meant?**
+
+#### what kind of help are we asking for?
+
+In *Flawless Consulting*, Peter Block describes three roles we might find ourselves in when someone asks for our help. You might recognise all three from working with your own colleagues.
+
+| Role | What the team might have in mind |
+| --- | --- |
+| A pair of hands | “We've sketched out a new layout for the export window. Could you implement it?” |
+| An expert | “Artists keep exporting assets with the wrong settings. Could you find out why and recommend what to change?” |
+| A collaborative partner | “We've redesigned the export window twice and artists are still getting stuck. Could we sit down with a few of them and figure out what we're missing?” |
+
+If we've already tried the new layout with artists and just need a hand implementing it, an invitation to another design workshop might be quite unwelcome.
+
+Equally, we might be happy to implement the new layout and start to wonder, by the third redesign, whether we could sit in on some of those conversations with the artists.
+
+Suppose the technical artist points out that the new layout hides a setting the artists use dozens of times a day. We decide to go ahead with it anyway, to keep the layout consistent with our other tools.
+
+If exporting now takes longer, how much of what we're seeing reflects the quality of the technical artist's work, and how much reflects a decision we made?
+
+#### who's doing the thinking?
+
+Suppose we asked the technical artist and the tools team separately who they thought was responsible for each part of the work.
+
+| Responsibility | Technical artist’s view | Tools team’s view |
+| --- | --- | --- |
+| Defining the problem | Shared | Shared |
+| Selecting the method | Technical artist | Technical artist |
+| Investigating the problem | Technical artist | Technical artist |
+| Interpreting findings | Shared | Technical artist |
+| Deciding what to change | Tools team | Shared |
+| Making the changes | Tools team | Technical artist |
+| Checking the outcome | Unclear | Unclear |
+
+Both thought the other would make the changes. What would each of them have been waiting for?
+
+Adapted from Peter Block's [Assessing the Balance of Responsibility](https://designedlearning.com/wp-content/uploads/2022/12/Checklist-1_23.pdf).
+
+#### who are we actually working for?
+
+The person asking for our help, the person whose problem we're trying to solve and the person evaluating our performance may be three different people.
+
+In *Flawless Consulting*, Peter Block points out that by the time two colleagues sit down to discuss how they'll work together, their respective managers may already have made commitments on their behalf.
+
+Suppose we asked everyone involved what they'd like to get out of the technical artist's time with the tools team.
+
+| Who we ask | What they're hoping for |
+| --- | --- |
+| The artists | “I'd like to be able to fix a failed export without having to ask someone for help.” |
+| The tools team | “We'd like to know which usability issues are worth fixing first.” |
+| The technical artist's lead | “We'd like the export settings to work the same way across all our tools.” |
+| The tools team's lead | “We could use an extra pair of hands to get the new exporter ready for the next milestone.” |
+
+All four might be quite happy to hear that someone has agreed to spend a week improving the UX of the export tool.
+
+**Which of them would be happy to get a list of recommendations at the end of the week?**
+
+It helps to find out what we've already promised each other, what we're free to renegotiate and who can help us if we can't meet all those expectations in the time we have.
+
+#### what do we need from each other?
+
+Most of us are quite comfortable asking someone what they need from us. How comfortable are we telling them what we'll need from them?
+
+“I can spend a few days this week finding out where artists are getting stuck. Could one of you join me for a couple of sessions? I'd also like to know whether you're expecting me to make the changes myself. If so, I'll need to set aside some more time.”
+
+Block calls the process of reaching an agreement about how we'll work together *contracting*. Sometimes a few minutes of conversation is enough.
+
+- What would you like to be able to do once we're done?
+- What have you already decided, and what's still open to discussion?
+- Who do we need to involve, and can they spare the time?
+- What are we each going to do with what we find out?
+
+It helps to distinguish between what would make our work easier and what we need to have a reasonable chance of succeeding.
+
+We might be quite happy to review a tool without access to usage statistics. If we can't [watch anyone use it](#start-with-the-users) or even talk to the artists, we might want to reconsider what we're promising.
+
+“I can point out a few things I find confusing. I can't tell you whether those are the things slowing the artists down.”
+
+**What am I already counting on the other person to do that I haven't asked them about?**
+
+#### when expectations contradict each other
+
+Sometimes we get both sets of expectations from the same person.
+
+| We're encouraged to… | We're also expected to… |
+| --- | --- |
+| Take initiative | Check before taking on work outside our usual responsibilities |
+| Challenge existing practices | Respect decisions that have already been made |
+| Build relationships across teams | Limit the time we spend away from our own team |
+| Take ownership of outcomes | Leave decisions affecting other teams to their leads |
+| Advocate for the people using the tools | Support the priorities of the team developing them |
+| Raise problems early | Come prepared with well-developed solutions |
+| Help others succeed | Demonstrate our individual contribution |
+| Work independently | Keep everyone who might be affected informed |
+
+Much of professional judgement involves knowing how to balance expectations like these. We can agree on the importance of both and still have quite different ideas about where to draw the line.
+
+Suppose an artist asks us to fix a confusing error message while we're investigating the export tool. It would take us an afternoon. Our lead might be delighted we took the initiative. Would they feel the same way if we spent four of our five days making small fixes as we went along?
+
+We can be quite confident in our ability to decide how to go about the work and still need to ask what someone is counting on us to accomplish.
+
+**How often do we interpret a difference in expectations as a shortcoming in someone's judgement?**
+
+#### the problem behind the problem
+
+Block suggests paying attention to two things when we're [trying to understand a problem](#understanding-the-problem). What's going wrong, and how are people dealing with it?
+
+Suppose we discover that the export tool gives artists a fairly unhelpful error message when something goes wrong. A quick search turns up a request to improve the message from two years ago. Someone even went to the trouble of writing a much more useful one.
+
+What happened to it?
+
+Every time the team sat down to plan their work, someone needed a new feature for an upcoming milestone. Improving the error message could always wait another week.
+
+In the meantime, the artists wrote a troubleshooting guide. Every new artist gets a copy. It's been a year since anyone on the tools team heard a complaint about that particular error.
+
+We could send the team another suggestion for a better error message. We might also be curious about **how the time artists spend working around a problem figures in decisions about whether it's worth fixing.**
+
+It might also be worth looking up the person who wrote that message two years ago.
+
+They may have understood the problem perfectly well and already explored several ways of solving it. What prevented them from taking the work further?
+
+**If we manage to get a change made that someone else has been advocating for years, what did we have access to that they didn't?**
+
+#### paying attention to how we're working together
+
+Sometimes we get to experience first-hand what's making a problem difficult to solve.
+
+Suppose we're asked to improve the UX of a tool, but every time we suggest sitting down with an artist, we're told they're too busy and asked if we could send our questions to the art lead instead.
+
+We could send the questions. We could also mention what we've noticed.
+
+“I've been trying to find half an hour to sit with an artist for a couple of weeks now. Do you run into this too when you're developing a new feature?”
+
+Perhaps we've just picked a particularly bad time. Or we might be about to learn quite a bit about how the team ended up redesigning the export window three times.
+
+It's worth paying attention to who we leave out, too.
+
+Imagine presenting a prototype of a much simpler export window at a department meeting. We're excited to show everyone how much time it could save the artists. It's also the first time the people who built the tool have seen it.
+
+They've just been put on the spot to explain why it doesn't already work that way.
+
+How might that conversation have gone if we'd shown them the prototype over coffee a few days earlier and asked what they'd already tried?
+
+#### when the person asking for help is our boss
+
+Suppose our lead asks us to find out why the tools team rarely gets around to fixing the usability issues the artists report.
+
+We look at the last few times the team set aside time for this work. On each occasion, our lead asked them to put it on hold to help another team meet a deadline.
+
+Would we feel as comfortable sharing that finding as we would pointing out a confusing error message?
+
+The person who could do the most with that information may also be the person deciding what opportunities we'll have next.
+
+In *The Fearless Organization*, Amy Edmondson describes how a leader can set a direction while inviting people to question it. If we're the ones asking for help, we can make it a little easier by putting our own decisions up for discussion.
+
+“I know I've asked the team to drop what they were doing a few times recently. Could you look into what we ended up postponing? I'd like to know if I'm contributing to the problem.”
+
+What we do when we hear the answer will tell people a great deal about [how safe it is to bring us the next one](#building-psychological-safety).
+
+#### why good recommendations go nowhere
+
+It's easy to see what the artists stand to gain from a more reliable export tool. What would it take for the tools team to act on our recommendations?
+
+They might have to go back to another team and tell them a feature they'd been promised won't be ready for the next milestone. Perhaps the last time they did that, a dozen people spent a week waiting for it.
+
+We could spend the rest of the meeting explaining just how much time the artists are losing. Or we could ask a question we might wish someone had asked us before making a commitment on our behalf.
+
+**“What would make this change difficult for you?”**
+
+It helps to leave enough time to talk through the answer. We might discover that the person who can renegotiate that commitment is missing from the conversation.
+
+Before we leave, it's worth checking what each of us thinks we've agreed to do next. Otherwise we may well find ourselves a month later, wondering why the other person hasn't done anything.
+
+#### what happens the next time?
+
+Suppose the team fixes the error message. The next time an export fails, an artist can work out what to do without having to consult the troubleshooting guide.
+
+A few weeks later, the tools team is deciding what to work on next. Someone asks the artists to bring along the guide.
+
+“Which of these do you still have to help people with most often?”
+
+I'd be as interested in that second conversation as I would be in the fix. **What have we made easier for people to do together the next time a problem comes up?**
+
+###### links and resources
+
+> [!BOOK] Peter Block - Flawless Consulting: A Guide to Getting Your Expertise Used
+
+> [!BOOK] Mike Monteiro - Design Is a Job (second edition)
+
+> [!BOOK] Amy Edmondson - The Fearless Organization
+
+> [!LINK] Designed Learning · [Helpful checklists and worksheets](https://designedlearning.com/helpful-checklists-and-worksheets/)
+> Questions to consider before and after agreeing on the work, exploring the problem together and putting changes into practice.
+
+---
+
 <!-- learnings/understanding the problem.md -->
 
 ### understanding the problem
@@ -1987,6 +2236,12 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > 
 > <img src="pasted%20images/Pasted%20image%2020260827141517.png" alt="Pasted image 20260827141517.png" width="464">
 > this is also totally normal, the reason to sit next to the user when they are testing the tool is to have the chance to ask them to explain why.
+>
+> Suppose we notice that almost every artist opens the export settings, spends a few seconds looking through them and closes the window without changing anything.
+>
+> It seems like an easy step to eliminate. Then one of the artists explains what they're looking for.
+>
+> “That's the only place I can see which folder my files are going to end up in.”
 
 > [!SUCCESS] Dogfooding
 > There's value in getting personally annoyed by annoying workflows.
@@ -2091,6 +2346,14 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 
 > [!SUCCESS] user testing
 > Testing early and frequently reduces the likelihood of developing unused or irrelevant features.
+>
+> Suppose we give artists a button to export everything in one go. A week later, they're still exporting files one at a time.
+>
+> Before we make the button any bigger, it might be worth asking someone to walk us through their last export.
+>
+> “Yesterday one of the trees failed to export. The tool told me it had exported 47 out of 48 trees. Any idea which one I need to fix?”
+>
+> **What did the old way of doing things make possible that the new one makes difficult?**
 
 > [!SUCCESS] “we’re evaluating the tool, not the user”
 > ^ important to say out loud before user testing  
@@ -2216,33 +2479,7 @@ See also: [distributed decision-making](#distributed-decision-making) & [logging
 > [!BOOK] Stanley McChrystal - Team of Teams: New Rules of Engagement in a Complex World
 > [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 
-#### when different ways of organizing meet
 
-Different parts of the same organization may operate according to considerably different assumptions about how decisions are made, who can communicate with whom, and where responsibility begins and ends.
-
-What one team considers initiative, another may consider overstepping. What one considers efficient collaboration, another may experience as bypassing leadership.
-
-|One team's interpretation|Another team's interpretation|
-|---|---|
-|Taking ownership|Overstepping responsibilities|
-|Collaborating directly|Bypassing the appropriate channels|
-|Seeking alignment|Introducing unnecessary approvals|
-|Respecting decision-making authority|Waiting to be told what to do|
-|Challenging assumptions|Interfering with another team's work|
-
-People may be behaving entirely consistently with what's expected of them within their own teams, while repeatedly frustrating the people they need to collaborate with.
-
-<img src="pasted%20images/mixed-team-structures.svg" alt="mixed-team-structures.svg" width="355">
-
-This can be a particularly challenging environment for [cross-team connectors](#cross-team-connectors) to navigate in, whose work depends on moving between teams with different, often unspoken expectations. 
-
-This introduces another source of ambiguity. Even when people understand what's expected of them within their own team, they may have little idea how the same behaviour will be received elsewhere in the organization.
-
-**Psychological safety within individual teams doesn't necessarily translate into psychological safety between them.**
-
-When the boundaries of acceptable behaviour are unclear, people may learn to err on the side of caution, even when nobody has explicitly discouraged them from speaking up.
-
-Related: [ambiguity and predictability](#feeling-safe-and-trusted), [distributed decision-making](#distributed-decision-making), [the hidden cost of complexity](#the-hidden-cost-of-complexity)
 #### barriers to information flow
 
 Information doesn't necessarily flow freely just because channels for sharing it exist.
@@ -2283,6 +2520,22 @@ Each step in the communication chain can introduce delays, additional work and l
 > — Ed Catmull, Creativity, Inc.
 
 It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
+##### let people explain their own work
+
+An artist spends several weeks investigating why it takes so long to get new environments into the game. Their lead presents a proposed change to the export tool at a department meeting.
+
+“Wouldn't that break all the levels we've already built?”
+
+The artist tried it on three of the oldest levels last week. Their lead doesn't know that. Everyone agrees it's too risky to go ahead until someone's looked into it.
+
+Had the artist been in the room, they could have answered the question in a few seconds. They might even have had the test results handy.
+
+There's also a cost in the other direction. Suppose someone in that meeting knows of a fourth level that uses a completely different export process.
+
+**What does the artist miss out on learning when we have that conversation on their behalf?**
+
+Sometimes [helping others grow](#helping-others-grow) is as simple as making room for them in a conversation we'd usually have without them.
+
 ##### we don't always know what's relevant to someone else
 
 When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
@@ -2420,6 +2673,10 @@ Making it easy to keep information current and distinguish established guidance 
 Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
 
 ###### links & resources
+
+> [!BOOK] Mike Monteiro - Design Is a Job
+> “Presenting Work” makes the case for explaining your own work to the people deciding what happens to it.
+
 > [!LINK] Article · Frederick Vanbrabant: [People, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
 > [!BOOK] Amy Edmondson - Teaming
@@ -2970,6 +3227,24 @@ An organization can [distribute decision-making authority](#distributed-decision
 
 Suppose the artist can decide what to simplify. The level runs smoothly, but players now struggle to find their way around. [How do we respond?](#distributed-decision-making)
 
+#### i was only asked to implement it
+
+Suppose we're asked to build a dashboard that ranks developers by the number of tasks they complete each week.
+
+We know that one of our most experienced programmers spent much of last week helping three colleagues track down a particularly elusive bug. All three closed their tasks on Friday. The programmer who helped them finished none of her own.
+
+What would someone looking at the dashboard conclude about her contribution? How willing would any of us be to spend the next week helping colleagues if we knew those rankings would inform our performance reviews?
+
+We know what the person who asked for the dashboard expects of us. What do we owe the people whose names will appear on it?
+
+We might be able to show that example to the person requesting the dashboard, ask what decisions they hope to make with it and suggest involving the developers whose work it would represent.
+
+How much room we have to question the request depends partly on [how safe it is to disagree](#feeling-safe-and-trusted). Whoever decides to go ahead still has to answer for that choice.
+
+**Having limited authority over a decision doesn't necessarily mean we have limited insight into its consequences.**
+
+*Further reading · Mike Monteiro, Design Is a Job, “A Designer Cares About the Impact of Their Work”.*
+
 #### taking care of what we have
 
 We often associate leadership with bringing about change. There's also considerable leadership involved in preserving something worth keeping.
@@ -3089,6 +3364,22 @@ If you're wondering whether someone is ready for more responsibility, it's worth
 
 *How often did they get to make the difficult part of the decision themselves?*
 
+#### when someone knows more than we do
+
+“I'd love to hire someone who's better at this than I am.”
+
+How easy is that to say when *this* is the very thing we've built our professional reputation on?
+
+Imagine a new colleague spotting a problem with a workflow we spent several years developing. They've put together a simpler approach and would like to try it with the team.
+
+It's quite possible to be curious about what they've come up with and a little disappointed we didn't think of it ourselves.
+
+One way to [question our own thinking](#challenging-our-thinking) is to ask whether we'd be insisting on quite so much evidence before trying their idea if someone else had designed the original workflow.
+
+If we do a good job of helping people grow, they may eventually become considerably better at something than we are.
+
+**How easy have we made it for them to demonstrate that?**
+
 #### making yourself redundant
 
 One of the more interesting challenges of leadership is that becoming exceptionally good at solving other people's problems can gradually turn you into one of the organization's biggest bottlenecks.
@@ -3171,6 +3462,27 @@ Advice must be taken seriously, but it's only advice. Advice does not give someo
 5. **Following through and revisiting when needed.**  
    Checking the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
 
+#### the invisible decision-maker
+
+Imagine spending several weeks exploring alternatives with the people affected by a decision. You've made your choice and the team is ready to start work.
+
+“Looks good. We'll just need to run it past the department head.”
+
+The department head has considerable reservations. Everyone understands that work has to stop until those concerns are resolved.
+
+Had we known what “running it past someone” meant, we could have invited the department head into the conversation weeks ago.
+
+It's worth finding out early where the limits of our authority lie.
+
+- Who can make this decision?
+- Whose advice should we seek while it can still influence our thinking?
+- Whose approval do we need before we can act?
+- Who can overturn the decision afterwards, and under what circumstances?
+
+**One way to find out how authority is distributed is to pay attention to who can reverse a decision.**
+
+If our decisions are repeatedly overturned, asking for permission in advance becomes a fairly sensible precaution. We can end up with an approval process nobody remembers introducing.
+
 #### what happens when someone gets it wrong?
 
 It's relatively easy to support someone's autonomy when we agree with their decisions and everything works out as expected.
@@ -3186,6 +3498,10 @@ We can disagree with the choice of building and still take responsibility for th
 *How much autonomy do people actually have if they need to be certain we'd agree with their decision before making it?*
 
 ###### further reading
+
+> [!BOOK] Mike Monteiro - Design Is a Job
+> See “The Invisible Stakeholder” in the appendix on managing feedback.
+
 > [!LINK] Article · Medium: [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
 
 > [!LINK] Wiki · Reinventing Organizations Wiki: [Decision-making](https://reinventingorganizationswiki.com/en/theory/decision-making/#:~:text=In%20Practice)
@@ -3198,64 +3514,135 @@ We can disagree with the choice of building and still take responsibility for th
 
 > ?Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
 #### why to keep a log
-- Constraints that shaped a decision get lost over time. A good log captures what was decided, who decided, when, and why.
-- Improves problem solving, learning from mistakes, and future decisions
-- To avoid re-deciding what was already decided, or drifting to "we've always done it that way" with no one able to say why.
-- Accountability for decision-making. Similarly to the [invisible army in feedback](#feedback-without-ownership), saying "it has been decided" can be a way to obscure responsibility
-##### decisions without ownership
-Decisions can also arrive without anyone taking responsibility for them. It's easy to say 'we've been asked to…' when relaying something we didn't decide.
 
-This can leave the authority behind a decision unquestionable and its reasoning inaccessible. Who decided? What problem were they trying to solve? What constraints shaped the choice? Who can answer questions or consider information they may have missed?
+Have you ever suggested changing something, only to be told that there's probably a very good reason why it works the way it does?
 
-A person communicating a decision may not have made it, and shouldn’t have to pretend otherwise. But there should still be a clear path to whoever is responsible. Collective decisions can have ownership too: a group can explain its reasoning and identify someone who will answer for it.
+Unfortunately, the person who knew that reason left the company three years ago.
 
-Owning a decision doesn’t mean everyone must agree with it. It means making clear who made it, why, and how affected people can raise questions. A decision log helps preserve that context.
+We can leave things as they are indefinitely, or we can rediscover the reason the hard way.
+
+Sometimes the most useful thing we can leave behind for someone else is a few sentences about what we were trying to accomplish, what we knew at the time and why we thought this was a reasonable way to go about it.
+
+**When we preserve the reasoning behind a decision, we give future colleagues the opportunity to exercise their own judgement without having to reconstruct ours.**
+
+#### decisions without ownership
+
+“We've been asked to run all changes past the art lead.”
+
+Asked by whom? Does that include the change I'm about to make? Who could I talk to if I think we've overlooked something?
+
+Much like the [invisible army in feedback](#feedback-without-ownership), an unnamed group of people can be surprisingly difficult to have a conversation with.
+
+The person passing on a decision may have had very little say in it. It helps if they can point us to whoever made it. If a group made the decision together, they can explain their reasoning and let us know who can answer questions on their behalf.
 
 #### what to document
+
 > Transparency doesn't mean sharing every detail. Transparency means providing the context for the decisions we make.
 
-Document decisions that someone may later need to understand, question, or revisit - and whose reasoning won’t be obvious from the outcome alone.
+A short record is particularly useful when the reasoning won't be obvious from the outcome alone. Consider these questions before adding an entry.
 
-A short record is especially useful when a decision:
+- **Who else is affected?** Will people need to change how they work?
+- **What did we give up?** Were there several reasonable options?
+- **What might change?** Did a tight deadline or an untested assumption influence our choice?
+- **What will this commit us to?** Are we setting a precedent or making something difficult to reverse?
+- **What did we decide last time?** Are we changing that decision or making an exception?
 
-- **Affects others:** changes how people work, crosses team boundaries, or creates expectations others need to follow.
-- **Involves a meaningful choice:** several reasonable options existed, and understanding the trade-off matters.
-- **Depends on conditions that may change:** limited time, resources, missing information, or an assumption that needs checking.
-- **Will shape future work:** introduces a lasting constraint, sets a precedent, or is difficult to reverse.
-- **Changes an earlier decision:** replaces previous guidance or introduces a temporary exception.
+Temporary workarounds deserve particular attention. What would let us retire them? A favour we ask of someone in the week leading up to a release can quite easily become part of their job.
 
-Temporary workarounds deserve particular attention. Record why they were needed and what would let you retire them, so they don’t quietly become permanent rules.
+Routine, easily reversible choices rarely need their own entry. Sometimes a sentence explaining the reason next to the thing someone might want to change is enough.
 
-Routine, easily reversible choices usually don’t need their own entry. Keep the detail proportional to what someone will need later: sometimes one sentence explaining the reason is enough.
+#### explaining the reasoning behind a decision
+
+> Remember that every feature is there for a reason. Lead with the reason. (Mike Monteiro, Design Is a Job)
+
+A guided tour of an interface tells people very little they couldn't already see for themselves. What's much harder to see is why we put a button there in the first place.
+
+Much the same applies to a decision log. Consider three ways of explaining the same change.
+
+| What we recorded | What a colleague might read |
+| --- | --- |
+| The decision | We added a confirmation dialog when deleting assets. |
+| The goal | We added a confirmation dialog to reduce accidental deletions. |
+| The trade-off | It's easy to overlook an asset in a large selection. Restoring it currently requires a programmer's help, so we decided it was worth interrupting artists to let them check the selection before deleting it. |
+
+A year later, someone adds an undo feature. Artists can now restore accidentally deleted assets with a single keystroke.
+
+Which of those entries would help us decide whether it's still worth interrupting them?
+
+**A decision can become obsolete while the goal it was intended to serve remains perfectly valid.**
+
+#### the same applies to how we organize our work
+
+We might inherit a weekly meeting, an approval process or a rule about who needs to be involved in certain decisions.
+
+| What we do | What we originally wanted to achieve |
+| --- | --- |
+| Hold a weekly cross-team meeting | Discover dependencies before they become blockers. |
+| Ask a senior artist to approve changes | Avoid expensive rework while we're still establishing the visual direction. |
+| Ask two people to review every change | Catch mistakes in a particularly fragile system. |
+| Route requests through team leads | Protect people from constant interruptions. |
+| Ask for a written proposal before starting work | Give teams a chance to question an idea before we commit several of them to it. |
+
+We can get very good at teaching new colleagues how to follow a process long after we've forgotten why we introduced it. When [revisiting an established practice](#the-hidden-cost-of-complexity), it can help to ask ourselves a simple question.
+
+**If we stopped doing this tomorrow, what would we expect to go wrong?**
+
+#### what did we expect to happen?
+
+Suppose we introduced the weekly meeting because teams kept having to redo work when they discovered a dependency too late.
+
+A few months later, everyone agrees that the meeting has been a lovely way to get to know people on other teams. We're also spending a considerable amount of time in it.
+
+Having written down what we expected gives us a few questions to come back to.
+
+- Which dependencies did we discover earlier than we otherwise would have?
+- What work did that save us?
+- Who needed to be there for that to happen?
+- What else, good or bad, came out of meeting regularly?
+
+We might happily keep meeting for the sake of getting to know each other. We might even decide to have lunch together instead. We'd still want to know whether teams are having to redo their work.
+
+Writing down [what we expect to happen](#challenging-our-thinking) before we know the outcome makes it easier to notice when we've changed our minds about what counts as success.
+
+**A decision log can also be a record of how our understanding has changed.**
 
 #### how to do it
 
-Keep the log somewhere the people affected can easily find it. Whoever owns the decision should make sure it is recorded while the reasoning is still fresh.
+Keep the log somewhere the people affected can easily find it. Whoever owns the decision should make sure it's recorded while the reasoning is still fresh.
 
-Start with four things: **what was decided, who decided, when, and why**. A few sentences are often enough. Add constraints, alternatives, trade-offs, and people consulted when those details help explain the choice.
+Start with **what was decided, who decided, when and why**. A few sentences are often enough. Use whichever of the extra prompts below will help someone understand or revisit this particular decision.
 
-For temporary decisions, say when - or under what conditions - they should be revisited. When a decision changes, preserve the earlier reasoning and link to the decision that replaces it. People should be able to see both what applies now and how we got here.
+Make it easy to ask questions and contribute missing context. When a decision changes, keep the original entry and link it to the one that replaces it. That way people can see both what applies now and how we got here.
 
-Make it easy to contribute missing context or ask questions. Keep changes to the decision itself explicit, so editing the record doesn’t silently change what people have agreed to do.
+<section class="decision-template" aria-label="Decision log template">
+  <div class="decision-title"><strong>Decision</strong> <em>[short, descriptive title]</em></div>
+  <dl>
+    <dt>What</dt><dd>What have we decided to do?</dd>
+    <dt>Who decided</dt><dd>Who made the decision and who can answer questions about it?</dd>
+    <dt>When</dt><dd>When was the decision made?</dd>
+    <dt>Why</dt><dd>What are we trying to achieve, and why do we think this approach will help?</dd>
+  </dl>
+  <details open>
+    <summary>Add where useful</summary>
+    <dl>
+    <dt>Context and constraints</dt><dd>What circumstances shaped the choice?</dd>
+    <dt>Alternatives and trade-offs</dt><dd>What else did we consider? What are we giving up?</dd>
+    <dt>Assumptions</dt><dd>What needs to be true for this decision to make sense?</dd>
+    <dt>Expected outcome</dt><dd>What do we expect to change, and how might we notice?</dd>
+    <dt>People consulted</dt><dd>Whose input informed the decision?</dd>
+    <dt>People affected</dt><dd>Who needs to know, and who will tell them?</dd>
+    <dt>Status</dt><dd>Proposed / decided / superseded.</dd>
+    <dt>Revisit when</dt><dd>What date, event or change in circumstances should prompt a review?</dd>
+    <dt>Actual outcome</dt><dd>What happened, and what did we learn?</dd>
+    <dt>Related records</dt><dd>What informed this decision? Which decisions does it replace, or which one replaced it?</dd>
+    </dl>
+  </details>
+</section>
 
-```
-**Decision:** [short, descriptive title]
+###### links and resources
 
-**What:** What are we doing - or choosing not to do?
-**Who decided:** Person or group responsible; who can answer questions.
-**When:** Date of the decision.
-**Why:** The problem this addresses and why this option was chosen.
-
-### Add where useful
-
-**Context and constraints:** What circumstances shaped the choice?
-**Alternatives and trade-offs:** What else did we consider? What are we accepting or giving up?
-**People consulted:** Whose input informed the decision?
-**People affected:** Who needs to know, and who will tell them?
-**Status:** Proposed / decided / superseded.
-**Revisit when:** A date, changed assumption, or other trigger.
-**Related records:** Supporting information, earlier decisions, or the decision replacing this one.
-```
+> [!BOOK] Mike Monteiro - Design Is a Job (second edition)
+> See “Presenting Work” for his advice on explaining design choices through the goals they serve.
 
 quote sources:
 simon sinek

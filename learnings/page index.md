@@ -20,6 +20,7 @@
 [[receiving feedback]] !! ?
 # designing ways of working
 [[developer user experience]] !!
+[[helping others solve problems]] !!
 [[understanding the problem]] !!
 [[emergent facilitation]] !!
 [[start with the users]] !!

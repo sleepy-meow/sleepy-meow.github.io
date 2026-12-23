@@ -319,6 +319,12 @@
             },
             {
               "title": "Separating observation from interpretation"
+            },
+            {
+              "title": "giving people a chance to succeed"
+            },
+            {
+              "title": "what is still open to change?"
             }
           ],
           "links": [
@@ -474,6 +480,49 @@
           "done": true
         },
         {
+          "name": "helping others solve problems",
+          "path": "learnings/helping others solve problems.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "what kind of help are we asking for?"
+            },
+            {
+              "title": "who's doing the thinking?"
+            },
+            {
+              "title": "who are we actually working for?"
+            },
+            {
+              "title": "what do we need from each other?"
+            },
+            {
+              "title": "when expectations contradict each other"
+            },
+            {
+              "title": "the problem behind the problem"
+            },
+            {
+              "title": "paying attention to how we're working together"
+            },
+            {
+              "title": "when the person asking for help is our boss"
+            },
+            {
+              "title": "why good recommendations go nowhere"
+            },
+            {
+              "title": "what happens the next time?"
+            }
+          ],
+          "links": [
+            "learnings/start with the users.md",
+            "learnings/understanding the problem.md",
+            "learnings/building psychological safety.md"
+          ],
+          "done": true
+        },
+        {
           "name": "understanding the problem",
           "path": "learnings/understanding the problem.md",
           "tags": [],
@@ -565,15 +614,13 @@
               "title": "shared consciousness: autonomy requires context"
             },
             {
-              "title": "when different ways of organizing meet"
-            },
-            {
               "title": "barriers to information flow"
             },
             {
               "title": "how information gets lost",
               "sub": [
                 "the telephone game",
+                "let people explain their own work",
                 "we don't always know what's relevant to someone else",
                 "shared information bias"
               ]
@@ -599,9 +646,9 @@
             "learnings/a learning mindset.md",
             "learnings/distributed decision-making.md",
             "learnings/logging decisions.md",
-            "learnings/cross team connectors.md",
+            "learnings/helping others grow.md",
             "learnings/feeling safe and trusted.md",
-            "learnings/the hidden cost of complexity.md",
+            "learnings/cross team connectors.md",
             "learnings/rigid teams vs teaming.md",
             "learnings/developer user experience.md"
           ],
@@ -735,6 +782,9 @@
               "title": "acknowledging the limits of our role"
             },
             {
+              "title": "i was only asked to implement it"
+            },
+            {
               "title": "taking care of what we have"
             }
           ],
@@ -744,7 +794,8 @@
             "learnings/emergent facilitation.md",
             "learnings/logging decisions.md",
             "learnings/designing for information flow.md",
-            "learnings/distributed decision-making.md"
+            "learnings/distributed decision-making.md",
+            "learnings/feeling safe and trusted.md"
           ],
           "done": true
         },
@@ -769,6 +820,9 @@
               "title": "making room to practise"
             },
             {
+              "title": "when someone knows more than we do"
+            },
+            {
               "title": "making yourself redundant"
             },
             {
@@ -778,6 +832,7 @@
           "links": [
             "learnings/leadership without authority.md",
             "learnings/distributed decision-making.md",
+            "learnings/challenging our thinking.md",
             "learnings/clear is kind.md"
           ],
           "done": true
@@ -789,6 +844,9 @@
           "headings": [
             {
               "title": "how to do it"
+            },
+            {
+              "title": "the invisible decision-maker"
             },
             {
               "title": "what happens when someone gets it wrong?"
@@ -805,20 +863,31 @@
           "tags": [],
           "headings": [
             {
-              "title": "why to keep a log",
-              "sub": [
-                "decisions without ownership"
-              ]
+              "title": "why to keep a log"
+            },
+            {
+              "title": "decisions without ownership"
             },
             {
               "title": "what to document"
+            },
+            {
+              "title": "explaining the reasoning behind a decision"
+            },
+            {
+              "title": "the same applies to how we organize our work"
+            },
+            {
+              "title": "what did we expect to happen?"
             },
             {
               "title": "how to do it"
             }
           ],
           "links": [
-            "learnings/feedback without ownership.md"
+            "learnings/feedback without ownership.md",
+            "learnings/the hidden cost of complexity.md",
+            "learnings/challenging our thinking.md"
           ],
           "done": true
         }

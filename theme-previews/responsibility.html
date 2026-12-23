@@ -1,0 +1,1240 @@
+<!doctype html><html data-theme="dark" lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Helping others solve problems · preview</title><style>
+  /* ───────────────────────────────────────────────────────
+     Field Notes · Warm Graphite.
+     Dark is the default; light follows the OS
+     preference. Every colour in the page comes from a token
+     here - there is no bare hex below this block.
+     ────────────────────────────────────────────────────── */
+  :root {
+    /* surfaces, darkest → lightest */
+    --bg:             #242424;  /* page background            */
+    --sidebar:        #1d1d1c;  /* nav background             */
+    --bg-soft:        var(--panel);  /* table header               */
+    --code-bg:        var(--sidebar);  /* code                       */
+    --panel:          #30302f;  /* inputs, hover              */
+    --border:         #494845;  /* dividing lines             */
+    --success:        #a1c9c0;
+    --danger:         var(--story);
+    --comparison-text: color-mix(in srgb, var(--text) 70%, white);
+    --comparison-neutral: var(--emph);
+    --comparison-cool: var(--success);
+    --starter-bg:     var(--panel);
+    --starter-border: var(--border);
+    --control-border: color-mix(in srgb, var(--muted) 70%, var(--bg));
+
+    /* text, brightest → faintest */
+    --heading:        #f0ede8;  /* h1–h6 + the page title     */
+    --text:           #d8d5cf;  /* body                       */
+    --muted:          #b6b1a9;  /* secondary                  */
+    --faint:          var(--muted);  /* tertiary                   */
+
+    /* accents */
+    --accent:         #e6bfa9;  /* links                      */
+    --accent-hover:   #f3d4c2;
+    --ring:           color-mix(in srgb, var(--accent) 55%, transparent);  /* focus ring */
+    --quote:          #efb88f;  /* peach                      */
+    --warning:        #d3b99c;
+    --story:          #c6ac90;  /* "> story" quotes            */
+    --emph:           #eae6df;  /* **bold** and *italic*      */
+    --orange:         var(--emph);  /* **bold** inside a fence    */
+    --highlight:      color-mix(in srgb, var(--accent) 23%, transparent);
+
+
+    /* sidebar chrome */
+    --nav:            var(--muted);  /* idle nav link              */
+    --nav-heading:    var(--emph);  /* folder titles, WIP toggle  */
+    --nav-draft:      var(--muted);  /* "?" drafts                 */
+    --nav-wip:        var(--muted);  /* WIP toggle label           */
+    --wip-on:         #91bce1;  /* WIP toggle, drafts and TODOs */
+    --nav-selected-text: #dbb49e;
+    --nav-active:     #464341;  /* selected item background   */
+    --nav-active-dim: var(--panel);  /* selected "?" draft         */
+    --nav-active-tx:  var(--heading);  /* selected item text         */
+    --nav-active-tx-dim: var(--muted);
+
+    --radius:         8px;
+    --radius-s:       4px;
+    --sidebar-w:      290px;
+
+    /* The disclosure triangle - an SVG mask rather than a "▸" glyph, so it
+       sits exactly on its row's vertical centre and can have rounded corners
+       (round stroke joins). Used by the TOC and foldable callouts. */
+    --tri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
+    --font-title:     "IBM Plex Sans", -apple-system, "Segoe UI", sans-serif;
+    --font-heading:   "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+
+    /* The single hue used when monochrome mode is on (set from the "<" panel). */
+    --mono-h:         210;
+  }
+  /* Light palette. The toggle (or the OS, when nothing was chosen) stamps
+     data-theme on <html> before the first paint. */
+  :root[data-theme="light"] {
+    /* Shell in daylight. Derived colours follow the same tokens as dark mode. */
+    --bg:             #faf9f4;
+    --sidebar:        #e9f0ee;
+    --panel:          #edf3f1;
+    --border:         #c9d8d5;
+
+    --heading:        #18343b;
+    --text:           #32494f;
+    --muted:          #526a70;
+    --emph:           #213c42;
+
+    --accent:         #146961;
+    --success:        var(--accent);
+    --accent-hover:   #084b45;
+    --quote:          #984c2c;
+    --warning:        var(--quote);
+    --story:          #865916;
+    --nav-active:     #cce5df;
+    --comparison-text: var(--text);
+    --wip-on:         #335e89;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.5 "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Helvetica, Arial, sans-serif;
+    /* Match Obsidian's rendering: default (subpixel) smoothing reads heavier
+       than forced grayscale antialiasing, plus proper kerning/ligatures. */
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    min-height: 100vh;
+  }
+
+  /* ---------- Sidebar (fixed: stays put while content scrolls) ---------- */
+  #sidebar {
+    width: var(--sidebar-w);
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+    height: 100vh;
+    /* Mobile Chrome/Brave size 100vh as if the toolbar were hidden, pushing
+       the bottom (search, WIP switch) under it; dvh tracks what's visible. */
+    height: 100dvh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;          /* the note list scrolls, not the whole aside */
+    padding: 22px 12px 0;
+  }
+  /* Only this middle band scrolls, so search and the WIP switch stay put at
+     the bottom however long the note list gets. min-height:0 lets a flex
+     child shrink below its content and actually overflow. */
+  #sidebar-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; }
+  #sidebar-foot {
+    flex: 0 0 auto;
+    margin-top: 10px;
+    padding: 12px 0 18px;
+    padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid var(--border);
+  }
+  /* Search and the WIP switch can be hidden; with both gone, so is the footer. */
+  #sidebar-foot:not(:has(> :not([hidden]))) { display: none; }
+  .brand {
+    display: flex; align-items: center; gap: 9px;
+    font-size: 1.05rem; font-weight: 700; letter-spacing: .2px;
+    color: var(--text);
+    text-decoration: none; cursor: pointer;
+    padding: 4px 10px 18px;
+  }
+  .brand > span {
+    font: 700 19px/1.1 Nunito, Inter, sans-serif;
+    letter-spacing: 0;
+  }
+  .brand:hover { color: var(--accent); }
+  .brand .brand-icon {
+    width: 30px; height: 30px; border-radius: var(--radius-s);
+    flex: 0 0 auto; object-fit: cover;
+    filter: grayscale(1);
+  }
+  #search {
+    width: 100%; padding: 8px 12px; margin-bottom: 10px;
+    background: var(--panel); color: var(--text);
+    border: 1px solid var(--border); border-radius: var(--radius);
+    font-size: .88rem; outline: none;
+    transition: border-color .12s, box-shadow .12s;
+  }
+  :root[data-theme] #search:not(:focus) {
+    border-color: var(--control-border);
+  }
+  :root[data-theme] #search:hover:not(:focus) { border-color: var(--muted); }
+  #search:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--ring); }
+
+  /* "Show WIP pages" switch - hides the "?" drafts from the nav by default. */
+  .wip-toggle {
+    display: flex; align-items: center; gap: 8px;
+    padding: 2px 10px 0; cursor: pointer; user-select: none;
+    font-size: .72rem; text-transform: uppercase; letter-spacing: .08em;
+    font-weight: 700; color: var(--nav-wip);
+    transition: color .12s;
+    /* Grey, label and switch alike, whatever the palette's colours. */
+    filter: grayscale(1);
+  }
+  .wip-toggle:hover { color: var(--muted); }
+  .wip-toggle[hidden] { display: none; }
+  .wip-toggle input, .tp-toggle input { position: absolute; opacity: 0; width: 0; height: 0; }
+  .wip-switch {
+    position: relative; flex: 0 0 auto;
+    width: 26px; height: 15px; border-radius: 999px;
+    background: var(--panel); border: 1px solid var(--border);
+    transition: background .14s, border-color .14s;
+  }
+  .wip-switch::after {
+    content: ""; position: absolute; top: 2px; left: 2px;
+    width: 9px; height: 9px; border-radius: 50%;
+    background: var(--nav-wip); transition: transform .14s, background .14s;
+  }
+  .wip-toggle input:checked + .wip-switch, .tp-toggle input:checked + .wip-switch {
+    background: var(--nav-active); border-color: var(--nav-active);
+  }
+  .wip-toggle input:checked + .wip-switch::after,
+  .tp-toggle input:checked + .wip-switch::after {
+    transform: translateX(11px); background: var(--nav-active-tx);
+  }
+  .wip-toggle input:focus-visible + .wip-switch,
+  .tp-toggle input:focus-visible + .wip-switch { box-shadow: 0 0 0 2px var(--ring); }
+  /* Show the draft colour on the active toggle. */
+  .wip-toggle:has(input:checked) { filter: none; color: var(--wip-on); }
+  .wip-toggle input:checked + .wip-switch {
+    background: color-mix(in srgb, var(--wip-on) 28%, var(--sidebar));
+    border-color: var(--wip-on);
+  }
+  .wip-toggle input:checked + .wip-switch::after { background: var(--wip-on); }
+
+  .folder { margin-bottom: 20px; }
+  .folder > .folder-title {
+    font-size: .75rem; text-transform: uppercase; letter-spacing: .08em;
+    color: var(--nav-heading); font-weight: 700;
+    padding: 6px 10px 8px; display: flex; align-items: center; gap: 7px;
+  }
+  :root[data-theme] nav .folder > .folder-title {
+    color: var(--heading);
+  }
+  .folder-title::before { content: "▸"; font-size: .7em; opacity: .9; }
+  nav a {
+    text-decoration: none; color: var(--nav);
+    padding: 5px 10px 5px 22px; border-radius: var(--radius-s);
+    font-size: .875rem; line-height: 1.4; transition: background .12s, color .12s;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2;
+    overflow: hidden; overflow-wrap: anywhere;
+  }
+  nav a:hover { background: var(--panel); color: var(--text); }
+  /* Pages marked "?" in the page index - grey, whatever else they're marked.
+     Listed before .active so a selected draft still highlights normally. */
+  nav a.draft { color: var(--nav-draft); }
+  :root[data-theme="dark"] #sidebar nav a.active:not(.draft) { color: var(--nav-selected-text); }
+  nav a.active {
+    background: var(--nav-active);
+    color: var(--nav-active-tx); font-weight: 500;
+  }
+  /* A selected "?" draft keeps the muted look: darker blue, dimmer text. */
+  nav a.draft.active {
+    background: var(--nav-active-dim);
+    color: var(--nav-active-tx-dim);
+  }
+  /* Selected drafts keep the WIP colour even with the toggle off. */
+  body.show-wip nav a.draft,
+  nav a.draft.active { color: var(--wip-on); }
+  /* Sidebar link to the network page, under the brand. */
+  .side-link {
+    display: block; text-decoration: none; color: var(--nav);
+    padding: 5px 10px; margin: -8px 0 12px; border-radius: var(--radius-s);
+    font-size: .9rem; transition: background .12s, color .12s;
+  }
+  .side-link:hover { background: var(--panel); color: var(--text); }
+  .side-link.active { background: var(--nav-active); color: var(--nav-active-tx); font-weight: 500; }
+  :root[data-theme] :is(nav a, .side-link):not(.active, .draft):hover {
+    color: var(--accent-hover);
+  }
+
+  :root[data-theme] nav a.draft:hover {
+    color: var(--wip-on);
+    background: color-mix(in srgb, var(--wip-on) 12%, var(--sidebar));
+  }
+
+  /* ---------- Network page ("#network") ---------- */
+  /* The page itself doesn't scroll: the diagram fills the window below the
+     top of the page, and zooms and pans inside its own frame instead. */
+  body.is-network { overflow: hidden; }
+  body.is-network main { height: 100vh; height: 100dvh; padding-bottom: 24px; }
+  body.is-network #content {
+    max-width: 68rem; height: 100%; display: flex; flex-direction: column;
+  }
+  .network-wrap {
+    position: relative; flex: 1 1 auto; min-height: 0;
+    border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden;
+  }
+  #network-cy { width: 100%; height: 100%; }
+  .network-error { margin: 1em; color: var(--muted); }
+
+  /* ---------- Main ---------- */
+
+  main {
+    margin-left: var(--sidebar-w);
+    display: flex;
+    justify-content: center;
+    padding: 56px 48px 45vh;   /* generous bottom space, like Obsidian */
+  }
+  /* Landing page: top-aligned, but offset a bit further down the window. */
+  body.is-welcome main {
+    padding-top: clamp(56px, 10vh, 120px);
+  }
+  #content {
+    width: 100%;
+    max-width: 40rem;
+    line-height: 1.6;
+  }
+  .welcome { color: var(--muted); }
+  .md .welcome > blockquote:first-child { margin-top: 0; text-wrap: balance; }
+  .welcome h1 { color: var(--text); }
+  .welcome .reading-arrow { -webkit-text-stroke: .75px currentColor; }
+  /* The "No time to read?" aside - picked out by its link to combined.txt so
+     the note itself stays plain markdown. */
+  .welcome p:has(a[href$="combined.txt"]),
+  .welcome p:has(a[href$="combined.txt"]) :is(em, strong, a) {
+    color: color-mix(in srgb, var(--faint) 75%, var(--bg));
+  }
+  .welcome p:has(a[href$="combined.txt"]) { font-size: .85em; margin-top: 3em; }
+  .welcome p:has(a[href$="combined.txt"]) a:hover { color: var(--muted); }
+
+  /* The landing page's collapsible page-summaries box. */
+  .toc {
+    margin-top: 2.5em;
+    border: 1px solid var(--border); border-radius: var(--radius);
+  }
+  .toc > summary {
+    cursor: pointer; user-select: none; list-style: none;
+    padding: 10px 14px; display: flex; align-items: center; gap: 8px;
+    font-family: var(--font-heading); font-weight: 500; color: var(--heading);
+    border-radius: var(--radius);
+  }
+  .toc > summary::-webkit-details-marker { display: none; }
+  .toc summary::before {
+    content: ""; flex: 0 0 auto; width: .55em; height: .8em;
+    background: currentColor;
+    -webkit-mask: var(--tri); mask: var(--tri);
+    opacity: .7; transition: transform .14s;
+  }
+  .toc[open] > summary::before {
+    transform: rotate(90deg);
+  }
+  .toc > summary:hover { background: var(--panel); }
+  .toc > summary:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--ring); }
+  .toc-body { padding: 4px 14px 12px; }
+  .toc ul { list-style: none; margin: 0; padding: 0; }
+  .toc li { margin: 0; }
+  .toc li a {
+    display: block; padding: 3px 0; text-decoration: none; color: var(--text);
+  }
+  .toc li a:hover { color: var(--accent-hover); }
+  /* The annotated table of contents - a rendered note in the box. Its
+     headings are category labels (sidebar style), not page headings. */
+  /* Landing-note content after its "# below tables" marker. */
+  .welcome-after { margin-top: 2.5em; }
+  /* …in a darker, quieter tone - text, quote bar and links alike. */
+  .md .welcome-after :is(p, li, strong, em, a, blockquote) {
+    color: color-mix(in srgb, var(--faint) 60%, var(--muted));
+  }
+  .md .welcome-after blockquote { border-left-color: color-mix(in srgb, var(--faint) 60%, var(--muted)); }
+  .md .welcome-after a:hover { color: var(--muted); }
+  /* A note's "# footer" section (see wrapFooter): smaller, and darker. */
+  .md .note-footer { font-size: .95em; font-style: italic; margin-top: 3.5em; }
+  .md .note-footer :is(h1, h2, h3, h4, h5, h6, p, li, strong, em, a, blockquote) {
+    color: color-mix(in srgb, var(--faint) 85%, var(--bg));
+  }
+  /* …but a little brighter on the landing page. */
+  .md .welcome .note-footer :is(h1, h2, h3, h4, h5, h6, p, li, strong, em, a, blockquote) {
+    color: color-mix(in srgb, var(--faint) 40%, var(--muted));
+  }
+  .md .welcome .note-footer a,
+  .md .welcome .note-footer a :is(strong, em) {
+    color: color-mix(in srgb, var(--muted) 70%, var(--heading));
+  }
+  .md .welcome .note-footer a:hover,
+  .md .welcome .note-footer a:hover :is(strong, em) {
+    color: var(--heading);
+  }
+  .md .note-footer :is(h1, h2, h3, h4, h5, h6) {
+    font-family: inherit; font-size: 1em; font-weight: 600; line-height: inherit;
+    margin: 0; padding: 0; border: 0;
+  }
+  .md .note-footer :is(h1, h2, h3, h4, h5, h6) + * { margin-top: 0; }
+  .toc-annotated .toc-body { font-size: .92em; }
+  .toc-annotated .toc-body > :first-child { margin-top: .4em; }
+  .md .toc-annotated :is(h1, h2, h3, h4, h5, h6) {
+    font-family: inherit; font-size: .78rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: .08em;
+    color: var(--nav-heading); margin: 1.8em 0 .4em;
+  }
+  .toc-annotated .toc-body p { margin: 0 0 .9em; }
+  .toc-annotated .toc-body p:has(> strong:only-child) { margin-bottom: .15em; }
+  /* The title comes from the note's lowercase heading - capitalise it on
+     screen, as the note's own headings are. */
+  .toc-annotated .toc-title { display: inline-block; }
+  .toc-annotated .toc-title::first-letter { text-transform: uppercase; }
+  /* The heading font's line box has uneven room above and below the letters,
+     so equal padding still reads off-centre. Trim the title to its cap height and baseline, then pad the
+     box back to its old height - the letters land in the true middle. */
+  @supports (text-box: trim-both cap alphabetic) {
+    .toc-annotated .toc-title { text-box: trim-both cap alphabetic; }
+    .toc-annotated > summary { padding-block: .8em; }
+  }
+  .md .toc-annotated strong a { color: var(--heading); text-decoration: none; }
+  .md .toc-annotated strong a:hover { color: var(--accent-hover); }
+
+  /* ---------- Rendered markdown ---------- */
+  /* Note headings, the page title and callout titles share the heading face.
+     The sidebar stays on the body font - its labels are chrome, not content. */
+  .md h1, .md h2, .md h3, .md h4, .md h5, .md h6,
+  .md .page-title, .md .callout-title {
+    font-family: var(--font-heading);
+  }
+  .md h1, .md h2, .md h3, .md h4, .md h5, .md h6 {
+    line-height: 1.3; text-wrap: balance; overflow-wrap: anywhere;
+    font-weight: 600; color: var(--heading); margin: 1.75rem 0 .625rem;
+  }
+  .md h1 { font-size: 1.625rem; margin: 3rem 0 1rem; }
+  .md h2 { font-size: 1.3125rem; margin: 2.25rem 0 .75rem; }
+  .md h3 { font-size: 1.125rem; }
+  .md h4 { font-size: 1.0625rem; }
+  .md h5 { font-size: 1rem; }
+  .md h6 { font-size: .9375rem; }
+  .md .page-title {
+    font-family: var(--font-title);
+    font-size: 2.125rem; font-weight: 500; line-height: 1.2;
+    margin: 0 0 2rem; padding-top: 1rem;
+  }
+  .md > :first-child { margin-top: 0; }
+  /* Let the heading set the gap, even when the next block has a top margin. */
+  .md :is(h1,h2,h3,h4,h5,h6) + * { margin-top: 0; }
+  /* Lowercase the opening letter while retaining acronyms such as UX and AI. */
+  .md :is(h1,h2,h3,h4,h5,h6):not(.starts-with-acronym)::first-letter {
+    text-transform: lowercase;
+  }
+  .md p, .md li { color: var(--text); }
+  .md strong { color: var(--emph); font-weight: 600; }
+  .md em { color: var(--emph); }
+  :where([data-theme="dark"]) .md :where(p, li) em:not(:where(.callout *, table *, blockquote *, a *)) {
+    color: color-mix(in srgb, var(--emph) 35%, var(--quote));
+  }
+  .md a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .md a:hover { color: var(--accent-hover); }
+  /* Bold/italic inside a link should keep the link colour, not the strong/em colour. */
+  .md a strong, .md a em { color: inherit; }
+  /* Wikilink whose target isn't published - show muted, not as a dead link. */
+  .md .wikilink-missing { color: var(--muted); border-bottom: 1px dashed var(--faint); }
+
+  /* ---------- Link preview (Wikipedia-style hover card) ---------- */
+  /* No image on the network page - just the text, kept small. */
+  body.is-network #link-preview .lp-thumb { display: none; }
+  /* …and see-through there, so the diagram shows behind it (blurred, so
+     the text stays readable). */
+  body.is-network #link-preview {
+    background: color-mix(in srgb, var(--panel) 40%, transparent);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  }
+  #link-preview {
+    position: fixed; z-index: 50;
+    width: min(360px, calc(100vw - 32px));
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .35);
+    overflow: hidden;
+    opacity: 0; transform: translateY(4px);
+    transition: opacity .14s, transform .14s;
+    pointer-events: none;
+  }
+  #link-preview.open { opacity: 1; transform: none; pointer-events: auto; }
+  #link-preview .lp-thumb {
+    display: block; width: 100%; max-height: 160px; object-fit: cover;
+    border-bottom: 1px solid var(--border);
+  }
+  #link-preview .lp-body { padding: .75em 1em .9em; }
+  #link-preview .lp-title {
+    margin: 0 0 .35em; font: 600 1.05rem/1.25 var(--font-heading);
+    color: var(--heading);
+  }
+  /* The excerpt fades out rather than ending mid-sentence on a hard cut. */
+  #link-preview .lp-text {
+    font-size: .88rem; line-height: 1.5; color: var(--text);
+    max-height: 9em; overflow: hidden;
+    -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent);
+            mask-image: linear-gradient(to bottom, #000 70%, transparent);
+  }
+  #link-preview .lp-text p { margin: 0 0 .5em; color: var(--text); }
+  #link-preview .lp-text em, #link-preview .lp-text strong { color: var(--emph); }
+  #link-preview .lp-empty { color: var(--muted); font-style: italic; }
+  #link-preview .lp-open {
+    display: inline-block; margin-top: .2em; font-size: .85rem; font-weight: 600;
+    color: var(--accent); text-decoration: none;
+  }
+  #link-preview .lp-open:hover { color: var(--accent-hover); }
+
+  /* ---------- Callouts (Obsidian-style) ---------- */
+  .md .callout {
+    --cl: 217;
+    overflow-wrap: anywhere;
+    /* --cs scales every saturation below, so the hues keep their relative
+       strengths. Callouts are muted by default; the warning family opts
+       back up to full colour so it still carries urgency. */
+    --cs: .22;
+    /* Slightly more bottom padding: the title's line-height pads the top
+       optically, so equal values read as bottom-tight. */
+    margin: 1.2em 0; padding: .8em 1em 1em;
+    border-radius: var(--radius);
+    background: hsl(var(--cl) calc(70% * var(--cs)) 50% / .1);
+    border: 1px solid hsl(var(--cl) calc(70% * var(--cs)) 50% / .22);
+    font-style: normal;
+  }
+  .md .callout[data-callout="warning"],
+  .md .callout[data-callout="caution"],
+  .md .callout[data-callout="attention"] { --cs: 1; }
+  .md .callout-title {
+    display: flex; align-items: center; gap: .5em;
+    font-weight: 600; line-height: 1.4; color: hsl(var(--cl) calc(75% * var(--cs)) 68%);
+  }
+  .md .callout-title .dim-paren {
+    font-weight: 400; color: hsl(var(--cl) calc(45% * var(--cs)) 55%);
+  }
+  .md .callout-icon { width: 1.1em; height: 1.1em; flex: 0 0 auto; }
+  /* Foldable callouts ("[!x]-" / "[!x]+") are <details>: the title toggles
+     the body, with the disclosure triangle after it, as in Obsidian. */
+  .md details.callout:not([open]) { padding-block: .625em; }
+  .md details.callout > summary { list-style: none; cursor: pointer; user-select: none; }
+  .md details.callout > summary::-webkit-details-marker { display: none; }
+  .md details.callout > summary::after {
+    content: ""; flex: 0 0 auto; width: .45em; height: .65em;
+    background: currentColor; -webkit-mask: var(--tri); mask: var(--tri);
+    opacity: .7; transition: transform .14s;
+  }
+  .md details.callout[open] > summary::after { transform: rotate(90deg); }
+  .md details.callout > summary:focus-visible {
+    outline: none; box-shadow: 0 0 0 2px var(--ring); border-radius: var(--radius-s);
+  }
+  .md .callout-body { margin-top: .75rem; }
+  .md .callout-body > :first-child { margin-top: 0; }
+  .md .callout-body > :last-child { margin-bottom: 0; }
+  :root[data-theme] .md .callout {
+    --tone: var(--accent);
+    background: color-mix(in srgb, var(--tone) 7%, var(--bg));
+    border-color: color-mix(in srgb, var(--tone) 24%, var(--bg));
+  }
+  :root:not(.mono) .md .callout:is(
+    [data-callout="warning"], [data-callout="attention"], [data-callout="caution"],
+    [data-callout="question"], [data-callout="help"], [data-callout="faq"]) { --tone: var(--warning); }
+  :root:not(.mono) .md .callout:is(
+    [data-callout="quote"], [data-callout="cite"]) { --tone: var(--quote); }
+  :root:not(.mono) .md .callout:is(
+    [data-callout="success"], [data-callout="check"], [data-callout="done"]) { --tone: var(--success); }
+  :root:not(.mono) .md .callout:is(
+    [data-callout="danger"], [data-callout="error"], [data-callout="bug"],
+    [data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) { --tone: var(--danger); }
+  /* The banner on draft pages: blue, like the WIP toggle and draft links,
+     and more saturated than other callouts so it isn't missed. */
+  :root:not(.mono) .md .callout.wip-banner { --tone: var(--wip-on); }
+  :root[data-theme] .md .callout-title {
+    color: color-mix(in srgb, var(--tone) 75%, var(--heading));
+  }
+  :root[data-theme] .md .callout.wip-banner {
+    background: color-mix(in srgb, var(--tone) 18%, var(--bg));
+    border-color: color-mix(in srgb, var(--tone) 60%, var(--bg));
+  }
+  :root[data-theme] .md .callout.wip-banner .callout-title { color: var(--tone); }
+  :root[data-theme] .md .callout-title .dim-paren { color: var(--muted); }
+  /* Keep the starter list neutral so its links carry the seafoam accent. */
+  :root[data-theme] .welcome .callout[data-callout="tip"] {
+    background: var(--starter-bg);
+    border-color: var(--starter-border);
+  }
+  :root[data-theme] .welcome .callout[data-callout="tip"] .callout-title {
+    color: var(--heading);
+  }
+  :root[data-theme] .md details.callout:has(> summary:is(:hover, :focus-visible)) {
+    background: color-mix(in srgb, var(--tone) 12%, var(--bg));
+    border-color: color-mix(in srgb, var(--tone) 65%, var(--bg));
+  }
+  /* Editorial reminders follow the same switch as draft pages. */
+  body:not(.show-wip) .md .wip-todo { display: none; }
+  :root[data-theme] .md .callout.wip-todo {
+    background: color-mix(in srgb, var(--wip-on) 12%, var(--bg));
+    border-color: color-mix(in srgb, var(--wip-on) 32%, var(--bg));
+  }
+  :root[data-theme] .md .wip-todo > .callout-title {
+    color: var(--wip-on);
+  }
+  :root[data-theme] .md details.callout.wip-todo:has(> summary:is(:hover, :focus-visible)) {
+    background: color-mix(in srgb, var(--wip-on) 17%, var(--bg));
+    border-color: var(--wip-on);
+  }
+  .md hr { border: none; border-top: 1px solid var(--border); margin: 2em 0; }
+  .md .resource-row {
+    display: grid;
+    grid-template-columns: 1.15em minmax(0, 1fr);
+    align-items: center;
+    gap: .8em;
+    margin: 1.2em 0;
+    padding: .8em 1em;
+    border-radius: var(--radius);
+    background: color-mix(in srgb, var(--text) 3%, var(--bg));
+    font: 500 1rem/1.35 Inter, sans-serif;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+  .md .resource-book { color: var(--heading); }
+  .md .resource-book .callout-icon { color: var(--muted); }
+  .md .resource-row .resource-note {
+    margin-top: .25em;
+    color: var(--muted);
+    font: 400 .9em/1.5 Inter, sans-serif;
+  }
+  .md .resource-row .resource-note p {
+    margin: 0;
+    color: inherit;
+    font: inherit;
+  }
+  .md .resource-row .resource-note p + p { margin-top: .5em; }
+  .md .resource-link::before {
+    content: "";
+    width: 1.1em;
+    height: 1.1em;
+    background: var(--muted);
+    clip-path: polygon(15% 10%,90% 10%,90% 85%,81% 85%,81% 26%,16% 91%,9% 84%,74% 19%,15% 19%);
+  }
+  .md .resource-row small {
+    display: block;
+    color: var(--muted);
+    font: 400 .82em/1.4 Inter, sans-serif;
+    margin-bottom: .12em;
+  }
+  .md .resource-row:has(+ .resource-row) {
+    margin-bottom: 0;
+    border-radius: var(--radius) var(--radius) 0 0;
+  }
+  .md .resource-row + .resource-row {
+    position: relative;
+    margin-top: 0;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+  }
+  .md .resource-row + .resource-row::after {
+    content: "";
+    position: absolute;
+    inset: 0 1em auto;
+    border-top: 1px solid color-mix(in srgb, var(--muted) 30%, transparent);
+  }
+  .md .resource-link:is(:hover, :focus-visible) {
+    background: color-mix(in srgb, var(--accent) 8%, var(--bg));
+  }
+
+  :root[data-theme] .md div.callout[data-callout="example"] {
+    background: color-mix(in srgb, var(--accent) 5%, var(--bg));
+    border: 0;
+    border-inline-start: 3px solid color-mix(in srgb, var(--accent) 55%, var(--bg));
+    border-radius: 0 8px 8px 0;
+    padding: 1em 1.2em;
+    font: inherit;
+  }
+  :root[data-theme] .md div.callout[data-callout="example"] > .callout-title {
+    font: 600 .75em/1.4 Inter, sans-serif;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .md div.callout[data-callout="example"] > .callout-title .callout-icon { display: none; }
+  .md div.callout[data-callout="example"] > .callout-body { margin-top: .45em; }
+
+  .md blockquote {
+    margin: 1.5em 0; padding: .1em 0 .1em 1rem;
+    border-left: 2px solid var(--quote);
+    color: var(--quote); font-style: italic;
+  }
+  .md q,
+  .md .callout:is([data-callout="quote"], [data-callout="cite"]) > .callout-body {
+    font-style: italic;
+  }
+  /* Only "> ?" keeps the theme's quote accent. */
+  .md blockquote:not(.accent-quote, .story) {
+    --quote: color-mix(in srgb, var(--text) 70%, var(--muted));
+  }
+  /* Inner paragraphs inherit the quote colour and don't add big vertical gaps. */
+  .md blockquote p, .md blockquote li,
+  .md blockquote strong, .md blockquote em { color: var(--quote); }
+  .md blockquote > :first-child { margin-top: 0; }
+  .md blockquote > :last-child { margin-bottom: 0; }
+  /* "(author, book)" trailing a quote sits a shade back from the quote. */
+  .md blockquote .dim-paren { color: var(--muted); }
+  .md blockquote .quote-credit {
+    margin-top: .5rem;
+    display: block; color: var(--muted);
+    font-size: .9375rem; line-height: 1.45; font-style: normal;
+  }
+  .md blockquote .quote-credit em { color: inherit; font-style: inherit; }
+  .md blockquote.story :is(p, li, strong, em) { color: var(--text); }
+  :root[data-theme] .md blockquote:not(.story) {
+    border-left-color: color-mix(in srgb, var(--quote) 55%, var(--bg));
+  }
+  /* A line starting with "&" (see the preprocess hook): darker, quieter text. */
+  .md .dim-line, .md .dim-line :is(strong, em, a) {
+    color: color-mix(in srgb, var(--faint) 60%, var(--muted));
+  }
+  .md .dim-line a:hover { color: var(--muted); }
+  /* …but on the landing page its links stand out: heading-bright, and full
+     link colour on hover. */
+  .md .welcome .dim-line a,
+  .md .welcome .dim-line a :is(strong, em) { color: var(--heading); }
+  .md .welcome .dim-line a:hover,
+  .md .welcome .dim-line a:hover :is(strong, em) { color: var(--accent); }
+  /* "&&": smaller too. */
+  .md .small-line { font-size: .85em; }
+  /* A line starting with "€" (see the preprocess hook): a caption for the
+     image above it - small, dim and centred, tucked up under the image. */
+  .md .img-caption {
+    display: block; text-align: center; font-size: .92em;
+    color: var(--muted);
+    margin: 0 0 1.2em;
+  }
+  .md img:has(+ br + .img-caption) { margin-bottom: .5em; }
+  .md br:has(+ .img-caption) { display: none; }
+  .md code {
+    background: var(--code-bg); padding: .15em .4em;
+    border-radius: var(--radius-s); font-size: .88em;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  .md pre {
+    background: var(--code-bg); border: 1px solid var(--border);
+    padding: 16px; border-radius: var(--radius);
+  }
+  .md pre code {
+    background: none; padding: 0;
+    white-space: pre-wrap; overflow-wrap: anywhere;
+  }
+  /* **bold** and "1." list markers inside a fence (markdown isn't parsed
+     there) use the code emphasis colour. */
+  .md pre .code-strong, .md pre .code-strong *,
+  .md pre .code-num { color: var(--orange); }
+  .md table { font-size: 1rem; line-height: 1.5; border-collapse: collapse; width: 100%; margin: 1.2em 0; }
+  .md th, .md td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
+  .md th { font-weight: 600; background: var(--bg-soft); }
+  .md table.comparison {
+    --rule: color-mix(in srgb, var(--border) 92%, var(--muted));
+    --cell-space: 18px;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: color-mix(in srgb, var(--bg) 75%, var(--panel));
+    color: var(--comparison-text);
+  }
+  .md .comparison :is(th, td) { border: 0; overflow-wrap: anywhere; }
+  .md .comparison.numbered thead th:first-child { width: 3.75rem; }
+  .md .comparison.numbered :is(th, td):first-child { text-align: center; }
+  .md .comparison.questions:not(.checklist) thead th:first-child { width: 31%; }
+  .md .comparison.phrasing col:first-child { width: 36%; }
+  @media (max-width: 600px) {
+    .md .comparison.phrasing col:first-child { width: 40%; }
+    .md .comparison.checklist colgroup { display: none; }
+    .md table.comparison.questions,
+    .md .comparison.questions :is(tbody, tr, td) { display: block; }
+    .md .comparison.questions thead {
+      position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+    }
+    .md .comparison.questions tbody tr td + td { border-top: 0; padding-top: 0; }
+  }
+  .md table.comparison.boundaries { table-layout: auto; }
+  .md .comparison.boundaries :is(th, td):first-child {
+    width: 25%;
+    white-space: nowrap;
+  }
+  .md .comparison thead th {
+    vertical-align: middle;
+    padding: 13px var(--cell-space);
+    text-wrap: balance;
+    color: var(--comparison-neutral);
+    background: color-mix(in srgb, currentColor 14%, var(--bg));
+  }
+  .md .comparison thead th + th {
+    color: var(--comparison-cool);
+    border-left: 1px solid var(--rule);
+  }
+  .md .comparison td {
+    vertical-align: top;
+    padding: 12px var(--cell-space);
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+  .md .comparison:not(.grouped) tbody tr + tr td { border-top: 1px solid var(--rule); }
+  .md .comparison.grouped td { padding-top: 0; }
+  .md .comparison.grouped tbody th {
+    background: transparent;
+    color: var(--accent);
+    font-size: .9em;
+    text-align: center;
+    padding: 12px 0 7px;
+  }
+  .md .comparison.grouped tbody th > strong {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: inherit;
+    font-weight: 600;
+  }
+  .md .comparison.grouped tbody th > strong::before,
+  .md .comparison.grouped tbody th > strong::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+  .md img {
+    max-width: 100%; border-radius: var(--radius-s);
+    box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.24);
+    display: block; margin: 1.2em auto; height: auto;
+  }
+  .md .graphite-image {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 2em auto;
+    padding: 14px 16px;
+    background: #30302f;
+    border: 1px solid #494845;
+    border-radius: 9px;
+    isolation: isolate;
+  }
+  .md .graphite-image img { margin: 0; box-shadow: none; }
+  .md .ivory-image {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 2em auto;
+    padding: 14px 16px;
+    background: #efe6d8;
+    border-radius: 8px;
+    isolation: isolate;
+  }
+  .md .ivory-image img {
+    margin: 0;
+    box-shadow: none;
+    mix-blend-mode: darken;
+  }
+  .md .brain-capacity img {
+    filter: url(#brain-capacity-lettering);
+    clip-path: inset(2px 0);
+  }
+  .md img[src$="topic-spiciness-peach.png"] {
+    background: #242424;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: none;
+  }
+  .md mark {
+    background: var(--highlight);
+    color: inherit; padding: .05em .15em; border-radius: 2px;
+  }
+  .md ul, .md ol { padding-left: 1.4em; }
+  .md li { margin: .3em 0; }
+  .md p:has(+ ul) { margin-bottom: .45em; }
+  .md ul { margin-top: .45em; }
+  .md ul > li { position: relative; }
+  .md ul > li::marker { color: transparent; }
+  .md ul > li::before {
+    content: "";
+    position: absolute;
+    box-sizing: border-box;
+    left: -.87em;
+    top: .5lh;
+    transform: translate(-50%, -50%);
+    width: .4em;
+    height: .4em;
+    border: 1.5px solid var(--accent);
+    border-radius: 50%;
+  }
+
+  /* Both reading surfaces share the same link, focus and secondary text colours. */
+  :root[data-theme] #search::placeholder { color: var(--muted); }
+  :root[data-theme] :is(a, summary):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  :root[data-theme] .md :is(.note-footer, .welcome-after) :is(p, li, strong, em, blockquote),
+  :root[data-theme] .welcome p:has(a[href$="combined.txt"]) { color: var(--muted); }
+  :root[data-theme] .md :is(.welcome, .note-footer, .dim-line) a:not(.tag),
+  :root[data-theme] .md :is(.welcome, .note-footer, .dim-line) a:not(.tag) :is(strong, em) {
+    color: var(--accent);
+  }
+  :root[data-theme] .md :is(.welcome, .note-footer, .dim-line) a:not(.tag):hover,
+  :root[data-theme] .md :is(.welcome, .note-footer, .dim-line) a:not(.tag):hover :is(strong, em) {
+    color: var(--accent-hover);
+  }
+  :root[data-theme] .md a:not(.tag) {
+    text-decoration-color: color-mix(in srgb, currentColor 60%, transparent);
+  }
+  :root[data-theme] .md a:not(.tag):hover { text-decoration-color: currentColor; }
+  :root[data-theme] .md mark { color: var(--heading); }
+
+  /* ---------- Tags (Obsidian-style pills) ---------- */
+  /* Each tag carries its own hue via the --th custom property (set in JS). */
+  .md a.tag,
+  .tag-list .tag {
+    --th: 215;
+    display: inline-flex; align-items: center; gap: .3em;
+    font-size: .8em; line-height: 1.2; font-weight: 500;
+    padding: .15em .65em; border-radius: 999px;
+    background: hsl(var(--th) 70% 60% / .16);
+    color: hsl(var(--th) 65% 72%);
+    text-decoration: none; border: none; cursor: pointer;
+    white-space: nowrap; vertical-align: baseline;
+    font-family: inherit;
+  }
+  .md a.tag:hover,
+  .tag-list .tag:hover { background: hsl(var(--th) 70% 60% / .3); }
+  .tag-list .tag.active { background: hsl(var(--th) 65% 55%); color: #fff; }
+  [data-theme="light"] .md a.tag,
+  [data-theme="light"] .tag-list .tag {
+    background: hsl(var(--th) 65% 50% / .14);
+    color: hsl(var(--th) 60% 38%);
+  }
+  [data-theme="light"] .md a.tag:hover,
+  [data-theme="light"] .tag-list .tag:hover { background: hsl(var(--th) 65% 50% / .26); }
+  /* Inline tags inside a note are grayscale (sidebar keeps per-tag colour),
+     with a little breathing room above/below the tag row. */
+  .md a.tag {
+    margin: .7em 0;
+    background: hsl(0 0% 55% / .16);
+    color: var(--muted);
+  }
+  .md a.tag:hover { background: hsl(0 0% 60% / .3); color: var(--text); }
+  [data-theme="light"] .md a.tag { background: hsl(0 0% 45% / .12); color: var(--muted); }
+  [data-theme="light"] .md a.tag:hover { background: hsl(0 0% 45% / .22); color: var(--text); }
+  .tag-count { opacity: .55; font-size: .85em; font-variant-numeric: tabular-nums; }
+
+  :root[data-theme] :is(.md a.tag, .tag-list .tag) {
+    background: var(--panel); color: var(--accent);
+  }
+  :root[data-theme] :is(.md a.tag:hover, .tag-list .tag:hover, .tag-list .tag.active) {
+    background: var(--nav-active); color: var(--nav-active-tx);
+  }
+  /* Override inline hues when monochrome mode is enabled. */
+  .mono .md .callout { --cl: var(--mono-h) !important; }
+  .mono .md a.tag,
+  .mono .tag-list .tag { --th: var(--mono-h) !important; }
+
+  /* Tags pane under the note list in the sidebar */
+  #tags { margin-top: 18px; padding-top: 14px; padding-bottom: 8px;
+          border-top: 1px solid var(--border); }
+  #tags .folder-title { cursor: default; }
+  .tag-list { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 10px 0; }
+
+  /* ---------- Mobile ---------- */
+  #menu-toggle {
+    display: none; position: fixed; top: 14px; left: 14px; z-index: 30;
+    background: var(--panel); color: var(--text); border: 1px solid var(--border);
+    border-radius: 9px; padding: 8px 12px; font-size: 1rem; cursor: pointer;
+  }
+  #backdrop { display: none; }
+
+  /* Dark / light toggle, top right. Shows the scheme you would switch to. */
+  #scheme-toggle {
+    position: fixed; top: 14px; right: 14px; z-index: 30;
+    display: flex; align-items: center; justify-content: center;
+    width: 34px; height: 34px; padding: 0; cursor: pointer;
+    background: var(--panel); color: var(--nav-heading);
+    border: 1px solid var(--border); border-radius: 9px;
+    transition: color .12s, border-color .12s;
+  }
+  #scheme-toggle:hover { color: var(--text); border-color: var(--nav-heading); }
+  #scheme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  #scheme-toggle svg { width: 17px; height: 17px; }
+  #scheme-toggle .icon-sun { display: none; }
+  :root[data-theme="dark"] #scheme-toggle .icon-sun { display: block; }
+  :root[data-theme="dark"] #scheme-toggle .icon-moon { display: none; }
+  @media (max-width: 820px) {
+    #menu-toggle { display: block; }
+    #sidebar {
+      position: fixed; z-index: 25; left: 0; top: 0;
+      transform: translateX(-100%); transition: transform .22s ease;
+      box-shadow: 0 0 40px rgba(0,0,0,.5);
+    }
+    body.nav-open #sidebar { transform: translateX(0); }
+    body.nav-open #backdrop {
+      display: block; position: fixed; inset: 0; z-index: 20;
+      background: rgba(0,0,0,.5);
+    }
+    main { margin-left: 0; padding: 70px 22px 40vh; }
+    body.is-welcome main { padding-top: 84px; }
+    nav a, .side-link { min-height: 44px; padding-block: 12px; }
+    .md .page-title { font-size: 1.75rem; }
+    .md h1:not(.page-title) { font-size: 1.4375rem; margin-top: 2.25rem; }
+    .md h2 { font-size: 1.1875rem; margin-top: 1.875rem; }
+    .md table { font-size: .9375rem; }
+    .md table.comparison { --cell-space: .625rem; }
+  }
+
+
+  /* ---------- Theme control panel (hidden; toggle with "<") ---------- */
+  #theme-panel {
+    position: fixed; top: 0; right: 0; z-index: 40;
+    width: min(310px, 90vw); height: 100vh; height: 100dvh; overflow-y: auto;
+    background: var(--sidebar); border-left: 1px solid var(--border);
+    transform: translateX(101%); transition: transform .2s ease;
+    font-size: .85rem; color: var(--text);
+  }
+  body.theme-open #theme-panel { transform: translateX(0); box-shadow: -10px 0 34px rgba(0, 0, 0, .38); }
+  .tp-head {
+    position: sticky; top: 0; z-index: 1;
+    background: var(--sidebar); border-bottom: 1px solid var(--border);
+    padding: 16px 16px 12px;
+  }
+  .tp-title {
+    display: flex; align-items: baseline; gap: 8px;
+    font-size: .95rem; font-weight: 700;
+  }
+  .tp-mode {
+    font-size: .68rem; font-weight: 700; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--nav-heading);
+  }
+  .tp-close {
+    margin-left: auto; background: none; border: none; cursor: pointer;
+    color: var(--nav-heading); font-size: 1.1rem; line-height: 1; padding: 0 2px;
+  }
+  .tp-close:hover { color: var(--text); }
+  .tp-actions { display: flex; gap: 6px; margin-top: 12px; }
+  .tp-btn {
+    flex: 1; padding: 6px 8px; cursor: pointer;
+    background: var(--panel); color: var(--text);
+    border: 1px solid var(--border); border-radius: var(--radius-s);
+    font: inherit; font-size: .78rem;
+    transition: background .12s, border-color .12s, color .12s;
+  }
+  .tp-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .tp-btn.primary { background: var(--nav-active); color: var(--nav-active-tx); }
+  .tp-btn.primary:hover { border-color: var(--accent); color: var(--nav-active-tx); }
+  .tp-btn.primary[data-dirty="0"] { opacity: .55; }
+  .tp-body { padding: 4px 16px 28px; }
+  .tp-group {
+    font-size: .68rem; text-transform: uppercase; letter-spacing: .08em;
+    font-weight: 700; color: var(--nav-heading);
+    margin: 16px 0 4px;
+  }
+  .tp-row { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
+  .tp-row .tp-label {
+    flex: 1; min-width: 0; color: var(--nav);
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  /* Alpha checkerboard, behind any colour that can be translucent. */
+  .tp-checker {
+    background-image:
+      linear-gradient(45deg, var(--border) 25%, transparent 25%, transparent 75%, var(--border) 75%),
+      linear-gradient(45deg, var(--border) 25%, transparent 25%, transparent 75%, var(--border) 75%);
+    background-size: 8px 8px;
+    background-position: 0 0, 4px 4px;
+  }
+  .tp-swatch {
+    position: relative; flex: 0 0 auto; width: 28px; height: 22px;
+    padding: 0; cursor: pointer; overflow: hidden;
+    border: 1px solid var(--border); border-radius: var(--radius-s);
+  }
+  .tp-swatch > span { position: absolute; inset: 0; }
+  .tp-swatch:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  /* Firefox-devtools-style picker: saturation/value square + hue + alpha. */
+  .tp-picker { padding: 10px 0 6px; }
+  .tp-picker[hidden] { display: none; }
+  .tp-sv {
+    position: relative; height: 130px; border-radius: var(--radius-s);
+    cursor: crosshair; touch-action: none;
+  }
+  .tp-track {
+    position: relative; height: 12px; margin-top: 10px;
+    border-radius: 999px; cursor: pointer; touch-action: none; overflow: hidden;
+  }
+  .tp-hue {
+    background: linear-gradient(to right, #f00 0%, #ff0 17%, #0f0 33%,
+                                          #0ff 50%, #00f 67%, #f0f 83%, #f00 100%);
+  }
+  .tp-alpha-fill { position: absolute; inset: 0; }
+  .tp-sv:focus-visible, .tp-track:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tp-dot {
+    position: absolute; width: 12px; height: 12px; border-radius: 50%;
+    border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .5);
+    transform: translate(-50%, -50%); pointer-events: none;
+  }
+  .tp-track .tp-dot { top: 50%; }
+  .tp-row input[type="text"] {
+    flex: 0 0 auto; width: 94px; padding: 4px 6px;
+    background: var(--panel); color: var(--text);
+    border: 1px solid var(--border); border-radius: var(--radius-s);
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .74rem; outline: none;
+  }
+  .tp-row input[type="text"]:focus { border-color: var(--accent); }
+  .tp-note { margin-top: 18px; color: var(--faint); font-size: .74rem; line-height: 1.5; }
+
+  /* ---------- Monochrome: one hue for the whole page ---------- */
+  .tp-toggle {
+    display: flex; align-items: center; gap: 8px; padding: 4px 0;
+    cursor: pointer; user-select: none; color: var(--nav);
+    transition: color .12s;
+  }
+  .tp-toggle:hover { color: var(--text); }
+  .tp-deg {
+    margin-left: auto; font-variant-numeric: tabular-nums;
+    font-size: .74rem; color: var(--faint);
+  }
+  .tp-mono .tp-track { margin-top: 8px; transition: opacity .14s; }
+  .tp-mono[data-on="0"] .tp-track { opacity: .4; }
+  .tp-mono .tp-note { margin-top: 8px; }
+</style><style id="field-notes">
+  /* Shared Field Notes typography and spacing. */
+  :root { --story-bg: #312b28; --story-border: #695143; }
+  :root[data-theme="light"] { --story-bg: #f7ede4; --story-border: #cfb49f; }
+  :where(:root) {
+    & .md .page-title { font-size: clamp(1.85rem, 3.3vw, 2.4rem); }
+    & .md blockquote .quote-credit { font-family: Inter, sans-serif; }
+    & .md blockquote.story {
+      position: relative;
+      font-size: 1rem;
+      font-style: normal;
+      background: var(--story-bg);
+      border: 1px solid var(--story-border);
+      border-radius: 10px;
+      margin-top: 2.4em;
+      padding: 26px 23px 20px;
+    }
+    & .md blockquote.story::before {
+      content: "personal note";
+      position: absolute;
+      top: -16px;
+      left: 15px;
+      background: linear-gradient(var(--bg) 50%, var(--story-bg) 50%);
+      padding: 0 10px;
+      font: normal 400 1.3125rem/1.45 Kalam, cursive;
+      color: var(--quote);
+    }
+    & .md .welcome blockquote:first-child {
+      font: italic 400 22px/1.5 Kalam, cursive; color: var(--quote); border: 0; padding: 0;
+    }
+    & .md .welcome blockquote:first-child :is(p, em) { color: inherit; }
+    & .md .callout { font: 16px/1.58 Inter, sans-serif; }
+    & .md .callout-title { font-size: 18px; }
+    & .md .welcome .callout { border-radius: 16px; padding: 20px; }
+    & .md .welcome .callout-body p+p {
+      margin: 1em 0 0; padding-top: 12px; border-top: 1px solid var(--border);
+    }
+    & .md a:hover { text-decoration-thickness: 2px; }
+  }
+</style><style>
+main{padding-top:66px;padding-bottom:50px}
+#content h1{margin:0 0 12px}
+#content table{font-size:.94rem;border-collapse:separate;border-spacing:0;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+#content :is(th,td){border:0;padding:9px 16px}
+#content td{border-top:1px solid var(--border)}
+#content .diff td{background:color-mix(in srgb,var(--wip-on) 10%,var(--bg));color:var(--wip-on)}
+#content .diff td:first-child{box-shadow:inset 3px 0 var(--wip-on)}
+#content .diff td+td{font-weight:600}
+#content details{border:1px solid var(--border);border-radius:12px;padding:0 20px 14px;margin:24px 0}
+#content summary{font:600 1.15rem var(--font-heading);color:var(--heading);cursor:pointer;padding:15px 0 0;list-style:none}
+summary:after{content:'⌄';float:right;color:var(--wip-on)}
+details[open] summary:after{transform:rotate(180deg)}
+#content details p{font-size:.94rem;margin:7px 0 16px;color:var(--muted)}
+.row{display:grid;grid-template-columns:46% 54%;align-items:center;font-size:.93rem;min-height:39px}
+.scale{display:flex;justify-content:space-between;align-items:center;position:relative}
+.scale:before{content:'';position:absolute;left:15px;right:15px;height:1px;background:var(--border)}
+.scale label{position:relative;display:grid;place-items:center;width:30px;height:36px;cursor:pointer}
+.scale input{appearance:none;cursor:pointer;width:13px;height:13px;border-radius:100%;border:1.5px solid var(--control-border);background:var(--bg);margin:0}
+.scale input:checked{background:var(--wip-on);border-color:var(--wip-on);box-shadow:0 0 0 4px color-mix(in srgb,var(--wip-on) 16%,transparent)}
+.scale label:hover input{border-color:var(--wip-on)}
+.axis{display:flex;justify-content:space-between;font-size:.84rem;color:var(--muted)}
+.axis span{width:32%;text-align:center}
+.axis span:first-child{text-align:left}.axis span:last-child{text-align:right}
+#chart{position:relative}#chart svg{position:absolute;inset:0;pointer-events:none}
+#clear{border:none;background:none;color:var(--wip-on);cursor:pointer;font:inherit;font-size:.86rem}
+.end{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:var(--muted);border-top:1px solid var(--border);margin-top:12px;padding-top:12px}
+@media(max-width:650px){#content :is(th,td){padding:7px;font-size:.8rem}.row{font-size:.8rem;min-height:48px}#content details{padding-inline:10px}.axis{font-size:.73rem}}
+</style>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- Lighten only the two text bands in the original 858 × 808 meme. -->
+      <filter id="brain-capacity-lettering" primitiveUnits="objectBoundingBox" color-interpolation-filters="sRGB">
+        <feFlood x="0" y="0.01" width="1" height="0.21" flood-color="white" flood-opacity=".12" result="topText"/>
+        <feFlood x="0" y="0.57" width="1" height=".105" flood-color="white" flood-opacity=".12" result="bottomText"/>
+        <feMerge>
+          <feMergeNode in="SourceGraphic"/>
+          <feMergeNode in="topText"/>
+          <feMergeNode in="bottomText"/>
+        </feMerge>
+      </filter>
+    </defs>
+  </svg>
+  <button id="menu-toggle" aria-label="Toggle menu">☰</button>
+  <button id="scheme-toggle" type="button" aria-label="Switch colour scheme">
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+    </svg>
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+    </svg>
+  </button>
+  <div id="backdrop"></div>
+
+  <aside id="sidebar">
+    <a class="brand" href="../"><img class="brand-icon" src="../icon.png" alt="" /><span id="brand-title">learnings.team</span></a>
+    <!-- Hidden for now: <a class="side-link" id="network-link" href="#network">network of topics</a> -->
+    <div id="sidebar-scroll">
+      <nav id="nav"><div class="folder"><a class="" href="../#why-this-exists">why this exists</a></div><div class="folder"><div class="folder-title">learning & creativity</div><a class="" href="../#how-to-come-up-with-big-ideas">how to come up with big ideas</a><a class="" href="../#a-learning-mindset">a learning mindset</a><a class="" href="../#how-to-fail">how to fail</a><a class="" href="../#challenging-our-thinking">challenging our thinking</a></div><div class="folder"><div class="folder-title">psychological safety</div><a class="" href="../#feeling-safe-and-trusted">feeling safe and trusted</a><a class="" href="../#building-psychological-safety">building psychological safety</a><a class="" href="../#lowering-the-bar-for-participation">lowering the bar for participation</a><a class="" href="../#courage-is-contagious">courage is contagious</a></div><div class="folder"><div class="folder-title">feedback</div><a class="" href="../#clear-is-kind">clear is kind</a><a class="" href="../#feedback-without-ownership">feedback without ownership</a><a class="" href="../#feedback-checklists">feedback checklists</a></div><div class="folder"><div class="folder-title">designing ways of working</div><a class="" href="../#developer-user-experience">developer user experience</a><a class="active" href="../#helping-others-solve-problems">helping others solve problems</a><a class="" href="../#understanding-the-problem">understanding the problem</a><a class="" href="../#emergent-facilitation">emergent facilitation</a><a class="" href="../#start-with-the-users">start with the users</a></div><div class="folder"><div class="folder-title">breaking down silos</div><a class="" href="../#designing-for-information-flow">designing for information flow</a><a class="" href="../#rigid-teams-vs-teaming">rigid teams vs teaming</a><a class="" href="../#cross-team-connectors">cross team connectors</a><a class="" href="../#the-hidden-cost-of-complexity">the hidden cost of complexity</a></div><div class="folder"><div class="folder-title">leadership & decision-making</div><a class="" href="../#leadership-without-authority">leadership without authority</a><a class="" href="../#helping-others-grow">helping others grow</a><a class="" href="../#distributed-decision-making">distributed decision-making</a><a class="" href="../#logging-decisions">logging decisions</a></div><div class="folder"><div class="folder-title">understanding behavior</div><a class="" href="../#people-are-doing-the-best-they-can-with-what-they-have">people are doing the best they can with what they have</a><a class="" href="../#motivation">motivation</a><a class="" href="../#conflict-avoidance">conflict avoidance</a></div><div class="folder"><div class="folder-title">conversations & facilitation</div></div><div class="folder"><div class="folder-title">resources</div><a class="" href="../#links-resource">links & resource</a></div></nav>
+      <div id="tags"></div>
+    </div>
+    <div id="sidebar-foot">
+      <input id="search" type="search" placeholder="Search notes…" autocomplete="off" hidden />
+      <label class="wip-toggle" hidden>
+        <input id="wip-check" type="checkbox" autocomplete="off" />
+        <span class="wip-switch" aria-hidden="true"></span>
+        <span>Show WIP notes</span>
+      </label>
+    </div>
+  </aside>
+
+  <main>
+    <article id="content" class="md">
+<h1>who's doing the thinking?</h1>
+<p>Suppose we asked the technical artist and the tools team separately who they thought was responsible for each part of the work.</p>
+<table><thead><tr><th>Responsibility</th><th>Technical artist’s view</th><th>Tools team’s view</th></tr></thead><tbody></tbody></table>
+<p>Both thought the other would make the changes. What would each of them have been waiting for?</p>
+<details open><summary>Try it yourself</summary>
+<p>Pick a project. Mark who takes responsibility at each step, then compare your answers with someone you’re working with.</p>
+<div class="row"><div></div><div class="axis"><span>Us</span><span>Shared</span><span>Them</span></div></div>
+<div id="chart"><svg aria-hidden="true"><polyline fill="none" stroke="var(--wip-on)" stroke-width="2" opacity=".66"/></svg></div>
+<div class="end"><span>Where do your expectations differ?</span><button id="clear">Clear answers</button></div></details>
+</article></main>
+<script>
+const tasks=['Defining the problem','Investigating the problem','Interpreting findings','Deciding what to change','Making the changes','Checking the outcome']
+const names=['Shared','Technical artist','Tools team','Unclear'], chart=document.querySelector('#chart')
+tasks.forEach((task,i)=>{
+const a=[0,1,0,2,2,3][i],b=[0,1,1,0,1,3][i]
+document.querySelector('tbody').insertAdjacentHTML('beforeend','<tr class="'+(a===b?'':'diff')+'"><td>'+task+'</td><td>'+names[a]+'</td><td>'+names[b]+'</td></tr>')
+chart.insertAdjacentHTML('beforeend','<div class="row" role="group" aria-label="'+task+'"><span>'+task+'</span><div class="scale">'+['Us','Mostly us','Shared','Mostly them','Them'].map((v,j)=>'<label title="'+v+'"><input type="radio" name="r'+i+'" aria-label="'+v+'" '+([2,0,1,4,3,2][i]===j?'checked':'')+'></label>').join('')+'</div></div>')
+})
+function draw(){
+const r=chart.getBoundingClientRect(),svg=chart.querySelector('svg')
+svg.setAttribute('width',r.width);svg.setAttribute('height',r.height)
+svg.firstChild.setAttribute('points',[...chart.querySelectorAll(':checked')].map(e=>{let b=e.getBoundingClientRect();return [b.x+b.width/2-r.x,b.y+b.height/2-r.y].join(',')}).join(' '))
+}
+new ResizeObserver(draw).observe(chart);chart.onchange=draw;draw()
+document.querySelector('#clear').onclick=()=>{chart.querySelectorAll('input').forEach(e=>e.checked=false);draw()}
+document.querySelector('#menu-toggle').onclick=()=>document.body.classList.toggle('nav-open')
+document.querySelector('#sidebar-scroll .active')?.scrollIntoView({block:'nearest'})
+document.querySelector('#scheme-toggle').onclick=()=>{const d=document.documentElement.dataset;d.theme=d.theme==='dark'?'light':'dark'}
+document.querySelector('#backdrop').onclick=()=>document.body.classList.remove('nav-open')
+</script></body></html>

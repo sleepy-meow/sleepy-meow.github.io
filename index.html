@@ -428,7 +428,7 @@
     line-height: 1.3; text-wrap: balance; overflow-wrap: anywhere;
     font-weight: 600; color: var(--heading); margin: 1.75rem 0 .625rem;
   }
-  .md h1 { font-size: 1.625rem; margin: 3rem 0 1rem; }
+  .md h1 { font-size: 1.75rem; margin: 4rem 0 .75rem; }
   .md h2 { font-size: 1.3125rem; margin: 2.25rem 0 .75rem; }
   .md h3 { font-size: 1.125rem; }
   .md h4 { font-size: 1.0625rem; }
@@ -442,8 +442,9 @@
   .md > :first-child { margin-top: 0; }
   /* Let the heading set the gap, even when the next block has a top margin. */
   .md :is(h1,h2,h3,h4,h5,h6) + * { margin-top: 0; }
-  /* Lowercase the opening letter while retaining acronyms such as UX and AI. */
-  .md :is(h1,h2,h3,h4,h5,h6):not(.starts-with-acronym)::first-letter {
+  .md h1:not(.page-title)::first-letter { text-transform: uppercase; }
+  /* Keep page titles and smaller headings lowercase except for acronyms. */
+  .md :is(.page-title,h2,h3,h4,h5,h6):not(.starts-with-acronym)::first-letter {
     text-transform: lowercase;
   }
   .md p, .md li { color: var(--text); }
@@ -590,6 +591,71 @@
     border-color: color-mix(in srgb, var(--tone) 65%, var(--bg));
   }
   /* Editorial reminders follow the same switch as draft pages. */
+  ::highlight(review-old) { background-color: rgb(231 111 101 / 26%); }
+  ::highlight(review-new) { background-color: rgb(255 214 48 / 28%); }
+  :root[data-theme="light"] ::highlight(review-new) { background-color: rgb(255 221 52 / 48%); }
+  #compare-open, #compare button, #compare select {
+    background: var(--panel); color: var(--heading); font: inherit; font-size: .9rem;
+    border: 1px solid var(--border); border-radius: 7px; padding: 7px 11px; cursor: pointer;
+  }
+  #compare-open { margin: 0 0 12px 10px; }
+  #compare-open:hover, #compare :is(button,select):hover { border-color: var(--wip-on); }
+  body:has(#compare[open]) { overflow: hidden; }
+  #compare {
+    width: 100%; height: 100dvh; max-width: none; max-height: none;
+    background: var(--bg); color: var(--text); margin: 0; padding: 0; border: 0;
+  }
+  #compare[open] { display: flex; flex-direction: column; }
+  #compare header {
+    display: flex; align-items: center; gap: 8px; padding: 12px 3vw;
+    background: var(--sidebar); border-bottom: 1px solid var(--border);
+  }
+  #compare select { min-width: 0; margin-right: auto; }
+  #compare-count { color: var(--muted); font-size: .84rem; white-space: nowrap; }
+  #compare-scroll { overflow: auto; scrollbar-gutter: stable; overscroll-behavior: contain; }
+  .compare-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 90rem; margin: auto; }
+  .compare-pair > * { padding: 0 clamp(12px, 2.8vw, 40px); min-width: 0; overflow-wrap: anywhere; }
+  .compare-pair > :last-child { border-left: 1px solid var(--border); }
+  .compare-head {
+    position: sticky; top: 0; z-index: 1; background: var(--bg); font-size: .87rem;
+    font-weight: 600; border-bottom: 1px solid var(--border); color: var(--heading);
+  }
+  .compare-head > div { padding-block: 12px; }
+  .compare-head > div::before {
+    content: ''; display: inline-block; width: .72em; height: .72em; margin-right: .55em;
+    background: #e8877b; border-radius: 2px;
+  }
+  .compare-head > div + div::before { background: #e7bd30; }
+  #compare-head-id { color: var(--muted); font-weight: 400; margin-left: .4em; }
+  #compare-rows { padding-bottom: 36vh; }
+  #compare-rows .md { line-height: 1.6; display: flow-root; overflow-x: auto; }
+  #compare-rows .md > :first-child { margin-top: 1em; }
+  #compare-rows .md > :last-child { margin-bottom: 0; }
+  #compare-rows .md:empty { background: color-mix(in srgb, var(--muted) 4%, transparent); }
+  #compare-rows .md > :is(h1,h2,h3,h4,h5,h6):first-child { margin-top: 1.6rem; }
+  #compare-rows .md > .new-note { color: var(--muted); }
+  @media (max-width: 760px) {
+    #compare header { flex-wrap: wrap; }
+    #compare select { max-width: 100%; flex: 1 1 11rem; }
+    #compare .md, #compare .md table { font-size: .88rem; }
+    #compare .md h1 { font-size: 1.15rem; }
+    #compare .md table { --cell-space: 7px; }
+    #compare .md table.roles, #compare .roles :is(tbody, tr, td) { display: block; }
+    #compare .roles thead { display: none; }
+    #compare .roles td:first-child { font-weight: 600; color: var(--comparison-cool); padding-bottom: 4px; }
+    #compare .roles tbody tr td + td { border-top: 0; padding-top: 0; }
+    #compare .decision-template dl { grid-template-columns: 1fr; }
+    #compare .decision-template dd { border: 0; }
+  }
+  @media (max-width: 500px) {
+    #compare select { flex-basis: 100%; }
+    #compare-count { margin-right: auto; }
+    #compare-head-id { display: none; }
+    #compare .compare-pair > * { padding-inline: 8px; }
+  }
+  ::highlight(git-additions) { background-color: rgb(255 214 48 / 28%); }
+  :root[data-theme="light"] ::highlight(git-additions) { background-color: rgb(255 221 52 / 48%); }
+  body.show-wip #nav a.has-changes { box-shadow: inset 3px 0 #e7bd30; }
   body:not(.show-wip) .md .wip-todo { display: none; }
   :root[data-theme] .md .callout.wip-todo {
     background: color-mix(in srgb, var(--wip-on) 12%, var(--bg));
@@ -748,9 +814,49 @@
      there) use the code emphasis colour. */
   .md pre .code-strong, .md pre .code-strong *,
   .md pre .code-num { color: var(--orange); }
+  /* Decision log template */
+  .md .decision-template {
+    margin: 1.5em 0; border: 1px solid var(--border); border-radius: var(--radius);
+    overflow: hidden; background: color-mix(in srgb, var(--panel) 30%, var(--bg));
+    font-size: 1rem; line-height: 1.5;
+  }
+  .decision-template .decision-title, .decision-template dl {
+    display: grid; grid-template-columns: 31% 1fr; margin: 0; padding: 0 18px;
+  }
+  .decision-template .decision-title {
+    background: color-mix(in srgb, var(--success) 10%, var(--bg));
+    padding-block: 14px; align-items: baseline;
+  }
+  .md .decision-template .decision-title strong { color: var(--success); }
+  .md .decision-template .decision-title em { color: var(--muted); font-weight: 400; }
+  .decision-template :is(dt, dd) { margin: 0; padding: 11px 0; }
+  .decision-template dt { padding-right: 14px; font-weight: 600; color: var(--heading); }
+  .decision-template :is(dt, dd):nth-child(n+3) { border-top: 1px solid var(--border); }
+  .decision-template summary {
+    padding: 12px 18px; cursor: pointer; font-weight: 600;
+    color: var(--wip-on); background: color-mix(in srgb, var(--wip-on) 9%, var(--bg));
+  }
+  .decision-template summary:hover { background: color-mix(in srgb, var(--wip-on) 15%, var(--bg)); }
+  .decision-template summary:focus-visible { outline-offset: -3px; }
+  @media (max-width: 560px) {
+    .decision-template .decision-title, .decision-template dl { grid-template-columns: 1fr; }
+    .decision-template dt { padding-bottom: 2px; }
+    .decision-template dl dd:nth-child(n) { padding-top: 0; border: 0; }
+  }
   .md table { font-size: 1rem; line-height: 1.5; border-collapse: collapse; width: 100%; margin: 1.2em 0; }
   .md th, .md td { border: 1px solid var(--border); padding: 8px 12px; text-align: left; }
   .md th { font-weight: 600; background: var(--bg-soft); }
+  #h-who-s-doing-the-thinking { scroll-margin-top: 64px; }
+  .md table.responsibility { font-size:.94rem; border-collapse:separate; border-spacing:0; border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+  .md .responsibility :is(th,td) { border:0; padding:9px 16px; }
+  .md .responsibility td { border-top:1px solid var(--border); }
+  .md .responsibility .diff td { background:color-mix(in srgb,var(--wip-on) 10%,var(--bg)); color:var(--wip-on); }
+  .md .responsibility .diff td:first-child { box-shadow:inset 3px 0 var(--wip-on); }
+  .md .responsibility .diff td+td { font-weight:600; }
+
+  @media (max-width: 650px) {
+    .md .responsibility :is(th,td) { padding: 7px; font-size: .8rem; overflow-wrap: anywhere; }
+  }
   .md table.comparison {
     --rule: color-mix(in srgb, var(--border) 92%, var(--muted));
     --cell-space: 18px;
@@ -768,6 +874,18 @@
   .md .comparison.numbered :is(th, td):first-child { text-align: center; }
   .md .comparison.questions:not(.checklist) thead th:first-child { width: 31%; }
   .md .comparison.phrasing col:first-child { width: 36%; }
+  .md .comparison.roles thead th:first-child { width: 28%; }
+  .md .comparison.roles td:first-child { vertical-align: middle; }
+  @media (max-width: 700px) {
+    .md table.comparison.roles { --cell-space: 12px; }
+    .md .comparison.roles thead th:first-child { width: 32%; }
+  }
+  @media (max-width: 510px) {
+    .md table.comparison.roles, .md .comparison.roles :is(tbody, tr, td) { display: block; }
+    .md .comparison.roles thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+    .md .comparison.roles td:first-child { font-weight: 600; color: var(--comparison-cool); padding-bottom: 4px; }
+    .md .comparison.roles tbody tr td + td { border-top: 0; padding-top: 0; }
+  }
   @media (max-width: 600px) {
     .md .comparison.phrasing col:first-child { width: 40%; }
     .md .comparison.checklist colgroup { display: none; }
@@ -1002,7 +1120,7 @@
     body.is-welcome main { padding-top: 84px; }
     nav a, .side-link { min-height: 44px; padding-block: 12px; }
     .md .page-title { font-size: 1.75rem; }
-    .md h1:not(.page-title) { font-size: 1.4375rem; margin-top: 2.25rem; }
+    .md h1:not(.page-title) { font-size: 1.5rem; margin-top: 3rem; }
     .md h2 { font-size: 1.1875rem; margin-top: 1.875rem; }
     .md table { font-size: .9375rem; }
     .md table.comparison { --cell-space: .625rem; }
@@ -1844,6 +1962,7 @@
     </div>
     <div id="sidebar-foot">
       <input id="search" type="search" placeholder="Search notes…" autocomplete="off" hidden />
+      <button id="compare-open" type="button" aria-haspopup="dialog" hidden>Compare versions</button>
       <label class="wip-toggle" hidden>
         <input id="wip-check" type="checkbox" autocomplete="off" />
         <span class="wip-switch" aria-hidden="true"></span>
@@ -1852,6 +1971,21 @@
     </div>
   </aside>
 
+  <dialog id="compare" aria-label="Compare versions">
+    <header>
+      <select id="compare-page" aria-label="Changed page"></select>
+      <span id="compare-count" aria-live="polite"></span>
+      <button id="compare-prev" aria-label="Previous change" title="Previous change">↑</button>
+      <button id="compare-next" aria-label="Next change" title="Next change">↓</button>
+      <button id="compare-close">Close</button>
+    </header>
+    <div id="compare-scroll" tabindex="0">
+      <div class="compare-pair compare-head">
+        <div>Last commit <span id="compare-head-id"></span></div><div>Current draft</div>
+      </div>
+      <div id="compare-rows"></div>
+    </div>
+  </dialog>
   <main>
     <article id="content" class="md">
       <div class="welcome">
@@ -2310,6 +2444,200 @@ function scrollToHeading(anchor) {
 
 let currentPath = null;
 
+// Local review uses the same rendered Markdown as the article. Compare visible
+// passages so a previously commented-out section counts as new text.
+let reviewPages = {};
+function reviewPassages(root) {
+  const groups = new Map();
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const node = walker.currentNode;
+    const parent = node.parentElement;
+    if (!parent || !node.data.trim() || parent.closest('svg, .wip-banner')) continue;
+    const block = parent.closest('p, li, h1, h2, h3, h4, h5, h6, th, td, dt, dd, summary, pre, .callout-title') || parent;
+    if (!groups.has(block)) groups.set(block, []);
+    groups.get(block).push(node);
+  }
+  return groups;
+}
+
+function highlightReview(root, path) {
+  if (!CSS.highlights) return;
+  CSS.highlights.delete('git-additions');
+  if (!showWip || !Object.hasOwn(reviewPages, path)) return;
+  const old = comparisonArticle(reviewPages[path] ?? '');
+  CSS.highlights.set('git-additions', changedText(reviewPassages(root), reviewPassages(old)));
+}
+
+function changedText(passages, other) {
+  const known = new Map();
+  const key = block => block.textContent.replace(/\s+/g, ' ').trim();
+  for (const block of other.keys()) {
+    const text = key(block);
+    known.set(text, (known.get(text) || 0) + 1);
+  }
+  // Native highlight ranges leave the Markdown, links and selection intact.
+  const changes = new Highlight();
+  for (const [block, nodes] of passages) {
+    if (other.size && block.classList.contains('page-title')) continue;
+    const text = key(block);
+    if (known.get(text)) {
+      known.set(text, known.get(text) - 1);
+      continue;
+    }
+    for (const node of nodes) {
+      const range = new Range();
+      range.selectNodeContents(node);
+      changes.add(range);
+    }
+  }
+  return changes;
+}
+
+async function refreshReview() {
+  if (wipToggle.hidden) return;
+  if (showWip) {
+    try {
+      const res = await fetch('.wip-review.json', { cache: 'no-store' });
+      const baseline = res.ok ? await res.json() : {};
+      reviewPages = baseline.previous || {};
+      compareHead = baseline.head || '';
+    } catch { reviewPages = {}; }
+  }
+  for (const link of nav.querySelectorAll('a[data-path]')) {
+    link.classList.toggle('has-changes', Object.hasOwn(reviewPages, link.dataset.path));
+  }
+  openCompare.hidden = !showWip || !nav.querySelector('a.has-changes');
+  highlightReview(content, currentPath);
+}
+
+// Render both revisions with the site's usual Markdown and callout styling.
+function comparisonArticle(markdown) {
+  const article = document.createElement('article');
+  article.innerHTML = DOMPurify.sanitize(marked.parse(markdown));
+  article.querySelectorAll('[id]').forEach(el => el.removeAttribute('id'));
+  formatResources(article);
+  formatComparisons(article);
+  article.querySelectorAll('pre code').forEach(styleCodeText);
+  wrapFooter(article);
+  markStories(article);
+  formatQuoteCredits(article);
+  article.querySelectorAll('a[href^="http"]').forEach(a => {
+    a.target = '_blank'; a.rel = 'noopener noreferrer';
+  });
+  return article;
+}
+
+const compare = document.getElementById('compare');
+const openCompare = document.getElementById('compare-open');
+const comparePage = document.getElementById('compare-page');
+const compareRows = document.getElementById('compare-rows');
+const compareScroll = document.getElementById('compare-scroll');
+let compareHead = '', changeIndex = 0, changeRows = [];
+
+// Shared passages anchor the columns. Keep consecutive edits together so a
+// new section lines up with its replacement even if their lengths differ.
+function pairPassages(before, after) {
+  const left = Array.from(before.children), right = Array.from(after.children);
+  const key = el => el.tagName.replace(/^H[1-6]$/, 'H') + ':' + el.textContent.trim().replace(/\s+/g, ' ');
+  const keys = left.map(key);
+  let i = 0, j = 0;
+  function pair(endLeft, endRight, changed) {
+    if (i === endLeft && j === endRight) return;
+    const row = document.createElement('div');
+    row.className = 'compare-pair';
+    for (const blocks of [left.slice(i, endLeft), right.slice(j, endRight)]) {
+      const col = document.createElement('div');
+      col.className = 'md';
+      col.append(...blocks);
+      row.append(col);
+    }
+    compareRows.append(row);
+    if (changed) changeRows.push(row);
+    i = endLeft; j = endRight;
+  }
+  right.forEach((block, index) => {
+    const match = keys.indexOf(key(block), i);
+    if (match < 0) return;
+    pair(match, index, true);
+    pair(match + 1, index + 1, false);
+  });
+  pair(left.length, right.length, true);
+}
+
+function jumpChange(delta) {
+  if (!changeRows.length) return;
+  changeIndex = (changeIndex + delta + changeRows.length) % changeRows.length;
+  document.getElementById('compare-count').textContent = (changeIndex + 1) + ' / ' + changeRows.length;
+  const row = changeRows[changeIndex];
+  compareScroll.scrollTop = row.offsetTop - compareRows.offsetTop - 84;
+}
+
+async function showComparison() {
+  const path = comparePage.value;
+  compareRows.replaceChildren();
+  changeRows = [];
+  changeIndex = 0;
+  document.getElementById('compare-count').textContent = '';
+  document.getElementById('compare-head-id').textContent = compareHead.slice(0, 7);
+  try {
+    const res = await fetch(encodeURI(path), { cache: 'no-store' });
+    if (!res.ok) throw new Error(res.status);
+    const raw = await res.text();
+    if (!compare.open || comparePage.value !== path) return;
+    const old = comparisonArticle(reviewPages[path] ?? '');
+    const draft = comparisonArticle(stripComments(raw));
+    const previousText = reviewPassages(old), currentText = reviewPassages(draft);
+    if (reviewPages[path] === null) {
+      old.innerHTML = '<p class="new-note">New page. There was no version in the last commit.</p>';
+    }
+    pairPassages(old, draft);
+    // Construct ranges after moving blocks into the two-column layout.
+    if (CSS.highlights) {
+      CSS.highlights.set('review-old', changedText(previousText, currentText));
+      CSS.highlights.set('review-new', changedText(currentText, previousText));
+    }
+    compareScroll.scrollTop = 0;
+    jumpChange(0);
+    if (!changeRows.length) document.getElementById('compare-count').textContent = 'No text changes';
+  } catch {
+    compareRows.textContent = 'Could not load this comparison.';
+  }
+}
+
+openCompare.onclick = () => {
+  comparePage.replaceChildren();
+  for (const link of nav.querySelectorAll('a.has-changes')) {
+    comparePage.add(new Option(link.textContent, link.dataset.path, false, link.dataset.path === currentPath));
+  }
+  closeNav();
+  compare.showModal();
+  showComparison();
+};
+comparePage.onchange = showComparison;
+document.getElementById('compare-prev').onclick = () => jumpChange(-1);
+document.getElementById('compare-next').onclick = () => jumpChange(1);
+document.getElementById('compare-close').onclick = () => compare.close();
+compare.addEventListener('click', e => {
+  if (e.target.closest('a[href^="#"]')) compare.close();
+});
+compare.onclose = () => {
+  compareRows.replaceChildren();
+  changeRows = [];
+  CSS.highlights?.delete('review-old');
+  CSS.highlights?.delete('review-new');
+};
+
+function formatResponsibility(table) {
+  table.classList.add('responsibility');
+  const rows = Array.from(table.tBodies[0].rows);
+  for (const { cells } of rows) {
+    if (cells[1].textContent.trim() !== cells[2].textContent.trim()) {
+      cells[0].parentElement.classList.add('diff');
+    }
+  }
+}
+
 // Keep the Markdown comparison readable as three columns in the source.
 // Each topic heads its own pair of values in the rendered table.
 function formatComparisons(root) {
@@ -2319,6 +2647,11 @@ function formatComparisons(root) {
       table.classList.add('comparison');
       if (headers[0].textContent.trim() === '#') table.classList.add('numbered');
       const [first, second] = Array.from(headers, h => h.textContent.trim());
+      if ((first === 'What we recorded' && second === 'What a colleague might read') ||
+          (first === 'Role' && second === 'What the team might have in mind') ||
+          (first === 'Who we ask' && second === "What they're hoping for")) {
+        table.classList.add('roles');
+      }
       if (first === 'Question' && second === 'What to consider') table.classList.add('questions');
       const checklist = first === 'Focus' && second === 'Ask yourself';
       const phrasing = first === 'Instead of' && second === 'Consider';
@@ -2339,6 +2672,10 @@ function formatComparisons(root) {
     }
     if (headers?.length !== 3 || table.tBodies.length !== 1) continue;
     const topic = headers[0].textContent.trim();
+    if (topic === 'Responsibility' && headers[1].textContent.trim() === 'Technical artist’s view') {
+      formatResponsibility(table);
+      continue;
+    }
     // A blank corner or category heading identifies the row-label column.
     if (!/^(management approach|dimension|type of work|type of failure)?$/i.test(topic)) continue;
     const body = table.tBodies[0];
@@ -2423,6 +2760,7 @@ async function loadFile(path, anchor) {
       seen.add(base);
       h.id = 'h-' + base;
     });
+    highlightReview(content, path);
     if (!scrollToHeading(anchor)) window.scrollTo(0, 0);
   } catch (e) {
     content.innerHTML = '<div class="welcome"><h1>Couldn’t load that note</h1>' +
@@ -2995,10 +3333,12 @@ wipCheck.addEventListener('change', () => {
   showWip = wipCheck.checked;
   try { localStorage.setItem(WIP_KEY, showWip ? '1' : '0'); } catch {}
   applyFilter();
+  refreshReview();
   if (body.classList.contains('is-network')) showNetwork();
 });
 
 function route() {
+  if (compare.open) compare.close();
   const hash = decodeURIComponent(location.hash.slice(1));
   if (!hash) { showWelcome(); return; }
   if (hash === NETWORK_ROUTE) { showNetwork(); return; }
@@ -3185,7 +3525,10 @@ async function refreshManifest() {
     if (body.classList.contains('is-network')) showNetwork();
   } catch {}
 }
-window.addEventListener('focus', refreshManifest);
+window.addEventListener('focus', async () => {
+  await refreshManifest();
+  if (showWip) refreshReview();
+});
 
 (async function init() {
   try {
@@ -3203,6 +3546,7 @@ window.addEventListener('focus', refreshManifest);
   buildNav(manifest.folders);
   buildTags(manifest.folders);
   applyFilter();
+  refreshReview();
   route();
 })();
 </script>

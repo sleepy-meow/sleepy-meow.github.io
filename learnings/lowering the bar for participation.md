@@ -38,6 +38,10 @@ Not everyone does their best thinking on the spot.
 
 "What would have to be true for this to fail?" makes identifying risks part of the task rather than an act of disloyalty.
 
+“I'm still working on the tutorial. If you get stuck, could you talk me through what you were expecting to happen? That's the bit I need your help with.”
+
+There's a subtle difference between letting someone know they're allowed to point out problems and letting them know you're counting on them to spot something you've missed.
+
 See also [[what makes a good question]].
 
 **lowering the bar on understanding**

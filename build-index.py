@@ -8,6 +8,7 @@ notes:  python3 build-index.py
 import json
 import os
 import re
+import subprocess
 from urllib.parse import unquote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -490,6 +491,37 @@ def main() -> None:
     write_manifest(folders, landing)
 
 
+def write_review_baseline(manifest):
+    """Keep the previous visible text of edited articles out of the public manifest."""
+    target = os.path.join(ROOT, ".wip-review.json")
+    paths = {f["path"] for group in manifest["folders"] for f in group["files"]}
+    if manifest.get("summaries"):
+        paths.add(manifest["summaries"])
+
+    def git(*args):
+        return subprocess.check_output(["git", *args], cwd=ROOT, stderr=subprocess.DEVNULL).decode()
+
+    try:
+        head = git("rev-parse", "--verify", "HEAD").strip()
+        tracked = set(git("ls-tree", "-r", "--name-only", "-z", head).split("\0"))
+        edited = set(git("diff", "--no-renames", "--name-only", "-z", head, "--").split("\0"))
+        previous = {}
+        for path in sorted(paths):
+            if path not in tracked:
+                previous[path] = None
+            elif path in edited:
+                old = strip_comments(git("show", head + ":" + path))
+                with open(os.path.join(ROOT, path), encoding="utf-8") as note:
+                    if old != strip_comments(note.read()):
+                        previous[path] = old
+        with open(target, "w", encoding="utf-8") as out:
+            json.dump({"head": head, "previous": previous}, out, ensure_ascii=False)
+    except (OSError, subprocess.CalledProcessError, UnicodeError):
+        # The site can also be built without a Git checkout.
+        if os.path.isfile(target):
+            os.remove(target)
+
+
 def write_manifest(folders, landing) -> None:
     manifest = {"title": "learnings.team", "folders": folders}
     if landing:
@@ -506,6 +538,7 @@ def write_manifest(folders, landing) -> None:
         json.dump(manifest, f, indent=2, ensure_ascii=False)
         f.write("\n")
 
+    write_review_baseline(manifest)
     total = sum(len(fo["files"]) for fo in folders)
     print(f"Wrote files.json - {len(folders)} folder(s), {total} file(s).")
 

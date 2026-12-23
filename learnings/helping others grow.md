@@ -90,6 +90,22 @@ If you're wondering whether someone is ready for more responsibility, it's worth
 
 *How often did they get to make the difficult part of the decision themselves?*
 
+# when someone knows more than we do
+
+“I'd love to hire someone who's better at this than I am.”
+
+How easy is that to say when *this* is the very thing we've built our professional reputation on?
+
+Imagine a new colleague spotting a problem with a workflow we spent several years developing. They've put together a simpler approach and would like to try it with the team.
+
+It's quite possible to be curious about what they've come up with and a little disappointed we didn't think of it ourselves.
+
+One way to [[challenging our thinking|question our own thinking]] is to ask whether we'd be insisting on quite so much evidence before trying their idea if someone else had designed the original workflow.
+
+If we do a good job of helping people grow, they may eventually become considerably better at something than we are.
+
+**How easy have we made it for them to demonstrate that?**
+
 # making yourself redundant
 
 One of the more interesting challenges of leadership is that becoming exceptionally good at solving other people's problems can gradually turn you into one of the organization's biggest bottlenecks.

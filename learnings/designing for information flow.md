@@ -134,6 +134,22 @@ Each step in the communication chain can introduce delays, additional work and l
 > — Ed Catmull, Creativity, Inc.
 
 It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
+## let people explain their own work
+
+An artist spends several weeks investigating why it takes so long to get new environments into the game. Their lead presents a proposed change to the export tool at a department meeting.
+
+“Wouldn't that break all the levels we've already built?”
+
+The artist tried it on three of the oldest levels last week. Their lead doesn't know that. Everyone agrees it's too risky to go ahead until someone's looked into it.
+
+Had the artist been in the room, they could have answered the question in a few seconds. They might even have had the test results handy.
+
+There's also a cost in the other direction. Suppose someone in that meeting knows of a fourth level that uses a completely different export process.
+
+**What does the artist miss out on learning when we have that conversation on their behalf?**
+
+Sometimes [[helping others grow]] is as simple as making room for them in a conversation we'd usually have without them.
+
 ## we don't always know what's relevant to someone else
 
 When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
@@ -271,6 +287,10 @@ Making it easy to keep information current and distinguish established guidance 
 Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
 
 ### links & resources
+
+> [!BOOK] Mike Monteiro - Design Is a Job
+> “Presenting Work” makes the case for explaining your own work to the people deciding what happens to it.
+
 > [!LINK] Article · Frederick Vanbrabant: [People, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
 > [!BOOK] Amy Edmondson - Teaming

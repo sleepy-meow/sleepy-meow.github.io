@@ -17,6 +17,12 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > 
 > ![[Pasted image 20260827141517.png|464]]
 > this is also totally normal, the reason to sit next to the user when they are testing the tool is to have the chance to ask them to explain why.
+>
+> Suppose we notice that almost every artist opens the export settings, spends a few seconds looking through them and closes the window without changing anything.
+>
+> It seems like an easy step to eliminate. Then one of the artists explains what they're looking for.
+>
+> “That's the only place I can see which folder my files are going to end up in.”
 
 > [!SUCCESS] Dogfooding
 > There's value in getting personally annoyed by annoying workflows.
@@ -121,6 +127,14 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 
 > [!SUCCESS] user testing
 > Testing early and frequently reduces the likelihood of developing unused or irrelevant features.
+>
+> Suppose we give artists a button to export everything in one go. A week later, they're still exporting files one at a time.
+>
+> Before we make the button any bigger, it might be worth asking someone to walk us through their last export.
+>
+> “Yesterday one of the trees failed to export. The tool told me it had exported 47 out of 48 trees. Any idea which one I need to fix?”
+>
+> **What did the old way of doing things make possible that the new one makes difficult?**
 
 > [!SUCCESS] “we’re evaluating the tool, not the user”
 > ^ important to say out loud before user testing  

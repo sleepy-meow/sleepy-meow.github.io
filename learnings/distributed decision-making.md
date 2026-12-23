@@ -43,6 +43,27 @@ Advice must be taken seriously, but it's only advice. Advice does not give someo
 5. **Following through and revisiting when needed.**  
    Checking the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
 
+# the invisible decision-maker
+
+Imagine spending several weeks exploring alternatives with the people affected by a decision. You've made your choice and the team is ready to start work.
+
+“Looks good. We'll just need to run it past the department head.”
+
+The department head has considerable reservations. Everyone understands that work has to stop until those concerns are resolved.
+
+Had we known what “running it past someone” meant, we could have invited the department head into the conversation weeks ago.
+
+It's worth finding out early where the limits of our authority lie.
+
+- Who can make this decision?
+- Whose advice should we seek while it can still influence our thinking?
+- Whose approval do we need before we can act?
+- Who can overturn the decision afterwards, and under what circumstances?
+
+**One way to find out how authority is distributed is to pay attention to who can reverse a decision.**
+
+If our decisions are repeatedly overturned, asking for permission in advance becomes a fairly sensible precaution. We can end up with an approval process nobody remembers introducing.
+
 # what happens when someone gets it wrong?
 
 It's relatively easy to support someone's autonomy when we agree with their decisions and everything works out as expected.
@@ -58,6 +79,10 @@ We can disagree with the choice of building and still take responsibility for th
 *How much autonomy do people actually have if they need to be certain we'd agree with their decision before making it?*
 
 ### further reading
+
+> [!BOOK] Mike Monteiro - Design Is a Job
+> See “The Invisible Stakeholder” in the appendix on managing feedback.
+
 > [!LINK] Article · Medium: [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
 
 > [!LINK] Wiki · Reinventing Organizations Wiki: [Decision-making](https://reinventingorganizationswiki.com/en/theory/decision-making/#:~:text=In%20Practice)

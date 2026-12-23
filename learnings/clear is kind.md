@@ -163,17 +163,45 @@ Difficulty can reflect a gap in skill or commitment. It can also reflect unclear
 
 %%
 
-%%
-# expectations need to be established before evaluation
+# giving people a chance to succeed
 
 There is a difference between communicating expectations to help someone succeed and communicating them retrospectively to explain why they haven't succeeded.
 
-Clear expectations also give people an opportunity to question their feasibility, identify conflicting priorities, and ask for the support they need.
+Knowing what's expected of us gives us a chance to question whether it's feasible, point out conflicting priorities and ask for the support we need.
 
-Clarity alone isn't enough if the expectations themselves are unrealistic.
-%%
+The timing of feedback matters for much the same reason.
 
+Suppose you've been running a weekly meeting for six months. At your performance review, you learn that several colleagues have been struggling to get a word in because the same two people tend to dominate the conversation.
 
+Your lead may have seen this happen twenty times. You're hearing about it for the first time.
+
+**How many opportunities have you had to act on that feedback?**
+
+When a concern is likely to influence a decision about someone's career, it's worth asking ourselves a few questions.
+
+- When did we first notice it? When did we tell them?
+- Did we agree on what needed to change?
+- What support did we offer, and did they get it?
+- Since then, how often have they had a chance to try a different approach?
+- What have we seen or heard that might change our original assessment?
+
+> Getting fired should never come as a surprise. (Mike Monteiro, Design Is a Job)
+
+# what is still open to change?
+
+Imagine being told that unless something changes in the next two weeks, you might lose your job.
+
+You take the feedback seriously, ask for help and put considerable effort into making the changes you've agreed on.
+
+What you don't know is that the people involved have already decided they'd prefer to part ways.
+
+When we ask someone to improve, we're giving them reason to believe that what they do next can influence the outcome.
+
+**What would we need to see to change our minds?**
+
+Can we describe that to the person involved? Is it achievable in the time available? Is the person who'll make the decision still willing to reconsider?
+
+If the decision has already been made, we owe it to them to say so. They might have quite different plans for those two weeks if they knew.
 
 # footer
 quote sources:

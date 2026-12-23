@@ -150,6 +150,24 @@ An organization can [[distributed decision-making|distribute decision-making aut
 
 Suppose the artist can decide what to simplify. The level runs smoothly, but players now struggle to find their way around. [[distributed decision-making#what happens when someone gets it wrong?|How do we respond?]]
 
+# i was only asked to implement it
+
+Suppose we're asked to build a dashboard that ranks developers by the number of tasks they complete each week.
+
+We know that one of our most experienced programmers spent much of last week helping three colleagues track down a particularly elusive bug. All three closed their tasks on Friday. The programmer who helped them finished none of her own.
+
+What would someone looking at the dashboard conclude about her contribution? How willing would any of us be to spend the next week helping colleagues if we knew those rankings would inform our performance reviews?
+
+We know what the person who asked for the dashboard expects of us. What do we owe the people whose names will appear on it?
+
+We might be able to show that example to the person requesting the dashboard, ask what decisions they hope to make with it and suggest involving the developers whose work it would represent.
+
+How much room we have to question the request depends partly on [[feeling safe and trusted|how safe it is to disagree]]. Whoever decides to go ahead still has to answer for that choice.
+
+**Having limited authority over a decision doesn't necessarily mean we have limited insight into its consequences.**
+
+*Further reading · Mike Monteiro, Design Is a Job, “A Designer Cares About the Impact of Their Work”.*
+
 # taking care of what we have
 
 We often associate leadership with bringing about change. There's also considerable leadership involved in preserving something worth keeping.

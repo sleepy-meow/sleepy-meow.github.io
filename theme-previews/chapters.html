@@ -1,0 +1,210 @@
+<!doctype html><html lang="en" data-theme="dark"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chapter spacing · learnings.team</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Kalam&family=IBM+Plex+Sans:wght@500&family=Source+Sans+3:wght@500;600&family=Nunito:wght@700&display=swap" />
+<style>
+  /* ───────────────────────────────────────────────────────
+     Field Notes · Warm Graphite.
+     Dark is the default; light follows the OS
+     preference. Every colour in the page comes from a token
+     here - there is no bare hex below this block.
+     ────────────────────────────────────────────────────── */
+  :root {
+    /* surfaces, darkest → lightest */
+    --bg:             #242424;  /* page background            */
+    --sidebar:        #1d1d1c;  /* nav background             */
+    --bg-soft:        var(--panel);  /* table header               */
+    --code-bg:        var(--sidebar);  /* code                       */
+    --panel:          #30302f;  /* inputs, hover              */
+    --border:         #494845;  /* dividing lines             */
+    --success:        #a1c9c0;
+    --danger:         var(--story);
+    --comparison-text: color-mix(in srgb, var(--text) 70%, white);
+    --comparison-neutral: var(--emph);
+    --comparison-cool: var(--success);
+    --starter-bg:     var(--panel);
+    --starter-border: var(--border);
+    --control-border: color-mix(in srgb, var(--muted) 70%, var(--bg));
+
+    /* text, brightest → faintest */
+    --heading:        #f0ede8;  /* h1–h6 + the page title     */
+    --text:           #d8d5cf;  /* body                       */
+    --muted:          #b6b1a9;  /* secondary                  */
+    --faint:          var(--muted);  /* tertiary                   */
+
+    /* accents */
+    --accent:         #e6bfa9;  /* links                      */
+    --accent-hover:   #f3d4c2;
+    --ring:           color-mix(in srgb, var(--accent) 55%, transparent);  /* focus ring */
+    --quote:          #efb88f;  /* peach                      */
+    --warning:        #d3b99c;
+    --story:          #c6ac90;  /* "> story" quotes            */
+    --emph:           #eae6df;  /* **bold** and *italic*      */
+    --orange:         var(--emph);  /* **bold** inside a fence    */
+    --highlight:      color-mix(in srgb, var(--accent) 23%, transparent);
+
+
+    /* sidebar chrome */
+    --nav:            var(--muted);  /* idle nav link              */
+    --nav-heading:    var(--emph);  /* folder titles, WIP toggle  */
+    --nav-draft:      var(--muted);  /* "?" drafts                 */
+    --nav-wip:        var(--muted);  /* WIP toggle label           */
+    --wip-on:         #91bce1;  /* WIP toggle, drafts and TODOs */
+    --nav-selected-text: #dbb49e;
+    --nav-active:     #464341;  /* selected item background   */
+    --nav-active-dim: var(--panel);  /* selected "?" draft         */
+    --nav-active-tx:  var(--heading);  /* selected item text         */
+    --nav-active-tx-dim: var(--muted);
+
+    --radius:         8px;
+    --radius-s:       4px;
+    --sidebar-w:      290px;
+
+    /* The disclosure triangle - an SVG mask rather than a "▸" glyph, so it
+       sits exactly on its row's vertical centre and can have rounded corners
+       (round stroke joins). Used by the TOC and foldable callouts. */
+    --tri: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 16'%3E%3Cpath d='M1.5 1.5 9.5 8 1.5 14.5Z' fill='black' stroke='black' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+
+    --font-title:     "IBM Plex Sans", -apple-system, "Segoe UI", sans-serif;
+    --font-heading:   "Source Sans 3", -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+
+    /* The single hue used when monochrome mode is on (set from the "<" panel). */
+    --mono-h:         210;
+  }
+  /* Light palette. The toggle (or the OS, when nothing was chosen) stamps
+     data-theme on <html> before the first paint. */
+  :root[data-theme="light"] {
+    /* Shell in daylight. Derived colours follow the same tokens as dark mode. */
+    --bg:             #faf9f4;
+    --sidebar:        #e9f0ee;
+    --panel:          #edf3f1;
+    --border:         #c9d8d5;
+
+    --heading:        #18343b;
+    --text:           #32494f;
+    --muted:          #526a70;
+    --emph:           #213c42;
+
+    --accent:         #146961;
+    --success:        var(--accent);
+    --accent-hover:   #084b45;
+    --quote:          #984c2c;
+    --warning:        var(--quote);
+    --story:          #865916;
+    --nav-active:     #cce5df;
+    --comparison-text: var(--text);
+    --wip-on:         #335e89;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.5 "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Helvetica, Arial, sans-serif;
+    /* Match Obsidian's rendering: default (subpixel) smoothing reads heavier
+       than forced grayscale antialiasing, plus proper kerning/ligatures. */
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+    min-height: 100vh;
+  }
+  .md h1, .md h2, .md h3, .md h4, .md h5, .md h6,
+  .md .page-title, .md .callout-title {
+    font-family: var(--font-heading);
+  }
+  .md h1, .md h2, .md h3, .md h4, .md h5, .md h6 {
+    line-height: 1.3; text-wrap: balance; overflow-wrap: anywhere;
+    font-weight: 600; color: var(--heading); margin: 1.75rem 0 .625rem;
+  }
+  .md h1 { font-size: 1.625rem; margin: 3rem 0 1rem; }
+  .md h2 { font-size: 1.3125rem; margin: 2.25rem 0 .75rem; }
+  .md h3 { font-size: 1.125rem; }
+  .md h4 { font-size: 1.0625rem; }
+  .md h5 { font-size: 1rem; }
+  .md h6 { font-size: .9375rem; }
+  .md .page-title {
+    font-family: var(--font-title);
+    font-size: 2.125rem; font-weight: 500; line-height: 1.2;
+    margin: 0 0 2rem; padding-top: 1rem;
+  }
+  .md > :first-child { margin-top: 0; }
+  /* Let the heading set the gap, even when the next block has a top margin. */
+  .md :is(h1,h2,h3,h4,h5,h6) + * { margin-top: 0; }
+  /* Lowercase the opening letter while retaining acronyms such as UX and AI. */
+  .md :is(h1,h2,h3,h4,h5,h6):not(.starts-with-acronym)::first-letter {
+    text-transform: lowercase;
+  }
+  .md p, .md li { color: var(--text); }
+  .md strong { color: var(--emph); font-weight: 600; }
+  .md em { color: var(--emph); }
+  :where([data-theme="dark"]) .md :where(p, li) em:not(:where(.callout *, table *, blockquote *, a *)) {
+    color: color-mix(in srgb, var(--emph) 35%, var(--quote));
+  }
+  .md a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .md a:hover { color: var(--accent-hover); }
+  /* Bold/italic inside a link should keep the link colour, not the strong/em colour. */
+  .md blockquote {
+    margin: 1.5em 0; padding: .1em 0 .1em 1rem;
+    border-left: 2px solid var(--quote);
+    color: var(--quote); font-style: italic;
+  }
+  .md q,
+  .md .callout:is([data-callout="quote"], [data-callout="cite"]) > .callout-body {
+    font-style: italic;
+  }
+  /* Only "> ?" keeps the theme's quote accent. */
+  .md blockquote:not(.accent-quote, .story) {
+    --quote: color-mix(in srgb, var(--text) 70%, var(--muted));
+  }
+  /* Inner paragraphs inherit the quote colour and don't add big vertical gaps. */
+  .md blockquote p, .md blockquote li,
+  .md blockquote strong, .md blockquote em { color: var(--quote); }
+  .md blockquote > :first-child { margin-top: 0; }
+  .md blockquote > :last-child { margin-bottom: 0; }
+  :root[data-theme] .md blockquote:not(.story) {
+    border-left-color: color-mix(in srgb, var(--quote) 55%, var(--bg));
+  }
+header,section{max-width:1450px;margin:auto;padding:20px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+header{font:500 14px Inter,sans-serif}
+header strong{margin-right:auto}
+button,select{background:var(--panel);color:var(--heading);border:1px solid var(--border);padding:8px 12px;border-radius:8px;font:inherit;cursor:pointer}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;padding-top:0}
+article{border:1px solid var(--border);border-radius:12px;padding:20px clamp(18px,2vw,32px)}
+.md{max-width:640px;margin:auto;line-height:1.6}
+aside{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;font:500 13px/1.5 Inter,sans-serif;color:var(--muted);padding-bottom:16px;border-bottom:1px solid var(--border);margin-bottom:20px}
+b{color:var(--accent)}
+.md h1{font-size:var(--size);margin:var(--above) 0 var(--below)}
+.phone .md{max-width:346px}
+.phone section{max-width:900px}
+.single section{grid-template-columns:1fr;max-width:740px}
+@media(max-width:980px){section{grid-template-columns:1fr;max-width:740px}}
+@media(max-width:520px){section{padding:0 6px}article{padding:15px}header{padding:14px}header strong{width:100%}}
+</style>
+<header><strong>Chapter spacing &nbsp; / &nbsp; helping others grow</strong>
+<select aria-label="Excerpt" id="excerpt"><option>Short excerpt</option><option>Two chapters</option><option>Second heading</option></select>
+<select aria-label="Layout" id="layout"><option>Side by side</option><option>Reading width</option><option>Phone</option></select>
+<button id="theme">Light mode</button></header><section></section>
+<template>
+<p>It's surprisingly easy to do, particularly when you know how to solve the problem and everyone's in a bit of a hurry.</p><p><em>Whose work were you there to help with?</em></p><h1>what would they like to get better at?</h1><p>Perhaps the artist would like to get better at explaining what they see. Perhaps they'd like to get through a review without feeling personally responsible for fixing everything that comes up.</p>
+<p>There's a fairly easy way to find out.</p><blockquote><p>“What would you like me to pay attention to? Is there anything you'd like me to point out during the review, or would you prefer to compare notes afterwards?”</p></blockquote>
+<p>Sometimes someone else recognizes a capability in us long before we recognize it ourselves. Being asked to take the lead on something we wouldn't have thought to volunteer for can change our understanding of what we're capable of.</p><p>It's also quite possible to spend a great deal of effort helping someone get better at something they'd be delighted to do less of.</p><p><em>If your job title stayed exactly the same for the next five years, what would a really good five years of professional development look like?</em></p>
+<p>For one artist that might involve helping other artists develop their craft. Another might want to figure out why an asset looks different in the game than it does in the editor. If they succeed, they might save every artist on the team quite a bit of work.</p><h1>developing independent judgement</h1><p>Suppose the two of you are preparing for a review of Mia's work. You're looking at a screenshot together. The player is supposed to notice a staircase, but your eye keeps going to an exit sign on the other side of the room.</p><blockquote><p>“Could you tone down the exit sign a bit?”</p></blockquote></template>
+<script>
+const parts=[...document.querySelector('template').content.children], small=matchMedia('(max-width:520px)');
+function draw(){
+ const phone=layout.selectedIndex===2||small.matches;
+ document.body.className=phone?'phone':layout.selectedIndex===1?'single':'';
+ const prose=[parts.slice(0,4),parts,parts.slice(9)][excerpt.selectedIndex].map(p=>p.outerHTML).join('');
+ document.querySelector('section').innerHTML=[
+ ['A · Current',[26,48,16],[23,36,16]],
+ ['B · Spacing only',[26,64,12],[23,48,12]],
+ ['C · Slightly larger',[28,64,12],[24,48,12]],
+ ['D · More pronounced',[31,76,16],[27,56,14]]
+ ].map(row=>{
+ const [size,top,bottom]=row[phone?2:1];
+ return `<article><aside><b>${row[0]}</b><span>${size}px type · ${top}px above · ${bottom}px below</span></aside><div class="md" style="--size:${size}px;--above:${top}px;--below:${bottom}px">${prose}</div></article>`
+ }).join('')
+}
+theme.onclick=()=>{const r=document.documentElement,d=r.dataset.theme==='dark';r.dataset.theme=d?'light':'dark';theme.textContent=d?'Dark mode':'Light mode'};
+layout.onchange=excerpt.onchange=small.onchange=draw;draw()
+</script></html>

@@ -31,6 +31,7 @@
 
 # leadership & decision-making
 [[leadership without authority]] !!
+[[helping others grow]] !!
 [[distributed decision-making]] !!
 [[logging decisions]] !!
 

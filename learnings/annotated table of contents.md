@@ -40,6 +40,10 @@ To not end up doing things a certain way because nobody remembers why we started
 
 Applying the same UX principles to our ways of working as we do to the products we're building
 
+**helping others grow**
+
+How do we help someone develop their own judgement when it would be quicker to pick up the pen and fix the problem ourselves?
+
 **distributed decision-making**
 
 The advice process: a way of letting people make decisions without having to either ask for permission or figure everything out on their own.

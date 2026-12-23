@@ -43,6 +43,20 @@ Advice must be taken seriously, but it's only advice. Advice does not give someo
 5. **Following through and revisiting when needed.**  
    Checking the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
 
+# what happens when someone gets it wrong?
+
+It's relatively easy to support someone's autonomy when we agree with their decisions and everything works out as expected.
+
+Suppose an artist is responsible for getting a level running smoothly before the next playtest. The team has agreed that the artist can decide which visual compromises to make. After discussing the options with the level designer, the artist simplifies some of the scenery.
+
+The level runs smoothly. During the playtest, several players get lost in the same place. It turns out that one of the buildings the artist removed was a particularly useful landmark.
+
+When the art director asks why it's gone, there's quite a difference between *“you'll have to ask the artist, it was their decision”* and *“we agreed that getting the level running smoothly was our biggest priority going into this playtest. We've just learned something quite useful about how people find their way around.”*
+
+We can disagree with the choice of building and still take responsibility for the priorities we set and the discretion we gave someone to act on them.
+
+*How much autonomy do people actually have if they need to be certain we'd agree with their decision before making it?*
+
 ### further reading
 > [!EXAMPLE] [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
 

@@ -9,109 +9,66 @@ Someone who:
 - Raises a concern others are hesitant to express.
 - Helps a group work through a disagreement.
 - Takes responsibility for something that would otherwise fall between the cracks.
-- Helps others discover what they're capable of.
+- [[helping others grow|Helps others discover what they're capable of]].
 - Makes it easier for someone else to take the lead.
 
 We might exercise leadership in one situation and benefit from someone else's leadership in the next. Who is best positioned to lead something can change considerably depending on the problem we're trying to solve.
 
-One of the more unfortunate consequences of associating leadership primarily with management positions is that we may inadvertently discourage people from exercising it elsewhere.
+# the leadership we don't notice
+
+In _The Culture Code_, Daniel Coyle describes an experiment in which an actor was introduced into different groups to deliberately undermine their performance through disruptive behaviour.
+
+One group proved surprisingly resistant to his influence.
+
+When the researchers examined the recordings, they discovered something interesting about one of the participants, whom Coyle calls Jonathan.
+
+Whenever the actor behaved dismissively or aggressively, Jonathan would respond with warmth, defuse the tension and invite others to contribute to the conversation.
+
+> He doesn’t take charge or tell anyone what to do. He doesn’t strategize, motivate, or lay out a vision. He doesn’t perform so much as create conditions for others to perform. (Daniel Coyle, The Culture Code)
+
+Some of the most valuable contributions to a team's ability to work together can be remarkably difficult to see.
+
+- A misunderstanding that was cleared up before it became a conflict.
+- An idea that might otherwise have remained unspoken.
+- A colleague who gradually developed the confidence to take on something more challenging.
+
+_How do we recognize the contribution of someone whose presence makes everyone else more effective?_
+
+
+# being the first follower
+
+> The first follower is what transforms a lone nut into a leader. (Derek Sivers, quoted in Adam Grant's Originals)
+
+We tend to associate leadership with being the first person to initiate something. [[courage is contagious|How we respond to someone else's initiative]] can make all the difference to what happens next.
+
+Imagine someone suggesting a change to how the team works. Everyone listens politely, the conversation moves on and nothing much comes of it.
+
+How differently might things unfold if just one other person responded with:
+
+> _"I've been wondering about that too. Would you like some help trying it out?"_
+
+We don't even have to agree with someone's proposed solution to support their efforts to address a problem.
+
+> _"I'm not entirely convinced this would work, but I think you're onto something with the problem you've identified. Could we look into it together?"_
+
+
+# leading without taking charge
+
+In _Creativity, Inc._, Ed Catmull describes one of the deliberate design choices behind Pixar's Braintrust, a group of experienced filmmakers who regularly come together to help directors improve their films.
+
+> The second difference is that the Braintrust has no authority. This is crucial: The director does not have to follow any of the specific suggestions given.
+
+We can have a considerable influence on the quality of a decision without being responsible for making it.
+
+One of the advantages of having no authority over someone is that they may feel considerably more comfortable disagreeing with us.
+
+Suppose we're discussing where to put a minimap. Someone asks, _“Have we seen what happens when players try to find their way through the level without one?”_ Suddenly the level designer, the lighting artist and the person running the next playtest have a question they can explore together.
+
+_How can we help someone make a better decision while respecting that the decision is theirs to make?_
 
 
 
-> ?Let us all be the leaders we wish we had. (Simon Sinek, Leaders Eat Last)
-
-%%
-
-
-> ?I start with the premise that the function of leadership is to produce more leaders, not more followers. (Ralph Nader, 1976)
-
-As organizations grow, they quickly become too complex for any one person to understand everything that's happening, let alone make all the decisions.
-
-Much of the knowledge needed to recognize problems, discover opportunities and make good decisions is [[designing for information flow|distributed across the organization]]. Our ability to act on that knowledge depends partly on how many people are willing and able to take responsibility for what happens around them.
-
-# leadership without authority
-
-> ?What I hope is clear at this point is that you don't have to be the boss to be a leader. The leader's job is to create and nurture the culture we all need to do our best work. And so anytime you play a role in doing that, you are exercising leadership. (amy edmondson, the fearless organization)
-
-
-
-_If we want more people to exercise leadership, it helps to recognize it when they're already doing it._
-
-# providing direction without having all the answers
-
-When we already know how to achieve a particular outcome, someone with enough experience can usually teach others how to get there.
-
-When part of the work involves discovering how to get there in the first place, what do we need from the person leading it?
-
-In *Teaming*, Amy Edmondson describes how the role of a leader changes depending on whether we’re [[a learning mindset#creating the conditions for learning|organizing to execute or organizing to learn]]. Someone who has very few of the answers can still provide quite a bit of direction by helping people understand:
-
-- What we're trying to achieve and why.
-- Which constraints we need to work within and which ones we can question.
-- What trade-offs we're willing to make.
-- What we already know and what we still need to discover.
-- How we'll recognize whether we're making progress.
-
-For example, *“we'd like to find out whether players can find their way through the level without a minimap”* leaves quite a few possibilities open to the people designing the level, lighting it and populating it with landmarks.
-
-It also gives them something to look for the next time they watch someone play.
-
-# developing independent judgement
-
-When someone comes to us with a problem, particularly one we already know how to solve, answering their question is often the quickest way to help them move forward.
-
-It's also quite possible to spend years answering increasingly complicated questions without helping someone become any better at answering them independently.
-
-| Helping someone solve a problem | Helping someone develop judgement |
-|---|---|
-| Explaining what to do | Exploring what they're trying to achieve |
-| Providing an answer | Making our reasoning visible |
-| Identifying the best option | Exploring alternatives and trade-offs |
-| Correcting a mistake | Understanding what led to it |
-| Making the decision | Helping them make an informed decision |
-| Evaluating the outcome | Reflecting on what we've learned together |
-
-Both can be useful. Sometimes someone just needs an answer.
-
-One of the difficulties with learning from other people's decisions is that we usually get to see what they decided. We have considerably less visibility into which alternatives they considered, what they were uncertain about or what might have changed their mind.
-
-This is one of the benefits of [[logging decisions|keeping a record of the reasoning behind decisions]]. It gives us something to come back to once we've found out how things actually turned out.
-
-Developing our own judgement also requires opportunities to make decisions, experience their consequences and [[how to fail|reconsider our reasoning in light of what happens]].
-
-# where do we learn how to lead?
-
-A considerable part of what we learn about leadership comes from observing the people who've led us.
-
-Someone who's only experienced feedback as criticism may have very little idea of what a useful development conversation looks like.
-
-Someone whose decisions have always required approval may struggle to imagine how a team could coordinate its work without a central decision-maker.
-
-Someone who's never seen a leader openly acknowledge a mistake may have learned that admitting uncertainty undermines authority.
-
-*How do we expect people to develop leadership skills they've never had the opportunity to observe, experience or practise?*
-
-This creates an interesting problem. The environments most in need of different approaches to leadership may also provide the fewest opportunities to learn them.
-
-## the Peter Principle
-
-The Peter Principle suggests that in a hierarchy, people tend to keep getting promoted until they reach a position they're no longer competent in.
-
-Someone exceptionally good at their craft may find themselves responsible for developing other people's capabilities, resolving conflicts and creating the conditions for effective collaboration, despite having had very little opportunity to develop any of these skills themselves.
-
-There's a slightly more complicated problem when the person responsible for helping them develop those skills arrived in their own position through much the same process.
-
-_What if the person you're supposed to learn from has never had the opportunity to learn either?_
-
-Leadership practices can reproduce themselves across generations of leaders, including the ones we'd quite like to get rid of.
-
-This creates an interesting problem. The environments most in need of different approaches to leadership may also provide the fewest opportunities to learn them.
-
-
-# helping peers grow
-
-> ?I define a leader as anyone who takes responsibility for finding the potential in people and processes, and who has the courage to develop that potential. (Brené Brown, Dare to Lead)
-
-Sometimes someone else recognizes a capability in us long before we recognize it ourselves. Being asked to take the lead on something we wouldn't have thought to volunteer for can change our understanding of what we're capable of.
+# learning from each other
 
 One of the advantages of working with other artists is that we regularly get to see each other's work in progress.
 
@@ -125,42 +82,42 @@ Much of the work happens in private conversations or in the thinking that goes i
 >
 > *“We'd spent twenty minutes discussing how to implement something and I still wasn't sure we'd agreed on what we were trying to solve.”*
 
-Some ways of making it easier to learn from each other:
+We can make more of this work visible to each other.
 
-- Discuss difficult situations with peers while respecting confidentiality.
 - Practise challenging conversations together. Swap roles and compare what each of you understood you'd agreed on.
-- Observe how others [[emergent facilitation|facilitate discussions]] and handle disagreements. Ask afterwards about a moment that puzzled you.
-- Ask colleagues how they'd approach a situation before deciding what to do.
+- Observe how others [[emergent facilitation|facilitate discussions]] and handle disagreements. Ask afterwards about a moment that puzzled you
 - Revisit situations we could have handled better while everyone still remembers what happened.
-- Give people opportunities to take responsibility for different aspects of the work, with someone available to help when needed.
+- [[logging decisions|Share the reasoning behind a decision]], including what we were uncertain about.
 
-If our own lead struggles with something we'd like to get better at, it's particularly useful to have people outside that relationship we can learn from. We might even be able to help each other develop the same skill.
+Much of what we learn about leadership comes from observing how it's practised around us.
 
-# the limitations of leadership without authority
+The environments most in need of different approaches to leadership may also provide the fewest opportunities to learn them.
 
-Everyone can contribute to creating a better working environment, but people have considerably different abilities to change the conditions they're working under.
+# making room for leadership
 
-Someone might recognize a systemic problem without having access to the information, resources or decision-making authority needed to address it.
+One of the more unfortunate consequences of associating leadership primarily with management positions is that we may inadvertently discourage people from exercising it elsewhere.
 
-An artist might be asked to take responsibility for the performance of a level, for example, while every decision about what can be changed, how much time can be spent on it and which visual compromises are acceptable still belongs to someone else.
+We might encourage people to take initiative while expecting them to ask for permission before doing anything outside their immediate responsibilities.
 
-It's worth clarifying which decisions they can make independently, where they need input from others and who can help resolve conflicting priorities. Otherwise it's quite possible for one person to be waiting for approval while the other is wondering why they're showing so little initiative.
+We might encourage people to think beyond their own team's interests while evaluating their performance exclusively on their contributions to their own team.
 
-An organization can [[distributed decision-making|distribute decision-making authority]] much faster than people can develop the judgement needed to use it well. Equally, people can spend years developing expertise they rarely get to use because the decisions are still made elsewhere.
+We might encourage people to challenge established practices while interpreting disagreement as a lack of alignment.
 
-## what happens when someone gets it wrong?
+Of course, it's quite possible to overstep. Inviting an artist from another team to help investigate a problem is one thing. Promising your team a week of that artist's time without asking them is another.
 
-It's relatively easy to support someone's autonomy when we agree with their decisions and everything works out as expected.
+When [[designing for information flow#when different ways of organizing meet|teams have different expectations]] about who can approach whom, even the invitation can cause friction. What concerned us about our colleague's initiative? Was it the commitment they made, or did we expect them to ask permission before starting the conversation?
 
-Suppose the artist has the authority to make those trade-offs. They simplify some of the scenery to get the level running smoothly. In the next playtest it turns out that one of the buildings they removed was a particularly useful landmark.
+_If we want more people to exercise leadership, it helps to recognize it when they're already doing it._
 
-When the art director asks why it's gone, there's quite a difference between *“you'll have to ask the artist, it was their decision”* and *“we agreed that getting the level running smoothly was our biggest priority going into this playtest. We've just learned something quite useful about how people find their way around.”*
+Some questions worth considering:
 
-We can disagree with the choice of building and still take responsibility for the priorities we set and the discretion we gave someone to act on them.
+- What happens when someone identifies a problem outside their area of responsibility?
+- Do we make time available for work that improves other people's ability to do theirs?
+- How do we respond when someone takes initiative and gets it wrong?
 
-*How much autonomy do people actually have if they need to be certain we'd agree with their decision before making it?*
+_Would we interpret someone's behaviour differently if they had a different job title?_
 
-## distributing responsibility
+# who's taking care of it?
 
 Removing a management position doesn't remove the work associated with it.
 
@@ -170,36 +127,46 @@ In a self-managing team these responsibilities can be shared according to people
 
 For example, everyone might be happy to help a new team member get started. Who's going to check in with them a month later to find out how it's going?
 
-# making yourself redundant
+When a responsibility belongs to everyone, it's quite possible that nobody will take it on. It's equally possible that the same person will take it on every time.
 
-One of the more interesting challenges of leadership is that becoming exceptionally good at solving other people's problems can gradually turn you into one of the organization's biggest bottlenecks.
+In the latter case, we may gradually recreate a leadership role without agreeing on its responsibilities, making time for the work or recognizing the contribution.
 
-People learn who has the answers. Decisions start accumulating around that person. Eventually, their availability determines how quickly everyone else can move forward.
+Sometimes the people who make everyone else more effective also make it harder to see where we're struggling. Someone who consistently helps overwhelmed colleagues can make an unsustainable workload appear manageable.
 
-The more indispensable someone becomes, the less time they have to help others become less dependent on them.
+Imagine two teams whose plans change frequently. One colleague has made a habit of checking in with both teams and letting people know when a change affects their work. Everyone gets the information they need, so it might never occur to either team that their plans are only in sync because one person keeps checking.
 
-> story
-> I recently got myself a boat, possibly partly inspired by reading Alfred Lansing's *Endurance*. Maybe reading about people surviving all kinds of miserable conditions made sitting at home feel a little too comfortable.
->
-> It was only after experiencing the whole *“well shit, this means I'm actually responsible for the safety of everyone on board”* that quite a few things in the book started making intuitive sense to me.
->
-> One of the more obvious reasons to make yourself redundant as a captain is that someone else on board should probably know how to fish you out of the water if you fall overboard.
+_What would become apparent if they stopped doing it?_
+_Which responsibilities have we deliberately distributed, and which ones have we simply left for someone to pick up?_
 
-Being responsible for something can be a particularly good reason to make sure other people know how to do it too.
+# acknowledging the limits of our role
 
-In *Leaders Eat Last*, Simon Sinek describes a distinction Captain David Marquet makes between what we can delegate and what we can share. We can share what we know, introduce people who would otherwise need to go through us to reach each other, and involve others in work we remain responsible for.
+Everyone can contribute to creating a better working environment, but people have considerably different abilities to change the conditions they're working under.
 
-Someone still needs to know where we're going, recognize when we're getting into trouble and make sure something is done about it. Preferably more than one person.
+An artist might be asked to take responsibility for the performance of a level, for example, while every decision about what can be changed, how much time can be spent on it and which visual compromises are acceptable still belongs to someone else.
 
-# what does a leader leave behind?
+It's worth clarifying which decisions they can make independently, where they need input from others and who can help resolve conflicting priorities. Otherwise it's quite possible for one person to be waiting for approval while the other is wondering why they're showing so little initiative.
 
-Some of the most meaningful effects of leadership may become apparent only after someone has moved on.
+An organization can [[distributed decision-making|distribute decision-making authority]] much faster than people can develop the judgement needed to use it well. Equally, people can spend years developing expertise they rarely get to use because the decisions are still made elsewhere.
 
-- Can people make good decisions without them?
-- Do people understand the reasoning behind the way they work?
-- Can the team recognize and address its own problems?
-- Can people disagree constructively without someone mediating every conversation?
-- Have others developed the confidence and capabilities to take on responsibilities they previously couldn't?
-- Are those people now helping others develop in turn?
+Suppose the artist can decide what to simplify. The level runs smoothly, but players now struggle to find their way around. [[distributed decision-making#what happens when someone gets it wrong?|How do we respond?]]
 
-*Perhaps one of the most useful measures of our leadership is how much better equipped others are to lead as a result of working with us.*
+# taking care of what we have
+
+We often associate leadership with bringing about change. There's also considerable leadership involved in preserving something worth keeping.
+
+Think about some of the things you've particularly appreciated about places you've worked.
+
+Perhaps people were generous with their time, shared unfinished work, openly discussed mistakes, challenged each other's thinking or made a particular effort to make newcomers feel welcome.
+
+At some point, someone started doing those things. Other people responded in ways that encouraged them to continue. Eventually, they became part of how people worked together.
+
+> ?A culture isn’t something that we should just assume will always be there. It doesn’t happen just automatically. A strong culture is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
+
+We can also draw on our experiences of what we wish had been different.
+
+- If you've struggled to get useful feedback, learn to give it.
+- If you've experienced how difficult it is to join an established team, help someone else find their feet.
+- If you've struggled to get your ideas heard, help someone else get theirs heard.
+- If someone once recognized potential in you that you hadn't recognized yourself, look for opportunities to do the same for others.
+
+> ?As employees or members of the group, we need the courage to take care of each other when our leaders don't. And in doing so, we become the leaders we wish we had. (Simon Sinek, Leaders Eat Last)

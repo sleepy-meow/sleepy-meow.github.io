@@ -79,6 +79,25 @@ Demonstrating that people can disagree about ideas without it affecting their re
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
+# judging vs enabling performance
+
+When the work is predictable and the best approach is already known, leadership can focus on execution. But when the work involves uncertainty, creativity and discovery, no single person can be expected to have all the answers.
+
+This changes what we need from leaders.
+
+|                 | Leadership as directing and judging            | Leadership as enabling and learning                             |
+| --------------- | ---------------------------------------------- | --------------------------------------------------------------- |
+| **Knowledge**   | The leader is expected to have the answers.    | Relevant knowledge is distributed across the team.              |
+| **Direction**   | Tell people what to do.                        | Set direction and invite people to help shape the path forward. |
+| **Performance** | Evaluate how well people execute instructions. | Create the conditions for people to do their best work.         |
+| **People**      | Executors of decisions.                        | Contributors to decisions and discoveries.                      |
+| **Mistakes**    | Evidence of poor execution.                    | Opportunities to understand and improve.                        |
+| **Speaking up** | A potential risk to one's reputation.          | An essential contribution to learning and decision-making.      |
+
+&source: Amy Edmondson – The Fearless Organization.
+
+The more the success of the work depends on learning, the more important it becomes to have access to what everyone knows, notices and questions.
+
 # conditions leaders can help create
 
 > ?The most useful thing a leader can do for psychological safety is make it demonstrably safe and worthwhile to tell them something they may not want to hear.
@@ -149,24 +168,14 @@ Rebuilding safety may require acknowledging what happened, repairing the consequ
 
 Consistent behaviour over time gives people new evidence on which to base their expectations.
 
-# judging vs enabling performance
+**Sharing feedback we've received**
+In an experiment described in _Think Again_, Adam Grant and his colleagues asked one group of managers to seek feedback from their teams. Another group was asked to share examples of constructive criticism they'd received in the past, how they'd benefited from it and what they were working to improve.
 
-When the work is predictable and the best approach is already known, leadership can focus on execution. But when the work involves uncertainty, creativity and discovery, no single person can be expected to have all the answers.
+A year later, the latter approach had produced more lasting improvements in psychological safety.
 
-This changes what we need from leaders.
+Sharing these experiences gives people some insight into how we respond to criticism before they have to take the interpersonal risk of offering it themselves.
 
-|                 | Leadership as directing and judging            | Leadership as enabling and learning                             |
-| --------------- | ---------------------------------------------- | --------------------------------------------------------------- |
-| **Knowledge**   | The leader is expected to have the answers.    | Relevant knowledge is distributed across the team.              |
-| **Direction**   | Tell people what to do.                        | Set direction and invite people to help shape the path forward. |
-| **Performance** | Evaluate how well people execute instructions. | Create the conditions for people to do their best work.         |
-| **People**      | Executors of decisions.                        | Contributors to decisions and discoveries.                      |
-| **Mistakes**    | Evidence of poor execution.                    | Opportunities to understand and improve.                        |
-| **Speaking up** | A potential risk to one's reputation.          | An essential contribution to learning and decision-making.      |
 
-&source: Amy Edmondson – The Fearless Organization.
-
-The more the success of the work depends on learning, the more important it becomes to have access to what everyone knows, notices and questions.
 # psychological safety across the hierarchy
 A lead's ability to create psychological safety depends partly on how safe they feel themselves.
 

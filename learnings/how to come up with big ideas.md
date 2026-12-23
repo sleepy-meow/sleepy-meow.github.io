@@ -1,3 +1,5 @@
+> ?It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
+
 It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
 
 > Creativity generally involves crossing the boundaries of domains. 
@@ -69,7 +71,7 @@ Over time, an organization may become increasingly effective at avoiding visible
 _How would we know if we had become too good at saying no?_
 # creating the conditions
 
-> It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
+
 
 Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
 

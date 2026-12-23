@@ -62,9 +62,9 @@ From this perspective, motivation and creative performance are also developer us
 
 ## group flow
 
-Flow can also emerge through collaboration, where ideas build on each other almost effortlessly, or a collaborative problem-solving session where people lose track of time and arrive somewhere none of them could have anticipated individually.
+Flow can also emerge through collaboration, where ideas build on each other almost effortlessly, or a collaborative problem-solving session where people lose track of time and get somewhere none of them could have arrived individually.
 
-Group flow isn't simply several people experiencing individual flow at the same time. It emerges through their interactions. Some conditions:
+Group flow isn't simply several people experiencing individual flow at the same time, but emerges through their interactions. Some of the conditions:
 
 **Shared horizon**
 a clear, team-level common goal, which is internalized by all members of the team
@@ -100,9 +100,9 @@ As friction accumulates, it consumes the very time and attention needed to addre
 
 When everyone's time is fully allocated, even small unexpected problems can create delays elsewhere in the organization.
 
-As more time is spent firefighting, less time remains to address the underlying causes. Preventative work starts to look like a luxury, and successful prevention is often invisible: nobody notices the problem that didn't happen.
+As more time is spent firefighting, less time remains to address the underlying causes. Preventative work starts to look like a luxury, and successful prevention is often invisible: nobody notices problems that didn't happen.
 
-Spare capacity allows people not only to respond to emerging problems, but to prevent them from recurring and improve how work is done.
+Spare capacity allows people not only to respond to emerging problems, but to prevent them from happening again and improve how work is done.
 
 *An organization can become less effective precisely because it's trying to use everyone's time as efficiently as possible.*
 
@@ -112,7 +112,7 @@ Spare capacity allows people not only to respond to emerging problems, but to pr
 
 Attention is a finite organizational resource. What we ask people to attend to determines what they have the capacity to notice, understand, and improve.
 
-Creativity requires space to think. Being busy all the time can often feel productive, but it's hard to be truly present when the day is filled with back-to-back meetings.
+Creativity requires space to think. While being busy all the time can feel productive, it's hard to be truly present when the day is filled with back-to-back meetings.
 
 When designing tools and ways of working, it's worth asking whether we're reducing the demands on the organization's collective attention or simply moving them from one person to another.
 
@@ -139,19 +139,21 @@ The way we allocate people's time affects how effectively they can use it.
 
 > [!EXAMPLE] [context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
 
-Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments.
+Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments. 
 
 In addition, people may compensate for inefficient working conditions by increasing their effort, making the cost of those conditions invisible in conventional productivity measurements.
+&&source: [the cost of interrupted work: more speed and stress ](https://www.researchgate.net/publication/221518077_The_cost_of_interrupted_work_More_speed_and_stress)
+
 
 # designing for different kinds of minds
 
 Just as there is no single user, there is no single developer.
 
-> “No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.”
-
 Designing for neurodiversity is generally also just good UX. Providing different ways to access information, participate in discussions, and organize work can reduce unnecessary friction for everyone.
 
 The goal is not necessarily to standardize how people work, but to make it easier for different people to do their best work.
+
+> No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.
 
 > [!EXAMPLE] [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 

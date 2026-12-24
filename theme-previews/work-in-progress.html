@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Work in progress · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#191918;color:#eae6df;font:13px system-ui}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;border-bottom:1px solid #474440}
+button,select{font:inherit;background:#282726;color:inherit;border:1px solid #474440;border-radius:7px;cursor:pointer;padding:7px 10px}
+button:hover,select:hover{border-color:#e6bfa9}
+button[aria-pressed=true]{color:#ffdcc6;border-color:#ac8267;background:#493930}
+iframe{flex:1;min-height:0;width:100%;margin:auto;border:0}
+@media(max-width:600px){nav{gap:4px;padding:6px}button,select{font-size:11px;padding:6px}}
+
+</style>
+<nav aria-label="Work in progress">
+<button data-look="badge">A · Badge</button>
+<button data-look="hand">B · Handwritten</button>
+<button data-look="note">C · Short note</button>
+<button data-look="current">Original</button>
+<select aria-label="Preview width"><option value="100%">Actual width</option><option value="390px">Phone · 390</option></select>
+</nav>
+<iframe title="Main landing page"></iframe>
+<template>
+<style>
+#library header .status{color:var(--muted);font:13px/1.35 Inter,sans-serif}
+#library header:has(.badge,.hand) .brand{margin-right:0}
+#library header .badge{display:flex;align-items:center;gap:7px;margin:0 auto 0 -9px;color:var(--quote);background:color-mix(in srgb,currentColor 9%,transparent);padding:4px 10px;border-radius:20px;font-size:12px;font-weight:500;white-space:nowrap}
+#library .badge:before{content:"";width:6px;height:6px;background:currentColor;border-radius:50%}
+#library header .hand{font:18px/1.25 Kalam,cursive;color:var(--quote);margin:3px auto 0 -6px}
+#library header:has(.status) .progress-note,#library header.original .progress-note{display:none}
+@media(max-width:820px){
+ #library header:has(.note),#library header:has(.hand),#library header:has(.badge){display:grid;grid-template-columns:1fr auto;height:auto;min-height:84px;gap:3px 6px;padding-block:12px}
+ #library header .status{grid-row:2;grid-column:1/-1;margin:0;font-size:12px;border:0;padding:0}
+ #library header .badge{justify-self:start;padding:2px 8px;font-size:11px}
+ #library header .hand{font-size:16px}
+}
+</style>
+</template>
+<script>
+const frame=document.querySelector('iframe'),choices=[...document.querySelectorAll('button[data-look]')];
+const labels={badge:'Work in progress',hand:'A work in progress, probably always.'};
+let doc;
+function apply(){
+ const look=choices.find(b=>b.dataset.look===location.hash.slice(1))?.dataset.look||'badge';
+ choices.forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===look));
+ const header=doc?.querySelector('#library header');
+ if(!header)return;
+ header.classList.toggle('original',look==='current');
+ header.querySelector('.status')?.remove();
+ if(!labels[look])return;
+ const status=doc.createElement('span');
+ status.className='status '+look;
+ status.textContent=labels[look];
+ header.querySelector('.brand').after(status);
+}
+choices.forEach(b=>b.onclick=()=>{
+ history.replaceState(null,'','#'+b.dataset.look);
+ if(doc&&!doc.querySelector('#library'))frame.contentWindow.location.hash='';
+ apply();frame.contentWindow.scrollTo(0,0);
+});
+document.querySelector('select').onchange=e=>frame.style.maxWidth=e.target.value;
+window.onhashchange=apply;
+frame.onload=()=>{
+ doc=frame.contentDocument;
+ doc.head.append(document.querySelector('template').content.cloneNode(true));
+ new MutationObserver(()=>{if(doc.querySelector('#library header:not(:has(.status))'))apply()}).observe(doc.querySelector('#content'),{childList:true,subtree:true});
+ apply();
+};
+apply();frame.src='../';
+</script></html>

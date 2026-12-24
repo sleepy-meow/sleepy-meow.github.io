@@ -46,7 +46,7 @@ return function renderCards(welcome) {
   const story=welcome.querySelector('.story'),quote=welcome.querySelector('.accent-quote');
   const favourites=[...welcome.querySelectorAll('.callout a[href^="#"]')].map(a=>a.hash);
   welcome.id='library';
-  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><a href="#why-this-exists">Why this exists ↗</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. Pick a question that resonates with you.</p><div id="filters" role="group" aria-label="Filter by topic"></div><div id="grid"></div><footer></footer>';
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><span class="progress-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8.4 14.5a2 2 0 0 1-1.7 3H3.6a2 2 0 0 1-1.7-3Z M12 9v5m0 3v.2"/></svg>work in progress, still writing &amp; revising these notes</span><a href="#why-this-exists">Why this exists ↗</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. Pick a question that resonates with you.</p><div id="filters" role="group" aria-label="Filter by topic"></div><div id="grid"></div><footer></footer>';
   const grid=welcome.querySelector('#grid'),filters=welcome.querySelector('#filters');
   if(quote){
     quote.classList.add('sea-quote');

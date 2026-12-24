@@ -322,9 +322,6 @@
             },
             {
               "title": "giving people a chance to succeed"
-            },
-            {
-              "title": "what is still open to change?"
             }
           ],
           "links": [
@@ -765,13 +762,7 @@
               "title": "the leadership we don't notice"
             },
             {
-              "title": "being the first follower"
-            },
-            {
-              "title": "leading without taking charge"
-            },
-            {
-              "title": "learning from each other"
+              "title": "the advantages of having no authority"
             },
             {
               "title": "making room for leadership"
@@ -786,14 +777,14 @@
               "title": "i was only asked to implement it"
             },
             {
+              "title": "designing our working environment"
+            },
+            {
               "title": "taking care of what we have"
             }
           ],
           "links": [
             "learnings/helping others grow.md",
-            "learnings/courage is contagious.md",
-            "learnings/emergent facilitation.md",
-            "learnings/logging decisions.md",
             "learnings/designing for information flow.md",
             "learnings/distributed decision-making.md",
             "learnings/feeling safe and trusted.md"
@@ -831,7 +822,8 @@
             }
           ],
           "links": [
-            "learnings/leadership without authority.md",
+            "learnings/emergent facilitation.md",
+            "learnings/logging decisions.md",
             "learnings/distributed decision-making.md",
             "learnings/challenging our thinking.md",
             "learnings/clear is kind.md"
@@ -845,6 +837,9 @@
           "headings": [
             {
               "title": "how to do it"
+            },
+            {
+              "title": "what if they don't take our advice?"
             },
             {
               "title": "the invisible decision-maker"
@@ -1062,7 +1057,7 @@
       ]
     }
   ],
-  "landing": "learnings/landing page.md",
+  "landing": "learnings/cards.md",
   "summaries": "learnings/annotated table of contents.md",
   "network": "learnings/network.md"
 }

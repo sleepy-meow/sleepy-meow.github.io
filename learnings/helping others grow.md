@@ -49,11 +49,21 @@ Sometimes picking up the pen and drawing something together is an excellent way 
 
 # where do we learn how to lead?
 
+One of the advantages of working with other artists is that we regularly get to see each other's work in progress. We can watch someone approach a problem differently, ask how they achieved something and compare techniques.
+
+How often do we get to do the same with leadership?
+
+Much of it happens in private conversations. Even when we're in the room, we may have very little idea of what someone is paying attention to.
+
 Someone who's only experienced feedback as criticism may have very little idea of what a useful development conversation looks like. Someone who's never seen a lead openly acknowledge a mistake may have learned that admitting uncertainty undermines authority.
 
 _What if the person you're supposed to learn from has never had the opportunity to learn either?_
 
-One of the advantages of [[leadership without authority#learning from each other|learning from peers]] is that we're likely to have worked with quite different people.
+One of the advantages of learning from peers is that we're likely to have worked with quite different people. We can make some of what we've learned visible to each other.
+
+- Practise a difficult conversation together. Swap roles and compare what each of you understood you'd agreed on.
+- Watch how a colleague [[emergent facilitation|facilitates a discussion]]. Ask afterwards what prompted them to change the subject just when you thought you were getting somewhere.
+- Revisit a difficult decision together. [[logging decisions|Share the reasoning behind it]], including what you were uncertain about at the time.
 
 Think of someone whose feedback you've found particularly useful. Ask if you can sit in on one of their reviews. Afterwards, pick a moment that puzzled you.
 

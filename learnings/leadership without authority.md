@@ -1,4 +1,4 @@
-> ?What I hope is clear at this point is that you don't have to be the boss to be a leader. The leader's job is to create and nurture the culture we all need to do our best work. And so anytime you play a role in doing that, you are exercising leadership. (amy edmondson, the fearless organization)
+> I define a leader as anyone who takes responsibility for finding the potential in people and processes, and who has the courage to develop that potential. (Brené Brown, Dare to Lead)
 
 Most of us have probably worked with someone who made a considerable difference to how well a team worked together, despite having no formal authority over anyone.
 
@@ -34,65 +34,29 @@ Some of the most valuable contributions to a team's ability to work together can
 
 _How do we recognize the contribution of someone whose presence makes everyone else more effective?_
 
+# the benefits of having no authority
 
-# being the first follower
-
-> The first follower is what transforms a lone nut into a leader. (Derek Sivers, quoted in Adam Grant's Originals)
-
-We tend to associate leadership with being the first person to initiate something. [[courage is contagious|How we respond to someone else's initiative]] can make all the difference to what happens next.
-
-Imagine someone suggesting a change to how the team works. Everyone listens politely, the conversation moves on and nothing much comes of it.
-
-How differently might things unfold if just one other person responded with:
-
-> _"I've been wondering about that too. Would you like some help trying it out?"_
-
-We don't even have to agree with someone's proposed solution to support their efforts to address a problem.
-
-> _"I'm not entirely convinced this would work, but I think you're onto something with the problem you've identified. Could we look into it together?"_
-
-
-# leading without taking charge
+We tend to think of authority in terms of what it enables us to do. It's also worth considering what it might make more difficult.
 
 In _Creativity, Inc._, Ed Catmull describes one of the deliberate design choices behind Pixar's Braintrust, a group of experienced filmmakers who regularly come together to help directors improve their films.
 
 > The second difference is that the Braintrust has no authority. This is crucial: The director does not have to follow any of the specific suggestions given.
 
-We can have a considerable influence on the quality of a decision without being responsible for making it.
+Consider how differently we might interpret the same suggestion depending on whether it comes from a colleague or the person responsible for evaluating our performance.
 
-One of the advantages of having no authority over someone is that they may feel considerably more comfortable disagreeing with us.
+_“Have you considered trying this?”_
 
-Suppose we're discussing where to put a minimap. Someone asks, _“Have we seen what happens when players try to find their way through the level without one?”_ Suddenly the level designer, the lighting artist and the person running the next playtest have a question they can explore together.
+In one case, we might happily explain why we think it's a terrible idea. In the other, we might find ourselves wondering how strongly the person feels about it and whether we're expected to act on it.
 
-_How can we help someone make a better decision while respecting that the decision is theirs to make?_
+Even when the person making the suggestion has exactly the same intentions.
 
+Having no formal authority over someone can give us certain advantages.
+- People may feel more comfortable disagreeing with us.
+- They may be more willing to share unfinished ideas, doubts and mistakes.
+- We may hear about problems that never reach the people responsible for addressing them.
+- We can help someone explore a decision without them having to establish whether we've already made it for them.
 
-
-# learning from each other
-
-One of the advantages of working with other artists is that we regularly get to see each other's work in progress.
-
-We can watch someone approach a problem differently, ask how they achieved something, compare techniques and gradually develop a much broader understanding of our craft.
-
-How often do we get to do the same with leadership?
-
-Much of the work happens in private conversations or in the thinking that goes into a difficult decision. Even when we're in the room, we may have very little idea of what someone is paying attention to.
-
-> *“I noticed you changed the subject just when we seemed to be getting somewhere. What made you do that?”*
->
-> *“We'd spent twenty minutes discussing how to implement something and I still wasn't sure we'd agreed on what we were trying to solve.”*
-
-We can make more of this work visible to each other.
-
-- Practise challenging conversations together. Swap roles and compare what each of you understood you'd agreed on.
-- Observe how others [[emergent facilitation|facilitate discussions]] and handle disagreements. Ask afterwards about a moment that puzzled you
-- Revisit situations we could have handled better while everyone still remembers what happened.
-- [[logging decisions|Share the reasoning behind a decision]], including what we were uncertain about.
-
-Much of what we learn about leadership comes from observing how it's practised around us.
-
-The environments most in need of different approaches to leadership may also provide the fewest opportunities to learn them.
-
+**Sometimes the absence of authority is precisely what makes our involvement valuable.**
 # making room for leadership
 
 One of the more unfortunate consequences of associating leadership primarily with management positions is that we may inadvertently discourage people from exercising it elsewhere.
@@ -103,74 +67,80 @@ We might encourage people to think beyond their own team's interests while evalu
 
 We might encourage people to challenge established practices while interpreting disagreement as a lack of alignment.
 
-Of course, it's quite possible to overstep. Inviting an artist from another team to help investigate a problem is one thing. Promising your team a week of that artist's time without asking them is another.
+Inviting someone from another team to help investigate a problem is one thing. Promising a week of their time on their behalf is another.
 
-When [[designing for information flow#when different ways of organizing meet|teams have different expectations]] about who can approach whom, even the invitation can cause friction. What concerned us about our colleague's initiative? Was it the commitment they made, or did we expect them to ask permission before starting the conversation?
+Yet when teams have different expectations about who can approach whom, even the invitation can cause friction.
+
+Was it the commitment we objected to, or did we expect them to ask permission before starting the conversation?
 
 _If we want more people to exercise leadership, it helps to recognize it when they're already doing it._
 
 Some questions worth considering:
-
 - What happens when someone identifies a problem outside their area of responsibility?
 - Do we make time available for work that improves other people's ability to do theirs?
 - How do we respond when someone takes initiative and gets it wrong?
 
 _Would we interpret someone's behaviour differently if they had a different job title?_
 
-# who's taking care of it?
+# who does the work when everyone is responsible?
 
 Removing a management position doesn't remove the work associated with it.
 
 Someone still needs to notice when people are struggling, bring up difficult topics, coordinate dependencies and make sure decisions are made.
 
-In a self-managing team these responsibilities can be shared according to people's capabilities, interests and circumstances. What can be less obvious is whether anyone has actually taken them on.
-
-For example, everyone might be happy to help a new team member get started. Who's going to check in with them a month later to find out how it's going?
+In a self-managing team, these responsibilities can be shared according to people's capabilities, interests and circumstances.
 
 When a responsibility belongs to everyone, it's quite possible that nobody will take it on. It's equally possible that the same person will take it on every time.
 
-In the latter case, we may gradually recreate a leadership role without agreeing on its responsibilities, making time for the work or recognizing the contribution.
+We may gradually recreate a leadership role without agreeing on its responsibilities, making time for the work or recognizing the contribution.
 
-Sometimes the people who make everyone else more effective also make it harder to see where we're struggling. Someone who consistently helps overwhelmed colleagues can make an unsustainable workload appear manageable.
+Imagine two teams whose plans change frequently. One colleague makes a habit of checking in with both teams and letting people know when a change affects their work.
 
-Imagine two teams whose plans change frequently. One colleague has made a habit of checking in with both teams and letting people know when a change affects their work. Everyone gets the information they need, so it might never occur to either team that their plans are only in sync because one person keeps checking.
+The arrangement works so well that neither team realizes how much they depend on that person.
 
-_What would become apparent if they stopped doing it?_
-_Which responsibilities have we deliberately distributed, and which ones have we simply left for someone to pick up?_
+_What happens when they go on holiday?_
+
+**The people who make an organization more effective can also make it harder to see where it's struggling.**
 
 # acknowledging the limits of our role
 
 Everyone can contribute to creating a better working environment, but people have considerably different abilities to change the conditions they're working under.
 
-An artist might be asked to take responsibility for the performance of a level, for example, while every decision about what can be changed, how much time can be spent on it and which visual compromises are acceptable still belongs to someone else.
-
-It's worth clarifying which decisions they can make independently, where they need input from others and who can help resolve conflicting priorities. Otherwise it's quite possible for one person to be waiting for approval while the other is wondering why they're showing so little initiative.
+It's worth clarifying which decisions people can make independently, where they need input from others and who can help resolve conflicting priorities. Otherwise it's quite possible for one person to be waiting for approval while the other is wondering why they're showing so little initiative.
 
 An organization can [[distributed decision-making|distribute decision-making authority]] much faster than people can develop the judgement needed to use it well. Equally, people can spend years developing expertise they rarely get to use because the decisions are still made elsewhere.
 
-Suppose the artist can decide what to simplify. The level runs smoothly, but players now struggle to find their way around. [[distributed decision-making#what happens when someone gets it wrong?|How do we respond?]]
-
-# i was only asked to implement it
-
-Suppose we're asked to build a dashboard that ranks developers by the number of tasks they complete each week.
-
-We know that one of our most experienced programmers spent much of last week helping three colleagues track down a particularly elusive bug. All three closed their tasks on Friday. The programmer who helped them finished none of her own.
-
-What would someone looking at the dashboard conclude about her contribution? How willing would any of us be to spend the next week helping colleagues if we knew those rankings would inform our performance reviews?
-
-We know what the person who asked for the dashboard expects of us. What do we owe the people whose names will appear on it?
-
-We might be able to show that example to the person requesting the dashboard, ask what decisions they hope to make with it and suggest involving the developers whose work it would represent.
-
-How much room we have to question the request depends partly on [[feeling safe and trusted|how safe it is to disagree]]. Whoever decides to go ahead still has to answer for that choice.
-
 **Having limited authority over a decision doesn't necessarily mean we have limited insight into its consequences.**
 
-*Further reading · Mike Monteiro, Design Is a Job, “A Designer Cares About the Impact of Their Work”.*
+# designing our working environment
+
+Jared Spool makes an interesting observation about who participates in the design of a product.
+
+> Anyone who influences what the design becomes is the designer. This includes developers, PMs, even corporate legal. All are the designers. (Jared Spool)
+
+Commenting on Spool's observation, Mike Monteiro writes:
+
+> Everyone who influences the final thing, be it a product or a service, is designing. (Mike Monteiro, [This Design Generation Has Failed](https://www.brandknewmag.com/this-design-generation-has-failed/))
+
+One of the things that has a considerable influence on what the final product becomes is the environment in which it's created.
+
+Which ideas get heard? Which assumptions get challenged? How quickly do we discover we're wrong? How much time and energy do we have left for creative problem-solving after dealing with the friction of getting things done?
+
+We make decisions every day that influence the answers to these questions.
+
+**We're both the users and the designers of our working environment.**
+
+Interestingly, Amy Edmondson describes much the same activity when she talks about leadership.
+
+> What I hope is clear at this point is that you don't have to be the boss to be a leader. The leader's job is to create and nurture the culture we all need to do our best work. And so anytime you play a role in doing that, you are exercising leadership. (Amy Edmondson, The Fearless Organization)
 
 # taking care of what we have
 
-We often associate leadership with bringing about change. There's also considerable leadership involved in preserving something worth keeping.
+We often associate leadership with bringing about change.
+
+%%(Or, as Peter Koestenbaum puts it in _Confronting Our Freedom_, “We talk about ‘driving change’ as if it were a car!”)%%
+
+There's also considerable leadership involved in preserving something worth keeping.
 
 Think about some of the things you've particularly appreciated about places you've worked.
 

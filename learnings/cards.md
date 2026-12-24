@@ -1,12 +1,23 @@
-Edit the plain text below each heading. Keep the headings matched to the page names. To add a description, use a new level-two heading.
+%% Move each ## heading together with its description to reorder the cards.
+The first six published pages appear in Favorites. The rest of the grid groups all pages by sidebar topic.
+Match headings to page names. Unlisted pages follow in sidebar order. %%
 
-## developer user experience
+> ?*If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
 
-Our ways of working have a user experience, too.
+> story
+> I read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and figured I'd try and make some useful bits easier to find. — Laura
+
+## how to come up with big ideas
+
+What if the ingredients for a great idea are spread across several people?
 
 ## designing for information flow
 
 How information flow enables adaptability.
+
+## developer user experience
+
+Our ways of working have a user experience, too.
 
 ## feeling safe and trusted
 
@@ -16,25 +27,37 @@ What might a quiet room be costing your team?
 
 The invisible glue between teams.
 
-## people are doing the best they can with what they have
+## leadership without authority
 
-We see what people do, but rarely what they're up against.
+How do you lead when nobody reports to you?
 
-## how to come up with big ideas
+## the hidden cost of complexity
 
-What if the ingredients for a great idea are spread across several people?
+Why does a small change sometimes take so much coordination?
+
+## distributed decision-making
+
+Who has the knowledge and context to make this decision?
 
 ## a learning mindset
 
 How do you plan work when you’re still figuring out what works?
 
-## how to fail
+## understanding the problem
 
-Which mistakes should we prevent, and which are worth making?
+We can get remarkably good at solving the wrong problem.
 
 ## challenging our thinking
 
 How do you spot the assumptions you’ve stopped questioning?
+
+## how to fail
+
+Which mistakes should we prevent, and which are worth making?
+
+## people are doing the best they can with what they have
+
+We see what people do, but rarely what they're up against.
 
 ## building psychological safety
 
@@ -60,10 +83,6 @@ What can you do with feedback when you can’t ask the person who gave it?
 
 Practical things to consider before, during and after a feedback conversation.
 
-## understanding the problem
-
-We can get remarkably good at solving the wrong problem.
-
 ## emergent facilitation
 
 How do we help a group discover its own answers without steering it towards ours?
@@ -76,21 +95,9 @@ What can you learn from watching someone work that you’d miss by asking?
 
 What happens when the problem needs a different mix of people?
 
-## the hidden cost of complexity
-
-Why does a small change sometimes take so much coordination?
-
-## leadership without authority
-
-How do you lead when nobody reports to you?
-
 ## helping others grow
 
 What does growth look like when a promotion isn’t the next step?
-
-## distributed decision-making
-
-Who has the knowledge and context to make this decision?
 
 ## logging decisions
 

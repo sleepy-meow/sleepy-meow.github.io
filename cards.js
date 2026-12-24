@@ -1,19 +1,4 @@
 const renderCards = (() => {
-async function loadDescriptions(){
-  const descriptions=new Map();
-  try{
-    const response=await fetch('learnings/cards.md',{cache:'no-cache'});
-    if(!response.ok)throw new Error('HTTP '+response.status);
-    const sections=(await response.text()).split(/^##[ \t]+/m);
-    for(const section of sections.slice(1)){
-      const [title,...lines]=section.split(/\r?\n/);
-      descriptions.set(title.trim().toLowerCase(),lines.join(' ').trim());
-    }
-  }catch(error){
-    console.warn('Could not load learnings/cards.md',error);
-  }
-  return descriptions;
-}
 const topics={
  'learning & creativity':['Learning & creativity','#e7ba86','#845000','M9 18h6m-5 3h4M8 15c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7Z'],
  'psychological safety':['Psychological safety','#a2c6af','#246046','M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6'],
@@ -24,24 +9,28 @@ const topics={
  'understanding behavior':['Understanding behaviour','#cabf94','#705828','M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8M4 21a8 7 0 0 1 16 0'],
  'resources':['Resources','#b4bfc8','#415979','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14']
 };
-return async function renderCards(welcome) {
+return function renderCards(welcome, sections) {
   let filter=history.state?.homeFilter ?? 'All';
-  const descriptions=await loadDescriptions();
+  const descriptions=new Map();
+  for(const section of sections){
+    const [title,...lines]=section.split(/\r?\n/);
+    descriptions.set(title.trim().toLowerCase(),lines.join(' ').trim());
+  }
   if(!welcome.isConnected)return;
   const d=document;
   const byline=welcome.querySelector('.story p'),quote=welcome.querySelector('.accent-quote');
-  const favourites=[...welcome.querySelectorAll('.callout a[href^="#"]')].map(a=>a.hash);
   welcome.id='library';
-  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><span class="progress-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8.4 14.5a2 2 0 0 1-1.7 3H3.6a2 2 0 0 1-1.7-3Z M12 9v5m0 3v.2"/></svg>work in progress — all feedback is much appreciated</span><a href="#why-this-exists">Why this exists ↗</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. Pick a topic that resonates with you.</p><div id="filters" role="group" aria-label="Filter by topic"></div><div id="grid"></div>';
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><span class="progress-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8.4 14.5a2 2 0 0 1-1.7 3H3.6a2 2 0 0 1-1.7-3Z M12 9v5m0 3v.2"/></svg>work in progress — all feedback is much appreciated</span><a href="#why-this-exists">Why this exists ↗</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. Pick a topic that resonates with you.</p><div class="browse"><div id="filters" role="group" aria-label="Filter by topic"></div><div class="layouts" role="group" aria-label="Page layout"><button data-layout="cards"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M1 1h5v5H1zM10 1h5v5h-5zM1 10h5v5H1zM10 10h5v5h-5z"/></svg>Cards</button><button data-layout="list"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M1 3h1m3 0h10M1 8h1m3 0h10M1 13h1m3 0h10"/></svg>List</button></div></div><div id="grid"></div>';
   const grid=welcome.querySelector('#grid'),filters=welcome.querySelector('#filters');
   if(quote){
     quote.classList.add('sea-quote');
     quote.insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 220 92" aria-hidden="true">
  <g><path d="M24 28q6-1 9 3 1-5 8-7m1-8q4 0 6 3 2-4 6-4M166 28q4 0 6 3 2-4 6-4"/></g>
- <circle cx="142" cy="42" r="20" stroke="none" fill="currentColor" opacity=".22"/>
  <g opacity=".62">
-  <path d="M10 60h48m4 0h23m38 0h94M6 69h11m23 7h8M132 73h12m-22 6h19M179 66h27"/>
-  <path d="M33 66q6-3 12 0t12 0 12 0M76 66q7-3 14 0t14 0 14 0 14 0M138 66q6-3 12 0t12 0 12 0M59 72q6-3 12 0t12 0M92 72q6-3 12 0t12 0M155 72q6-3 12 0t12 0 12 0M84 78q5-2 10 0t10 0"/>
+  <path d="M10 60q8-.45 16 0t16 0 16 0M123 60q10-.45 20 0t20 0"/>
+  <path d="M33 65q4-.95 8 0t8 0 8 0M68 65q4-.95 8 0t8 0 8 0M99 65q4-.95 8 0t8 0 8 0M138 65q4-.95 8 0"/>
+  <path d="M56 71q6-1.6 12 0t12 0M92 71q6-1.6 12 0t12 0M74 79q8-2.4 16 0t16 0"/>
+  <path d="M6 69h11M40 76h8M132 73h12"/>
  </g>
 <g transform="translate(89 62) scale(.85) translate(-102 -62)">
  <path fill="currentColor" stroke="none" d="M65 52Q96 58 130 51L117 62H78L71 59Z M70 32L83 30 82 39 68 41Z M68 43 82 41 82 51 65 49Z M89 15 101 15 103 23 87 23Z M86 25H103L106 36 84 36Z M85 38H105L108 51H83Z M110 25H119L122 35H108Z M109 37H122L125 48 110 50Z M121 30 134 49 127 48Z"/>
@@ -56,24 +45,38 @@ return async function renderCards(welcome) {
     welcome.querySelector('.lead').after(byline);
   }
   const pages=[...d.querySelectorAll('#nav a[data-path]:not(.draft)')].filter(a=>a.hash!=='#why-this-exists');
-  const rank=a=>favourites.includes(a.hash)?favourites.indexOf(a.hash):100;
+  const order=new Map([...descriptions.keys()].map((name,i)=>[name,i]));
+  const rank=card=>order.get(card.name.toLowerCase()) ?? order.size;
   const counts=new Map();
-  // Count in sidebar order before promoting favourites in the card grid.
+  // Count in sidebar order before applying the order in cards.md in the card grid.
   const cards=pages.map(page=>{
    const name=page.textContent.trim(),category=page.closest('.folder').querySelector('.folder-title')?.textContent.trim().toLowerCase();
    const [label,color,lightColor,path]=topics[category]||[category||'Other',...topics.resources.slice(1)];
    counts.set(label,(counts.get(label)||0)+1);
    return {page,name,label,color,lightColor,path};
   });
-  for(const {page,name,label,color,lightColor,path} of cards.sort((a,b)=>rank(a.page)-rank(b.page))){
+  function setTone(element,{color,lightColor}){
+    element.style.setProperty('--light-tone',lightColor);
+    element.style.setProperty('--tone','color-mix(in srgb,'+color+' 62%,var(--heading))');
+  }
+  function tile(item,featured){
+   const {page,name,label,path}=item;
    const card=d.createElement('a');
    card.href=page.hash;card.className='tile';card.dataset.topic=label;
-   card.style.setProperty('--light-tone',lightColor);
-   card.style.setProperty('--tone','color-mix(in srgb,'+color+' 62%,var(--heading))');
-   card.innerHTML='<span class="category"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg></span><span class="title"></span><span class="question"></span><span class="read">Read more</span>';
-   card.firstChild.append(label);
-   card.children[1].textContent=name==='links & resource'?'Links & resources':name[0].toUpperCase()+name.slice(1);
-   card.children[2].textContent=descriptions.get(name.toLowerCase())||'';
+   setTone(card,item);
+   if(featured){
+     card.innerHTML='<span class="category"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg></span>';
+     card.firstChild.append(label);
+   }
+   function line(cls,text){
+     const span=d.createElement('span');
+     span.className=cls;
+     span.textContent=text;
+     card.append(span);
+   }
+   line('title',name==='links & resource'?'Links & resources':name[0].toUpperCase()+name.slice(1));
+   line('question',descriptions.get(name.toLowerCase())||'');
+   if(featured)line('read','Read more');
    card.onclick=e=>{
      if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
      // Back restores this visit. The site title creates a fresh home entry.
@@ -81,12 +84,46 @@ return async function renderCards(welcome) {
      // Open the outline without overwriting the reader's saved sidebar choice.
      preferChapters=true;
    };
-   grid.append(card);
+   return card;
+  }
+  function addSection(label,items,featured=false){
+    const section=d.createElement('section');
+    section.dataset.topic=label;
+    const heading=d.createElement('h2');
+    if(!featured){
+      setTone(heading,items[0]);
+      heading.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+items[0].path+'"/></svg>';
+    }
+    heading.append(label);
+    const group=d.createElement('div');
+    group.className='tiles';
+    for(const item of items)group.append(tile(item,featured));
+    section.append(heading,group);
+    grid.append(section);
+    return section;
+  }
+  cards.sort((a,b)=>rank(a)-rank(b));
+  const featured=addSection('Favorites',cards.slice(0,6),true);
+  featured.className='featured';
+  for(const label of counts.keys()){
+    addSection(label,cards.filter(item=>item.label===label));
+  }
+  let layout=history.state?.homeLayout==='list'?'list':'cards';
+  const switches=welcome.querySelectorAll('[data-layout]');
+  for(const button of switches){
+    button.onclick=()=>{
+      layout=button.dataset.layout;
+      apply();
+      history.replaceState({...history.state,homeLayout:layout},'');
+    };
   }
   if(!counts.has(filter))filter='All';
   function apply(){
    for(const button of filters.children)button.setAttribute('aria-pressed',button.dataset.label===filter);
-   for(const card of grid.children)card.hidden=filter!=='All'&&card.dataset.topic!==filter;
+   grid.dataset.layout=layout;
+   for(const button of switches)button.setAttribute('aria-pressed',button.dataset.layout===layout);
+   for(const section of grid.children)section.hidden=filter!=='All'&&section.dataset.topic!==filter;
+   featured.hidden=filter!=='All'||layout==='list';
   }
   for(const [label,total] of [['All',pages.length],...counts]){
    const button=d.createElement('button');button.dataset.label=label;button.textContent=label;

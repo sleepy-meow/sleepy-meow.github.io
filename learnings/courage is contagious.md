@@ -42,6 +42,24 @@ When someone questions an established practice, admits uncertainty or tries some
 
 We don't always realize the effect our actions have on others. Something that requires relatively little courage from us might give someone else the courage to take a much more significant step.
 
+# being the first follower
+
+> The first follower is what transforms a lone nut into a leader. (Derek Sivers, quoted in Adam Grant's Originals)
+
+We tend to associate leadership with being the first person to initiate something. [[courage is contagious|How we respond to someone else's initiative]] can make all the difference to what happens next.
+
+Imagine someone suggesting a change to how the team works. Everyone listens politely, the conversation moves on and nothing much comes of it.
+
+How differently might things unfold if just one other person responded with:
+
+> _"I've been wondering about that too. Would you like some help trying it out?"_
+
+We don't even have to agree with someone's proposed solution to support their efforts to address a problem.
+
+> _"I'm not entirely convinced this would work, but I think you're onto something with the problem you've identified. Could we look into it together?"_
+
+
+
 ## being the second voice
 
 Sometimes the most useful act of courage is simply supporting someone who has already taken the first step.
@@ -53,6 +71,8 @@ Sometimes the most useful act of courage is simply supporting someone who has al
 Being the first person to question something can be surprisingly difficult. Being the second can help turn an individual concern into something we can explore together.
 
 It's also worth noticing who isn't in the room when we have conversations about them, and whether there's something we could do to bring their perspective into the conversation.
+
+
 
 ## how we respond to courage
 

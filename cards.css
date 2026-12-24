@@ -1,7 +1,7 @@
 .is-welcome #scheme-toggle{position:absolute}
 .is-welcome :is(#sidebar,#menu-toggle,#backdrop){display:none!important}
 body.is-welcome main{margin:0;padding:0 clamp(20px,5vw,84px) 60px}
-body.is-welcome #content{width:100%;max-width:1220px;min-width:0}
+body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library{color:var(--text);font:400 16px/1.5 Inter,sans-serif}
 #library header{display:flex;align-items:center;height:70px;gap:24px;border-bottom:1px solid var(--border);padding-right:44px}
 #library .progress-note{display:flex;align-items:center;gap:7px;color:#adadad;font:13px/1.4 Inter,sans-serif;border-right:1px solid var(--border);padding-right:22px}
@@ -15,10 +15,12 @@ body.is-welcome #content{width:100%;max-width:1220px;min-width:0}
 #library header a:hover{color:var(--accent)}
 #library .brand{margin:0 auto 0 0;padding:0}
 #library .brand img{margin:0;width:30px}
-#library h1{margin:88px 0 10px;font:650 clamp(32px,3.8vw,56px)/1.07 var(--font-heading);letter-spacing:-.025em;text-transform:none;text-wrap:balance}
-#library .lead{max-width:700px;font-size:clamp(16px,1.4vw,19px);color:var(--muted);margin:0}
+/* Cap fluid type at the 1120px viewport where the content stops widening. */
+#library h1{margin:88px 0 10px;font:650 clamp(32px,3.8vw,42.56px)/1.07 var(--font-heading);letter-spacing:-.025em;text-transform:none;text-wrap:balance}
+#library .lead{max-width:700px;font-size:16px;color:var(--muted);margin:0}
 #library .byline{margin:10px 0 0;color:color-mix(in srgb,var(--muted) 79%,var(--bg));font:italic 14px/1.5 Inter,sans-serif;text-wrap:pretty}
-[data-theme="light"] #library h1{color:color-mix(in srgb,var(--heading) 77%,var(--bg))}
+[data-theme="light"] /* Cap fluid type at the 1120px viewport where the content stops widening. */
+#library h1{color:color-mix(in srgb,var(--heading) 77%,var(--bg))}
 [data-theme="light"] #library .byline{color:color-mix(in srgb,var(--muted) 90%,var(--bg))}
 #library .byline a{font:inherit;color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent);text-underline-offset:3px}
 #library .byline a:is(:hover,:focus-visible){color:var(--accent);text-decoration-color:currentColor}
@@ -34,7 +36,31 @@ body.is-welcome #content{width:100%;max-width:1220px;min-width:0}
  font-weight:500;
 }
 #filters button[aria-pressed=true],#filters button:hover{color:var(--heading);border-color:var(--accent)}
-#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,252px),1fr));gap:18px}
+#library .browse{display:flex;align-items:flex-start;gap:24px;margin:32px 0}
+#library #filters{margin:0;flex:1}
+#library .layouts{display:flex;gap:2px;border:1px solid var(--border);border-radius:8px;padding:3px}
+#library .layouts button{display:flex;align-items:center;gap:7px;padding:7px 12px;border:0;border-radius:5px;font:500 14px Inter,sans-serif;cursor:pointer;background:transparent;color:var(--muted)}
+#library .layouts button:is(:hover,[aria-pressed=true]){color:var(--heading);background:var(--panel)}
+#library .layouts svg{stroke:currentColor;width:14px;height:14px}
+#grid section+section{margin-top:42px}
+#grid h2{display:flex;gap:10px;align-items:center;font:650 25px/1.2 var(--font-heading);letter-spacing:-.015em;margin:0 0 16px;color:var(--heading)}
+#grid h2::after{content:'';flex:1;height:1px;background:var(--border);margin-left:8px}
+[data-theme="light"] #grid h2 svg{stroke:var(--light-tone)}
+#grid .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#grid section:not(.featured) .tile{min-height:0;gap:10px;padding:20px}
+#grid section:not(.featured) .title{font-size:21px;line-height:1.2}
+#grid[data-layout=list] .tiles{display:block}
+#grid[data-layout=list] section+section{margin-top:32px}
+#grid[data-layout=list] h2{margin-bottom:6px}
+#grid[data-layout=list] section .tile{display:grid;grid-template-columns:35% 1fr;align-items:baseline;gap:18px;border:0;border-radius:0;border-bottom:1px solid var(--border);background:none;padding:12px 4px}
+#grid[data-layout=list] section .title{font:600 16px/1.4 Inter,sans-serif;text-wrap:pretty}
+#grid[data-layout=list] .tile:is(:hover,:focus-visible) .title{color:var(--accent)}
+@media(max-width:840px){#grid .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+ #library .browse{flex-direction:column;gap:16px;margin:24px 0}
+ #grid[data-layout=list] section .tile{grid-template-columns:1fr;gap:4px}
+}
+@media(max-width:620px){#grid .tiles{grid-template-columns:1fr}}
 #library .tile{display:flex;flex-direction:column;gap:18px;padding:22px;min-height:278px;color:var(--text);background:var(--panel);border:1px solid color-mix(in srgb,var(--border) 62%,transparent);border-radius:8px;text-decoration:none;transition:background .15s,border-color .15s}
 #library .tile:is(:hover,:focus-visible){border-color:var(--tone);background:color-mix(in srgb,var(--tone) 6%,var(--panel))}
 #library .tile[hidden]{display:none}
@@ -49,7 +75,8 @@ body.is-welcome #content{width:100%;max-width:1220px;min-width:0}
  #library header{gap:10px;height:65px;padding-right:36px}
  #library .brand span{font-size:16px}
  #library header a{font-size:12px}
- #library h1{margin:56px 0 8px}
+ /* Cap fluid type at the 1120px viewport where the content stops widening. */
+#library h1{margin:56px 0 8px}
  #filters{margin:20px 0;gap:2px 14px}
  #filters button{font-size:13px}
  #library .tile{min-height:0;gap:14px}
@@ -59,11 +86,12 @@ body.is-welcome #content{width:100%;max-width:1220px;min-width:0}
  display:flex;align-items:center;justify-content:space-between;overflow:hidden;gap:10px;padding:18px 0 18px 26px;margin:72px 0 0;
  background:color-mix(in srgb,var(--quote) 6%,var(--bg));
  border:1px solid color-mix(in srgb,var(--quote) 22%,transparent);border-radius:8px;
- color:var(--quote);font:italic clamp(16px,1.5vw,19px)/1.5 Inter,sans-serif;text-wrap:pretty
+ color:var(--quote);font:italic clamp(16px,1.5vw,16.8px)/1.5 Inter,sans-serif;text-wrap:pretty
 }
 #library .sea-quote :is(p,em){margin:0;color:inherit;font:inherit}
 #library .sea-quote p{max-width:84ch}
-#library .sea-quote svg{stroke:currentColor;opacity:.70;margin-inline:12px;order:1;width:clamp(160px,17vw,235px);height:auto;margin-block:-16px;stroke-width:1.2}
+#library .sea-quote svg{stroke:currentColor;opacity:.70;margin-inline:12px;order:1;width:clamp(160px,17vw,190.4px);height:auto;margin-block:-16px;stroke-width:1.2}
+[data-theme="dark"] #library .sea-quote svg{opacity:.80}
 @media(max-width:620px){
  #library .sea-quote{margin-top:50px;flex-direction:column;gap:8px;padding:16px 18px 0;text-align:center}
  #library .sea-quote svg{width:180px;margin:0 0 -7px}

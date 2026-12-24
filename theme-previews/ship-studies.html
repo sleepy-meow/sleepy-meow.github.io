@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ship illustrations · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#242424;--ink:#f0ede8;--line:#494845;--muted:#c0bbb4;--accent:#efb88f}
+[data-theme=light]{--bg:#f8fbfc;--ink:#304650;--line:#bcd4dd;--muted:#45616e;--accent:#335d99}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px system-ui}
+nav,main{max-width:1100px;margin:auto;padding:16px 24px}
+nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+strong{margin-right:auto;font-size:17px}
+button{color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;cursor:pointer;font:inherit;padding:7px 12px}
+button:hover,button:focus-visible,button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}
+main{padding-top:0}
+p{margin:0 0 20px;color:var(--muted)}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,264px),1fr));gap:16px}
+section button{padding:0 0 12px;overflow:hidden;font-weight:550;font-size:14px}
+figure{margin:0 0 12px;display:grid;place-items:center;min-height:clamp(110px,11vw,136px)}
+svg{width:clamp(160px,17vw,235px);height:auto;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+iframe{width:100%;height:calc(100dvh - 74px);border:0;border-top:1px solid var(--line);display:block}
+[hidden]{display:none}
+@media(max-width:620px){svg{width:180px}nav,main{padding-inline:12px}strong{width:100%}}
+</style>
+<nav><strong>Ship illustrations</strong><button id="grid" hidden>Compare all</button><button id="prev" hidden aria-label="Previous illustration">←</button><button id="next" hidden aria-label="Next illustration">→</button><button id="theme">Light mode</button></nav>
+<main><p>Choose an illustration to see it on the homepage. Use ← and → to switch designs.</p><section></section></main>
+<iframe hidden title="Homepage with selected ship illustration"></iframe>
+<script>
+const $=s=>document.querySelector(s), frame=$('iframe');
+const line=(d,opacity=1,width=1.2)=>`<path d="${d}" opacity="${opacity}" stroke-width="${width}"/>`;
+const solid=(d,opacity=1)=>`<path d="${d}" stroke="none" fill="currentColor" opacity="${opacity}"/>`;
+const gull=(x,y,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})">${line('M-8-2Q-3-3 0 1Q2-4 8-5',1,1.55)}</g>`;
+const horizon=line('M16 60q9-.6 18 0t18 0 18 0M150 60q9-.6 18 0t18 0 18 0',.56);
+const ripple=line('M48 65q4-1 8 0t8 0 8 0M90 65q4-1 8 0t8 0 8 0M134 65q4-1 8 0t8 0M68 71q6-1.8 12 0t12 0M112 71q6-1.8 12 0t12 0M88 79q9-2.6 18 0t18 0',.64);
+const glints=line('M49 65h9m8 0h14m13 0h10m6 0h20m10 0h7M73 70h11m6 0h28m10 0h12M103 76h22m-44 0h9M98 82h11',.56);
+const hull=solid('M78 53Q107 58 141 51L130 61H88Z')+line('M89 57Q108 60 130 56',.7,1).replace('<path','<path stroke="var(--bg)"');
+const pennant=line('M107 53V10q-6-3-14 0l5 3-5 3q7-2 14 0');
+const cutter=hull+pennant+solid('M104 17Q90 26 81 49Q95 48 104 52ZM110 19L136 48Q122 46 110 51Z')+line('M109 14L141 51M78 53L97 22',.72,.9);
+const wind=line('M19 30H52c11 0 9-10 3-8q-3 1-3 4M32 36H68q8 0 5 5t-7 0M13 36h11M41 24h-8',.52);
+const coast=solid('M6 60V51L19 49L28 42L35 44L42 50L50 51L66 60Z',.28)+line('M6 51L19 49L28 42L35 44L42 50L50 51L66 60',.65);
+const tower=solid('M22 46L24 25H30L33 45ZM21 20L27 15L33 20ZM22 24H32V26H22Z')+line('M24 24V20M30 20V24M27 15V12')+line('M35 21L65 14M35 23L60 26',.36);
+const clipper=hull+line('M92 54V23L82 26H92M116 54V11L104 14H116M81 52L116 17L141 51M92 25L116 17',.9)+solid('M89 29Q81 36 78 49L89 51ZM95 29L113 20Q107 35 113 51L95 49ZM119 19L136 48L119 50Z');
+const outline=line('M79 52Q110 58 142 51L130 61H89ZM89 56Q111 60 132 55M108 52V9L96 12L108 15M104 19Q90 29 82 48Q94 47 104 51ZM112 22Q118 37 112 50L135 47ZM85 53L96 48',1,1.55);
+const dunes=solid('M145 60L161 52L169 53L182 45L194 51L202 50L215 56V60Z',.19)+solid('M6 60L23 52L34 54L50 46L58 52L70 60Z',.24);
+const schooner=hull+line('M96 53V18L84 21H96M117 53V9L105 12H117M116 15L141 51')+solid('M93 25Q83 34 79 49L93 51ZM99 25L114 16Q107 36 114 51L99 50ZM120 24L136 48L120 49Z');
+const swell=line('M18 61q8-1 16 0t16 0 16 0M150 60q8-1 16 0t16 0 16 0M41 66q5-1.3 10 0t10 0 10 0M87 65q5-1.3 10 0t10 0 10 0 10 0M148 65q5-1.3 10 0t10 0M54 71q8-2.4 16 0t16 0 16 0M121 71q8-2.4 16 0t16 0M77 79q10-3.5 20 0t20 0 20 0',.7);
+const stars=solid('M48 13l1.5 6L55 21l-5.5 1.5L48 29l-1.5-6.5L41 21l5.5-2ZM163 20l1.3 4.7L169 26l-4.7 1.3L163 32l-1.3-4.7L157 26l4.7-1.3Z')+line('M65 32h.2M77 14h.2M177 13h.2M153 40h.2M31 34h.2',.8,2);
+let designs=[],selected=-1,original;
+function mount(){
+ const doc=frame.contentDocument;
+ original=doc.querySelector('#library .sea-quote svg');
+ if(!original)return false;
+ const tall=original.querySelector('g[transform]').outerHTML.replace('translate(89 62)','translate(110 62)');
+ designs=[
+ ['Current',original.innerHTML],
+ ['A · Open water',horizon+ripple+tall+gull(47,28)+gull(64,20,.75)+gull(170,30,.8)],
+ ['B · Single mast',horizon+glints+cutter+gull(153,17,.8)+gull(167,24,.6)],
+ ['C · Following wind',wind+clipper+swell+gull(163,30)+gull(180,23,.7)],
+ ['D · Lighthouse',coast+tower+horizon+glints+schooner+gull(164,27,.85)],
+ ['E · Pen and ink',outline+ripple+gull(64,23,.9)+gull(51,32,.65)+line('M38 60q9-.6 18 0t18 0M146 60q9-.6 18 0t18 0',.65)],
+ ['F · North star',stars+glints+horizon+tall],
+ ['G · Between islands',dunes+horizon+ripple+cutter+gull(53,26,.8)+gull(69,19,.65)],
+ ['H · Under sail',schooner+swell+gull(55,31)+gull(71,23,.65)+gull(153,19,.75)]
+ ];
+ doc.querySelector('#scheme-toggle').hidden=true;
+ designs.forEach(([name,art],i)=>{
+  let b=document.createElement('button');
+  b.innerHTML=`<figure><svg viewBox="0 0 220 92" aria-hidden="true">${art}</svg></figure>${name}`;
+  b.onclick=()=>show(i);
+  $('section').append(b);
+ });
+ setMode(doc.documentElement.dataset.theme);
+ return true;
+}
+function setMode(mode){
+ document.documentElement.dataset.theme=frame.contentDocument.documentElement.dataset.theme=mode;
+ $('#theme').textContent=mode==='light'?'Dark mode':'Light mode';
+ const style=getComputedStyle(original);
+ for(const fig of document.querySelectorAll('figure')){
+  fig.style.background=getComputedStyle(original.parentElement).backgroundColor;
+  fig.style.color=style.color;
+  fig.firstChild.style.opacity=style.opacity;
+ }
+}
+function show(i){
+ selected=i;
+ $('strong').textContent=i<0?'Ship illustrations':designs[i][0];
+ $('main').hidden=i>=0;
+ for(const el of [frame,$('#prev'),$('#next'),$('#grid')])el.hidden=i<0;
+ if(i>=0){
+  original.innerHTML=designs[i][1];
+  original.parentElement.scrollIntoView({block:'center'});
+ }
+}
+$('#theme').onclick=()=>setMode(document.documentElement.dataset.theme==='dark'?'light':'dark');
+$('#grid').onclick=()=>show(-1);
+$('#prev').onclick=()=>show((selected+designs.length-1)%designs.length);
+$('#next').onclick=()=>show((selected+1)%designs.length);
+function keys(e){
+ if(selected<0)return;
+ if(e.key==='ArrowRight')$('#next').click();
+ if(e.key==='ArrowLeft')$('#prev').click();
+ if(e.key==='Escape')show(-1);
+}
+document.addEventListener('keydown',keys);
+frame.onload=()=>{
+ const doc=frame.contentDocument;
+ doc.addEventListener('keydown',keys);
+ const observer=new MutationObserver(()=>{if(mount())observer.disconnect()});
+ if(!mount())observer.observe(doc.body,{childList:true,subtree:true});
+};
+frame.src='../index.html';
+</script>
+</html>

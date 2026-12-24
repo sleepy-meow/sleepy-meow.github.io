@@ -56,6 +56,8 @@ Sometimes the most compassionate thing we can do is pay attention. To feel it. T
 
 # simple everyday behaviours
 
+> There are others who may hold no formal rank or authority, but they have taken the risk to care for their people. They are able to create a space in which we can be ourselves and feel safe sharing what’s on our mind. (Simon Sinek, The Infinite Game)
+
 <div class="description-list">
 
 - **Simple things anyone can say**

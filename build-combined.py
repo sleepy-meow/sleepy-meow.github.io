@@ -4,9 +4,9 @@
 Reads `page index.md` - the same note that defines the sidebar - and stitches
 its pages together in index order, keeping the index's "# heading" lines as
 section headings. The landing page goes in first, as on the site: its heading,
-intro line and "work in progress" note from alt/cards.js, then the quote and
-story from `landing page.md`. Each card description from learnings/cards.md is
-listed next to it in the table of contents. (Without alt/cards.js, the landing
+intro line and "work in progress" note from cards.js, then the quote and
+story from `cards.md`. Each card description from learnings/cards.md is
+listed next to it in the table of contents. (Without cards.js, the landing
 note goes in as written.) Useful for printing, exporting, or handing the whole thing to something
 that wants one file.
 
@@ -44,13 +44,13 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 # Folders we never scan (same set build-index.py ignores).
 IGNORE_DIRS = {".git", ".obsidian", ".github", "node_modules"}
 # Files that are never notes in their own right.
-IGNORE_FILES = {"README.md", "CLAUDE.md", "cards.md"}
-LANDING_FILE = "landing page.md"
+IGNORE_FILES = {"README.md", "CLAUDE.md"}
+LANDING_FILE = "cards.md"
 INDEX_FILE = "page index.md"
 # The site's landing page is drawn by this script: its heading, intro line and
 # "work in progress" note live in it, while the
 # quote and the story still come from the landing note.
-CARDS_FILE = os.path.join("alt", "cards.js")
+CARDS_FILE = "cards.js"
 
 TITLE = "learnings.team"
 DEFAULT_OUTPUT = "combined.md"
@@ -347,7 +347,9 @@ def render_body(path: str, title: str, shift: int, assets: dict,
     `shift` levels. Anything that couldn't be resolved is noted in `warnings`."""
     with open(path, encoding="utf-8") as fh:
         body = strip_comments(strip_frontmatter(fh.read()))
-    # The landing page's "# below tables" and "# footer" headings are only
+    if os.path.basename(path) == LANDING_FILE:
+        body = re.split(r"^##[ \t]+", body, maxsplit=1, flags=re.M)[0]
+    # The "# below tables" and "# footer" headings are only
     # layout markers for the site (they place and style the text after them) -
     # here they mean nothing, so drop the headings and keep the text in place.
     body = re.sub(r"^#{1,6}[ \t]+(?:below tables|footer)[ \t]*\n", "", body,

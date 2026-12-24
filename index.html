@@ -1355,7 +1355,7 @@
   :root { --story-bg: #312b28; --story-border: #695143; }
   :root[data-theme="light"] { --story-bg: #fff3e9; --story-border: #e4c4ae; }
   :where(:root) {
-    & .md .page-title { font-size: clamp(1.85rem, 3.3vw, 2.4rem); }
+    & .md .page-title { font-size: clamp(1.85rem, min(3.3vw, 36.96px), 2.4rem); }
     & .md blockquote .quote-credit { font-family: Inter, sans-serif; }
     & .md blockquote.story {
       position: relative;
@@ -2032,8 +2032,8 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
-<link rel="stylesheet" href="alt/cards.css?v=22">
-<script src="alt/cards.js?v=10"></script>
+<link rel="stylesheet" href="cards.css?v=28">
+<script src="cards.js?v=16"></script>
 </head>
 <body>
   <div id="menu-toggle">
@@ -3170,13 +3170,12 @@ async function showWelcome() {
   const titleHtml = '<h1>' +
     (manifest.title || 'Notes').replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</h1>';
 
-  // Prefer the landing note (landing page.md) if one was indexed.
+  // The intro precedes the ordered card descriptions in cards.md.
   if (manifest.landing) {
     try {
       const res = await fetch(encodeURI(manifest.landing), { cache: 'no-cache' });
       if (res.ok) {
-        const landing = stripComments(await res.text()).replace(
-          /^(>\s*)→(?= +\[\[)/gm, '$1<span class="reading-arrow">→</span>');
+        const [landing, ...sections] = stripComments(await res.text()).split(/^##[ \t]+/m);
         content.innerHTML = '<div class="welcome">' +
           DOMPurify.sanitize(marked.parse(landing)) + '</div>';
         content.querySelectorAll('pre code').forEach(styleCodeText);
@@ -3186,22 +3185,10 @@ async function showWelcome() {
         content.querySelectorAll('a.tag').forEach(a => {
           a.addEventListener('click', e => { e.preventDefault(); selectTag(a.dataset.tag); });
         });
-        // A "# below tables" heading in the landing note is a marker: what
-        // follows it goes below the table-of-contents boxes, and the heading
-        // itself isn't shown.
         const wel = content.querySelector('.welcome');
-        const marker = [...wel.children].find(el => /^H[1-6]$/.test(el.tagName) &&
-          el.textContent.trim().toLowerCase() === 'below tables');
-        if (marker) {
-          const after = document.createElement('div');
-          after.className = 'welcome-after';
-          while (marker.nextSibling) after.appendChild(marker.nextSibling);
-          marker.replaceWith(after);
-        }
-        wrapFooter(wel);
         markStories(wel);
         formatQuoteCredits(wel);
-        await renderCards(wel);
+        renderCards(wel, sections);
         renderAnnotated();
         return;
       }

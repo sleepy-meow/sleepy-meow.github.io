@@ -10,9 +10,9 @@ It's not always obvious where to look for help in developing these skills. The i
 
 Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind book covers that don't quite do their contents justice. 
 > story
-> several friends have actually asked me “Why the hell are you reading a book about organizational design?” only to visibly regret asking about thirty seconds into my enthusiastic explanation.
+> several friends have actually asked me “Why the hell are you reading this book about organizational design?” only to regret asking about thirty seconds into my enthusiastic explanation.
 > 
-> To be fair, I didn't really know why either. For some reason, I just found culture a fascinating topic in itself, so I kept learning without thinking too much about where it might lead.
+> To be fair, I don't really know why either. For some reason, culture just seemed like a fascinating topic in itself, so I kept learning without thinking too much about where it might lead.
 
 Of course, not everything can be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give a better starting point for learning through experience.
 

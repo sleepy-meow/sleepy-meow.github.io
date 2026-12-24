@@ -91,28 +91,36 @@ Actually seeing the people you help vs just looking at numbers and data can have
 
 Connecting people with the effects of their work serves both learning and motivation. This connection can easily get lost as organizations grow and work gets divided between teams.
 
-Meaning doesn't require an ambitious company mission. Making a colleague's work easier, creating something beautiful, or solving an interesting problem can all be meaningful.
+A sense of purpose doesn't necessarily require a particularly ambitious vision. Sometimes the person whose life we're trying to make a little better is sitting right next to us.
 
-# a sense of purpose
-%%
-> _"If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea."_
+# A sense of purpose
 
-Understanding *why* we're doing something helps us make decisions when instructions run out or circumstances change.
+> With a why clearly stated in an organization, anyone within the organization can make a decision as clearly and as accurately as the founder. (Simon Sinek, Start With Why)
 
-But communicating a purpose isn't the same as giving people a sense of purpose. People may understand the vision perfectly well without seeing how their work contributes to it.
+Understanding why we're doing something helps us make decisions when instructions run out or circumstances change. Rules and processes can't anticipate every situation, but a clear purpose gives people something to check their judgment against: _does this move us towards what we're trying to achieve?_
 
-Being able to connect everyday decisions to a meaningful outcome is more useful than being periodically reminded of a mission statement.
-%%
+But communicating a purpose isn't the same as giving people a sense of purpose.
 
-> With a why clearly stated in an organization, anyone within the organization can make a decision as clearly and as accurately as the founder. (Simon Sinek, Start with Why)
-
-Understanding why we're doing something helps us make decisions when instructions run out or circumstances change. Rules and processes can't anticipate every situation, but a clear purpose gives people something to check their judgment against: *does this move us towards what we're trying to achieve?*
-
-But communicating a purpose isn't the same as giving people a sense of purpose. People may understand the vision perfectly well without seeing how their own work contributes to it.
-
-Sinek tells the story of two stonemasons building the same wall in the same heat with the same heavy stones. Asked about their work, one describes the wall. The other says, *"I'm building a cathedral."* Their work is identical; only one of them can see what it's for.
+Sinek tells the story of two stonemasons building the same wall in the same heat with the same heavy stones. Asked about their work, one describes the wall. The other says, _"I'm building a cathedral."_ Their work is identical, but only one of them can see what it's for.
 
 A sense of purpose comes less from hearing the mission statement than from being able to connect everyday decisions to a meaningful outcome.
+
+> When a company declares that its cause is to become a global leader or to become a household name or to make the best products, those are selfish desires with no intended value to anyone beyond the company itself (and often not even everyone in the company). Those causes can’t inspire humans because those causes aren’t causes. No one wakes up in the morning inspired to champion that. In other words, none of them is a cause bigger than the company.
+> 
+> Human beings have thrived for fifty thousand years not because we are driven to serve ourselves, but because we are inspired to serve others.
+> 
+> (Simon Sinek, Leaders Eat Last)
+
+**When people seem uninspired by our vision, it's worth considering whether they have difficulty understanding it, struggle to see how their own work contributes to it, or simply don't find it particularly inspiring.**
+
+# When we don't explain why
+
+When we don't explain why, people will often fill in the blanks themselves. How generously they interpret our intentions will depend, in part, on how much trust we've earned.
+
+Perhaps the worst thing we can do is offer an explanation that sounds insincere. Now people are left wondering both why the decision was made and why we felt the need to give them a different reason.
+
+> When we suspect the leaders of a company are saying things to make themselves or the company look better than they are or to avoid humiliation or accountability, our trust in them falters. (Simon Sinek, Leaders Eat Last)
+
 # recognition is more than praise
 
 Recognition doesn't have to take the form of praise. Taking an interest in someone's thinking, asking about something they've learned, or building on their ideas also communicates that their contribution matters.
@@ -123,27 +131,40 @@ Someone whose suggestions repeatedly go unanswered may gradually stop making the
 
 Related: [[helping people grow#making progress visible between promotions|making progress visible between promotions]]
 
-# commitment vs compliance
+# Commitment vs compliance
 
-Someone who understands and cares about the outcome may notice when a plan no longer serves its purpose, look for a better approach, or seek help from others.
+**Commitment and compliance can look remarkably similar when everything is going according to plan. The difference becomes more apparent when it isn't.**
 
-Someone focused on fulfilling an instruction has less reason to do these things, particularly if deviating from it involves personal risk.
+> [!EXAMPLE]  
+> Imagine two people who are asked to implement a feature.
+> 
+> One implements it exactly as requested. The other discovers during development that the feature is unlikely to solve the problem it was intended to address, questions whether it should be built at all, and suggests an alternative.
+> 
+> Which of the two is more committed to the success of the project?
+
+Someone who understands and cares about the outcome may question a decision, look for a better approach, or seek help from others.
+
+**Ironically, some of the behaviours we interpret as a lack of commitment may be an expression of it.**
+
+Of course, both people in the example may be equally committed. One may simply have learned from experience that questioning decisions isn't particularly welcome.
 
 Compliance is useful when known procedures need to be followed reliably, but less so when the work requires learning, creativity, and independent judgment.
 
 We can't demand commitment, but we can give people opportunities to understand and influence what they're working toward.
+
+
 
 # what's getting in the way of motivation?
 
 When someone is struggling to engage with their work:
 
 - Can they see what their work contributes to?
-- Do they have enough influence over how they approach it?
-- Can they use and develop their skills, and see themselves making progress?
-- How much energy goes into dealing with unnecessary obstacles?
+- Do they have enough influence over how they work?
+- Can they develop their skills and see themselves making progress?
+- How much energy goes into overcoming unnecessary obstacles?
 - What happens when they take initiative?
 - Are their contributions noticed and valued?
-- How much time do they actually spend on the parts of the work they find engaging?
+- How much time do they spend doing work they find engaging?
 
 We won't always be able to make work interesting or meaningful for everyone. But there's often quite a lot we can do to avoid making otherwise interesting work unnecessarily frustrating.
 

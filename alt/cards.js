@@ -24,8 +24,8 @@ const topics={
  'understanding behavior':['Understanding behaviour','#cabf94','#705828','M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8M4 21a8 7 0 0 1 16 0'],
  'resources':['Resources','#b4bfc8','#415979','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14']
 };
-let filter='All', lastScroll=0;
 return async function renderCards(welcome) {
+  let filter=history.state?.homeFilter ?? 'All';
   const descriptions=await loadDescriptions();
   if(!welcome.isConnected)return;
   const d=document;
@@ -76,7 +76,8 @@ return async function renderCards(welcome) {
    card.children[2].textContent=descriptions.get(name.toLowerCase())||'';
    card.onclick=e=>{
      if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
-     lastScroll=window.scrollY;
+     // Back restores this visit. The site title creates a fresh home entry.
+     history.replaceState({...history.state,homeScroll:window.scrollY},'');
      // Open the outline without overwriting the reader's saved sidebar choice.
      preferChapters=true;
    };
@@ -90,8 +91,20 @@ return async function renderCards(welcome) {
   for(const [label,total] of [['All',pages.length],...counts]){
    const button=d.createElement('button');button.dataset.label=label;button.textContent=label;
    const n=d.createElement('span');n.textContent=total;button.append(n);
-   button.onclick=()=>{filter=label;apply()};filters.append(button);
+   button.onclick=()=>selectFilter(label);filters.append(button);
   }
-  apply();window.scrollTo(0,lastScroll);
+  function selectFilter(label){
+    filter=label;
+    apply();
+    history.replaceState({...history.state,homeFilter:filter,homeScroll:window.scrollY},'');
+  }
+  // An empty hash may already be active, so the home link won't always rerender.
+  welcome.querySelector('.brand').onclick=e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    e.preventDefault();
+    window.scrollTo(0,0);
+    selectFilter('All');
+  };
+  apply();window.scrollTo(0,history.state?.homeScroll ?? 0);
  }
 })();

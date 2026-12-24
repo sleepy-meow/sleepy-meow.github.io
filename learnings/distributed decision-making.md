@@ -43,6 +43,20 @@ Advice must be taken seriously, but it's only advice. Advice does not give someo
 5. **Following through and revisiting when needed.**  
    Checking the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
 
+# what if they don't take our advice?
+
+It's surprisingly easy to believe in distributed decision-making until someone makes a decision we strongly disagree with.
+
+We might have considerable expertise, legitimate concerns and very good reasons for recommending a different approach. Someone can take all of these seriously and still reach a different conclusion.
+
+**How do we respond when that happens?**
+
+- Can we help make the chosen approach work?
+- Can we use our expertise to reduce some of the risks we're concerned about?
+- Can we agree on what would warrant revisiting the decision?
+- Are we as interested in discovering that we were wrong as we are in discovering that we were right?
+
+One of the more valuable things we can offer someone whose decision we disagree with is our continued willingness to help them succeed.
 # the invisible decision-maker
 
 Imagine spending several weeks exploring alternatives with the people affected by a decision. You've made your choice and the team is ready to start work.

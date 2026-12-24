@@ -160,8 +160,6 @@ Seeing how difficulties are addressed can help people update their expectations 
 
 Where appropriate, and respecting people's privacy, making constructive responses and changes visible can contribute to rebuilding trust beyond those directly involved.
 
-Sometimes trust cannot be fully restored, but meaningful repair may still be possible.
-
 %%
 # the courage to reconnect
 
@@ -185,8 +183,6 @@ Sometimes it means reconsidering our approach, acknowledging our limitations, as
 Choosing courage over comfort doesn't mean disregarding our own wellbeing.
 
 # making courage easier for others
-
-> Let us all be the leaders we wish we had. (simon sinek, leaders eat last)
 
 We all have opportunities to make courage a little easier for the people around us, but we don't all have the same influence over the conditions in which others work.
 

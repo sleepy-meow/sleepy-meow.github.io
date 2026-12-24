@@ -187,4 +187,4 @@ We can also draw on our experiences of what we wish had been different.
 - If you've struggled to get your ideas heard, help someone else get theirs heard.
 - If someone once recognized potential in you that you hadn't recognized yourself, look for opportunities to do the same for others.
 
-> ?As employees or members of the group, we need the courage to take care of each other when our leaders don't. And in doing so, we become the leaders we wish we had. (Simon Sinek, Leaders Eat Last)
+> ?Let us all be the leaders we wish we had. (Simon Sinek, Leaders Eat Last)

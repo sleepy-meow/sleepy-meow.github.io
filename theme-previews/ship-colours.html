@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ship quote colours · learnings.team</title>
+<style>
+body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#f8fbfc}
+nav{display:flex;gap:6px;justify-content:center;padding:10px;flex-wrap:wrap}
+button{font:500 14px system-ui;padding:7px 12px;border:1px solid #ccd7df;border-radius:20px;background:white;color:#304650;cursor:pointer}
+button[aria-pressed=true]{background:#263e49;color:white}
+iframe{flex:1;border:0;border-top:1px solid #d5e0e6}
+</style>
+<nav aria-label="Ship quote colours"></nav>
+<iframe title="Homepage preview" src="../index.html"></iframe>
+<script>
+const options={
+ 'A · Mist':['#eef5f8','#cfe0e7','#506a77','#276879'],
+ 'B · Deep blue':null,
+ 'C · Lavender':['#f4f1f9','#ded6ec','#67567e','#755793'],
+ 'D · Sand':['#faf6ef','#e7ddca','#756046','#90653b'],
+ 'E · Petrol':['#e6f4f6','#badde3','#32616d','#006877']
+};
+const frame=document.querySelector('iframe');
+const nav=document.querySelector('nav');
+let original;
+function show(name){
+ const doc=frame.contentDocument;
+ doc.querySelectorAll('[data-copy]').forEach(el=>el.remove());
+ const all=name==='Compare all';
+ original.hidden=all;
+ for(const [label,palette] of Object.entries(options)){
+  if(!all && label!==name)continue;
+  const quote=all?original.cloneNode(true):original;
+  quote.hidden=false;
+  quote.removeAttribute('style');
+  const svg=quote.querySelector('svg');
+  svg.style.removeProperty('color');
+  if(palette){
+   const [background,borderColor,color,ship]=palette;
+   Object.assign(quote.style,{background,borderColor,color});
+   svg.style.color=ship;
+  }
+  if(all){
+   const title=doc.createElement('div');
+   title.textContent=label;
+   title.dataset.copy=quote.dataset.copy='';
+   title.style.cssText='font:600 13px Inter,sans-serif;color:var(--muted);margin:18px 0 6px';
+   quote.style.marginTop='0';
+   original.before(title,quote);
+  }
+ }
+ for(const button of nav.children)button.setAttribute('aria-pressed',button.textContent===name);
+ if(all)doc.querySelector('[data-copy]').scrollIntoView();
+ else frame.contentWindow.scrollTo(0,0);
+}
+frame.onload=()=>{
+ const doc=frame.contentDocument;
+ doc.documentElement.dataset.theme='light';
+ doc.documentElement.style.colorScheme='light';
+ const style=doc.createElement('style');
+ style.textContent='#scheme-toggle,#library .sea-quote[hidden]{display:none!important}';
+ doc.head.append(style);
+ function setup(){
+  original=doc.querySelector('#library .sea-quote');
+  if(!original)return;
+  observer.disconnect();
+  for(const name of ['Compare all',...Object.keys(options)]){
+   const button=document.createElement('button');
+   button.textContent=name;
+   button.onclick=()=>show(name);
+   nav.append(button);
+  }
+  show('Compare all');
+ }
+ const observer=new MutationObserver(setup);
+ observer.observe(doc.body,{childList:true,subtree:true});
+ setup();
+};
+</script>
+</html>

@@ -15,14 +15,14 @@ async function loadDescriptions(){
   return descriptions;
 }
 const topics={
- 'learning & creativity':['Learning & creativity','#e7ba86','M9 18h6m-5 3h4M8 15c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7Z'],
- 'psychological safety':['Psychological safety','#a2c6af','M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6'],
- 'feedback':['Feedback','#c2b2dc','M3 4h18v13H9l-6 4Z M7 9h10M7 12h6'],
- 'designing ways of working':['Designing ways of working','#efb195','M3 3h7v7H3zM14 14h7v7h-7zM14 6h4v4M6 14v4h4'],
- 'breaking down silos':['Breaking down silos','#96c8cf','M15 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0M22 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0'],
- 'leadership & decision-making':['Leadership & decision-making','#dcb0a9','M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M16 8l-3 6-5 2 3-6Z'],
- 'understanding behavior':['Understanding behaviour','#cabf94','M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8M4 21a8 7 0 0 1 16 0'],
- 'resources':['Resources','#b4bfc8','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14']
+ 'learning & creativity':['Learning & creativity','#e7ba86','#845000','M9 18h6m-5 3h4M8 15c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7Z'],
+ 'psychological safety':['Psychological safety','#a2c6af','#246046','M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6'],
+ 'feedback':['Feedback','#c2b2dc','#6c468d','M3 4h18v13H9l-6 4Z M7 9h10M7 12h6'],
+ 'designing ways of working':['Designing ways of working','#efb195','#97431e','M3 3h7v7H3zM14 14h7v7h-7zM14 6h4v4M6 14v4h4'],
+ 'breaking down silos':['Breaking down silos','#96c8cf','#006276','M15 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0M22 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0'],
+ 'leadership & decision-making':['Leadership & decision-making','#dcb0a9','#963556','M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M16 8l-3 6-5 2 3-6Z'],
+ 'understanding behavior':['Understanding behaviour','#cabf94','#705828','M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8M4 21a8 7 0 0 1 16 0'],
+ 'resources':['Resources','#b4bfc8','#415979','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14']
 };
 let filter='All', lastScroll=0;
 return async function renderCards(welcome) {
@@ -32,7 +32,7 @@ return async function renderCards(welcome) {
   const byline=welcome.querySelector('.story p'),quote=welcome.querySelector('.accent-quote');
   const favourites=[...welcome.querySelectorAll('.callout a[href^="#"]')].map(a=>a.hash);
   welcome.id='library';
-  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><span class="progress-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8.4 14.5a2 2 0 0 1-1.7 3H3.6a2 2 0 0 1-1.7-3Z M12 9v5m0 3v.2"/></svg>work in progress, still writing &amp; revising these notes</span><a href="#why-this-exists">Why this exists ↗</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. Pick a topic that resonates with you.</p><div id="filters" role="group" aria-label="Filter by topic"></div><div id="grid"></div>';
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><span class="progress-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8.4 14.5a2 2 0 0 1-1.7 3H3.6a2 2 0 0 1-1.7-3Z M12 9v5m0 3v.2"/></svg>work in progress — all feedback is much appreciated</span><a href="#why-this-exists">Why this exists ↗</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. Pick a topic that resonates with you.</p><div id="filters" role="group" aria-label="Filter by topic"></div><div id="grid"></div>';
   const grid=welcome.querySelector('#grid'),filters=welcome.querySelector('#filters');
   if(quote){
     quote.classList.add('sea-quote');
@@ -61,13 +61,14 @@ return async function renderCards(welcome) {
   // Count in sidebar order before promoting favourites in the card grid.
   const cards=pages.map(page=>{
    const name=page.textContent.trim(),category=page.closest('.folder').querySelector('.folder-title')?.textContent.trim().toLowerCase();
-   const [label,color,path]=topics[category]||[category||'Other',...topics.resources.slice(1)];
+   const [label,color,lightColor,path]=topics[category]||[category||'Other',...topics.resources.slice(1)];
    counts.set(label,(counts.get(label)||0)+1);
-   return {page,name,label,color,path};
+   return {page,name,label,color,lightColor,path};
   });
-  for(const {page,name,label,color,path} of cards.sort((a,b)=>rank(a.page)-rank(b.page))){
+  for(const {page,name,label,color,lightColor,path} of cards.sort((a,b)=>rank(a.page)-rank(b.page))){
    const card=d.createElement('a');
    card.href=page.hash;card.className='tile';card.dataset.topic=label;
+   card.style.setProperty('--light-tone',lightColor);
    card.style.setProperty('--tone','color-mix(in srgb,'+color+' 62%,var(--heading))');
    card.innerHTML='<span class="category"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg></span><span class="title"></span><span class="question"></span><span class="read">Read more</span>';
    card.firstChild.append(label);

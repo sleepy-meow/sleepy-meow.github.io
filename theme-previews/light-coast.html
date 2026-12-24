@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Light mode colours · learnings.team</title>
+<style>
+body{margin:0;display:flex;flex-direction:column;height:100dvh;background:#f5f5f5}
+nav{display:flex;gap:6px;justify-content:center;padding:10px;flex-wrap:wrap}
+button{font:500 14px system-ui;padding:7px 12px;border:1px solid #ccc;border-radius:20px;background:white;cursor:pointer}
+button[aria-pressed=true]{background:#263441;color:white}
+iframe{flex:1;border:0;border-top:1px solid #ddd}
+</style>
+<nav aria-label="Light mode palettes"></nav>
+<iframe title="Site preview"></iframe>
+<script>
+const themes = {
+  'A · Blue teal':'',
+  'B · Ice blue':'edf5fa e1edf6 ffffff bed3e2 17334d 31475b 496176 076792 00486a 1c6384 cde4f6',
+  'C · Slate and cyan':'fafafa eff2f4 e9edf0 c9d2d8 23313c 34424d 52606b 006979 004957 116477 cde5ed',
+  'Sea glass':'f8fbf9 eaf4f1 e1f0eb bbd8d0 163d40 304c4c 496762 006e66 004d48 116c67 c8e7de'
+};
+const keys='bg sidebar panel border heading text muted accent accent-hover quote nav-active'.split(' ');
+const frame=document.querySelector('iframe');
+let active=Object.keys(themes).find(name=>name.startsWith(location.hash.slice(1))) || Object.keys(themes)[0];
+function paint(){
+  const doc=frame.contentDocument;
+  doc.documentElement.dataset.theme='light';
+  doc.documentElement.style.colorScheme='light';
+  let style=doc.getElementById('coast');
+  if(!style){style=doc.createElement('style');style.id='coast';doc.head.append(style)}
+  const colors=themes[active].split(' ');
+  style.textContent='#scheme-toggle{display:none!important}' + (themes[active] ? `:root[data-theme="light"]{
+    ${keys.map((key,i)=>'--'+key+':#'+colors[i]+' !important;').join('')}
+    --emph:var(--heading);--nav-active-tx:var(--accent-hover);
+    --story:var(--accent-hover);--story-border:var(--border);--story-bg:var(--sidebar);
+  }` : '');
+  document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===active));
+}
+for(const name of Object.keys(themes)){
+  const button=document.createElement('button');
+  button.textContent=name;
+  button.onclick=()=>{active=name;paint()};
+  document.querySelector('nav').append(button);
+}
+frame.onload=paint;
+frame.src='../index.html';
+</script>
+</html>

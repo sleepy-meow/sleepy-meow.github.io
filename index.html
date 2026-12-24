@@ -100,25 +100,28 @@
   /* Light palette. The toggle (or the OS, when nothing was chosen) stamps
      data-theme on <html> before the first paint. */
   :root[data-theme="light"] {
-    /* Shell in daylight. Derived colours follow the same tokens as dark mode. */
-    --bg:             #fbf9f6;
-    --sidebar:        #f1ede8;
-    --panel:          #eae5df;
-    --border:         #d8d1c9;
+    /* Blue Teal. Derived colours follow the same tokens as dark mode. */
+    --bg:             #f8fbfc;
+    --sidebar:        #eaf3f6;
+    --panel:          #e0eff3;
+    --border:         #bcd4dd;
 
-    --heading:        #292624;
-    --text:           #403c38;
-    --muted:          #655f59;
-    --emph:           #332f2c;
+    --heading:        #153843;
+    --text:           #304650;
+    --muted:          #45616e;
+    --emph:           var(--heading);
 
-    --accent:         #89492f;
+    --accent:         #185d96;
     --success:        #30665d;
-    --accent-hover:   #62311e;
-    --quote:          #984c2c;
-    --warning:        var(--quote);
-    --story:          #865916;
-    --nav-active:     #e7d9ce;
-    --nav-active-tx:  #743e29;
+    --accent-hover:   #103e70;
+    --quote:          #974521;
+    --warning:        #845500;
+    --story:          #884634;
+    --danger:         #a03345;
+    --book:           #70468b;
+    --highlight:      #ffe4a3;
+    --nav-active:     #c5e5ee;
+    --nav-active-tx:  #005365;
     --comparison-text: var(--text);
     --wip-on:         #335e89;
   }
@@ -289,7 +292,7 @@
     text-decoration: none; padding: 8px 10px 8px 15px; margin-left: 12px;
     border-left: 1px solid var(--border);
   }
-  :root[data-theme="light"] #page-outline { --outline-color: var(--accent); }
+  :root[data-theme="light"] #page-outline { --outline-color: var(--nav-active-tx); }
   #page-outline a[aria-current] {
     color: var(--outline-color, var(--success)); font-weight: 500;
     border-color: currentColor; box-shadow: inset 1px 0 currentColor;
@@ -730,6 +733,12 @@
   }
   .md .resource-book { color: var(--heading); }
   .md .resource-book .callout-icon { color: var(--muted); }
+  :root[data-theme="light"]:not(.mono) .md .resource-book {
+    background: color-mix(in srgb, var(--book) 7%, var(--bg));
+    color: var(--book);
+  }
+  :root[data-theme="light"]:not(.mono) .md .resource-book .callout-icon { color: inherit; }
+  :root[data-theme="light"]:not(.mono) .md .resource-link::before { background: currentColor; }
   .md .resource-row .resource-note {
     margin-top: .25em;
     color: var(--muted);
@@ -774,10 +783,11 @@
     background: color-mix(in srgb, var(--accent) 8%, var(--bg));
   }
 
+  :root[data-theme="light"]:not(.mono) .md .callout[data-callout="example"] { --tone: var(--warning); }
   :root[data-theme] .md div.callout[data-callout="example"] {
-    background: color-mix(in srgb, var(--accent) 5%, var(--bg));
+    background: color-mix(in srgb, var(--tone) 5%, var(--bg));
     border: 0;
-    border-inline-start: 3px solid color-mix(in srgb, var(--accent) 55%, var(--bg));
+    border-inline-start: 3px solid color-mix(in srgb, var(--tone) 55%, var(--bg));
     border-radius: 0 8px 8px 0;
     padding: 1em 1.2em;
     font: inherit;
@@ -786,7 +796,7 @@
     font: 600 .75em/1.4 Inter, sans-serif;
     letter-spacing: .09em;
     text-transform: uppercase;
-    color: var(--accent);
+    color: var(--tone);
   }
   .md div.callout[data-callout="example"] > .callout-title .callout-icon { display: none; }
   .md div.callout[data-callout="example"] > .callout-body { margin-top: .45em; }
@@ -1343,7 +1353,7 @@
 <style id="field-notes">
   /* Shared Field Notes typography and spacing. */
   :root { --story-bg: #312b28; --story-border: #695143; }
-  :root[data-theme="light"] { --story-bg: #f7ede4; --story-border: #cfb49f; }
+  :root[data-theme="light"] { --story-bg: #fff3e9; --story-border: #e4c4ae; }
   :where(:root) {
     & .md .page-title { font-size: clamp(1.85rem, 3.3vw, 2.4rem); }
     & .md blockquote .quote-credit { font-family: Inter, sans-serif; }
@@ -2022,8 +2032,8 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
-<link rel="stylesheet" href="alt/cards.css?v=7">
-<script src="alt/cards.js?v=6"></script>
+<link rel="stylesheet" href="alt/cards.css?v=22">
+<script src="alt/cards.js?v=8"></script>
 </head>
 <body>
   <div id="menu-toggle">
@@ -3755,6 +3765,7 @@ content.addEventListener('click', e => {
 
   if (matchMedia('(hover: hover)').matches) {
     content.addEventListener('mouseover', e => {
+      if (body.classList.contains('is-welcome')) return;
       const a = e.target.closest('a');
       if (a) enter(a);
     });

@@ -536,16 +536,15 @@ def write_alternative():
     html = html.replace('src="icon.png"', 'src="../icon.png"')
     html = html.replace("const src = 'pasted images/", "const src = '../pasted images/")
     html = html.replace("fetch(", "fetchSiteFile(")
-    assets = """<link rel="stylesheet" href="cards.css">
-<script src="cards.js"></script>
-<script>
+    html = html.replace('href="alt/cards.css"', 'href="cards.css"')
+    html = html.replace('src="alt/cards.js"', 'src="cards.js"')
+    assets = """<script>
 function fetchSiteFile(path, options) {
   return fetch('../' + path, options);
 }
 </script>
 """
     html = html.replace('</head>', assets + '</head>')
-    html = html.replace('        formatQuoteCredits(wel);', '        formatQuoteCredits(wel);\n        renderCards(wel);')
     (alt / "index.html").write_text(html, encoding="utf-8")
 
 

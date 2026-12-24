@@ -2021,6 +2021,8 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
+<link rel="stylesheet" href="alt/cards.css">
+<script src="alt/cards.js"></script>
 </head>
 <body>
   <div id="menu-toggle">
@@ -3184,6 +3186,7 @@ async function showWelcome() {
         wrapFooter(wel);
         markStories(wel);
         formatQuoteCredits(wel);
+        renderCards(wel);
         renderAnnotated();
         return;
       }

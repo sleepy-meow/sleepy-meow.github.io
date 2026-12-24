@@ -46,7 +46,7 @@ return function renderCards(welcome) {
   const story=welcome.querySelector('.story'),quote=welcome.querySelector('.accent-quote');
   const favourites=[...welcome.querySelectorAll('.callout a[href^="#"]')].map(a=>a.hash);
   welcome.id='library';
-  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="../icon.png" alt=""><span>learnings.team</span></a><a href="#why-this-exists">Why this exists ↗</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. Pick a question that resonates with you.</p><div id="filters" role="group" aria-label="Filter by topic"></div><div id="grid"></div><footer></footer>';
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><a href="#why-this-exists">Why this exists ↗</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. Pick a question that resonates with you.</p><div id="filters" role="group" aria-label="Filter by topic"></div><div id="grid"></div><footer></footer>';
   const grid=welcome.querySelector('#grid'),filters=welcome.querySelector('#filters');
   if(quote){
     quote.classList.add('sea-quote');

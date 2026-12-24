@@ -1,39 +1,18 @@
 # learnings.team
 
-<!-- learnings/landing page.md -->
+<!-- alt/cards.js + learnings/landing page.md -->
 
-.
-> ?*If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
+## What helps creative teams thrive?
 
-.
-A collection of ideas, learnings, and practical tools about *culture, collaboration, and what creative environments need to thrive*. 
+A collection of ideas and practical tools about culture, collaboration, and learning. Pick a question that resonates with you.
 
-The aim is to make useful knowledge easier to discover and put into practice, for anyone interested in improving how we work together.
-.
+*work in progress, still writing & revising these notes*
 
-> [!tip|wand] Some favourites to start with
-> The topics are interconnected, but there's no specific reading order. Pick something that resonates with you.
-> 
-> **Workflow design:** ways of working have a user experience.
-> → [developer user experience](#developer-user-experience)
->
-> **Collective intelligence:** how information flow enables adaptability.
-> → [designing for information flow](#designing-for-information-flow)
-> 
-> **Psychological safety:** the hidden cost of a quiet room.
-> → [feeling safe and trusted](#feeling-safe-and-trusted)
->
-> **Cross-team collaboration:** the invisible glue between teams.
-> → [cross team connectors](#cross-team-connectors)
->
-> **Behind behaviour:** we see what people do, not what they're up against.
-> → [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
+> *If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
 
-
-> story
 > I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and figured i'd try and make some useful bits easier to find. -laura
 >
-> &It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
+> It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
 
 ---
 
@@ -41,40 +20,40 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
 
 - [why this exists](#why-this-exists)
 - **learning & creativity**
-  - [how to come up with big ideas](#how-to-come-up-with-big-ideas)
-  - [a learning mindset](#a-learning-mindset)
-  - [how to fail](#how-to-fail)
-  - [challenging our thinking](#challenging-our-thinking)
+  - [how to come up with big ideas](#how-to-come-up-with-big-ideas) - What if the ingredients for a great idea are spread across several people?
+  - [a learning mindset](#a-learning-mindset) - How do you plan work when you’re still figuring out what works?
+  - [how to fail](#how-to-fail) - Which mistakes should we prevent, and which are worth making?
+  - [challenging our thinking](#challenging-our-thinking) - How do you spot the assumptions you’ve stopped questioning?
 - **psychological safety**
-  - [feeling safe and trusted](#feeling-safe-and-trusted)
-  - [building psychological safety](#building-psychological-safety)
-  - [lowering the bar for participation](#lowering-the-bar-for-participation)
-  - [courage is contagious](#courage-is-contagious)
+  - [feeling safe and trusted](#feeling-safe-and-trusted) - What might a quiet room be costing your team?
+  - [building psychological safety](#building-psychological-safety) - What do people learn from how you respond to bad news?
+  - [lowering the bar for participation](#lowering-the-bar-for-participation) - How polished does an idea have to be before someone will share it?
+  - [courage is contagious](#courage-is-contagious) - What changes when a second person speaks up?
 - **feedback**
-  - [clear is kind](#clear-is-kind)
-  - [feedback without ownership](#feedback-without-ownership)
-  - [feedback checklists](#feedback-checklists)
+  - [clear is kind](#clear-is-kind) - How can a well-meant attempt to soften feedback leave someone guessing?
+  - [feedback without ownership](#feedback-without-ownership) - What can you do with feedback when you can’t ask the person who gave it?
+  - [feedback checklists](#feedback-checklists) - What’s worth checking before a difficult conversation?
 - **designing ways of working**
-  - [developer user experience](#developer-user-experience)
-  - [understanding the problem](#understanding-the-problem)
-  - [emergent facilitation](#emergent-facilitation)
-  - [start with the users](#start-with-the-users)
+  - [developer user experience](#developer-user-experience) - What if we put as much thought into the tools we work with as the products we make?
+  - [understanding the problem](#understanding-the-problem) - How do we know we’re solving the right problem?
+  - [emergent facilitation](#emergent-facilitation) - Who can help a conversation along when nobody is leading it?
+  - [start with the users](#start-with-the-users) - What can you learn from watching someone work that you’d miss by asking?
 - **breaking down silos**
-  - [designing for information flow](#designing-for-information-flow)
-  - [rigid teams vs teaming](#rigid-teams-vs-teaming)
-  - [cross team connectors](#cross-team-connectors)
-  - [the hidden cost of complexity](#the-hidden-cost-of-complexity)
+  - [designing for information flow](#designing-for-information-flow) - How does a discovery on one team reach the people who could use it?
+  - [rigid teams vs teaming](#rigid-teams-vs-teaming) - What happens when the problem needs a different mix of people?
+  - [cross team connectors](#cross-team-connectors) - Who holds the pieces together when work crosses team boundaries?
+  - [the hidden cost of complexity](#the-hidden-cost-of-complexity) - Why does a small change sometimes take so much coordination?
 - **leadership & decision-making**
-  - [leadership without authority](#leadership-without-authority)
-  - [helping others grow](#helping-others-grow)
-  - [distributed decision-making](#distributed-decision-making)
-  - [logging decisions](#logging-decisions)
+  - [leadership without authority](#leadership-without-authority) - How do you lead when nobody reports to you?
+  - [helping others grow](#helping-others-grow) - What does growth look like when a promotion isn’t the next step?
+  - [distributed decision-making](#distributed-decision-making) - Who has the knowledge and context to make this decision?
+  - [logging decisions](#logging-decisions) - Will we remember why this choice made sense six months from now?
 - **understanding behavior**
-  - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
-  - [motivation](#motivation)
-  - [conflict avoidance](#conflict-avoidance)
+  - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have) - What would we see if we knew what someone was up against?
+  - [motivation](#motivation) - What makes it easier to get absorbed in the work?
+  - [conflict avoidance](#conflict-avoidance) - What happens to disagreements that never make it into the room?
 - **resources**
-  - [links & resource](#links-resource)
+  - [links & resource](#links-resource) - Where can you find books and tools to explore these ideas further?
 
 ---
 
@@ -89,7 +68,11 @@ The aim is to make useful knowledge easier to discover and put into practice, fo
 
 It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
 
-Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
+Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind book covers that don't quite do their contents justice. 
+> story
+> several friends have actually asked me “Why the hell are you reading a book about organizational design?” only to visibly regret asking about thirty seconds into my enthusiastic explanation.
+> 
+> To be fair, I didn't really know why either. For some reason, I just found culture a fascinating topic in itself, so I kept learning without thinking too much about where it might lead.
 
 Of course, not everything can be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give a better starting point for learning through experience.
 
@@ -100,8 +83,7 @@ Of course, not everything can be learned from books alone. Reading about a diffi
 > A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
 > 
 > Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
->
-> It also turned out that culture is a fascinating topic in itself, so I just kept learning without thinking too much about where it might lead.
+
 
 
 quote sources:
@@ -854,22 +836,20 @@ A good starting point is to make sure we're not inadvertently reinforcing these 
 
 When someone comes to us with a concern, shares a difficult experience or asks for help, the words we choose can matter enormously.
 
-> story
-> After experiencing a series of textbook empathy misses, I can't quite put into words how much even a single empathetic response can mean.
-> 
-> Sometimes it's as simple as a few sententces.
-> 
-> I could almost recognize the book this person had probably read to know what to say in that particular situation. Knowing that didn't make their response any less meaningful.
-> 
-> If you're reading this and know what I'm talking about, thank you.
-
 Even when we're genuinely trying to help, our responses can leave someone feeling dismissed, misunderstood or regretting having said anything at all.
 
 Sometimes, in our eagerness to help, we jump to offering solutions, reassuring someone that things aren't that bad, sharing a similar experience of our own, or explaining why someone else might have acted the way they did.
 
+All of these can get in the way of understanding what the person is actually trying to tell us.
+
 > [!LINK] Article · Brené Brown: [Empathy misses](https://brenebrown.com/resources/empathy-misses/)
 
-All of these can get in the way of understanding what the person is actually trying to tell us.
+> story
+> After experiencing a series of textbook empathy misses, I can't quite put into words how much even a single empathetic response can mean.
+> 
+> Sometimes it's as simple as a few sentences.
+> 
+> If you're reading this and know what I'm talking about, I really don't care if you just looked up what to say in a book. Thank you.
 
 **Things that can help**
 - Acknowledging what they've shared before offering your perspective.
@@ -882,34 +862,53 @@ We can acknowledge someone's experience without necessarily agreeing with their 
 
 _How we respond to someone speaking up today helps determine what they'll be willing to tell us tomorrow._
 
+> _"Listen with the same passion with which we want to be heard."_
+
+Being fully present — sitting with someone's pain without rushing to fix it, reframe it, or move them past it — is one of the hardest forms of compassion to learn.
+
+It requires a certain degree of [equanimity](https://en.wikipedia.org/wiki/Equanimity) — the ability to remain calm and attentive in the face of something we cannot change.
+
+Sometimes the most compassionate thing we can do is pay attention. To feel it. To turn toward someone and say, _I see you._
+
 #### simple everyday behaviours
 
-**Modeling openness**
-Acknowledging that you are a fallible human being gives others permission to do the same:
+<div class="description-list">
 
-_"I don't know."_
-_"I need help."_
-_"I made a mistake."_
-_"I'm sorry."_
+- **Simple things anyone can say**
 
-**Showing curiosity**
-Asking questions with a genuine interest in the answer:
+  > A few simple, uncommon, powerful phrases that anyone can utter to make the workplace feel just a tiny bit more psychologically safe:
+  >
+  *I don't know.*
+  *I need help.*
+  *I made a mistake.*
+  *I'm sorry.*
+  > Each of these is an expression of vulnerability. By being willing to acknowledge that you are a fallible human being, you give permission to others to do likewise. Removing your mask helps others remove theirs. Of course, this means acting as if you feel psychologically safe, even if you might not be fully there yet.
 
-_"What am I missing?"_
-_"What are you up against?"_
-_"What can I do to help?"_
+- **Words of interest and availability**
 
-**Being the second voice**
-Saying so when someone raises a concern you share. A simple "I noticed that too" can break the impression that they are alone.
+  > Similarly powerful in shaping the climate even if you are not the boss are words of interest and availability. For example, most of us face many opportunities to say things like these:
+  >
+  *What can I do to help?*
+  *What are you up against?*
+  *What are your concerns?*
 
-**Sharing unfinished thinking**
-Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
+- **Being the second voice**
 
-**Building connections and sharing context**
-Maintaining relationships across teams and making important discussions and decisions accessible to the people affected.
+  Saying so when someone raises a concern you share. A simple "I noticed that too" can break the impression that they are alone.
 
-**Making disagreement ordinary**
-Demonstrating that people can disagree about ideas without it affecting their relationships or requiring special courage or preparation. (see [conflict avoidance](#conflict-avoidance))
+- **Sharing unfinished thinking**
+
+  Rough ideas, unpolished questions, and admissions of uncertainty lower the pressure for everyone else to perform certainty.
+
+- **Building connections and sharing context**
+
+  Maintaining relationships across teams and making important discussions and decisions accessible to the people affected.
+
+- **Making disagreement ordinary**
+
+  Demonstrating that people can disagree about ideas without it affecting their relationships or requiring special courage or preparation. (see [conflict avoidance](#conflict-avoidance))
+
+</div>
 
 Everyone can contribute to psychological safety, but not everyone has the same power to shape it or faces the same risks when speaking up.
 
@@ -945,17 +944,17 @@ When thinking about participation, it can help to distinguish between four quest
 
 ##### what makes it safe to speak up
 
-**Responding well**
-When someone raises a concern in front of others, everyone watching learns something about what happens when people speak up.
+<div class="description-list" data-open-first>
 
-Even when we disagree with what's being said, we can acknowledge the effort it took to say it.
+- **Responding well**
 
-> What feels like an ordinary conversation to someone in a position of authority may represent a considerable interpersonal risk to the person speaking up.
+  When someone raises a concern in front of others, everyone watching learns something about what happens when people speak up.
 
-<img src="pasted%20images/topic-spiciness-peach.png" alt="topic-spiciness-peach.png" width="297">
-€The more difficult of a topic, the more thank yous may be needed. 
+  Even when we disagree with what's being said, we can acknowledge the effort it took to say it.
 
-<div class="description-list">
+  > What feels like an ordinary conversation to someone in a position of authority may represent a considerable interpersonal risk to the person speaking up.
+
+  *(The more difficult of a topic, the more thank yous may be needed.)*
 
 - **Protecting the messenger**
 

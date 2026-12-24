@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Article navigation · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#191918;color:#eae6df;font:13px system-ui}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;border-bottom:1px solid #474440}
+button,select{font:inherit;background:#282726;color:inherit;border:1px solid #474440;border-radius:7px;cursor:pointer;padding:7px 10px}
+button:hover,select:hover{border-color:#e6bfa9}
+button[aria-pressed=true]{color:#ffdcc6;border-color:#ac8267;background:#493930}
+iframe{flex:1;min-height:0;width:100%;margin:auto;border:0}
+@media(max-width:600px){nav{gap:4px;padding:6px}button,select{font-size:11px;padding:6px}}
+
+</style>
+<nav aria-label="Compare article navigation">
+<button data-look="compact">Compact tabs</button>
+<button data-look="list">List of pages</button>
+<button data-look="outline">← All pages + chapters</button>
+<button data-look="tabs">Current tabs</button>
+</nav>
+<iframe title="Article navigation preview"></iframe>
+<template>
+<style>
+#all-pages-preview,#switch-preview,#list-tabs svg{display:none}
+@media(min-width:821px){
+ #sidebar.compact #list-tabs{
+   margin:12px -12px 19px;padding:2px 0;gap:2px;
+   border-block:1px solid var(--border);border-inline:0;border-radius:0
+ }
+ #sidebar.compact #list-tabs button{
+   display:flex;align-items:center;justify-content:center;
+   padding:3px 4px;border-radius:0;font-size:13px;
+   box-shadow:none;line-height:18px
+ }
+ #sidebar.compact #list-tabs svg{display:block;width:15px;height:15px;margin-right:5px}
+ #sidebar.compact #pages-tab{flex:.85}
+ #sidebar.compact #list-tabs button[aria-pressed=true]{
+   background:color-mix(in srgb,var(--accent) 13%,transparent);
+   color:var(--heading)
+ }
+ #sidebar.compact .chapter-count{margin-left:5px;font-size:11px;line-height:17px}
+ #sidebar.switchable #list-tabs{display:none}
+ #sidebar.switchable #switch-preview{
+   display:inline-flex;align-self:flex-start;align-items:center;gap:8px;
+   margin:0 12px 12px;padding:6px 11px;color:var(--muted);
+   font:500 13px/1.5 Inter,sans-serif;background:none;cursor:pointer;
+   border:1px solid var(--border);border-radius:7px
+ }
+ #sidebar.switchable #switch-preview:hover{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 35%,var(--border))}
+ #switch-preview svg{width:16px;height:16px}
+ #sidebar.reading #switch-preview .back,#sidebar:not(.reading) #switch-preview .list{display:none}
+ #sidebar.switchable #switch-preview:disabled{display:none}
+}
+@media(min-width:821px){
+ #sidebar.simple #list-tabs,#sidebar.simple #sidebar-scroll,#sidebar.simple #sidebar-foot{display:none}
+ #sidebar.simple #chapter-pane{display:block;overflow-y:auto;padding:7px 0 26px;scrollbar-width:thin}
+ #sidebar.simple #all-pages-preview{
+   display:inline-flex;align-self:flex-start;align-items:center;gap:8px;
+   margin:0 12px 12px;padding:7px 0;color:var(--muted);
+   font:500 13px/1.5 Inter,sans-serif;text-decoration:none
+ }
+ #sidebar.simple #all-pages-preview:hover{color:var(--accent)}
+ #sidebar.simple #all-pages-preview svg{width:16px;height:16px}
+}
+</style>
+<a id="all-pages-preview" href="#"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 10H3m6-6-6 6 6 6"/></svg>All pages</a>
+<button id="switch-preview" type="button" aria-controls="sidebar-scroll chapter-pane">
+ <svg class="list" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 5h.3M3 10h.3M3 15h.3M7 5h10M7 10h10M7 15h10"/></svg>
+ <span class="list">Show all pages</span>
+ <svg class="back" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10H3m6-6-6 6 6 6"/></svg>
+ <span class="back">Show chapters</span>
+</button>
+<svg class="sheets" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+ <rect x="6.5" y="2" width="10.5" height="12.5" rx="1.6"/>
+ <path d="M3 5.5V16a2 2 0 0 0 2 2h8.5"/>
+</svg>
+</template>
+<script>
+const frame=document.querySelector('iframe'),buttons=[...document.querySelectorAll('button')];
+let sidebar, browsing=false, article;
+function apply(){
+ const look=location.hash.slice(1)||'list';
+ buttons.forEach(b=>b.setAttribute('aria-pressed',look===b.dataset.look));
+ if(!sidebar)return;
+ sidebar.classList.toggle('simple',look==='outline');
+ sidebar.classList.toggle('compact',look==='compact');
+ sidebar.classList.toggle('switchable',look==='list');
+ browsing=false;
+ if(look==='list'||look==='compact')syncOutline();
+ else frame.contentWindow.closeNav();
+}
+function syncOutline(){
+ if(!sidebar.matches('.compact,.switchable')||frame.contentWindow.innerWidth<=820)return;
+ const hasChapters=!!sidebar.querySelector('#page-outline a:nth-child(2)');
+ sidebar.querySelector('#switch-preview').disabled=!hasChapters;
+ const path=sidebar.querySelector('#page-outline').dataset.path;
+ if(article!==path)browsing=false;
+ article=path;
+ const reading=hasChapters&&!browsing;
+ if(sidebar.classList.contains('reading')!==reading)frame.contentWindow.showList(reading);
+}
+buttons.forEach(b=>b.onclick=()=>{location.hash=b.dataset.look});
+window.onhashchange=apply;
+frame.onload=()=>{
+ const doc=frame.contentDocument,template=document.querySelector('template').content;
+ sidebar=doc.querySelector('#sidebar');
+ sidebar.querySelector('#list-tabs').addEventListener('click',e=>{
+   const tab=e.target.closest('button');
+   if(!tab||!sidebar.classList.contains('compact'))return;
+   e.stopPropagation();
+   browsing=tab.id==='pages-tab';
+   frame.contentWindow.openList(!browsing);
+ },true);
+ doc.head.append(template.querySelector('style').cloneNode(true));
+ const toggle=template.querySelector('button').cloneNode(true);
+ sidebar.querySelector('#pages-tab').prepend(template.querySelector('svg.sheets').cloneNode(true));
+ sidebar.querySelector('#chapters-tab').prepend(toggle.querySelector('svg.list').cloneNode(true));
+ sidebar.querySelector('#list-tabs').before(template.querySelector('a').cloneNode(true),toggle);
+ toggle.onclick=()=>{
+   browsing=!browsing;
+   frame.contentWindow.openList(!browsing);
+ };
+ sidebar.querySelector('#nav').addEventListener('click',e=>{
+   if(e.target.closest('a')){browsing=false;syncOutline()}
+ });
+ new MutationObserver(syncOutline).observe(sidebar,{attributes:true,attributeFilter:['class']});
+ new MutationObserver(syncOutline).observe(sidebar.querySelector('#page-outline'),{childList:true});
+ frame.contentWindow.addEventListener('hashchange',syncOutline);
+ apply();
+};
+apply();
+frame.src='../#designing-for-information-flow';
+</script></html>

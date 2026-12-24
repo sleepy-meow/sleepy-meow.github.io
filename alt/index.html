@@ -2503,7 +2503,8 @@ const mobileChapters = document.getElementById('mobile-chapters');
 const narrow = matchMedia('(max-width: 820px)');
 
 function showList(reading) {
-  reading = reading && chapters.length > 0;
+  const pending = content.querySelector('.loading-article');
+  reading = reading && (chapters.length > 0 || !!pending);
   sidebar.classList.toggle('reading', reading);
   pagesTab.setAttribute('aria-pressed', !reading);
   chaptersTab.setAttribute('aria-pressed', reading);
@@ -2988,7 +2989,8 @@ async function loadFile(path, anchor) {
   setActive(path);
   body.classList.remove('is-welcome');
   leaveNetwork();
-  content.innerHTML = '<div class="welcome"><h1>Loading…</h1></div>';
+  content.innerHTML = '<div class="welcome loading-article"><h1>Loading…</h1></div>';
+  showList(preferChapters);
   try {
     const res = await fetchSiteFile(encodeURI(path), { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.status);
@@ -3039,6 +3041,8 @@ async function loadFile(path, anchor) {
     if (!scrollToHeading(anchor)) window.scrollTo(0, 0);
     buildOutline(path);
   } catch (e) {
+    if (path !== currentPath) return;
+    showList(false);
     content.innerHTML = '<div class="welcome"><h1>Couldn’t load that note</h1>' +
       '<p>' + path + '</p></div>';
   }

@@ -3,8 +3,11 @@
 
 Reads `page index.md` - the same note that defines the sidebar - and stitches
 its pages together in index order, keeping the index's "# heading" lines as
-section headings. `landing page.md` goes in first, as the site's welcome page
-does. Useful for printing, exporting, or handing the whole thing to something
+section headings. The landing page goes in first, as on the site: its heading,
+intro line and "work in progress" note from alt/cards.js, then the quote and
+story from `landing page.md`. Each page's card question from alt/cards.js is
+listed next to it in the table of contents. (Without alt/cards.js, the landing
+note goes in as written.) Useful for printing, exporting, or handing the whole thing to something
 that wants one file.
 
 Only finished pages go in: an entry needs the "!!" (or "!!!") marker, and one
@@ -31,6 +34,7 @@ Nothing here touches files.json or the site - run build-index.py for that.
 """
 import argparse
 import datetime
+import html
 import os
 import re
 import urllib.parse
@@ -43,6 +47,10 @@ IGNORE_DIRS = {".git", ".obsidian", ".github", "node_modules"}
 IGNORE_FILES = {"README.md", "CLAUDE.md"}
 LANDING_FILE = "landing page.md"
 INDEX_FILE = "page index.md"
+# The site's landing page is drawn by this script: its heading, intro line and
+# "work in progress" note, plus a question for each page, live in it - only the
+# quote and the story still come from the landing note.
+CARDS_FILE = os.path.join("alt", "cards.js")
 
 TITLE = "learnings.team"
 DEFAULT_OUTPUT = "combined.md"
@@ -283,6 +291,55 @@ def shift_headings(text: str, by: int) -> str:
     return "\n".join(out)
 
 
+def read_cards():
+    """Pull the landing page's texts out of alt/cards.js: its heading, intro
+    line, "work in progress" note, and the question shown on each page's card
+    (keyed by lowercased note name). None if the file isn't there."""
+    path = os.path.join(ROOT, CARDS_FILE)
+    if not os.path.isfile(path):
+        return None
+    with open(path, encoding="utf-8") as fh:
+        js = fh.read()
+
+    def text(pattern):
+        m = re.search(pattern, js, re.S)
+        if not m:
+            return ""
+        # Strip any markup (the note's warning icon) and decode &amp; etc.
+        return html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
+
+    block = re.search(r"const questions\s*=\s*\{(.*?)\n\};", js, re.S)
+    questions = {}
+    for key, value in re.findall(r"'((?:[^'\\]|\\.)*)'\s*:\s*'((?:[^'\\]|\\.)*)'",
+                                 block.group(1) if block else ""):
+        questions[key.replace("\\'", "'").lower()] = value.replace("\\'", "'")
+    return {
+        "heading": text(r"<h1>(.*?)</h1>"),
+        "lead": text(r'<p class="lead">(.*?)</p>'),
+        "note": text(r'<span class="progress-note">(.*?)</span>'),
+        "questions": questions,
+    }
+
+
+def landing_quotes(body: str) -> tuple:
+    """The two quotes the card landing page keeps from the landing note: the
+    "?"-marked accent quote and the "story" quote, with their markers dropped
+    ("&" asides too). Returns (quote, story); either may be empty."""
+    quote = story = ""
+    for block in re.split(r"\n[ \t]*\n", body):
+        # A lone "." is a spacer line, not part of the quote beside it.
+        lines = [ln for ln in block.strip().splitlines() if ln.strip() not in ("", ".")]
+        if not lines or not all(ln.lstrip().startswith(">") for ln in lines):
+            continue
+        first = re.sub(r"^\s*>\s?", "", lines[0])
+        if first.startswith("?") and not quote:
+            quote = "\n".join(["> " + first[1:].lstrip()] + lines[1:])
+        elif first.strip().lower() == "story" and not story:
+            rest = [re.sub(r"^(\s*>\s*)&&?\s*", r"\1", ln) for ln in lines[1:]]
+            story = "\n".join(rest).strip()
+    return quote, story
+
+
 def render_body(path: str, title: str, shift: int, assets: dict,
                 anchors: dict, out_dir: str, warnings: list) -> str:
     """Read one note and make it fit the combined document: comments and
@@ -315,6 +372,8 @@ def source_comment(path: str) -> str:
 def build(sections, assets, out_dir: str, toc: bool, landing=None) -> tuple:
     """Render the combined document. Returns the text and a warnings list."""
     warnings = []
+    cards = read_cards()
+    questions = cards["questions"] if cards else {}
 
     # Anchors have to be known before any body is converted, so a link from
     # the first page can point at the last one.
@@ -332,11 +391,23 @@ def build(sections, assets, out_dir: str, toc: bool, landing=None) -> tuple:
             parts.extend([RULE, ""])
 
     # The landing page opens the document, the way it opens the site - under
-    # the title, above the contents, with no heading of its own.
+    # the title, above the contents. With the card landing page, that's its
+    # heading, intro line and note, then the two quotes it keeps from the
+    # landing note; without it, the landing note as written.
     if landing:
         body = render_body(landing, title_from(os.path.basename(landing)),
                            LANDING_LEVEL, assets, anchors, out_dir, warnings)
-        if body:
+        if cards:
+            quote, story = landing_quotes(body)
+            parts += [f"<!-- {CARDS_FILE.replace(os.sep, '/')} + "
+                      f"{os.path.relpath(landing, ROOT).replace(os.sep, '/')} -->", ""]
+            if cards["heading"]:
+                parts += ["## " + cards["heading"], ""]
+            for chunk in (cards["lead"], cards["note"] and f"*{cards['note']}*",
+                          quote, story):
+                if chunk:
+                    parts += [chunk, ""]
+        elif body:
             parts += [source_comment(landing), "", body, ""]
 
     if toc:
@@ -348,7 +419,10 @@ def build(sections, assets, out_dir: str, toc: bool, landing=None) -> tuple:
             if section:
                 parts.append(f"- **{section}**")
             for title, _path in pages:
-                parts.append(f"{indent}- [{title}](#{slug(title)})")
+                # Each page's question from its landing-page card, if it has one.
+                q = questions.get(title.lower())
+                parts.append(f"{indent}- [{title}](#{slug(title)})" +
+                             (f" - {q}" if q else ""))
         parts.append("")
 
     for section, pages in sections:

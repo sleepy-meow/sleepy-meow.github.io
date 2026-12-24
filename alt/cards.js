@@ -80,7 +80,12 @@ return function renderCards(welcome) {
    card.firstChild.append(label);
    card.children[1].textContent=name==='links & resource'?'Links & resources':name[0].toUpperCase()+name.slice(1);
    card.children[2].textContent=questions[name]||'';
-   card.onclick=()=>{lastScroll=window.scrollY};
+   card.onclick=e=>{
+     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+     lastScroll=window.scrollY;
+     // Open the outline without overwriting the reader's saved sidebar choice.
+     preferChapters=true;
+   };
    grid.append(card);
   }
   if(!counts.has(filter))filter='All';

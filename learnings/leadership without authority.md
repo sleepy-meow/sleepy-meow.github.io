@@ -102,7 +102,7 @@ _What happens when they go on holiday?_
 
 **The people who make an organization more effective can also make it harder to see where it's struggling.**
 
-# acknowledging the limits of our role
+# Providing cover from above
 
 Everyone can contribute to creating a better working environment, but people have considerably different abilities to change the conditions they're working under.
 
@@ -112,15 +112,25 @@ An organization can [[distributed decision-making|distribute decision-making aut
 
 **Having limited authority over a decision doesn't necessarily mean we have limited insight into its consequences.**
 
+Someone may be particularly well positioned to recognize a problem, bring the right people together and help them find a solution, while having very little influence over the priorities preventing them from addressing it.
+
+This is where having someone in a position of authority willing to support their initiative can make a considerable difference.
+
+> The responsibility of a leader is to provide cover from above for their people who are working below. (Simon Sinek, Leaders Eat Last)
+
+Sometimes that involves making time available for the work. Sometimes it involves challenging a decision further up in the organization. Sometimes it simply means making it clear that someone has our support when their initiative encounters resistance.
+
+**One of the things we can do with formal authority is make it easier for people to exercise leadership without it.**
+
 # designing our working environment
 
 Jared Spool makes an interesting observation about who participates in the design of a product.
 
-> Anyone who influences what the design becomes is the designer. This includes developers, PMs, even corporate legal. All are the designers. (Jared Spool)
+> Anyone who influences what the design becomes is the designer. This includes developers, PMs, even corporate legal. All are the designers. (Jared Spool, .)
 
 Commenting on Spool's observation, Mike Monteiro writes:
 
-> Everyone who influences the final thing, be it a product or a service, is designing. (Mike Monteiro, [This Design Generation Has Failed](https://www.brandknewmag.com/this-design-generation-has-failed/))
+> Everyone who influences the final thing, be it a product or a service, is designing. (mike monteiro, design is a job)
 
 One of the things that has a considerable influence on what the final product becomes is the environment in which it's created.
 
@@ -137,8 +147,6 @@ Interestingly, Amy Edmondson describes much the same activity when she talks abo
 # taking care of what we have
 
 We often associate leadership with bringing about change.
-
-%%(Or, as Peter Koestenbaum puts it in _Confronting Our Freedom_, “We talk about ‘driving change’ as if it were a car!”)%%
 
 There's also considerable leadership involved in preserving something worth keeping.
 

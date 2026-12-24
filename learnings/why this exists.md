@@ -8,7 +8,11 @@
 %%
 It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
 
-Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring looking book covers.
+Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind book covers that don't quite do their contents justice. 
+> story
+> several friends have actually asked me “Why the hell are you reading a book about organizational design?” only to visibly regret asking about thirty seconds into my enthusiastic explanation.
+> 
+> To be fair, I didn't really know why either. For some reason, I just found culture a fascinating topic in itself, so I kept learning without thinking too much about where it might lead.
 
 Of course, not everything can be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give a better starting point for learning through experience.
 
@@ -27,10 +31,12 @@ Of course, not everything can be learned from books alone. Reading about a diffi
 > A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
 > 
 > Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
->
+
+
+%%
 > It also turned out that culture is a fascinating topic in itself, so I just kept learning without thinking too much about where it might lead.
 
-
+%%
 # footer
 quote sources:
 simon sinek, leaders eat last

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opening quote · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#191918;color:#eae6df;font:13px system-ui}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;border-bottom:1px solid #474440}
+button,select{font:inherit;background:#282726;color:inherit;border:1px solid #474440;border-radius:7px;cursor:pointer;padding:7px 10px}
+button:hover,select:hover{border-color:#e6bfa9}
+button[aria-pressed=true]{color:#ffdcc6;border-color:#ac8267;background:#493930}
+iframe{flex:1;min-height:0;width:100%;margin:auto;border:0}
+@media(max-width:600px){nav{gap:4px;padding:6px}button,select{font-size:11px;padding:6px}}
+</style>
+<nav aria-label="Compare quote placements">
+<button data-look="original">Current</button>
+<button data-look="aside">A · Beside the title</button>
+<button data-look="epigraph">B · Centred opening</button>
+<button data-look="sea">C · Below the intro</button>
+<button data-look="card">D · First card</button>
+<select aria-label="Preview width"><option value="100%">Actual width</option><option value="390px">Phone · 390</option></select>
+</nav>
+<iframe title="Alternative landing page"></iframe>
+<template>
+<style>
+#library > .accent-quote:not(.opening){max-width:820px;margin:clamp(24px,3vw,40px) 0 0;text-wrap:balance}
+#library > .accent-quote:not(.opening) + h1{margin-top:clamp(24px,2.5vw,36px)}
+#library .opening{margin:0;border:none;padding:0;max-width:none;position:relative;text-wrap:pretty}
+#library .opening :is(p,em){margin:0;color:inherit;font:inherit}
+#library .opening{color:var(--quote);font:italic 20px/1.48 Georgia,serif}
+#library .intro-pair{display:grid;grid-template-columns:1.32fr 1fr;gap:6%;align-items:center;margin:clamp(34px,4vw,60px) 0}
+#library .intro-pair h1{margin-top:0;font-size:clamp(38px,4.2vw,58px)}
+#library .intro-pair .opening{padding:0 0 0 40px;color:color-mix(in srgb,var(--text) 68%,var(--quote));font-size:clamp(18px,1.65vw,23px)}
+#library .intro-pair .opening::before{content:'“';position:absolute;left:0;top:-.09em;font:normal 68px/1 Georgia,serif;color:var(--quote)}
+#library[data-look=epigraph] .opening{margin:clamp(30px,4vw,56px) auto 0;max-width:760px;text-align:center;text-wrap:balance;font-size:clamp(21px,2.1vw,30px);line-height:1.38}
+#library[data-look=epigraph] .opening::after{content:'';display:block;width:52px;height:1px;background:var(--quote);opacity:.65;margin:26px auto 0}
+#library[data-look=epigraph] h1{margin-top:32px}
+#library[data-look=sea] .opening{display:flex;align-items:center;gap:24px;padding:18px 26px;margin-top:26px;background:color-mix(in srgb,var(--quote) 6%,var(--bg));border-radius:8px;font:italic clamp(16px,1.5vw,19px)/1.5 Inter,sans-serif}
+#library[data-look=sea] .opening p{max-width:84ch}
+#library .opening svg{stroke:currentColor;width:68px;height:62px;stroke-width:1.6}
+#library .quote-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,252px),1fr));gap:18px}
+#library .quote-grid #grid{display:contents}
+#library .quote-grid .opening{background:color-mix(in srgb,var(--quote) 8%,var(--bg));border:1px solid color-mix(in srgb,var(--quote) 28%,transparent);border-radius:8px;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:12px;font-size:20px;line-height:1.4}
+#library .quote-grid .opening svg{width:48px;height:42px}
+#library:has(#filters button:first-child[aria-pressed=false]) .quote-grid .opening{display:none}
+@media(max-width:830px){
+ #library .intro-pair{display:block;margin:30px 0}
+ #library .intro-pair .opening{margin-top:24px;padding-left:32px}
+ #library .intro-pair .opening::before{font-size:54px}
+ #library[data-look=sea] .opening{flex-direction:column;gap:8px;padding:16px 18px;text-align:center}
+ #library[data-look=sea] .opening svg{width:50px;height:42px}
+}
+</style>
+<svg viewBox="0 0 80 70" aria-hidden="true">
+<path d="M37 4v43M37 6Q30 25 10 43Q23 39 33 42M42 11Q57 30 63 42Q50 39 42 42Z M8 48Q40 52 72 46L61 56H19Z"/>
+<path d="M3 60q6-4 12 0t12 0 12 0 12 0 12 0 12 0M19 66q5-3 10 0t10 0m9 0q5-3 10 0M55 11q4-1 6 3 2-5 7-5"/>
+</svg>
+</template>
+<script>
+const frame=document.querySelector('iframe'),template=document.querySelector('template').content;
+const choices=[...document.querySelectorAll('button[data-look]')];
+let doc,library,quote,title,lead,grid,variant;
+function apply(){
+ variant=choices.find(b=>b.dataset.look===location.hash.slice(1))?.dataset.look||'aside';
+ choices.forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===variant));
+ if(!library?.isConnected)return;
+ const header=library.querySelector('header');
+ header.after(quote,title,lead);
+ library.querySelector('#filters').after(grid);
+ library.querySelectorAll('.intro-pair,.quote-grid,.opening svg').forEach(el=>el.remove());
+ library.dataset.look=variant;
+ quote.classList.toggle('opening',variant!=='original');
+ if(variant==='aside'){
+  const pair=doc.createElement('div'),intro=doc.createElement('div');
+  pair.className='intro-pair';header.after(pair);intro.append(title,lead);pair.append(intro,quote);
+ }else if(variant==='sea'||variant==='card'){
+  quote.prepend(template.querySelector('svg').cloneNode(true));
+  if(variant==='sea')lead.after(quote);
+  else{
+   const group=doc.createElement('div');group.className='quote-grid';
+   grid.before(group);group.append(quote,grid);
+   library.querySelector('#filters button').click();
+  }
+ }
+ frame.contentWindow.scrollTo(0,0);
+}
+function connect(){
+ const next=doc.querySelector('#library');
+ if(!next||next===library)return;
+ library=next;quote=library.querySelector('.accent-quote');title=library.querySelector('h1');
+ lead=library.querySelector('.lead');grid=library.querySelector('#grid');
+ if(quote){
+  quote.classList.remove('sea-quote');
+  quote.querySelector('svg')?.remove();
+  apply();
+ }
+}
+choices.forEach(b=>b.onclick=()=>{
+ history.replaceState(null,'','#'+b.dataset.look);
+ if(doc&&!library?.isConnected)frame.contentWindow.location.hash='';
+ apply();
+});
+document.querySelector('select').onchange=e=>frame.style.maxWidth=e.target.value;
+window.onhashchange=apply;
+frame.onload=()=>{
+ doc=frame.contentDocument;doc.head.append(template.querySelector('style').cloneNode(true));
+ new MutationObserver(connect).observe(doc.querySelector('#content'),{childList:true});
+ connect();
+};
+apply();frame.src='../alt/';
+</script></html>

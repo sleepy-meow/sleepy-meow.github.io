@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explore the collection · learnings.team</title>
+<style>body{margin:0;background:#242424}iframe{display:block;width:100%;height:100dvh;border:0}</style>
+<iframe title="learnings.team"></iframe>
+<template><style>
+.is-welcome :is(#sidebar,#menu-toggle,#backdrop){display:none!important}
+body.is-welcome main{margin:0;padding:0 clamp(20px,5vw,84px) 60px}
+body.is-welcome #content{width:100%;max-width:1220px;min-width:0}
+#library{color:var(--text);font:400 16px/1.5 Inter,sans-serif}
+#library header{display:flex;align-items:center;height:70px;gap:24px;border-bottom:1px solid var(--border);padding-right:44px}
+#library header a{color:var(--text);text-decoration:none;font-size:14px}
+#library header a:hover{color:var(--accent)}
+#library .brand{margin:0 auto 0 0;padding:0}
+#library .brand img{margin:0;width:30px}
+#library h1{margin:44px 0 12px;font:650 clamp(32px,3.8vw,56px)/1.07 var(--font-heading);letter-spacing:-.025em;text-transform:none;text-wrap:balance}
+#library .lead{max-width:700px;font-size:clamp(16px,1.4vw,19px);color:var(--muted);margin:0}
+#filters{display:flex;gap:6px 16px;flex-wrap:wrap;margin:32px 0 20px;align-items:center}
+#filters button{display:inline-flex;align-items:center;gap:7px;font:500 14px/1.4 Inter,sans-serif;cursor:pointer;background:none;color:var(--muted);padding:8px 2px;border:0;border-bottom:2px solid transparent}
+#filters button[aria-pressed=true],#filters button:hover{color:var(--heading);border-color:var(--accent)}
+#filters button span{font-size:11px;color:var(--muted)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,252px),1fr));gap:18px}
+#library .tile{display:flex;flex-direction:column;gap:18px;padding:22px;min-height:278px;color:var(--text);background:var(--panel);border:1px solid color-mix(in srgb,var(--border) 62%,transparent);border-radius:8px;text-decoration:none;transition:background .15s,border-color .15s}
+#library .tile:is(:hover,:focus-visible){border-color:var(--tone);background:color-mix(in srgb,var(--tone) 6%,var(--panel))}
+#library .tile[hidden]{display:none}
+#library .category{display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.085em;font:650 11px/1.4 Inter,sans-serif;color:var(--muted);padding-bottom:13px;border-bottom:1px solid var(--border)}
+#library svg{width:22px;height:22px;stroke:var(--tone);stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+#library .title{font:650 24px/1.08 var(--font-heading);color:var(--heading);text-wrap:balance;letter-spacing:-.01em}
+#library .question{font:400 15px/1.48 Inter,sans-serif;color:var(--muted)}
+#library .read{display:flex;align-items:center;gap:9px;margin-top:auto;font:600 13px/1.3 Inter,sans-serif;color:var(--accent)}
+#library .read::after{content:'→';font:20px/1 Inter,sans-serif}
+#library footer{max-width:720px;margin:60px auto 0}
+#library footer blockquote{margin-bottom:30px}
+@media(max-width:620px){
+ #library header{gap:10px;height:65px;padding-right:36px}
+ #library .brand span{font-size:16px}
+ #library header a{font-size:12px}
+ #library h1{margin-top:30px}
+ #filters{margin:20px 0;gap:2px 14px}
+ #filters button{font-size:13px}
+ #library .tile{min-height:0;gap:14px}
+}
+</style></template>
+<script>
+const frame=document.querySelector('iframe');
+const questions={
+ 'developer user experience':'What if we put as much thought into the tools we work with as the products we make?',
+ 'designing for information flow':'How does a discovery on one team reach the people who could use it?',
+ 'feeling safe and trusted':'What might a quiet room be costing your team?',
+ 'cross team connectors':'Who holds the pieces together when work crosses team boundaries?',
+ 'people are doing the best they can with what they have':'What would we see if we knew what someone was up against?',
+ 'how to come up with big ideas':'What if the ingredients for a great idea are spread across several people?',
+ 'a learning mindset':'How do you plan work when you’re still figuring out what works?',
+ 'how to fail':'Which mistakes should we prevent, and which are worth making?',
+ 'challenging our thinking':'How do you spot the assumptions you’ve stopped questioning?',
+ 'building psychological safety':'What do people learn from how you respond to bad news?',
+ 'lowering the bar for participation':'How polished does an idea have to be before someone will share it?',
+ 'courage is contagious':'What changes when a second person speaks up?',
+ 'clear is kind':'How can a well-meant attempt to soften feedback leave someone guessing?',
+ 'feedback without ownership':'What can you do with feedback when you can’t ask the person who gave it?',
+ 'feedback checklists':'What’s worth checking before a difficult conversation?',
+ 'understanding the problem':'How do we know we’re solving the right problem?',
+ 'emergent facilitation':'Who can help a conversation along when nobody is leading it?',
+ 'start with the users':'What can you learn from watching someone work that you’d miss by asking?',
+ 'rigid teams vs teaming':'What happens when the problem needs a different mix of people?',
+ 'the hidden cost of complexity':'Why does a small change sometimes take so much coordination?',
+ 'leadership without authority':'How do you lead when nobody reports to you?',
+ 'helping others grow':'What does growth look like when a promotion isn’t the next step?',
+ 'distributed decision-making':'Who has the knowledge and context to make this decision?',
+ 'logging decisions':'Will we remember why this choice made sense six months from now?',
+ 'motivation':'What makes it easier to get absorbed in the work?',
+ 'conflict avoidance':'What happens to disagreements that never make it into the room?',
+ 'how to listen':'Can you stay with someone’s discomfort without trying to fix it?',
+ 'helping others solve problems':'When is a good question more useful than an answer?',
+ 'links & resource':'Where can you find books and tools to explore these ideas further?'
+};
+const topics={
+ 'learning & creativity':['Learning & creativity','#e7ba86','M9 18h6m-5 3h4M8 15c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7Z'],
+ 'psychological safety':['Psychological safety','#a2c6af','M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6'],
+ 'feedback':['Feedback','#c2b2dc','M3 4h18v13H9l-6 4Z M7 9h10M7 12h6'],
+ 'designing ways of working':['Ways of working','#efb195','M3 3h7v7H3zM14 14h7v7h-7zM14 6h4v4M6 14v4h4'],
+ 'breaking down silos':['Collaboration','#96c8cf','M15 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0M22 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0'],
+ 'leadership & decision-making':['Leadership','#dcb0a9','M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M16 8l-3 6-5 2 3-6Z'],
+ 'understanding behavior':['Behaviour','#cabf94','M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8M4 21a8 7 0 0 1 16 0'],
+ 'resources':['Resources','#b4bfc8','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14']
+};
+let filter='All',scroll=0;
+frame.onload=()=>{
+ const d=frame.contentDocument,w=frame.contentWindow,content=d.querySelector('#content');
+ d.head.append(document.querySelector('template').content.cloneNode(true));
+ function build(){
+  const welcome=content.querySelector('.welcome');
+  if(!welcome||welcome.id==='library')return;
+  const story=welcome.querySelector('.story'),quote=welcome.querySelector('.accent-quote');
+  const favourites=[...welcome.querySelectorAll('.callout a[href^="#"]')].map(a=>a.hash);
+  welcome.id='library';
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="icon.png" alt=""><span>learnings.team</span></a><a href="#why-this-exists">Why this exists ↗</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools for improving how we work together. Pick a question that resonates with you.</p><div id="filters" role="group" aria-label="Filter by topic"></div><div id="grid"></div><footer></footer>';
+  const grid=d.getElementById('grid'),filters=d.getElementById('filters');
+  for(const block of [story,quote])if(block)welcome.querySelector('footer').append(block);
+  const pages=[...d.querySelectorAll('#nav a[data-path]:not(.draft)')].filter(a=>a.hash!=='#why-this-exists');
+  const rank=a=>favourites.includes(a.hash)?favourites.indexOf(a.hash):100;
+  const counts=new Map();
+  for(const page of pages.sort((a,b)=>rank(a)-rank(b))){
+   const name=page.textContent.trim(),category=page.closest('.folder').querySelector('.folder-title')?.textContent.trim().toLowerCase();
+   const [label,color,path]=topics[category]||[category||'Other',...topics.resources.slice(1)];
+   counts.set(label,(counts.get(label)||0)+1);
+   const card=d.createElement('a');
+   card.href=page.hash;card.className='tile';card.dataset.topic=label;
+   card.style.setProperty('--tone','color-mix(in srgb,'+color+' 62%,var(--heading))');
+   card.innerHTML='<span class="category"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg></span><span class="title"></span><span class="question"></span><span class="read">Read more</span>';
+   card.firstChild.append(label);
+   card.children[1].textContent=name==='links & resource'?'Links & resources':name[0].toUpperCase()+name.slice(1);
+   card.children[2].textContent=questions[name]||'';
+   card.onclick=()=>{scroll=w.scrollY};
+   grid.append(card);
+  }
+  function apply(){
+   for(const button of filters.children)button.setAttribute('aria-pressed',button.dataset.label===filter);
+   for(const card of grid.children)card.hidden=filter!=='All'&&card.dataset.topic!==filter;
+  }
+  for(const [label,total] of [['All',pages.length],...counts]){
+   const button=d.createElement('button');button.dataset.label=label;button.textContent=label;
+   const n=d.createElement('span');n.textContent=total;button.append(n);
+   button.onclick=()=>{filter=label;apply()};filters.append(button);
+  }
+  apply();w.scrollTo(0,scroll);
+ }
+ new MutationObserver(build).observe(content,{childList:true});build();
+};
+frame.src='../index.html';
+</script></html>

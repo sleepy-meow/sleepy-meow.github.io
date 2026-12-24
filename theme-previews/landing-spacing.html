@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Landing page spacing · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#191918;color:#eae6df;font:13px system-ui}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;border-bottom:1px solid #474440}
+button,select{font:inherit;background:#282726;color:inherit;border:1px solid #474440;border-radius:7px;cursor:pointer;padding:7px 10px}
+button:hover,select:hover{border-color:#e6bfa9}
+button[aria-pressed=true]{color:#ffdcc6;border-color:#ac8267;background:#493930}
+iframe{flex:1;min-height:0;width:100%;margin:auto;border:0}
+@media(max-width:600px){nav{gap:4px;padding:6px}button,select{font-size:11px;padding:6px}}
+
+</style>
+<nav aria-label="Landing page spacing">
+<button data-look="current">Current</button>
+<button data-look="subtle">A · Subtle</button>
+<button data-look="balanced">B · Balanced</button>
+<button data-look="pause">C · Before cards</button>
+<button data-look="grouped">D · Grouped title</button>
+<button data-look="open">E · More space</button>
+<button data-look="airy">F · Extra space</button>
+<select aria-label="Preview width"><option value="100%">Actual width</option><option value="390px">Phone · 390</option></select>
+</nav>
+<iframe title="Alternative landing page"></iframe>
+<script>
+const frame=document.querySelector('iframe'),choices=[...document.querySelectorAll('button[data-look]')];
+// Gaps before title, intro, quote and filters at desktop and phone widths.
+const gaps={
+ subtle:[[48,16,30,38],[32,14,28,26]],
+ balanced:[[56,20,36,48],[38,16,30,32]],
+ pause:[[44,16,28,68],[30,14,26,44]],
+ grouped:[[72,10,48,48],[48,8,38,32]],
+ open:[[88,10,72,26],[56,8,50,20]],
+ airy:[[104,10,96,18],[64,8,62,16]]
+};
+let doc,style;
+function rules([title,intro,quote,filters]){
+ return `#library h1{margin-top:${title}px;margin-bottom:${intro}px}
+ #library .sea-quote{margin-top:${quote}px}
+ #library #filters{margin-top:${filters}px}`;
+}
+function apply(){
+ const look=choices.find(b=>b.dataset.look===location.hash.slice(1))?.dataset.look||'balanced';
+ choices.forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===look));
+ if(!style)return;
+ const pair=gaps[look];
+ style.textContent=pair?rules(pair[0])+'@media(max-width:620px){'+rules(pair[1])+'}':'';
+ frame.contentWindow.scrollTo(0,0);
+}
+choices.forEach(b=>b.onclick=()=>{
+ history.replaceState(null,'','#'+b.dataset.look);
+ if(doc&&!doc.querySelector('#library'))frame.contentWindow.location.hash='';
+ apply();
+});
+document.querySelector('select').onchange=e=>frame.style.maxWidth=e.target.value;
+window.onhashchange=apply;
+frame.onload=()=>{
+ doc=frame.contentDocument;
+ style=doc.createElement('style');doc.head.append(style);apply();
+};
+apply();frame.src='../alt/';
+</script></html>

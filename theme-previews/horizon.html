@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Horizon studies · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#191918;color:#eae6df;font:13px system-ui}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;border-bottom:1px solid #474440}
+button,select{font:inherit;background:#282726;color:inherit;border:1px solid #474440;border-radius:7px;cursor:pointer;padding:7px 10px}
+button:hover,select:hover{border-color:#e6bfa9}
+button[aria-pressed=true]{color:#ffdcc6;border-color:#ac8267;background:#493930}
+iframe{flex:1;min-height:0;width:100%;margin:auto;border:0}
+@media(max-width:600px){nav{gap:4px;padding:6px}button,select{font-size:11px;padding:6px}}
+
+nav{align-items:center}
+button{color:#dcd4cb;min-width:120px;padding:5px 9px}
+button svg{display:block;width:135px;margin:0 auto 3px;color:#edbd97;stroke:currentColor;fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:940px){button{min-width:0}button svg{width:100px}}
+@media(max-width:670px){button{padding:5px 7px}button svg{width:76px}}
+</style>
+<nav aria-label="Compare ships">
+<button data-look="original">D · Original</button>
+<button data-look="breeze">D1 · Full sails</button>
+<button data-look="ketch">D2 · Two masts</button>
+<button data-look="clipper">D3 · Tall ship</button>
+<button data-look="skiff">D4 · Small skiff</button>
+<select aria-label="Preview width"><option value="100%">Actual width</option><option value="390px">Phone · 390</option></select>
+</nav>
+<iframe title="Alternative landing page"></iframe>
+<template>
+<style>
+#library .sea-quote[data-ship=horizon]{justify-content:space-between;overflow:hidden;padding-right:0;gap:10px}
+#library .sea-quote[data-ship=horizon] svg{order:1;width:clamp(160px,17vw,235px);height:auto;margin-block:-16px;stroke-width:1.2}
+@media(max-width:620px){
+ #library .sea-quote[data-ship=horizon]{padding:16px 18px 0}
+ #library .sea-quote[data-ship=horizon] svg{width:180px;margin:0 0 -7px}
+}
+</style>
+<svg id="horizon" viewBox="0 0 220 92" aria-hidden="true">
+ <circle cx="142" cy="42" r="20" stroke="none" fill="currentColor" opacity=".22"/>
+ <path d="M10 60h48m4 0h23m38 0h94M33 66h34m9 0h53m7 0h35m8 0h27M59 72h26m7 0h22m41 0h33M84 78h17m31-5h12m-22 6h19M6 69h11m23 7h8" opacity=".62"/>
+ <path class="left-birds" d="M42 31q6-1 9 3 1-5 8-7m1-8q4 0 6 3 2-4 6-4"/>
+ <path d="M166 28q4 0 6 3 2-4 6-4"/>
+</svg>
+<svg aria-hidden="true">
+<g id="original">
+ <path fill="currentColor" stroke="none" d="M82 55q20 3 41-2l-8 9H90Z M100 14v39l-18-1q12-14 18-38Z M104 22q12 11 14 29l-14 2Z"/>
+ <path d="M102 11v46M102 12l-9 2 9 2"/>
+</g>
+<g id="breeze">
+ <path fill="currentColor" stroke="none" d="M74 54Q104 58 128 52Q121 60 113 62H86Q80 60 74 54M100 11Q80 24 78 49Q88 46 100 52ZM105 17Q117 30 126 49Q114 45 105 51Q111 33 105 17"/>
+ <path d="M102 8V56M102 9q-5-3-12 1l4 1-4 3q7-4 12-1" />
+ <path d="M83 43Q87 28 96 20" fill="none" stroke="var(--bg,#242424)" opacity=".42"/>
+</g>
+<g id="ketch">
+ <path d="M84 23V56M104 9V56M104 10l-10 2 10 2M84 24l-7 2 7 1M121 55l11-5"/>
+ <path fill="currentColor" stroke="none" d="M70 53Q94 58 128 53L118 61Q102 63 81 61Z M82 27 70 35Q73 43 68 48L82 51Z M102 14 88 26Q91 37 87 49L102 52Z M107 19Q112 36 107 52L125 49Z"/>
+ <path d="M72 58H60m14 4h-7" opacity=".66"/>
+</g>
+<g id="clipper" transform="translate(89 62) scale(.85) translate(-102 -62)">
+ <path fill="currentColor" stroke="none" d="M65 52Q96 58 130 51L117 62H78L71 59Z M70 32L83 30 82 39 68 41Z M68 43 82 41 82 51 65 49Z M89 15 101 15 103 23 87 23Z M86 25H103L106 36 84 36Z M85 38H105L108 51H83Z M110 25H119L122 35H108Z M109 37H122L125 48 110 50Z M121 30 134 49 127 48Z"/>
+ <path d="M76 22V54M95 6V55M115 17V55M95 7q-6-3-15 1l5 2-5 3q8-4 15-2M76 23l-8 3 8 1M115 18l-7 2 7 1M122 54l17-6M76 28 95 11 115 22"/>
+ <path d="M79 57Q100 60 120 56" stroke="var(--bg,#242424)" opacity=".65"/>
+</g>
+<g id="skiff">
+ <path d="M101 28V58M101 29l-7 2 7 2M81 63H65M72 57h-8" />
+ <path fill="currentColor" stroke="none" d="M81 55Q96 59 118 54Q113 61 107 62H89Z M99 32Q90 37 85 51Q91 50 99 54Z M104 36 114 52 104 53Z"/>
+</g>
+</svg>
+</template>
+<script>
+const frame=document.querySelector('iframe'),template=document.querySelector('template').content;
+const choices=[...document.querySelectorAll('button[data-look]')];
+let doc,quote;
+for(const choice of choices){
+ const scene=template.getElementById('horizon').cloneNode(true);
+ const ship=template.getElementById(choice.dataset.look).cloneNode(true);
+ scene.removeAttribute('id');ship.removeAttribute('id');
+ if(choice.dataset.look==='clipper')scene.querySelector('.left-birds').setAttribute('transform','translate(-18 -3)');
+ scene.append(ship);choice.prepend(scene);
+}
+function apply(){
+ const variant=choices.find(b=>b.dataset.look===location.hash.slice(1))?.dataset.look||'original';
+ choices.forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===variant));
+ if(!quote?.isConnected)return;
+ quote.dataset.ship='horizon';
+ quote.querySelector('svg')?.remove();
+ const icon=choices.find(b=>b.dataset.look===variant).querySelector('svg');
+ if(icon)quote.prepend(icon.cloneNode(true));
+ frame.contentWindow.scrollTo(0,0);
+}
+function connect(){
+ const next=doc.querySelector('#library .sea-quote');
+ if(!next||next===quote)return;
+ quote=next;apply();
+}
+choices.forEach(b=>b.onclick=()=>{
+ history.replaceState(null,'','#'+b.dataset.look);
+ if(doc&&!quote?.isConnected)frame.contentWindow.location.hash='';
+ apply();
+});
+document.querySelector('select').onchange=e=>frame.style.maxWidth=e.target.value;
+window.onhashchange=apply;
+frame.onload=()=>{
+ doc=frame.contentDocument;doc.head.append(template.querySelector('style').cloneNode(true));
+ new MutationObserver(connect).observe(doc.querySelector('#content'),{childList:true});
+ connect();
+};
+apply();frame.src='../alt/';
+</script></html>

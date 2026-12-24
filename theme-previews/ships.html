@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ship illustrations · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#191918;color:#eae6df;font:13px system-ui}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;border-bottom:1px solid #474440}
+button,select{font:inherit;background:#282726;color:inherit;border:1px solid #474440;border-radius:7px;cursor:pointer;padding:7px 10px}
+button:hover,select:hover{border-color:#e6bfa9}
+button[aria-pressed=true]{color:#ffdcc6;border-color:#ac8267;background:#493930}
+iframe{flex:1;min-height:0;width:100%;margin:auto;border:0}
+@media(max-width:600px){nav{gap:4px;padding:6px}button,select{font-size:11px;padding:6px}}
+</style>
+<nav aria-label="Compare ship illustrations">
+<button data-look="original">Current · Sailboat</button>
+<button data-look="plain">A · Text only</button>
+<button data-look="paper">B · Paper boat</button>
+<button data-look="schooner">C · Tall ship</button>
+<button data-look="horizon">D · Horizon</button>
+<select aria-label="Preview width"><option value="100%">Actual width</option><option value="390px">Phone · 390</option></select>
+</nav>
+<iframe title="Alternative landing page"></iframe>
+<template>
+<style>
+#library .sea-quote[data-ship=plain]{padding-block:22px}
+#library .sea-quote[data-ship=plain] p{max-width:92ch;text-align:left}
+#library .sea-quote[data-ship=paper] svg{width:64px;height:52px}
+#library .sea-quote[data-ship=schooner] svg{height:74px;width:86px;stroke-width:1.3}
+#library .sea-quote[data-ship=horizon]{justify-content:space-between;overflow:hidden;padding-right:0;gap:10px}
+#library .sea-quote[data-ship=horizon] svg{order:1;width:clamp(160px,17vw,235px);height:auto;margin-block:-16px;stroke-width:1.2}
+@media(max-width:620px){
+ #library .sea-quote[data-ship=paper] svg{width:48px;height:36px}
+ #library .sea-quote[data-ship=schooner] svg{width:70px;height:60px}
+ #library .sea-quote[data-ship=horizon]{padding:16px 18px 0}
+ #library .sea-quote[data-ship=horizon] svg{width:180px;margin:0 0 -7px}
+}
+</style>
+<svg id="paper" viewBox="0 0 84 60" aria-hidden="true">
+ <path fill="currentColor" opacity=".14" stroke="none" d="M3 19 63 42 21 43Z M24 26 39 5 54 28 40 33Z"/>
+ <path d="M3 19 40 33 81 13 63 42 21 43Z M40 33 63 42 M40 33 21 43 M24 26 39 5 54 26 M39 5 40 33 M11 49h32m6 0h22M25 55h15m4 0h10"/>
+</svg>
+<svg id="schooner" viewBox="0 0 104 90" aria-hidden="true">
+ <path d="M7 64Q43 69 92 61L78 74H21L15 71Z M17 68Q47 72 85 65M31 65V21M55 64V6M30 22 7 62M55 11 98 62M32 29 54 13M21 63H8M85 62l16-5"/>
+ <path fill="currentColor" fill-opacity=".09" d="M18 37Q16 45 13 48L38 49Q41 44 43 38Z M15 51Q14 56 10 60L37 62Q41 57 41 52Z M24 27 39 28 42 35 20 34Z M48 19 65 18 70 29 46 30Z M45 33 72 32Q72 39 77 44L43 46Q46 40 45 33Z M43 49 79 47Q80 54 86 59L40 62Q44 56 43 49Z"/>
+ <path d="M55 7q-6-4-15 0l5 2-5 4q8-4 15-1M31 21l-10 2 10 2M2 78q6-3 12 0t12 0 12 0 12 0 12 0 12 0 12 0 12 0M18 84q6-3 12 0t12 0M50 84q6-3 12 0t12 0"/>
+</svg>
+<svg id="horizon" viewBox="0 0 220 92" aria-hidden="true">
+ <circle cx="142" cy="42" r="20" stroke="none" fill="currentColor" opacity=".22"/>
+ <path d="M10 60h48m4 0h23m38 0h94M33 66h34m9 0h53m7 0h35m8 0h27M59 72h26m7 0h22m41 0h33M84 78h17m31-5h12m-22 6h19M6 69h11m23 7h8" opacity=".62"/>
+ <path fill="currentColor" stroke="none" d="M82 55q20 3 41-2l-8 9H90Z M100 14v39l-18-1q12-14 18-38Z M104 22q12 11 14 29l-14 2Z"/>
+ <path d="M102 11v46M102 12l-9 2 9 2M42 31q6-1 9 3 1-5 8-7m1-8q4 0 6 3 2-4 6-4M166 28q4 0 6 3 2-4 6-4"/>
+</svg>
+</template>
+<script>
+const frame=document.querySelector('iframe'),template=document.querySelector('template').content;
+const choices=[...document.querySelectorAll('button[data-look]')];
+let doc,quote,original;
+function apply(){
+ const variant=choices.find(b=>b.dataset.look===location.hash.slice(1))?.dataset.look||'plain';
+ choices.forEach(b=>b.setAttribute('aria-pressed',b.dataset.look===variant));
+ if(!quote?.isConnected)return;
+ quote.dataset.ship=variant;
+ quote.querySelector('svg')?.remove();
+ const icon=variant==='original'?original:template.getElementById(variant);
+ if(icon)quote.prepend(icon.cloneNode(true));
+ frame.contentWindow.scrollTo(0,0);
+}
+function connect(){
+ const next=doc.querySelector('#library .sea-quote');
+ if(!next||next===quote)return;
+ quote=next;original=quote.querySelector('svg');apply();
+}
+choices.forEach(b=>b.onclick=()=>{
+ history.replaceState(null,'','#'+b.dataset.look);
+ if(doc&&!quote?.isConnected)frame.contentWindow.location.hash='';
+ apply();
+});
+document.querySelector('select').onchange=e=>frame.style.maxWidth=e.target.value;
+window.onhashchange=apply;
+frame.onload=()=>{
+ doc=frame.contentDocument;doc.head.append(template.querySelector('style').cloneNode(true));
+ new MutationObserver(connect).observe(doc.querySelector('#content'),{childList:true});
+ connect();
+};
+apply();frame.src='../alt/';
+</script></html>

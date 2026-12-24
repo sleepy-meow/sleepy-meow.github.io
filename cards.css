@@ -18,12 +18,16 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 /* Cap fluid type at the 1120px viewport where the content stops widening. */
 #library h1{margin:88px 0 10px;font:650 clamp(32px,3.8vw,42.56px)/1.07 var(--font-heading);letter-spacing:-.025em;text-transform:none;text-wrap:balance}
 #library .lead{max-width:700px;font-size:16px;color:var(--muted);margin:0}
-#library .byline{margin:10px 0 0;color:color-mix(in srgb,var(--muted) 79%,var(--bg));font:italic 14px/1.5 Inter,sans-serif;text-wrap:pretty}
 [data-theme="light"] /* Cap fluid type at the 1120px viewport where the content stops widening. */
 #library h1{color:color-mix(in srgb,var(--heading) 77%,var(--bg))}
-[data-theme="light"] #library .byline{color:color-mix(in srgb,var(--muted) 90%,var(--bg))}
-#library .byline a{font:inherit;color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 55%,transparent);text-underline-offset:3px}
-#library .byline a:is(:hover,:focus-visible){color:var(--accent);text-decoration-color:currentColor}
+#library .home-intro{max-width:700px;margin:6px 0 0}
+#library .home-intro summary{display:flex;align-items:center;gap:10px;cursor:pointer;width:fit-content;list-style:none;padding:10px 4px 10px 2px;color:var(--accent);font:550 14px/1.5 Inter,sans-serif}
+#library .home-intro summary::-webkit-details-marker{display:none}
+#library .home-intro summary::before{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(-45deg);transition:transform .18s}
+#library .home-intro[open] summary::before{transform:rotate(45deg) translateY(-2px)}
+#library .home-intro summary:hover{text-decoration:underline;text-underline-offset:4px}
+#library .home-intro > div{font-size:16px;line-height:1.65;padding:1px 0 6px}
+@media(prefers-reduced-motion:reduce){#library .home-intro summary::before{transition:none}}
 #filters{display:flex;gap:6px 22px;flex-wrap:wrap;margin:26px 0 20px;align-items:center}
 #filters button{display:inline-flex;align-items:center;gap:5px;font:500 14px/1.4 Inter,sans-serif;cursor:pointer;background:none;color:var(--muted);padding:8px 2px;border:0;border-bottom:2px solid transparent}
 #filters button span{color:color-mix(in srgb,var(--muted) 86%,black)}
@@ -120,4 +124,24 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 }
 :root[data-theme="light"]:not(.mono) #library .sea-quote svg{
  color:#335d99;
+}
+
+/* Article openings share the homepage's topic colours and typography. */
+#content:has(> .article-opening){min-width:0}
+.article-opening{--topic:var(--topic-dark,var(--accent));padding-top:4px;margin-bottom:32px}
+[data-theme="light"] .article-opening{--topic:var(--topic-light,var(--accent))}
+.article-topic{display:flex;align-items:center;gap:9px;color:var(--topic);font:500 15px/1.45 Inter,sans-serif;margin-bottom:14px}
+.article-topic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.md .article-opening .page-title{
+  margin:0;padding:0;letter-spacing:-.025em;text-wrap:balance;
+  font:650 clamp(32px,3.8vw,42px)/1.1 var(--font-heading)
+}
+.md .article-opening p{margin:12px 0 0;font:400 19px/1.5 Inter,sans-serif;color:var(--muted);text-wrap:pretty}
+#content:has(> .article-opening) > ul > li::before{
+  width:5px;height:5px;background:var(--accent);border:0
+}
+@media(max-width:620px){
+  .article-opening{margin-bottom:24px}
+  .article-topic{font-size:14px;margin-bottom:10px}
+  .md .article-opening p{margin-top:8px;font-size:17px}
 }

@@ -1,37 +1,56 @@
 
 
-> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. 
+> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 
 %%
 
 > ?We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results—the results of feeling safe and trusted among the people with whom we work. (simon sinek, leaders eat last)
 
 %%
-# why it matters
-It's hard for anyone to do their best work when they're afraid.
 
-> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult.
+# It's hard to do your best work when you're afraid
 
-In other words, low psychological safety *(i.e. the fear of being thrown under the bus for speaking your mind)* can get in the way of nearly every aspect of getting work done.
+Fear limits both what people are capable of contributing and what they're willing to contribute.
+
+> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. (Amy Edmondson, The Fearless Organization)
+
+In other words, low psychological safety _(i.e. the fear of being thrown under the bus for speaking your mind)_ can get in the way of nearly every aspect of getting work done.
 
 ![[brain-capacity-charcoal.png|426]]
 
-Fear limits both what people are capable of contributing and what they're willing to contribute, and much of that lost potential remains invisible.
-> No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
+Even when we have something valuable to contribute, we may hesitate to share it. Or as Brené Brown puts it, _“No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.”_
+
+**Much of this lost potential remains invisible.**
+
+We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
 
 %%
-> Bad news doesn't travel up the hierarchy. But what we found is that people err so far on the side of caution at work that they routinely hold back great ideas.
+# why it matters
+It's hard for anyone to do their best work when they're afraid.
+
+> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. (amy edmondson, the fearless organization)
+
+In other words, low psychological safety *(i.e. the fear of being thrown under the bus for speaking your mind)* can get in the way of nearly every aspect of getting work done.
+
+
+
+Fear limits both what people are capable of contributing and what they're willing to contribute, and much of that lost potential remains invisible.
+
+We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing. Or as Brené Brown puts it, _“No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.”_
+%%
+%%
+> Bad news doesn't travel up the hierarchy. But what we found is that people err so far on the side of caution at work that they routinely hold back great ideas. (amy edmondson, the fearless organization)
 
 %%
 # what low psychological safety feels like
 
-> The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common.
+> The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common. (amy edmondson, the fearless organization)
 
 From the outside, it's easy to mistake silence for agreement, a lack of ideas, or a lack of interest. When actually someone may spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the risk.
 
 In a psychologically safe environment, much less energy goes into making these calculations. Questions, disagreements, half-formed ideas, and admissions of mistakes become ordinary parts of working together.
 
-> This kind of fear cannot be directly seen. Silence - when voice was possible - rarely announces itself!
+We rarely notice the moment someone decides it's safer to keep something to themselves.
 
 %%
 ## What a safe environment looks like
@@ -43,7 +62,7 @@ Everyone is just very "nice", spicy topics are avoided or met with silence, the 
 # what causes the fear
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
-> Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety.
+> Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety. (amy edmondson, the fearless organization)
 
 The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become. This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
 
@@ -59,7 +78,7 @@ You believe it’s safe to raise a concern but get punished when you do. This is
 
 It's difficult to feel safe when we can't predict how honesty will be received.
 
-> Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs.
+> Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, psychsafety.org)
 
 > [!LINK] Article · Psychological Safety: [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
@@ -73,7 +92,22 @@ A gap between stated values and everyday behaviour can also affect this. When pe
 %%
 
 # Why it's bad for business
-> ?Your greatest fear as a CEO is that people aren't telling you the truth.
+> When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside. (simon sinek, leaders eat last)
+
+![[Pasted image 20260908202757.png|356]]
+
+Every organization faces two sets of dangers:
+
+- **Outside:** competitors, changes in the market, a technology that makes your product obsolete.
+- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead.
+
+While we have limited control over many external threats, we have considerable influence over the ones we create ourselves.
+
+**The time and energy people spend protecting themselves from each other is time and energy unavailable for solving problems together.**
+
+# How fear filters information
+
+> Your greatest fear as a CEO is that people aren't telling you the truth.
 > — Mark Costa
 
 The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
@@ -122,21 +156,10 @@ If we mistake anxiety for complacency, we may respond by increasing pressure, in
 
 Before asking how we can get better performance out of someone, it's worth asking what is getting in the way.
 
-# the things we can control
-
-> ?When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
-
-![[Pasted image 20260908202757.png|356]]
-
-Every organization faces two sets of dangers:
-- **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
-- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
-
-Fear doesn't vanish when there's nothing to fear inside, it just gets turned somewhere useful.
 
 # the stakes for speaking up are not equal
 
->  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing.
+>  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
 
 But sharing the same needs doesn't mean sharing the same risks.
 
@@ -146,12 +169,23 @@ Even within the same team, differences in power, status, employment security and
 
 Although there's nothing inherently wrong with encouraging people to be braver, the goal should be to make speaking up require less courage in the first place.
 
-> We can't ask the people we're protecting to be braver than we're willing to be.
+> We can't ask the people we're protecting to be braver than we're willing to be. (mike monteiro, ruined by design)
 
 > [!LINK] Article · Psychological Safety: [Psychological bravery](https://psychsafety.com/psychological-bravery/)
 
 ![[courage-charcoal.png|498]]
 
+# Making it easier to speak up
+
+We rarely get to find out what someone would have contributed under different circumstances.
+
+The idea that might have changed the direction of a project. The question that might have exposed a faulty assumption. The concern that might have prevented months of unnecessary work.
+
+We can encourage people to be braver. We can also take a closer look at why contributing requires so much courage in the first place.
+
+**What could we change about the way we work together that would make speaking up a little less risky?**
+
+→ [[building psychological safety]]
 
 %%
 # psychological safety on a larger scale
@@ -173,13 +207,3 @@ A "team climate" is not an isolated bubble, but affected by the organization aro
 
 > [!BOOK] Amy Edmondson - The Fearless Organization
 > One of those books that makes you wish everyone had read it. based on how often it comes up in other books, i'm probably not alone
-
-
-
-# footer
-quote sources:
-simon sinek, leaders eat last
-brene brown, the call to courage
-amy edmondson, the fearless organization
-psychsafety.org
-mike monteiro, ruined by design

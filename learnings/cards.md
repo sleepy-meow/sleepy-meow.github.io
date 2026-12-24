@@ -4,9 +4,6 @@ Match headings to page names. Unlisted pages follow in sidebar order. %%
 
 > ?*If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
 
-> story
-> I read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and figured I'd try and make some useful bits easier to find. — Laura
-
 ## how to come up with big ideas
 
 What if the ingredients for a great idea are spread across several people?

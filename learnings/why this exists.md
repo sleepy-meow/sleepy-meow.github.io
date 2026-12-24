@@ -14,11 +14,13 @@ And how do we design our ways of working so that people can do their best work t
 
 It's not always obvious where to look for help with these questions. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
 
+%%
 > story
 > A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
 > 
 > Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
 
+%%
 Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring book covers that don't quite do their contents justice. 
 > story
 > several friends have actually asked me “Why the hell are you reading this book about organizational design?” only to regret asking about thirty seconds into my enthusiastic explanation.

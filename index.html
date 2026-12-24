@@ -263,16 +263,16 @@
   #chapter-pane, #mobile-chapters, #list-tabs { display: none; }
   @media (min-width: 821px) {
     body:not([data-layout],[data-demo]) #list-tabs {
-      display: flex; flex: none; margin: 0 6px 16px; border-bottom: 1px solid var(--border);
+      display: flex; flex: none; margin: 0 7px 16px; border: 1px solid var(--border); border-radius: 9px; padding: 3px;
     }
   }
   #list-tabs button {
     flex: 1; background: transparent; color: var(--muted); font: 500 13px/1.4 Inter,sans-serif;
-    border: none; cursor: pointer; padding: 11px 6px; white-space: nowrap;
+    border: none; cursor: pointer; padding: 7px 6px; border-radius: 6px; white-space: nowrap;
   }
   #list-tabs button:enabled:hover { background: var(--panel); color: var(--heading); }
   #list-tabs button[aria-pressed=true] {
-    color: var(--heading); font-weight: 600; box-shadow: inset 0 -2px var(--accent);
+    color: var(--heading); font-weight: 600; background: var(--panel);
   }
   #list-tabs button:disabled { opacity: .65; cursor: default; }
   .chapter-count:not(:empty) { margin-left: 6px; }
@@ -286,19 +286,31 @@
   body:not([data-layout]) #sidebar.reading #chapter-pane {
     display: block; overflow-y: auto; padding: 7px 0 26px; scrollbar-width: thin;
   }
-  #page-outline a::first-letter { text-transform: uppercase; }
-  #page-outline a {
-    display: block; color: var(--muted); font: 400 13px/1.45 Inter,sans-serif;
-    text-decoration: none; padding: 8px 10px 8px 15px; margin-left: 12px;
-    border-left: 1px solid var(--border);
+  #page-outline { counter-reset: chapter; }
+  #page-outline a, .back-to-topics {
+    display: block; color: var(--text); font: 400 14px/1.45 Inter,sans-serif;
+    text-decoration: none; padding: 8px 12px; border-radius: 6px;
   }
-  :root[data-theme="light"] #page-outline { --outline-color: var(--nav-active-tx); }
-  #page-outline a[aria-current] {
-    color: var(--outline-color, var(--success)); font-weight: 500;
-    border-color: currentColor; box-shadow: inset 1px 0 currentColor;
+  #page-outline a:first-child {
+    color: var(--heading); font-size: 15px; font-weight: 600; margin-bottom: 6px;
   }
-  #page-outline a:first-child { font-weight: 700; }
-  #page-outline a:hover { color: var(--heading); background: var(--panel); }
+  #page-outline a:first-child::first-letter { text-transform: uppercase; }
+  #page-outline a + a { counter-increment: chapter; position: relative; padding-left: 44px; }
+  #page-outline a + a::before {
+    content: counter(chapter, decimal-leading-zero);
+    position: absolute; left: 12px; top: .8em; color: var(--muted);
+    font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums;
+  }
+  #page-outline a + a[aria-current], #page-outline a[aria-current]::before {
+    color: var(--accent); font-weight: 600;
+  }
+  #page-outline a:hover, .back-to-topics:hover { color: var(--heading); background: var(--panel); }
+  .back-to-topics {
+    display: flex; align-items: center; gap: 12px; margin: 20px 12px 0;
+    border-top: 1px solid var(--border); border-radius: 0;
+    padding: 18px 0 10px; color: var(--accent); font-weight: 500;
+  }
+  .back-to-topics span { font-size: 20px; line-height: 1; }
   #content :is(h1,h2,h3,h4,h5,h6)[id] { scroll-margin-top: 24px; }
   /* Pages marked "?" in the page index - grey, whatever else they're marked.
      Listed before .active so a selected draft still highlights normally. */
@@ -491,9 +503,9 @@
   .md > :first-child { margin-top: 0; }
   /* Let the heading set the gap, even when the next block has a top margin. */
   .md :is(h1,h2,h3,h4,h5,h6) + * { margin-top: 0; }
-  .md h1:not(.page-title)::first-letter { text-transform: uppercase; }
+  .md h1::first-letter { text-transform: uppercase; }
   /* Keep page titles and smaller headings lowercase except for acronyms. */
-  .md :is(.page-title,h2,h3,h4,h5,h6):not(.starts-with-acronym)::first-letter {
+  .md :is(h2,h3,h4,h5,h6):not(.starts-with-acronym)::first-letter {
     text-transform: lowercase;
   }
   .md p, .md li { color: var(--text); }
@@ -784,6 +796,28 @@
   }
 
   :root[data-theme="light"]:not(.mono) .md .callout[data-callout="example"] { --tone: var(--warning); }
+  .md blockquote.story {
+    border: 0;
+    border-radius: 12px;
+    padding: 1em 1.2em;
+    background: color-mix(in srgb, var(--story) 8%, var(--bg));
+    color: var(--text);
+    font: inherit;
+    font-style: italic;
+  }
+  .md blockquote.story em { font-style: normal; }
+  .md blockquote.story > p:first-child::before {
+    content: "";
+    display: inline-block;
+    width: 1.16em;
+    height: 1.16em;
+    vertical-align: -.18em;
+    margin-inline-end: .55em;
+    background: var(--story);
+    --pencil: url("data:image/svg+xml,%3Csvg%20xmlns=%22http%3A//www.w3.org/2000/svg%22%20viewBox=%220%200%2024%2024%22%20fill=%22none%22%20stroke=%22black%22%20stroke-linecap=%22round%22%20stroke-linejoin=%22round%22%20stroke-width=%221.55%22%20aria-hidden=%22true%22%3E%3Cpath%20d=%22M3%2017%2016.8%203.2q1.6-1.6%203.1-.1l1%201q1.4%201.6-.3%203.2L7%2020.5%202%2022zM14.4%205.6l4%204M3%2017l4%203.5M11%2021q4-1%2010-.4%22/%3E%3C/svg%3E") center / contain no-repeat;
+    -webkit-mask: var(--pencil);
+    mask: var(--pencil);
+  }
   :root[data-theme] .md div.callout[data-callout="example"] {
     background: color-mix(in srgb, var(--tone) 5%, var(--bg));
     border: 0;
@@ -803,9 +837,10 @@
 
   .md blockquote {
     margin: 1.5em 0; padding: .1em 0 .1em 1rem;
-    border-left: 2px solid var(--quote);
+    border-left: 2px solid var(--accent);
     color: var(--quote); font-style: italic;
   }
+  .md blockquote:not(.story) { margin-block: 2em; }
   .md q,
   .md .callout:is([data-callout="quote"], [data-callout="cite"]) > .callout-body {
     font-style: italic;
@@ -824,13 +859,10 @@
   .md blockquote .quote-credit {
     margin-top: .5rem;
     display: block; color: var(--muted);
-    font-size: .9375rem; line-height: 1.45; font-style: normal;
+    font-size: .8125rem; line-height: 1.45; font-style: normal;
   }
   .md blockquote .quote-credit em { color: inherit; font-style: inherit; }
   .md blockquote.story :is(p, li, strong, em) { color: var(--text); }
-  :root[data-theme] .md blockquote:not(.story) {
-    border-left-color: color-mix(in srgb, var(--quote) 55%, var(--bg));
-  }
   /* A line starting with "&" (see the preprocess hook): darker, quieter text. */
   .md .dim-line, .md .dim-line :is(strong, em, a) {
     color: color-mix(in srgb, var(--faint) 60%, var(--muted));
@@ -1226,6 +1258,7 @@
     body.is-welcome main { padding-top: 84px; }
     nav .folder > a, .side-link { min-height: 44px; padding-block: 12px; }
     #page-outline a { padding-block: 12px; min-height: 44px; }
+    #page-outline a + a::before { top: 14px; }
     #content :is(h1,h2,h3,h4,h5,h6)[id] { scroll-margin-top: 68px; }
     .md .page-title { font-size: 1.75rem; }
     .md h1:not(.page-title) { font-size: 1.5rem; margin-top: 3rem; }
@@ -1352,31 +1385,9 @@
 </style>
 <style id="field-notes">
   /* Shared Field Notes typography and spacing. */
-  :root { --story-bg: #312b28; --story-border: #695143; }
-  :root[data-theme="light"] { --story-bg: #fff3e9; --story-border: #e4c4ae; }
   :where(:root) {
     & .md .page-title { font-size: clamp(1.85rem, min(3.3vw, 36.96px), 2.4rem); }
     & .md blockquote .quote-credit { font-family: Inter, sans-serif; }
-    & .md blockquote.story {
-      position: relative;
-      font-size: 1rem;
-      font-style: normal;
-      background: var(--story-bg);
-      border: 1px solid var(--story-border);
-      border-radius: 10px;
-      margin-top: 2.4em;
-      padding: 26px 23px 20px;
-    }
-    & .md blockquote.story::before {
-      content: "personal note";
-      position: absolute;
-      top: -16px;
-      left: 15px;
-      background: linear-gradient(var(--bg) 50%, var(--story-bg) 50%);
-      padding: 0 10px;
-      font: normal 400 1.3125rem/1.45 Kalam, cursive;
-      color: var(--quote);
-    }
     & .md .welcome > blockquote:first-child {
       font: italic 400 22px/1.5 Kalam, cursive; color: var(--quote); border: 0; padding: 0;
     }
@@ -2032,8 +2043,8 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
-<link rel="stylesheet" href="cards.css?v=28">
-<script src="cards.js?v=16"></script>
+<link rel="stylesheet" href="cards.css?v=33">
+<script src="cards.js?v=20"></script>
 </head>
 <body>
   <div id="menu-toggle">
@@ -2061,6 +2072,7 @@
     </div>
     <div id="chapter-pane" role="navigation" aria-label="Chapters">
       <div id="page-outline"></div>
+      <a class="back-to-topics" href="#"><span aria-hidden="true">‹</span> Back to all topics</a>
     </div>
     <!-- Hidden for now: <a class="side-link" id="network-link" href="#network">network of topics</a> -->
     <div id="sidebar-scroll">
@@ -2642,7 +2654,8 @@ function buildOutline(path) {
   chapters = Array.from(headings, heading => {
     const link = document.createElement('a');
     link.href = page.hash + ':' + encodeURIComponent(heading.id.slice(2));
-    link.textContent = heading.textContent.trim();
+    const name = heading.textContent.trim();
+    link.textContent = name.charAt(0).toUpperCase() + name.slice(1);
     link.onclick = e => {
       if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
       closeNav();
@@ -2987,6 +3000,28 @@ function formatComparisons(root) {
   }
 }
 
+// Use the same descriptions on cards and article pages, including direct links.
+let cardCopy;
+function readCardCopy() {
+  if (!cardCopy) {
+    cardCopy = (async () => {
+      const res = await fetch(encodeURI(manifest.landing), { cache: 'no-cache' });
+      if (!res.ok) throw new Error(res.status);
+      const [landing, ...sections] = stripComments(await res.text()).split(/^##[ \t]+/m);
+      const descriptions = new Map();
+      for (const section of sections) {
+        const [title, ...lines] = section.split(/\r?\n/);
+        descriptions.set(title.trim().toLowerCase(), lines.join(' ').trim());
+      }
+      return {landing, descriptions};
+    })().catch(() => {
+      cardCopy = null;
+      return {landing: null, descriptions: new Map()};
+    });
+  }
+  return cardCopy;
+}
+
 async function loadFile(path, anchor) {
   // Same note, different section - just scroll, don't re-fetch.
   closeNav();
@@ -2999,7 +3034,10 @@ async function loadFile(path, anchor) {
   content.innerHTML = '<div class="welcome loading-article"><h1>Loading…</h1></div>';
   showList(preferChapters);
   try {
-    const res = await fetch(encodeURI(path), { cache: 'no-cache' });
+    const [res, {descriptions}] = await Promise.all([
+      fetch(encodeURI(path), { cache: 'no-cache' }),
+      manifest.landing ? readCardCopy() : {descriptions: new Map()}
+    ]);
     if (!res.ok) throw new Error(res.status);
     const raw = await res.text();
     if (path !== currentPath) return;
@@ -3045,6 +3083,7 @@ async function loadFile(path, anchor) {
       h.id = 'h-' + base;
     });
     highlightReview(content, path);
+    formatArticleOpening(content, nav.querySelector('a.active'), title, descriptions);
     if (!scrollToHeading(anchor)) window.scrollTo(0, 0);
     buildOutline(path);
   } catch (e) {
@@ -3085,6 +3124,10 @@ function markStories(root) {
 // Only move a trailing author/source pair or an explicit credit line.
 function formatQuoteCredits(root) {
   for (const p of root.querySelectorAll('blockquote:not(.story) > p:last-child')) {
+    if (p.previousElementSibling && p.textContent.trimStart().startsWith('— ')) {
+      p.classList.add('quote-credit');
+      continue;
+    }
     const source = p.lastElementChild;
     if (source?.matches('.dim-paren') && !source.nextSibling?.textContent.trim()) {
       const credit = source.textContent.slice(1, -1);
@@ -3173,9 +3216,10 @@ async function showWelcome() {
   // The intro precedes the ordered card descriptions in cards.md.
   if (manifest.landing) {
     try {
-      const res = await fetch(encodeURI(manifest.landing), { cache: 'no-cache' });
-      if (res.ok) {
-        const [landing, ...sections] = stripComments(await res.text()).split(/^##[ \t]+/m);
+      cardCopy = null;
+      const {landing, descriptions} = await readCardCopy();
+      if (!body.classList.contains('is-welcome')) return;
+      if (landing !== null) {
         content.innerHTML = '<div class="welcome">' +
           DOMPurify.sanitize(marked.parse(landing)) + '</div>';
         content.querySelectorAll('pre code').forEach(styleCodeText);
@@ -3188,7 +3232,7 @@ async function showWelcome() {
         const wel = content.querySelector('.welcome');
         markStories(wel);
         formatQuoteCredits(wel);
-        renderCards(wel, sections);
+        renderCards(wel, descriptions);
         renderAnnotated();
         return;
       }
@@ -3790,6 +3834,7 @@ async function refreshManifest() {
     const next = await res.json();
     if (JSON.stringify(next) === JSON.stringify(manifest)) return;
     manifest = next;
+    cardCopy = null;
     document.title = manifest.title || 'Notes';
     document.getElementById('brand-title').textContent = manifest.title || 'Notes';
     buildNav(manifest.folders);

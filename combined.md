@@ -1,59 +1,115 @@
 # learnings.team
 
-<!-- alt/cards.js + learnings/landing page.md -->
+<!-- cards.js + learnings/cards.md -->
 
 ## What helps creative teams thrive?
 
 A collection of ideas and practical tools about culture, collaboration, and learning. Pick a topic that resonates with you.
 
-*work in progress, still writing & revising these notes*
+*work in progress — all feedback is much appreciated*
 
 > *If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
 
 > I read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and figured I'd try and make some useful bits easier to find. — Laura
->
-> It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
+
+### favorites
+
+- [how to come up with big ideas](#how-to-come-up-with-big-ideas) - What if the ingredients for a great idea are spread across several people?
+- [designing for information flow](#designing-for-information-flow) - How information flow enables adaptability.
+- [developer user experience](#developer-user-experience) - Our ways of working have a user experience, too.
+- [feeling safe and trusted](#feeling-safe-and-trusted) - What might a quiet room be costing your team?
+- [cross team connectors](#cross-team-connectors) - The invisible glue between teams.
+- [leadership without authority](#leadership-without-authority) - How do you lead when nobody reports to you?
+
+### other pages
+
+**Learning & creativity**
+
+- [a learning mindset](#a-learning-mindset) - How do you plan work when you’re still figuring out what works?
+- [challenging our thinking](#challenging-our-thinking) - How do you spot the assumptions you’ve stopped questioning?
+- [how to fail](#how-to-fail) - Which mistakes should we prevent, and which are worth making?
+
+**Psychological safety**
+
+- [building psychological safety](#building-psychological-safety) - What do people learn from how you respond to bad news?
+- [lowering the bar for participation](#lowering-the-bar-for-participation) - How polished does an idea have to be before someone will share it?
+- [courage is contagious](#courage-is-contagious) - What changes when a second person speaks up?
+
+**Feedback**
+
+- [clear is kind](#clear-is-kind) - How can a well-meant attempt to soften feedback leave someone guessing?
+- [feedback without ownership](#feedback-without-ownership) - What can you do with feedback when you can’t ask the person who gave it?
+- [feedback checklists](#feedback-checklists) - Practical things to consider before, during and after a feedback conversation.
+
+**Designing ways of working**
+
+- [understanding the problem](#understanding-the-problem) - We can get remarkably good at solving the wrong problem.
+- [emergent facilitation](#emergent-facilitation) - How do we help a group discover its own answers without steering it towards ours?
+- [start with the users](#start-with-the-users) - What can you learn from watching someone work that you’d miss by asking?
+
+**Breaking down silos**
+
+- [the hidden cost of complexity](#the-hidden-cost-of-complexity) - Why does a small change sometimes take so much coordination?
+- [rigid teams vs teaming](#rigid-teams-vs-teaming) - What happens when the problem needs a different mix of people?
+
+**Leadership & decision-making**
+
+- [distributed decision-making](#distributed-decision-making) - Who has the knowledge and context to make this decision?
+- [helping others grow](#helping-others-grow) - What does growth look like when a promotion isn’t the next step?
+- [logging decisions](#logging-decisions) - Will we remember why this choice made sense six months from now?
+
+**Understanding behaviour**
+
+- [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have) - We see what people do, but rarely what they're up against.
+- [motivation](#motivation) - What makes it easier to get absorbed in the work?
+- [conflict avoidance](#conflict-avoidance) - What happens to disagreements that never make it into the room?
+
+**Resources**
+
+- [links & resource](#links-resource) - A collection of books and practical toolkits.
 
 ---
 
 ## contents
 
+*In sidebar order, for reference.*
+
 - [why this exists](#why-this-exists)
 - **learning & creativity**
-  - [how to come up with big ideas](#how-to-come-up-with-big-ideas) - What if the ingredients for a great idea are spread across several people?
-  - [a learning mindset](#a-learning-mindset) - How do you plan work when you’re still figuring out what works?
-  - [how to fail](#how-to-fail) - Which mistakes should we prevent, and which are worth making?
-  - [challenging our thinking](#challenging-our-thinking) - How do you spot the assumptions you’ve stopped questioning?
+  - [how to come up with big ideas](#how-to-come-up-with-big-ideas)
+  - [a learning mindset](#a-learning-mindset)
+  - [how to fail](#how-to-fail)
+  - [challenging our thinking](#challenging-our-thinking)
 - **psychological safety**
-  - [feeling safe and trusted](#feeling-safe-and-trusted) - What might a quiet room be costing your team?
-  - [building psychological safety](#building-psychological-safety) - What do people learn from how you respond to bad news?
-  - [lowering the bar for participation](#lowering-the-bar-for-participation) - How polished does an idea have to be before someone will share it?
-  - [courage is contagious](#courage-is-contagious) - What changes when a second person speaks up?
+  - [feeling safe and trusted](#feeling-safe-and-trusted)
+  - [building psychological safety](#building-psychological-safety)
+  - [lowering the bar for participation](#lowering-the-bar-for-participation)
+  - [courage is contagious](#courage-is-contagious)
 - **feedback**
-  - [clear is kind](#clear-is-kind) - How can a well-meant attempt to soften feedback leave someone guessing?
-  - [feedback without ownership](#feedback-without-ownership) - What can you do with feedback when you can’t ask the person who gave it?
-  - [feedback checklists](#feedback-checklists) - Practical things to consider before, during and after a feedback conversation.
+  - [clear is kind](#clear-is-kind)
+  - [feedback without ownership](#feedback-without-ownership)
+  - [feedback checklists](#feedback-checklists)
 - **designing ways of working**
-  - [developer user experience](#developer-user-experience) - Our ways of working have a user experience, too.
-  - [understanding the problem](#understanding-the-problem) - We can get remarkably good at solving the wrong problem.
-  - [emergent facilitation](#emergent-facilitation) - How do we help a group discover its own answers without steering it towards ours?
-  - [start with the users](#start-with-the-users) - What can you learn from watching someone work that you’d miss by asking?
+  - [developer user experience](#developer-user-experience)
+  - [understanding the problem](#understanding-the-problem)
+  - [emergent facilitation](#emergent-facilitation)
+  - [start with the users](#start-with-the-users)
 - **breaking down silos**
-  - [designing for information flow](#designing-for-information-flow) - How information flow enables adaptability.
-  - [rigid teams vs teaming](#rigid-teams-vs-teaming) - What happens when the problem needs a different mix of people?
-  - [cross team connectors](#cross-team-connectors) - The invisible glue between teams.
-  - [the hidden cost of complexity](#the-hidden-cost-of-complexity) - Why does a small change sometimes take so much coordination?
+  - [designing for information flow](#designing-for-information-flow)
+  - [rigid teams vs teaming](#rigid-teams-vs-teaming)
+  - [cross team connectors](#cross-team-connectors)
+  - [the hidden cost of complexity](#the-hidden-cost-of-complexity)
 - **leadership & decision-making**
-  - [leadership without authority](#leadership-without-authority) - How do you lead when nobody reports to you?
-  - [helping others grow](#helping-others-grow) - What does growth look like when a promotion isn’t the next step?
-  - [distributed decision-making](#distributed-decision-making) - Who has the knowledge and context to make this decision?
-  - [logging decisions](#logging-decisions) - Will we remember why this choice made sense six months from now?
+  - [leadership without authority](#leadership-without-authority)
+  - [helping others grow](#helping-others-grow)
+  - [distributed decision-making](#distributed-decision-making)
+  - [logging decisions](#logging-decisions)
 - **understanding behavior**
-  - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have) - We see what people do, but rarely what they're up against.
-  - [motivation](#motivation) - What makes it easier to get absorbed in the work?
-  - [conflict avoidance](#conflict-avoidance) - What happens to disagreements that never make it into the room?
+  - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
+  - [motivation](#motivation)
+  - [conflict avoidance](#conflict-avoidance)
 - **resources**
-  - [links & resource](#links-resource) - A collection of books and practical toolkits.
+  - [links & resource](#links-resource)
 
 ---
 
@@ -853,11 +909,11 @@ All of these can get in the way of understanding what the person is actually try
 > [!LINK] Article · Brené Brown: [Empathy misses](https://brenebrown.com/resources/empathy-misses/)
 
 > story
-> After experiencing a series of textbook empathy misses, I can't quite put into words how much even a single empathetic response can mean.
-> 
-> Sometimes it's as simple as a few sentences.
-> 
-> If you're reading this and know what I'm talking about, I really don't care if you just looked up what to say in a book. Thank you.
+> I can't emphasise enough how much even a single empathetic response can mean when you're going through something difficult.
+>
+>Sometimes it's just a few sentences.
+>
+> And if you're reading this and know what I'm talking about, I really don't care if you had to look up what to say in a book. Thank you.
 
 **Things that can help**
 - Acknowledging what they've shared before offering your perspective.
@@ -879,6 +935,8 @@ It requires a certain degree of [equanimity](https://en.wikipedia.org/wiki/Equan
 Sometimes the most compassionate thing we can do is pay attention. To feel it. To turn toward someone and say, _I see you._
 
 #### simple everyday behaviours
+
+> There are others who may hold no formal rank or authority, but they have taken the risk to care for their people. They are able to create a space in which we can be ourselves and feel safe sharing what’s on our mind. (Simon Sinek, The Infinite Game)
 
 <div class="description-list">
 
@@ -1196,6 +1254,24 @@ When someone questions an established practice, admits uncertainty or tries some
 
 We don't always realize the effect our actions have on others. Something that requires relatively little courage from us might give someone else the courage to take a much more significant step.
 
+#### being the first follower
+
+> The first follower is what transforms a lone nut into a leader. (Derek Sivers, quoted in Adam Grant's Originals)
+
+We tend to associate leadership with being the first person to initiate something. [How we respond to someone else's initiative](#courage-is-contagious) can make all the difference to what happens next.
+
+Imagine someone suggesting a change to how the team works. Everyone listens politely, the conversation moves on and nothing much comes of it.
+
+How differently might things unfold if just one other person responded with:
+
+> _"I've been wondering about that too. Would you like some help trying it out?"_
+
+We don't even have to agree with someone's proposed solution to support their efforts to address a problem.
+
+> _"I'm not entirely convinced this would work, but I think you're onto something with the problem you've identified. Could we look into it together?"_
+
+
+
 ##### being the second voice
 
 Sometimes the most useful act of courage is simply supporting someone who has already taken the first step.
@@ -1207,6 +1283,8 @@ Sometimes the most useful act of courage is simply supporting someone who has al
 Being the first person to question something can be surprisingly difficult. Being the second can help turn an individual concern into something we can explore together.
 
 It's also worth noticing who isn't in the room when we have conversations about them, and whether there's something we could do to bring their perspective into the conversation.
+
+
 
 ##### how we respond to courage
 
@@ -1314,8 +1392,6 @@ Seeing how difficulties are addressed can help people update their expectations 
 
 Where appropriate, and respecting people's privacy, making constructive responses and changes visible can contribute to rebuilding trust beyond those directly involved.
 
-Sometimes trust cannot be fully restored, but meaningful repair may still be possible.
-
 
 
 #### courage doesn't mean enduring everything
@@ -1326,8 +1402,6 @@ Sometimes it means reconsidering our approach, acknowledging our limitations, as
 Choosing courage over comfort doesn't mean disregarding our own wellbeing.
 
 #### making courage easier for others
-
-> Let us all be the leaders we wish we had. (simon sinek, leaders eat last)
 
 We all have opportunities to make courage a little easier for the people around us, but we don't all have the same influence over the conditions in which others work.
 
@@ -1496,25 +1570,14 @@ When a concern is likely to influence a decision about someone's career, it's wo
 - Did we agree on what needed to change?
 - What support did we offer, and did they get it?
 - Since then, how often have they had a chance to try a different approach?
-- What have we seen or heard that might change our original assessment?
-
-> Getting fired should never come as a surprise. (Mike Monteiro, Design Is a Job)
-
-#### what is still open to change?
-
-Imagine being told that unless something changes in the next two weeks, you might lose your job.
-
-You take the feedback seriously, ask for help and put considerable effort into making the changes you've agreed on.
-
-What you don't know is that the people involved have already decided they'd prefer to part ways.
-
-When we ask someone to improve, we're giving them reason to believe that what they do next can influence the outcome.
 
 **What would we need to see to change our minds?**
 
-Can we describe that to the person involved? Is it achievable in the time available? Is the person who'll make the decision still willing to reconsider?
+Once we've formed an impression of someone, we may find it easier to notice evidence that reinforces it than evidence that challenges it.
 
-If the decision has already been made, we owe it to them to say so. They might have quite different plans for those two weeks if they knew.
+If we're asking someone to change their behaviour, it's worth considering how we'll recognise that change when it happens.
+
+
 
 quote sources:
 brene brown, dare to lead
@@ -2303,6 +2366,34 @@ See also: [distributed decision-making](#distributed-decision-making) & [logging
 > [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 
 
+#### when different ways of organizing meet
+
+Different parts of the same organization may operate according to considerably different assumptions about how decisions are made, who can communicate with whom, and where responsibility begins and ends.
+
+What one team considers initiative, another may consider overstepping. What one considers efficient collaboration, another may experience as bypassing leadership.
+
+|One team's interpretation|Another team's interpretation|
+|---|---|
+|Taking ownership|Overstepping responsibilities|
+|Collaborating directly|Bypassing the appropriate channels|
+|Seeking alignment|Introducing unnecessary approvals|
+|Respecting decision-making authority|Waiting to be told what to do|
+|Challenging assumptions|Interfering with another team's work|
+
+People may be behaving entirely consistently with what's expected of them within their own teams, while repeatedly frustrating the people they need to collaborate with.
+
+<img src="pasted%20images/mixed-team-structures.svg" alt="mixed-team-structures.svg" width="355">
+
+This can be a particularly challenging environment for [cross-team connectors](#cross-team-connectors) to navigate in, whose work depends on moving between teams with different, often unspoken expectations. 
+
+This introduces another source of ambiguity. Even when people understand what's expected of them within their own team, they may have little idea how the same behaviour will be received elsewhere in the organization.
+
+**Psychological safety within individual teams doesn't necessarily translate into psychological safety between them.**
+
+When the boundaries of acceptable behaviour are unclear, people may learn to err on the side of caution, even when nobody has explicitly discouraged them from speaking up.
+
+Related: [ambiguity and predictability](#feeling-safe-and-trusted), [distributed decision-making](#distributed-decision-making), [the hidden cost of complexity](#the-hidden-cost-of-complexity)
+
 #### barriers to information flow
 
 Information doesn't necessarily flow freely just because channels for sharing it exist.
@@ -2898,7 +2989,7 @@ kim nordström - up down up
 
 ### leadership without authority
 
-> ?What I hope is clear at this point is that you don't have to be the boss to be a leader. The leader's job is to create and nurture the culture we all need to do our best work. And so anytime you play a role in doing that, you are exercising leadership. (amy edmondson, the fearless organization)
+> I define a leader as anyone who takes responsibility for finding the potential in people and processes, and who has the courage to develop that potential. (Brené Brown, Dare to Lead)
 
 Most of us have probably worked with someone who made a considerable difference to how well a team worked together, despite having no formal authority over anyone.
 
@@ -2934,65 +3025,29 @@ Some of the most valuable contributions to a team's ability to work together can
 
 _How do we recognize the contribution of someone whose presence makes everyone else more effective?_
 
+#### the benefits of having no authority
 
-#### being the first follower
-
-> The first follower is what transforms a lone nut into a leader. (Derek Sivers, quoted in Adam Grant's Originals)
-
-We tend to associate leadership with being the first person to initiate something. [How we respond to someone else's initiative](#courage-is-contagious) can make all the difference to what happens next.
-
-Imagine someone suggesting a change to how the team works. Everyone listens politely, the conversation moves on and nothing much comes of it.
-
-How differently might things unfold if just one other person responded with:
-
-> _"I've been wondering about that too. Would you like some help trying it out?"_
-
-We don't even have to agree with someone's proposed solution to support their efforts to address a problem.
-
-> _"I'm not entirely convinced this would work, but I think you're onto something with the problem you've identified. Could we look into it together?"_
-
-
-#### leading without taking charge
+We tend to think of authority in terms of what it enables us to do. It's also worth considering what it might make more difficult.
 
 In _Creativity, Inc._, Ed Catmull describes one of the deliberate design choices behind Pixar's Braintrust, a group of experienced filmmakers who regularly come together to help directors improve their films.
 
 > The second difference is that the Braintrust has no authority. This is crucial: The director does not have to follow any of the specific suggestions given.
 
-We can have a considerable influence on the quality of a decision without being responsible for making it.
+Consider how differently we might interpret the same suggestion depending on whether it comes from a colleague or the person responsible for evaluating our performance.
 
-One of the advantages of having no authority over someone is that they may feel considerably more comfortable disagreeing with us.
+_“Have you considered trying this?”_
 
-Suppose we're discussing where to put a minimap. Someone asks, _“Have we seen what happens when players try to find their way through the level without one?”_ Suddenly the level designer, the lighting artist and the person running the next playtest have a question they can explore together.
+In one case, we might happily explain why we think it's a terrible idea. In the other, we might find ourselves wondering how strongly the person feels about it and whether we're expected to act on it.
 
-_How can we help someone make a better decision while respecting that the decision is theirs to make?_
+Even when the person making the suggestion has exactly the same intentions.
 
+Having no formal authority over someone can give us certain advantages.
+- People may feel more comfortable disagreeing with us.
+- They may be more willing to share unfinished ideas, doubts and mistakes.
+- We may hear about problems that never reach the people responsible for addressing them.
+- We can help someone explore a decision without them having to establish whether we've already made it for them.
 
-
-#### learning from each other
-
-One of the advantages of working with other artists is that we regularly get to see each other's work in progress.
-
-We can watch someone approach a problem differently, ask how they achieved something, compare techniques and gradually develop a much broader understanding of our craft.
-
-How often do we get to do the same with leadership?
-
-Much of the work happens in private conversations or in the thinking that goes into a difficult decision. Even when we're in the room, we may have very little idea of what someone is paying attention to.
-
-> *“I noticed you changed the subject just when we seemed to be getting somewhere. What made you do that?”*
->
-> *“We'd spent twenty minutes discussing how to implement something and I still wasn't sure we'd agreed on what we were trying to solve.”*
-
-We can make more of this work visible to each other.
-
-- Practise challenging conversations together. Swap roles and compare what each of you understood you'd agreed on.
-- Observe how others [facilitate discussions](#emergent-facilitation) and handle disagreements. Ask afterwards about a moment that puzzled you
-- Revisit situations we could have handled better while everyone still remembers what happened.
-- [Share the reasoning behind a decision](#logging-decisions), including what we were uncertain about.
-
-Much of what we learn about leadership comes from observing how it's practised around us.
-
-The environments most in need of different approaches to leadership may also provide the fewest opportunities to learn them.
-
+**Sometimes the absence of authority is precisely what makes our involvement valuable.**
 #### making room for leadership
 
 One of the more unfortunate consequences of associating leadership primarily with management positions is that we may inadvertently discourage people from exercising it elsewhere.
@@ -3003,74 +3058,80 @@ We might encourage people to think beyond their own team's interests while evalu
 
 We might encourage people to challenge established practices while interpreting disagreement as a lack of alignment.
 
-Of course, it's quite possible to overstep. Inviting an artist from another team to help investigate a problem is one thing. Promising your team a week of that artist's time without asking them is another.
+Inviting someone from another team to help investigate a problem is one thing. Promising a week of their time on their behalf is another.
 
-When [teams have different expectations](#designing-for-information-flow) about who can approach whom, even the invitation can cause friction. What concerned us about our colleague's initiative? Was it the commitment they made, or did we expect them to ask permission before starting the conversation?
+Yet when teams have different expectations about who can approach whom, even the invitation can cause friction.
+
+Was it the commitment we objected to, or did we expect them to ask permission before starting the conversation?
 
 _If we want more people to exercise leadership, it helps to recognize it when they're already doing it._
 
 Some questions worth considering:
-
 - What happens when someone identifies a problem outside their area of responsibility?
 - Do we make time available for work that improves other people's ability to do theirs?
 - How do we respond when someone takes initiative and gets it wrong?
 
 _Would we interpret someone's behaviour differently if they had a different job title?_
 
-#### who's taking care of it?
+#### who does the work when everyone is responsible?
 
 Removing a management position doesn't remove the work associated with it.
 
 Someone still needs to notice when people are struggling, bring up difficult topics, coordinate dependencies and make sure decisions are made.
 
-In a self-managing team these responsibilities can be shared according to people's capabilities, interests and circumstances. What can be less obvious is whether anyone has actually taken them on.
-
-For example, everyone might be happy to help a new team member get started. Who's going to check in with them a month later to find out how it's going?
+In a self-managing team, these responsibilities can be shared according to people's capabilities, interests and circumstances.
 
 When a responsibility belongs to everyone, it's quite possible that nobody will take it on. It's equally possible that the same person will take it on every time.
 
-In the latter case, we may gradually recreate a leadership role without agreeing on its responsibilities, making time for the work or recognizing the contribution.
+We may gradually recreate a leadership role without agreeing on its responsibilities, making time for the work or recognizing the contribution.
 
-Sometimes the people who make everyone else more effective also make it harder to see where we're struggling. Someone who consistently helps overwhelmed colleagues can make an unsustainable workload appear manageable.
+Imagine two teams whose plans change frequently. One colleague makes a habit of checking in with both teams and letting people know when a change affects their work.
 
-Imagine two teams whose plans change frequently. One colleague has made a habit of checking in with both teams and letting people know when a change affects their work. Everyone gets the information they need, so it might never occur to either team that their plans are only in sync because one person keeps checking.
+The arrangement works so well that neither team realizes how much they depend on that person.
 
-_What would become apparent if they stopped doing it?_
-_Which responsibilities have we deliberately distributed, and which ones have we simply left for someone to pick up?_
+_What happens when they go on holiday?_
+
+**The people who make an organization more effective can also make it harder to see where it's struggling.**
 
 #### acknowledging the limits of our role
 
 Everyone can contribute to creating a better working environment, but people have considerably different abilities to change the conditions they're working under.
 
-An artist might be asked to take responsibility for the performance of a level, for example, while every decision about what can be changed, how much time can be spent on it and which visual compromises are acceptable still belongs to someone else.
-
-It's worth clarifying which decisions they can make independently, where they need input from others and who can help resolve conflicting priorities. Otherwise it's quite possible for one person to be waiting for approval while the other is wondering why they're showing so little initiative.
+It's worth clarifying which decisions people can make independently, where they need input from others and who can help resolve conflicting priorities. Otherwise it's quite possible for one person to be waiting for approval while the other is wondering why they're showing so little initiative.
 
 An organization can [distribute decision-making authority](#distributed-decision-making) much faster than people can develop the judgement needed to use it well. Equally, people can spend years developing expertise they rarely get to use because the decisions are still made elsewhere.
 
-Suppose the artist can decide what to simplify. The level runs smoothly, but players now struggle to find their way around. [How do we respond?](#distributed-decision-making)
-
-#### i was only asked to implement it
-
-Suppose we're asked to build a dashboard that ranks developers by the number of tasks they complete each week.
-
-We know that one of our most experienced programmers spent much of last week helping three colleagues track down a particularly elusive bug. All three closed their tasks on Friday. The programmer who helped them finished none of her own.
-
-What would someone looking at the dashboard conclude about her contribution? How willing would any of us be to spend the next week helping colleagues if we knew those rankings would inform our performance reviews?
-
-We know what the person who asked for the dashboard expects of us. What do we owe the people whose names will appear on it?
-
-We might be able to show that example to the person requesting the dashboard, ask what decisions they hope to make with it and suggest involving the developers whose work it would represent.
-
-How much room we have to question the request depends partly on [how safe it is to disagree](#feeling-safe-and-trusted). Whoever decides to go ahead still has to answer for that choice.
-
 **Having limited authority over a decision doesn't necessarily mean we have limited insight into its consequences.**
 
-*Further reading · Mike Monteiro, Design Is a Job, “A Designer Cares About the Impact of Their Work”.*
+#### designing our working environment
+
+Jared Spool makes an interesting observation about who participates in the design of a product.
+
+> Anyone who influences what the design becomes is the designer. This includes developers, PMs, even corporate legal. All are the designers. (Jared Spool)
+
+Commenting on Spool's observation, Mike Monteiro writes:
+
+> Everyone who influences the final thing, be it a product or a service, is designing. (Mike Monteiro, [This Design Generation Has Failed](https://www.brandknewmag.com/this-design-generation-has-failed/))
+
+One of the things that has a considerable influence on what the final product becomes is the environment in which it's created.
+
+Which ideas get heard? Which assumptions get challenged? How quickly do we discover we're wrong? How much time and energy do we have left for creative problem-solving after dealing with the friction of getting things done?
+
+We make decisions every day that influence the answers to these questions.
+
+**We're both the users and the designers of our working environment.**
+
+Interestingly, Amy Edmondson describes much the same activity when she talks about leadership.
+
+> What I hope is clear at this point is that you don't have to be the boss to be a leader. The leader's job is to create and nurture the culture we all need to do our best work. And so anytime you play a role in doing that, you are exercising leadership. (Amy Edmondson, The Fearless Organization)
 
 #### taking care of what we have
 
-We often associate leadership with bringing about change. There's also considerable leadership involved in preserving something worth keeping.
+We often associate leadership with bringing about change.
+
+
+
+There's also considerable leadership involved in preserving something worth keeping.
 
 Think about some of the things you've particularly appreciated about places you've worked.
 
@@ -3087,7 +3148,7 @@ We can also draw on our experiences of what we wish had been different.
 - If you've struggled to get your ideas heard, help someone else get theirs heard.
 - If someone once recognized potential in you that you hadn't recognized yourself, look for opportunities to do the same for others.
 
-> ?As employees or members of the group, we need the courage to take care of each other when our leaders don't. And in doing so, we become the leaders we wish we had. (Simon Sinek, Leaders Eat Last)
+> ?Let us all be the leaders we wish we had. (Simon Sinek, Leaders Eat Last)
 
 ---
 
@@ -3146,11 +3207,21 @@ Sometimes picking up the pen and drawing something together is an excellent way 
 
 #### where do we learn how to lead?
 
+One of the advantages of working with other artists is that we regularly get to see each other's work in progress. We can watch someone approach a problem differently, ask how they achieved something and compare techniques.
+
+How often do we get to do the same with leadership?
+
+Much of it happens in private conversations. Even when we're in the room, we may have very little idea of what someone is paying attention to.
+
 Someone who's only experienced feedback as criticism may have very little idea of what a useful development conversation looks like. Someone who's never seen a lead openly acknowledge a mistake may have learned that admitting uncertainty undermines authority.
 
 _What if the person you're supposed to learn from has never had the opportunity to learn either?_
 
-One of the advantages of [learning from peers](#leadership-without-authority) is that we're likely to have worked with quite different people.
+One of the advantages of learning from peers is that we're likely to have worked with quite different people. We can make some of what we've learned visible to each other.
+
+- Practise a difficult conversation together. Swap roles and compare what each of you understood you'd agreed on.
+- Watch how a colleague [facilitates a discussion](#emergent-facilitation). Ask afterwards what prompted them to change the subject just when you thought you were getting somewhere.
+- Revisit a difficult decision together. [Share the reasoning behind it](#logging-decisions), including what you were uncertain about at the time.
 
 Think of someone whose feedback you've found particularly useful. Ask if you can sit in on one of their reviews. Afterwards, pick a moment that puzzled you.
 
@@ -3285,6 +3356,20 @@ Advice must be taken seriously, but it's only advice. Advice does not give someo
 5. **Following through and revisiting when needed.**  
    Checking the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
 
+#### what if they don't take our advice?
+
+It's surprisingly easy to believe in distributed decision-making until someone makes a decision we strongly disagree with.
+
+We might have considerable expertise, legitimate concerns and very good reasons for recommending a different approach. Someone can take all of these seriously and still reach a different conclusion.
+
+**How do we respond when that happens?**
+
+- Can we help make the chosen approach work?
+- Can we use our expertise to reduce some of the risks we're concerned about?
+- Can we agree on what would warrant revisiting the decision?
+- Are we as interested in discovering that we were wrong as we are in discovering that we were right?
+
+One of the more valuable things we can offer someone whose decision we disagree with is our continued willingness to help them succeed.
 #### the invisible decision-maker
 
 Imagine spending several weeks exploring alternatives with the people affected by a decision. You've made your choice and the team is ready to start work.

@@ -5,9 +5,11 @@ Reads `page index.md` - the same note that defines the sidebar - and stitches
 its pages together in index order, keeping the index's "# heading" lines as
 section headings. The landing page goes in first, as on the site: its heading,
 intro line and "work in progress" note from cards.js, then the quote and
-story from `cards.md`. Each card description from learnings/cards.md is
-listed next to it in the table of contents. (Without cards.js, the landing
-note goes in as written.) Useful for printing, exporting, or handing the whole thing to something
+story from `cards.md`. Then the card grid, laid out as on the site: the
+favorites (the first pages in cards.md's order), then the other pages by
+topic, each with its description from cards.md. The table of contents after
+it lists the pages in sidebar order, for reference. (Without cards.js, the
+landing note goes in as written.) Useful for printing, exporting, or handing the whole thing to something
 that wants one file.
 
 Only finished pages go in: an entry needs the "!!" (or "!!!") marker, and one
@@ -313,12 +315,49 @@ def read_cards():
             for section in re.split(r"^##[ \t]+", fh.read(), flags=re.M)[1:]:
                 name, _, body = section.partition("\n")
                 descriptions[name.strip().lower()] = body.replace("\n", " ").strip()
+    # Sidebar topic -> the label its card group gets ("feedback" -> "Feedback").
+    topics = {key.lower(): label for key, label in
+              re.findall(r"^\s*'([^']+)'\s*:\s*\[\s*'([^']+)'", js, re.M)}
+    m = re.search(r"addSection\('Favorites',cards\.slice\(0,(\d+)\)", js)
+    skip = re.search(r"a\.hash!=='#([^']+)'", js)
     return {
         "heading": text(r"<h1>(.*?)</h1>"),
         "lead": text(r'<p class="lead">(.*?)</p>'),
         "note": text(r'<span class="progress-note">(.*?)</span>'),
         "descriptions": descriptions,
+        "topics": topics,
+        "favorites": int(m.group(1)) if m else 6,
+        # The page left off the grid (it has its own link in the header).
+        "skip": skip.group(1) if skip else "why-this-exists",
     }
+
+
+def card_layout(cards: dict) -> tuple:
+    """Lay the pages out the way cards.js does on the landing page.
+
+    The cards are the published pages in sidebar order (drafts and the
+    header's "why this exists" left off), re-sorted by the order of the
+    headings in cards.md - unlisted pages keep their sidebar order after the
+    listed ones. The first few are the favorites; every card also sits in a
+    group named after its sidebar topic, groups in sidebar order.
+
+    Returns (favorites, groups): favorites as [title, …], groups as
+    [(label, [title, …]), …] holding only the pages that aren't favorites.
+    """
+    index_path = find_special(INDEX_FILE)
+    if not index_path:
+        return [], []
+    sidebar, *_ = parse_index(index_path, find_notes(), keep_done)
+    pages = [(title, cards["topics"].get(section.lower(), section or "Other"))
+             for section, items in sidebar for title, _path in items
+             if slug(title) != cards["skip"]]
+    order = {name: i for i, name in enumerate(cards["descriptions"])}
+    ranked = sorted(pages, key=lambda p: order.get(p[0].lower(), len(order)))
+    favorites = [title for title, _ in ranked[:cards["favorites"]]]
+    labels = list(dict.fromkeys(label for _, label in pages))
+    groups = [(label, [t for t, l in ranked if l == label and t not in favorites])
+              for label in labels]
+    return favorites, [g for g in groups if g[1]]
 
 
 def landing_quotes(body: str) -> tuple:
@@ -409,22 +448,46 @@ def build(sections, assets, out_dir: str, toc: bool, landing=None) -> tuple:
                           quote, story):
                 if chunk:
                     parts += [chunk, ""]
+
+            # The card grid below the intro: the favorites, then every other
+            # page in its topic group - each with its description.
+            def card_line(title):
+                link = (f"[{title}](#{anchors[title.lower()]})"
+                        if title.lower() in anchors else title)
+                desc = descriptions.get(title.lower())
+                return f"- {link}" + (f" - {desc}" if desc else "")
+
+            favorites, groups = card_layout(cards)
+            if favorites:
+                parts += ["### favorites", ""]
+                parts += [card_line(t) for t in favorites] + [""]
+            if groups:
+                parts += ["### other pages", ""]
+                for label, titles in groups:
+                    parts += [f"**{label}**", ""]
+                    parts += [card_line(t) for t in titles] + [""]
         elif body:
             parts += [source_comment(landing), "", body, ""]
 
     if toc:
         add_rule()
-        parts += ["## contents", ""]
+        # The pages below follow the page index, so this is also the order
+        # they're in on the sidebar. The landing page above already gives each
+        # page's description, so they're left off here.
+        parts += ["## contents", "", "*In sidebar order, for reference.*", ""]
         for section, pages in sections:
             # An unnamed section's pages are listed at the top level.
             indent = "  " if section else ""
             if section:
                 parts.append(f"- **{section}**")
             for title, _path in pages:
-                # Each page's question from its landing-page card, if it has one.
-                q = descriptions.get(title.lower())
-                parts.append(f"{indent}- [{title}](#{slug(title)})" +
-                             (f" - {q}" if q else ""))
+                if landing and cards:
+                    parts.append(f"{indent}- [{title}](#{slug(title)})")
+                else:
+                    # No landing page to carry the descriptions - keep them here.
+                    q = descriptions.get(title.lower())
+                    parts.append(f"{indent}- [{title}](#{slug(title)})" +
+                                 (f" - {q}" if q else ""))
         parts.append("")
 
     for section, pages in sections:

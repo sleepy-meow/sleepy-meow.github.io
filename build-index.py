@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 # Folders we never want to publish / index.
 IGNORE_DIRS = {".git", ".obsidian", ".github", "node_modules"}
 # Files we never want to list (meta / config, not site content).
-IGNORE_FILES = {"README.md", "CLAUDE.md"}
+IGNORE_FILES = {"README.md", "CLAUDE.md", "cards.md"}
 # This note is rendered as the landing/welcome page, not listed as a note.
 LANDING_FILE = "landing page.md"
 # This note fills the "page summaries" box on the landing page. Its path goes
@@ -536,9 +536,8 @@ def write_alternative():
     html = html.replace("const src = 'pasted images/", "const src = '../pasted images/")
     html = html.replace("fetch(", "fetchSiteFile(")
     # Leave the rendered landing note intact instead of converting it to cards.
-    html = html.replace('<link rel="stylesheet" href="alt/cards.css">\n', '')
-    html = html.replace('<script src="alt/cards.js"></script>\n', '')
-    html = html.replace('        renderCards(wel);\n', '')
+    html = re.sub(r'^.*(?:href|src)="alt/cards\.(?:css|js)(?:\?[^"]*)?".*\n', '', html, flags=re.M)
+    html = html.replace('        await renderCards(wel);\n', '')
     assets = """<script>
 function fetchSiteFile(path, options) {
   return fetch('../' + path, options);

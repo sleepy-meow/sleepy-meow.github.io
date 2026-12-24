@@ -1,14 +1,25 @@
 > ?There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
 
-*"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
+_"We give each other honest feedback"_ and _"we disagree openly and stay a team"_ only work if people actually know how.
+
+The behaviours behind these statements are concrete, teachable skills.
 
 %%
 > when you have a value printed on posters hanging on the walls, but you don't dig into the behaviors that support it and teach people those behaviors, you're in bullshit territory
 
 %%
-It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
+How do we give feedback that actually helps someone improve? How do we work through disagreements, make decisions together, or create an environment where people feel comfortable challenging our thinking?
 
-Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind book covers that don't quite do their contents justice. 
+And how do we design our ways of working so that people can do their best work together?
+
+It's not always obvious where to look for help with these questions. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
+
+> story
+> A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
+> 
+> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
+
+Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring book covers that don't quite do their contents justice. 
 > story
 > several friends have actually asked me “Why the hell are you reading this book about organizational design?” only to regret asking about thirty seconds into my enthusiastic explanation.
 > 
@@ -27,10 +38,7 @@ Of course, not everything can be learned from books alone. Reading about a diffi
 %%
 
 
-> story
-> A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
-> 
-> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
+
 
 
 %%

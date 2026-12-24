@@ -5,7 +5,7 @@ Reads `page index.md` - the same note that defines the sidebar - and stitches
 its pages together in index order, keeping the index's "# heading" lines as
 section headings. The landing page goes in first, as on the site: its heading,
 intro line and "work in progress" note from alt/cards.js, then the quote and
-story from `landing page.md`. Each page's card question from alt/cards.js is
+story from `landing page.md`. Each card description from learnings/cards.md is
 listed next to it in the table of contents. (Without alt/cards.js, the landing
 note goes in as written.) Useful for printing, exporting, or handing the whole thing to something
 that wants one file.
@@ -44,11 +44,11 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 # Folders we never scan (same set build-index.py ignores).
 IGNORE_DIRS = {".git", ".obsidian", ".github", "node_modules"}
 # Files that are never notes in their own right.
-IGNORE_FILES = {"README.md", "CLAUDE.md"}
+IGNORE_FILES = {"README.md", "CLAUDE.md", "cards.md"}
 LANDING_FILE = "landing page.md"
 INDEX_FILE = "page index.md"
 # The site's landing page is drawn by this script: its heading, intro line and
-# "work in progress" note, plus a question for each page, live in it - only the
+# "work in progress" note live in it, while the
 # quote and the story still come from the landing note.
 CARDS_FILE = os.path.join("alt", "cards.js")
 
@@ -292,9 +292,7 @@ def shift_headings(text: str, by: int) -> str:
 
 
 def read_cards():
-    """Pull the landing page's texts out of alt/cards.js: its heading, intro
-    line, "work in progress" note, and the question shown on each page's card
-    (keyed by lowercased note name). None if the file isn't there."""
+    """Read the landing page copy and the descriptions keyed by note name."""
     path = os.path.join(ROOT, CARDS_FILE)
     if not os.path.isfile(path):
         return None
@@ -308,16 +306,18 @@ def read_cards():
         # Strip any markup (the note's warning icon) and decode &amp; etc.
         return html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip()
 
-    block = re.search(r"const questions\s*=\s*\{(.*?)\n\};", js, re.S)
-    questions = {}
-    for key, value in re.findall(r"'((?:[^'\\]|\\.)*)'\s*:\s*'((?:[^'\\]|\\.)*)'",
-                                 block.group(1) if block else ""):
-        questions[key.replace("\\'", "'").lower()] = value.replace("\\'", "'")
+    descriptions = {}
+    note = os.path.join(ROOT, "learnings", "cards.md")
+    if os.path.isfile(note):
+        with open(note, encoding="utf-8") as fh:
+            for section in re.split(r"^##[ \t]+", fh.read(), flags=re.M)[1:]:
+                name, _, body = section.partition("\n")
+                descriptions[name.strip().lower()] = body.replace("\n", " ").strip()
     return {
         "heading": text(r"<h1>(.*?)</h1>"),
         "lead": text(r'<p class="lead">(.*?)</p>'),
         "note": text(r'<span class="progress-note">(.*?)</span>'),
-        "questions": questions,
+        "descriptions": descriptions,
     }
 
 
@@ -373,7 +373,7 @@ def build(sections, assets, out_dir: str, toc: bool, landing=None) -> tuple:
     """Render the combined document. Returns the text and a warnings list."""
     warnings = []
     cards = read_cards()
-    questions = cards["questions"] if cards else {}
+    descriptions = cards["descriptions"] if cards else {}
 
     # Anchors have to be known before any body is converted, so a link from
     # the first page can point at the last one.
@@ -420,7 +420,7 @@ def build(sections, assets, out_dir: str, toc: bool, landing=None) -> tuple:
                 parts.append(f"- **{section}**")
             for title, _path in pages:
                 # Each page's question from its landing-page card, if it has one.
-                q = questions.get(title.lower())
+                q = descriptions.get(title.lower())
                 parts.append(f"{indent}- [{title}](#{slug(title)})" +
                              (f" - {q}" if q else ""))
         parts.append("")

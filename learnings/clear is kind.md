@@ -183,9 +183,17 @@ When a concern is likely to influence a decision about someone's career, it's wo
 - Did we agree on what needed to change?
 - What support did we offer, and did they get it?
 - Since then, how often have they had a chance to try a different approach?
-- What have we seen or heard that might change our original assessment?
 
+**What would we need to see to change our minds?**
+
+Once we've formed an impression of someone, we may find it easier to notice evidence that reinforces it than evidence that challenges it.
+
+If we're asking someone to change their behaviour, it's worth considering how we'll recognise that change when it happens.
+
+
+%%
 > Getting fired should never come as a surprise. (Mike Monteiro, Design Is a Job)
+
 
 # what is still open to change?
 
@@ -202,7 +210,7 @@ When we ask someone to improve, we're giving them reason to believe that what th
 Can we describe that to the person involved? Is it achievable in the time available? Is the person who'll make the decision still willing to reconsider?
 
 If the decision has already been made, we owe it to them to say so. They might have quite different plans for those two weeks if they knew.
-
+%%
 # footer
 quote sources:
 brene brown, dare to lead

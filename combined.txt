@@ -4,13 +4,13 @@
 
 ## What helps creative teams thrive?
 
-A collection of ideas and practical tools about culture, collaboration, and learning. Pick a question that resonates with you.
+A collection of ideas and practical tools about culture, collaboration, and learning. Pick a topic that resonates with you.
 
 *work in progress, still writing & revising these notes*
 
 > *If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
 
-> I read [_too many books_](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and figured i'd try and make some useful bits easier to find. -laura
+> I read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and figured I'd try and make some useful bits easier to find. — Laura
 >
 > It's a work in progress, and probably always will be. different perspectives and reading recommendations are always welcome
 
@@ -32,16 +32,16 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - **feedback**
   - [clear is kind](#clear-is-kind) - How can a well-meant attempt to soften feedback leave someone guessing?
   - [feedback without ownership](#feedback-without-ownership) - What can you do with feedback when you can’t ask the person who gave it?
-  - [feedback checklists](#feedback-checklists) - What’s worth checking before a difficult conversation?
+  - [feedback checklists](#feedback-checklists) - Practical things to consider before, during and after a feedback conversation.
 - **designing ways of working**
-  - [developer user experience](#developer-user-experience) - What if we put as much thought into the tools we work with as the products we make?
-  - [understanding the problem](#understanding-the-problem) - How do we know we’re solving the right problem?
-  - [emergent facilitation](#emergent-facilitation) - Who can help a conversation along when nobody is leading it?
+  - [developer user experience](#developer-user-experience) - Our ways of working have a user experience, too.
+  - [understanding the problem](#understanding-the-problem) - We can get remarkably good at solving the wrong problem.
+  - [emergent facilitation](#emergent-facilitation) - How do we help a group discover its own answers without steering it towards ours?
   - [start with the users](#start-with-the-users) - What can you learn from watching someone work that you’d miss by asking?
 - **breaking down silos**
-  - [designing for information flow](#designing-for-information-flow) - How does a discovery on one team reach the people who could use it?
+  - [designing for information flow](#designing-for-information-flow) - How information flow enables adaptability.
   - [rigid teams vs teaming](#rigid-teams-vs-teaming) - What happens when the problem needs a different mix of people?
-  - [cross team connectors](#cross-team-connectors) - Who holds the pieces together when work crosses team boundaries?
+  - [cross team connectors](#cross-team-connectors) - The invisible glue between teams.
   - [the hidden cost of complexity](#the-hidden-cost-of-complexity) - Why does a small change sometimes take so much coordination?
 - **leadership & decision-making**
   - [leadership without authority](#leadership-without-authority) - How do you lead when nobody reports to you?
@@ -49,11 +49,11 @@ A collection of ideas and practical tools about culture, collaboration, and lear
   - [distributed decision-making](#distributed-decision-making) - Who has the knowledge and context to make this decision?
   - [logging decisions](#logging-decisions) - Will we remember why this choice made sense six months from now?
 - **understanding behavior**
-  - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have) - What would we see if we knew what someone was up against?
+  - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have) - We see what people do, but rarely what they're up against.
   - [motivation](#motivation) - What makes it easier to get absorbed in the work?
   - [conflict avoidance](#conflict-avoidance) - What happens to disagreements that never make it into the room?
 - **resources**
-  - [links & resource](#links-resource) - Where can you find books and tools to explore these ideas further?
+  - [links & resource](#links-resource) - A collection of books and practical toolkits.
 
 ---
 
@@ -63,26 +63,34 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 > ?There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
 
-*"We give each other honest feedback"* / *"we disagree openly and stay a team"* only work if people actually know how, and the behaviors are concrete, teachable skills.
+_"We give each other honest feedback"_ and _"we disagree openly and stay a team"_ only work if people actually know how.
+
+The behaviours behind these statements are concrete, teachable skills.
 
 
-It's not always obvious where to look for help in developing these skills. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
+How do we give feedback that actually helps someone improve? How do we work through disagreements, make decisions together, or create an environment where people feel comfortable challenging our thinking?
 
-Most of these skills aren’t exclusive to any job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind book covers that don't quite do their contents justice. 
+And how do we design our ways of working so that people can do their best work together?
+
+It's not always obvious where to look for help with these questions. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
+
 > story
-> several friends have actually asked me “Why the hell are you reading a book about organizational design?” only to visibly regret asking about thirty seconds into my enthusiastic explanation.
+> A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
 > 
-> To be fair, I didn't really know why either. For some reason, I just found culture a fascinating topic in itself, so I kept learning without thinking too much about where it might lead.
+> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
+
+Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring book covers that don't quite do their contents justice. 
+> story
+> several friends have actually asked me “Why the hell are you reading this book about organizational design?” only to regret asking about thirty seconds into my enthusiastic explanation.
+> 
+> To be fair, I don't really know why either. For some reason, culture just seemed like a fascinating topic in itself, so I kept learning without thinking too much about where it might lead.
 
 Of course, not everything can be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give a better starting point for learning through experience.
 
 
 
 
-> story
-> A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
-> 
-> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
+
 
 
 
@@ -3634,20 +3642,36 @@ Actually seeing the people you help vs just looking at numbers and data can have
 
 Connecting people with the effects of their work serves both learning and motivation. This connection can easily get lost as organizations grow and work gets divided between teams.
 
-Meaning doesn't require an ambitious company mission. Making a colleague's work easier, creating something beautiful, or solving an interesting problem can all be meaningful.
+A sense of purpose doesn't necessarily require a particularly ambitious vision. Sometimes the person whose life we're trying to make a little better is sitting right next to us.
 
-#### a sense of purpose
+#### A sense of purpose
 
+> With a why clearly stated in an organization, anyone within the organization can make a decision as clearly and as accurately as the founder. (Simon Sinek, Start With Why)
 
-> With a why clearly stated in an organization, anyone within the organization can make a decision as clearly and as accurately as the founder. (Simon Sinek, Start with Why)
+Understanding why we're doing something helps us make decisions when instructions run out or circumstances change. Rules and processes can't anticipate every situation, but a clear purpose gives people something to check their judgment against: _does this move us towards what we're trying to achieve?_
 
-Understanding why we're doing something helps us make decisions when instructions run out or circumstances change. Rules and processes can't anticipate every situation, but a clear purpose gives people something to check their judgment against: *does this move us towards what we're trying to achieve?*
+But communicating a purpose isn't the same as giving people a sense of purpose.
 
-But communicating a purpose isn't the same as giving people a sense of purpose. People may understand the vision perfectly well without seeing how their own work contributes to it.
-
-Sinek tells the story of two stonemasons building the same wall in the same heat with the same heavy stones. Asked about their work, one describes the wall. The other says, *"I'm building a cathedral."* Their work is identical; only one of them can see what it's for.
+Sinek tells the story of two stonemasons building the same wall in the same heat with the same heavy stones. Asked about their work, one describes the wall. The other says, _"I'm building a cathedral."_ Their work is identical, but only one of them can see what it's for.
 
 A sense of purpose comes less from hearing the mission statement than from being able to connect everyday decisions to a meaningful outcome.
+
+> When a company declares that its cause is to become a global leader or to become a household name or to make the best products, those are selfish desires with no intended value to anyone beyond the company itself (and often not even everyone in the company). Those causes can’t inspire humans because those causes aren’t causes. No one wakes up in the morning inspired to champion that. In other words, none of them is a cause bigger than the company.
+> 
+> Human beings have thrived for fifty thousand years not because we are driven to serve ourselves, but because we are inspired to serve others.
+> 
+> (Simon Sinek, Leaders Eat Last)
+
+**When people seem uninspired by our vision, it's worth considering whether they have difficulty understanding it, struggle to see how their own work contributes to it, or simply don't find it particularly inspiring.**
+
+#### When we don't explain why
+
+When we don't explain why, people will often fill in the blanks themselves. How generously they interpret our intentions will depend, in part, on how much trust we've earned.
+
+Perhaps the worst thing we can do is offer an explanation that sounds insincere. Now people are left wondering both why the decision was made and why we felt the need to give them a different reason.
+
+> When we suspect the leaders of a company are saying things to make themselves or the company look better than they are or to avoid humiliation or accountability, our trust in them falters. (Simon Sinek, Leaders Eat Last)
+
 #### recognition is more than praise
 
 Recognition doesn't have to take the form of praise. Taking an interest in someone's thinking, asking about something they've learned, or building on their ideas also communicates that their contribution matters.
@@ -3658,27 +3682,40 @@ Someone whose suggestions repeatedly go unanswered may gradually stop making the
 
 Related: making progress visible between promotions
 
-#### commitment vs compliance
+#### Commitment vs compliance
 
-Someone who understands and cares about the outcome may notice when a plan no longer serves its purpose, look for a better approach, or seek help from others.
+**Commitment and compliance can look remarkably similar when everything is going according to plan. The difference becomes more apparent when it isn't.**
 
-Someone focused on fulfilling an instruction has less reason to do these things, particularly if deviating from it involves personal risk.
+> [!EXAMPLE]  
+> Imagine two people who are asked to implement a feature.
+> 
+> One implements it exactly as requested. The other discovers during development that the feature is unlikely to solve the problem it was intended to address, questions whether it should be built at all, and suggests an alternative.
+> 
+> Which of the two is more committed to the success of the project?
+
+Someone who understands and cares about the outcome may question a decision, look for a better approach, or seek help from others.
+
+**Ironically, some of the behaviours we interpret as a lack of commitment may be an expression of it.**
+
+Of course, both people in the example may be equally committed. One may simply have learned from experience that questioning decisions isn't particularly welcome.
 
 Compliance is useful when known procedures need to be followed reliably, but less so when the work requires learning, creativity, and independent judgment.
 
 We can't demand commitment, but we can give people opportunities to understand and influence what they're working toward.
+
+
 
 #### what's getting in the way of motivation?
 
 When someone is struggling to engage with their work:
 
 - Can they see what their work contributes to?
-- Do they have enough influence over how they approach it?
-- Can they use and develop their skills, and see themselves making progress?
-- How much energy goes into dealing with unnecessary obstacles?
+- Do they have enough influence over how they work?
+- Can they develop their skills and see themselves making progress?
+- How much energy goes into overcoming unnecessary obstacles?
 - What happens when they take initiative?
 - Are their contributions noticed and valued?
-- How much time do they actually spend on the parts of the work they find engaging?
+- How much time do they spend doing work they find engaging?
 
 We won't always be able to make work interesting or meaningful for everyone. But there's often quite a lot we can do to avoid making otherwise interesting work unnecessarily frustrating.
 

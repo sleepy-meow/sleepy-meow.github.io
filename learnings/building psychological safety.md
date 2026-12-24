@@ -29,11 +29,11 @@ All of these can get in the way of understanding what the person is actually try
 > [!LINK] Article · Brené Brown: [Empathy misses](https://brenebrown.com/resources/empathy-misses/)
 
 > story
-> After experiencing a series of textbook empathy misses, I can't quite put into words how much even a single empathetic response can mean.
-> 
-> Sometimes it's as simple as a few sentences.
-> 
-> If you're reading this and know what I'm talking about, I really don't care if you just looked up what to say in a book. Thank you.
+> I can't emphasise enough how much even a single empathetic response can mean when you're going through something difficult.
+>
+>Sometimes it's just a few sentences.
+>
+> And if you're reading this and know what I'm talking about, I really don't care if you had to look up what to say in a book. Thank you.
 
 **Things that can help**
 - Acknowledging what they've shared before offering your perspective.

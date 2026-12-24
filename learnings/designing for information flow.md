@@ -64,7 +64,7 @@ See also: [[distributed decision-making]] & [[logging decisions]]
 > [!BOOK] Stanley McChrystal - Team of Teams: New Rules of Engagement in a Complex World
 > [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 
-%%
+
 # when different ways of organizing meet
 
 Different parts of the same organization may operate according to considerably different assumptions about how decisions are made, who can communicate with whom, and where responsibility begins and ends.
@@ -93,7 +93,6 @@ When the boundaries of acceptable behaviour are unclear, people may learn to err
 
 Related: [[feeling safe and trusted#Ambiguity and predictability|ambiguity and predictability]], [[distributed decision-making]], [[the hidden cost of complexity]]
 
-%%
 # barriers to information flow
 
 Information doesn't necessarily flow freely just because channels for sharing it exist.

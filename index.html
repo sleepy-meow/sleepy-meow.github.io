@@ -142,8 +142,8 @@
   /* ---------- Sidebar (fixed: stays put while content scrolls) ---------- */
   #sidebar {
     width: var(--sidebar-w);
-    background: var(--sidebar);
-    border-right: 1px solid var(--border);
+    background: var(--bg);
+    border-right: 1px solid color-mix(in srgb, var(--border) 65%, transparent);
     height: 100vh;
     /* Mobile Chrome/Brave size 100vh as if the toolbar were hidden, pushing
        the bottom (search, WIP switch) under it; dvh tracks what's visible. */
@@ -246,10 +246,8 @@
     color: var(--nav-heading); font-weight: 700;
     padding: 6px 10px 8px; display: flex; align-items: center; gap: 7px;
   }
-  :root[data-theme] nav .folder > .folder-title {
-    color: var(--heading);
-  }
-  .folder-title::before { content: "▸"; font-size: .7em; opacity: .9; }
+  nav .folder > .folder-title { margin: 0 10px 6px; padding: 6px 0 13px; }
+  #tags .folder-title::before { content: "▸"; font-size: .7em; opacity: .9; }
   nav a {
     text-decoration: none; color: var(--nav);
     padding: 5px 10px 5px 22px; border-radius: var(--radius-s);
@@ -261,20 +259,15 @@
   nav .folder > a { font-weight: 500; padding-block: 7px; }
   nav .folder > a:not(.draft, .active) { color: var(--text); }
   #chapter-pane, #mobile-chapters, #list-tabs { display: none; }
-  @media (min-width: 821px) {
-    body:not([data-layout],[data-demo]) #list-tabs {
-      display: flex; flex: none; margin: 0 7px 16px; border: 1px solid var(--border); border-radius: 9px; padding: 3px;
-    }
+  body:not([data-layout],[data-demo]) #list-tabs:not([hidden]) {
+    display: flex; flex: none; align-items: center; justify-content: flex-end; gap: 12px;
+    margin: 0 12px 12px; padding: 12px 0;
+    border: 0; border-block: 1px solid var(--border); background: none;
+    color: var(--accent); font: 500 14px/1.45 Inter,sans-serif; cursor: pointer;
   }
-  #list-tabs button {
-    flex: 1; background: transparent; color: var(--muted); font: 500 13px/1.4 Inter,sans-serif;
-    border: none; cursor: pointer; padding: 7px 6px; border-radius: 6px; white-space: nowrap;
-  }
-  #list-tabs button:enabled:hover { background: var(--panel); color: var(--heading); }
-  #list-tabs button[aria-pressed=true] {
-    color: var(--heading); font-weight: 600; background: var(--panel);
-  }
-  #list-tabs button:disabled { opacity: .65; cursor: default; }
+  body:not([data-layout],[data-demo]) .reading #list-tabs:not([hidden]) { justify-content: flex-start; }
+  #list-tabs span { font-size: 20px; line-height: 1; }
+  body:not([data-layout],[data-demo]) #list-tabs:not([hidden]):hover { color: var(--heading); }
   .chapter-count:not(:empty) { margin-left: 6px; }
   .chapter-count:not(:empty), #filters button span {
     display: inline-block; padding: 0 5px; min-width: 19px; text-align: center;
@@ -286,31 +279,35 @@
   body:not([data-layout]) #sidebar.reading #chapter-pane {
     display: block; overflow-y: auto; padding: 7px 0 26px; scrollbar-width: thin;
   }
-  #page-outline { counter-reset: chapter; }
-  #page-outline a, .back-to-topics {
-    display: block; color: var(--text); font: 400 14px/1.45 Inter,sans-serif;
-    text-decoration: none; padding: 8px 12px; border-radius: 6px;
+  #page-outline { --chapter-accent: #96c8cf; }
+  [data-theme="light"] #page-outline { --chapter-accent: #006276; }
+  #page-outline a {
+    display: block; position: relative; padding: 8px 8px 8px 28px;
+    color: color-mix(in srgb,var(--text) 75%,var(--muted));
+    font: 400 14px/1.45 Inter,sans-serif; text-decoration: none; text-wrap: pretty;
   }
   #page-outline a:first-child {
-    color: var(--heading); font-size: 15px; font-weight: 600; margin-bottom: 6px;
+    color: var(--heading); font: 700 18px/1.26 Nunito,Inter,sans-serif;
+    letter-spacing: -.25px; text-wrap: balance; padding-bottom: 16px;
   }
   #page-outline a:first-child::first-letter { text-transform: uppercase; }
-  #page-outline a + a { counter-increment: chapter; position: relative; padding-left: 44px; }
-  #page-outline a + a::before {
-    content: counter(chapter, decimal-leading-zero);
-    position: absolute; left: 12px; top: .8em; color: var(--muted);
-    font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums;
+  #page-outline a::before {
+    content: ""; position: absolute; inset: 0 auto 0 13px;
+    width: 1px; background: var(--border);
   }
-  #page-outline a + a[aria-current], #page-outline a[aria-current]::before {
-    color: var(--accent); font-weight: 600;
+  #page-outline a[aria-current] { color: color-mix(in srgb, var(--chapter-accent) 25%, var(--heading)); }
+  #page-outline a::after {
+    content: ""; position: absolute; inset: 0 auto 0 12px;
+    width: 3px; border-radius: 3px; background: var(--chapter-accent);
+    opacity: 0;
   }
-  #page-outline a:hover, .back-to-topics:hover { color: var(--heading); background: var(--panel); }
-  .back-to-topics {
-    display: flex; align-items: center; gap: 12px; margin: 20px 12px 0;
-    border-top: 1px solid var(--border); border-radius: 0;
-    padding: 18px 0 10px; color: var(--accent); font-weight: 500;
+  #page-outline a[aria-current]::after { opacity: 1; }
+  @media (hover: hover) {
+    #page-outline a:not([aria-current]):hover {
+      color: color-mix(in srgb, var(--chapter-accent) 32%, var(--text));
+    }
+    #page-outline a:not([aria-current]):hover::after { opacity: .45; }
   }
-  .back-to-topics span { font-size: 20px; line-height: 1; }
   #content :is(h1,h2,h3,h4,h5,h6)[id] { scroll-margin-top: 24px; }
   /* Pages marked "?" in the page index - grey, whatever else they're marked.
      Listed before .active so a selected draft still highlights normally. */
@@ -1259,7 +1256,6 @@
     body.is-welcome main { padding-top: 84px; }
     nav .folder > a, .side-link { min-height: 44px; padding-block: 12px; }
     #page-outline a { padding-block: 12px; min-height: 44px; }
-    #page-outline a + a::before { top: 14px; }
     #content :is(h1,h2,h3,h4,h5,h6)[id] { scroll-margin-top: 68px; }
     .md .page-title { font-size: 1.75rem; }
     .md h1:not(.page-title) { font-size: 1.5rem; margin-top: 3rem; }
@@ -2044,8 +2040,8 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
-<link rel="stylesheet" href="cards.css?v=33">
-<script src="cards.js?v=20"></script>
+<link rel="stylesheet" href="cards.css?v=36">
+<script src="cards.js?v=24"></script>
 </head>
 <body>
   <div id="menu-toggle">
@@ -2067,13 +2063,9 @@
 
   <aside id="sidebar">
     <a class="brand" href="#"><img class="brand-icon" src="icon.png" alt="" /><span id="brand-title">learnings.team</span></a>
-    <div id="list-tabs" role="group" aria-label="Sidebar view">
-      <button id="pages-tab" aria-controls="sidebar-scroll" aria-pressed="true">Pages</button>
-      <button id="chapters-tab" aria-controls="chapter-pane" aria-pressed="false" disabled>Chapters<span class="chapter-count" aria-hidden="true"></span></button>
-    </div>
+    <button id="list-tabs" hidden></button>
     <div id="chapter-pane" role="navigation" aria-label="Chapters">
       <div id="page-outline"></div>
-      <a class="back-to-topics" href="#"><span aria-hidden="true">‹</span> Back to all topics</a>
     </div>
     <!-- Hidden for now: <a class="side-link" id="network-link" href="#network">network of topics</a> -->
     <div id="sidebar-scroll">
@@ -2504,19 +2496,16 @@ function stripComments(md) {
 }
 
 const sidebar = document.getElementById('sidebar');
-const pagesTab = document.getElementById('pages-tab');
-const chaptersTab = document.getElementById('chapters-tab');
+const listSwitch = document.getElementById('list-tabs');
 const listKey = 'learnings.sidebarView';
 let preferChapters = false;
 try { preferChapters = localStorage.getItem(listKey) === 'chapters'; } catch {}
 
 function updateCount() {
   const count = chapters.length;
-  chaptersTab.disabled = !count;
-  for (const button of [chaptersTab, mobileChapters]) {
-    button.querySelector('.chapter-count').textContent = count || '';
-    button.setAttribute('aria-label', count ? 'Chapters (' + count + ')' : 'Chapters');
-  }
+  listSwitch.hidden = !count;
+  mobileChapters.querySelector('.chapter-count').textContent = count || '';
+  mobileChapters.setAttribute('aria-label', count ? 'Chapters (' + count + ')' : 'Chapters');
 }
 
 const mobilePages = document.getElementById('mobile-pages');
@@ -2527,8 +2516,10 @@ function showList(reading) {
   const pending = content.querySelector('.loading-article');
   reading = reading && (chapters.length > 0 || !!pending);
   sidebar.classList.toggle('reading', reading);
-  pagesTab.setAttribute('aria-pressed', !reading);
-  chaptersTab.setAttribute('aria-pressed', reading);
+  listSwitch.setAttribute('aria-controls', reading ? 'sidebar-scroll' : 'chapter-pane');
+  listSwitch.innerHTML = reading
+    ? '<span aria-hidden="true">‹</span> List of pages'
+    : 'Chapters <span aria-hidden="true">›</span>';
   const open = body.classList.contains('nav-open');
   mobilePages.setAttribute('aria-expanded', open && !reading);
   mobileChapters.setAttribute('aria-expanded', open && reading);
@@ -2554,8 +2545,7 @@ function chooseList(reading) {
   try { localStorage.setItem(listKey, reading ? 'chapters' : 'pages'); } catch {}
   openList(reading);
 }
-pagesTab.onclick = () => chooseList(false);
-chaptersTab.onclick = () => chooseList(true);
+listSwitch.onclick = () => chooseList(!sidebar.classList.contains('reading'));
 mobilePages.onclick = () => mobilePages.getAttribute('aria-expanded') === 'true' ? closeNav() : openList(false);
 mobileChapters.onclick = () => mobileChapters.getAttribute('aria-expanded') === 'true' ? closeNav() : openList(true);
 document.getElementById('backdrop').onclick = closeNav;
@@ -2579,6 +2569,7 @@ function buildNav(folders) {
       const t = document.createElement('div');
       t.className = 'folder-title';
       t.textContent = folder.name;
+      addCategoryIcon(t, folder.name);
       wrap.appendChild(t);
     }
     folder.files.forEach(file => {

@@ -68,8 +68,8 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library .tile{display:flex;flex-direction:column;gap:18px;padding:22px;min-height:278px;color:var(--text);background:var(--panel);border:1px solid color-mix(in srgb,var(--border) 62%,transparent);border-radius:8px;text-decoration:none;transition:background .15s,border-color .15s}
 #library .tile:is(:hover,:focus-visible){border-color:var(--tone);background:color-mix(in srgb,var(--tone) 6%,var(--panel))}
 #library .tile[hidden]{display:none}
-#library .category{display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.085em;font:650 11px/1.4 Inter,sans-serif;color:var(--muted);padding-bottom:13px;border-bottom:1px solid var(--border)}
-#library svg{width:22px;height:22px;stroke:var(--tone);stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+:is(#library .category, .article-topic, nav .folder-title){display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.085em;font:650 11px/1.4 Inter,sans-serif;color:var(--muted);padding-bottom:13px;border-bottom:1px solid var(--border)}
+:is(#library, .article-topic, nav .folder-title) svg{width:22px;height:22px;stroke:var(--category-tone,var(--tone));stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
 [data-theme="light"] #library .title{color:color-mix(in srgb,var(--heading) 80%,var(--panel))}
 #library .title{font:650 24px/1.08 var(--font-heading);color:var(--heading);text-wrap:balance;letter-spacing:-.01em}
 #library .question{font:400 15px/1.48 Inter,sans-serif;color:var(--muted)}
@@ -105,9 +105,9 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 :root[data-theme="light"]:not(.mono) #library{
  --panel:#f0f5f7;
 }
-:root[data-theme="light"]:not(.mono) #library .category{
+:root[data-theme="light"]:not(.mono) :is(#library .category, .article-topic, nav .folder-title){
  color:color-mix(in srgb,var(--muted) 93%,var(--panel));
- --tone:color-mix(in srgb,var(--light-tone) 91%,var(--panel));
+ --category-tone:color-mix(in srgb,var(--light-tone) 91%,var(--panel));
 }
 :root[data-theme="light"]:not(.mono) #library .tile:is(:hover,:focus-visible){
  border-color:var(--light-tone);
@@ -128,10 +128,8 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 
 /* Article openings share the homepage's topic colours and typography. */
 #content:has(> .article-opening){min-width:0}
-.article-opening{--topic:var(--topic-dark,var(--accent));padding-top:4px;margin-bottom:32px}
-[data-theme="light"] .article-opening{--topic:var(--topic-light,var(--accent))}
-.article-topic{display:flex;align-items:center;gap:9px;color:var(--topic);font:500 15px/1.45 Inter,sans-serif;margin-bottom:14px}
-.article-topic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.article-opening{padding-top:4px;margin-bottom:32px}
+.article-topic{margin-bottom:18px}
 .md .article-opening .page-title{
   margin:0;padding:0;letter-spacing:-.025em;text-wrap:balance;
   font:650 clamp(32px,3.8vw,42px)/1.1 var(--font-heading)
@@ -142,6 +140,6 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 }
 @media(max-width:620px){
   .article-opening{margin-bottom:24px}
-  .article-topic{font-size:14px;margin-bottom:10px}
+  .article-topic{margin-bottom:14px}
   .md .article-opening p{margin-top:8px;font-size:17px}
 }

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sidebar studies · learnings.team</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#191918;color:#d7d4cf;font:13px system-ui}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px;padding:8px;border-bottom:1px solid #444}
+button{font:inherit;background:none;color:inherit;cursor:pointer;border:1px solid transparent;border-radius:7px;padding:7px 12px}
+button:hover{color:white}
+button[aria-pressed=true]{color:#ffdbc3;border-color:#976e56;background:#402f26}
+#titles{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding-left:12px;margin-left:8px;border-left:1px solid #494845}
+#titles[hidden]{display:none}
+@media(max-width:930px){#titles{width:100%;margin:0;padding:0;border:0}}
+iframe{flex:1;min-height:0;width:100%;border:0}
+@media(max-width:500px){button{padding:6px;font-size:12px}}
+</style>
+<nav aria-label="Sidebar style">
+  <button data-look="minimal">Minimal</button>
+  <button data-look="rail">Continuous line</button>
+  <button data-look="compact">Compact</button>
+  <div id="titles" role="group" aria-label="Page title style">
+    <button data-title="current">Original</button>
+    <button data-title="display">Larger title · current</button>
+    <button data-title="inset">Indented chapters</button>
+    <button data-title="divider">Fine divider</button>
+    <button data-title="caps">Small capitals</button>
+  </div>
+</nav>
+<iframe title="Interactive article preview"></iframe>
+<template>
+<style>
+#sidebar{background:var(--bg);border-color:color-mix(in srgb,var(--border) 65%,transparent)}
+#sidebar #list-tabs{display:none!important}
+#switch-list{
+  display:flex;align-items:center;gap:12px;align-self:flex-start;
+  margin:0 12px 12px;padding:7px 0;background:none;border:0;
+  color:var(--accent);font:500 14px/1.45 Inter,sans-serif;cursor:pointer
+}
+#switch-list[hidden]{display:none}
+#switch-list span{font-size:20px;line-height:1}
+#sidebar #switch-list:hover{background:none;color:var(--heading)}
+[data-look]:not([data-look=rail]) #page-outline a::before{content:none}
+[data-look]:not([data-look=rail]) #page-outline a[aria-current]::after{inset-block:7px}
+[data-look=minimal] #page-outline a:first-child{margin-bottom:8px}
+#sidebar[data-look=rail] #switch-list{align-self:stretch;border-block:1px solid var(--border);padding-block:12px}
+[data-look=rail]:not(.reading) #switch-list{justify-content:flex-end}
+[data-look=compact] .brand{margin-bottom:10px}
+#sidebar[data-look=compact] #switch-list{margin-bottom:4px;font-size:13px}
+[data-look=compact] #page-outline a:first-child{padding:10px 0 12px;margin:0 12px 9px;border-top:1px solid var(--border);border-radius:0}
+[data-look=compact] #page-outline a:first-child[aria-current]::after{left:-10px}
+[data-look=compact] #page-outline a + a{font-size:13px;padding:6px 6px 6px 24px}
+[data-look=compact] #page-outline a + a[aria-current]::after{inset-block:5px}
+:where([data-title]:not([data-title=display])) #page-outline a:first-child{
+  font:600 15px/1.45 Inter,sans-serif;letter-spacing:normal;text-wrap:pretty;padding-bottom:8px
+}
+[data-title=inset] #page-outline a:first-child{padding-bottom:12px}
+[data-title=inset] #page-outline a + a{padding-left:41px}
+[data-title=divider] #page-outline a:first-child{
+  padding-bottom:16px;
+  background:linear-gradient(var(--border),var(--border)) 28px calc(100% - 3px) / calc(100% - 40px) 1px no-repeat
+}
+[data-title=divider] #page-outline a:nth-child(2){padding-top:12px}
+[data-title=caps] #page-outline a:first-child{
+  text-transform:uppercase;letter-spacing:.085em;font:700 12px/1.5 Inter,sans-serif;
+  text-wrap:balance;padding-bottom:14px
+}
+</style>
+<button id="switch-list" hidden></button>
+</template>
+<script>
+const frame=document.querySelector('iframe');
+const options=[...document.querySelectorAll('[data-look]')];
+const titles=[...document.querySelectorAll('button[data-title]')];
+function apply(){
+  const [look,style]=location.hash.slice(1).split('/');
+  const title=titles.find(b=>b.dataset.title===style)||titles[1];
+  for(const button of titles) button.setAttribute('aria-pressed',button===title);
+  const selected=options.find(b=>b.dataset.look===look)||options[0];
+  for(const button of options) button.setAttribute('aria-pressed',button===selected);
+  const sidebar=frame.contentDocument.querySelector('#sidebar');
+  document.querySelector('#titles').hidden=look!=='rail';
+  if(sidebar){
+    sidebar.dataset.look=selected.dataset.look;
+    sidebar.dataset.title=look==='rail'?title.dataset.title:'current';
+  }
+}
+for(const button of options) button.onclick=()=>location.hash=button.dataset.look;
+for(const button of titles) button.onclick=()=>location.hash='rail/'+button.dataset.title;
+window.onhashchange=apply;
+frame.onload=()=>{
+  const doc=frame.contentDocument, win=frame.contentWindow;
+  const sidebar=doc.querySelector('#sidebar'), outline=doc.querySelector('#page-outline');
+  const template=document.querySelector('template').content;
+  doc.head.append(template.querySelector('style').cloneNode(true));
+  const toggle=template.querySelector('button').cloneNode(true);
+  doc.querySelector('#list-tabs').after(toggle);
+  function sync(){
+    if(!browsing && win.innerWidth>820 && outline.childElementCount>1 && !sidebar.classList.contains('reading')) win.showList(true);
+    const reading=sidebar.classList.contains('reading');
+    toggle.hidden=outline.childElementCount<2;
+    toggle.setAttribute('aria-controls',reading?'sidebar-scroll':'chapter-pane');
+    toggle.innerHTML=reading?'<span aria-hidden="true">‹</span> List of pages':'Chapters <span aria-hidden="true">›</span>';
+  }
+  let browsing=false;
+  toggle.onclick=()=>{
+    browsing=sidebar.classList.contains('reading');
+    win.openList(!browsing);
+  };
+  new MutationObserver(sync).observe(sidebar,{attributes:true,attributeFilter:['class']});
+  win.addEventListener("resize",sync);
+  function reset(){
+    browsing=false;
+    sync();
+  }
+  new MutationObserver(reset).observe(outline,{childList:true});
+  reset();
+  apply();
+};
+apply();
+frame.src='../#designing-for-information-flow:efficiency-vs-adaptability';
+</script>
+</html>

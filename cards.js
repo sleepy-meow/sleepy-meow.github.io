@@ -1,4 +1,4 @@
-const {renderCards, formatArticleOpening} = (() => {
+const {renderCards, formatArticleOpening, addCategoryIcon} = (() => {
 const topics={
  'learning & creativity':['Learning & creativity','#e7ba86','#845000','M9 18h6m-5 3h4M8 15c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7Z'],
  'psychological safety':['Psychological safety','#a2c6af','#246046','M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6'],
@@ -9,6 +9,15 @@ const topics={
  'understanding behavior':['Understanding behaviour','#cabf94','#705828','M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8M4 21a8 7 0 0 1 16 0'],
  'resources':['Resources','#b4bfc8','#415979','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14']
 };
+function setTone(element,{color,lightColor}){
+  element.style.setProperty('--light-tone',lightColor);
+  element.style.setProperty('--tone','color-mix(in srgb,'+color+' 62%,var(--heading))');
+}
+function addCategoryIcon(heading, category) {
+  const [,color,lightColor,path]=topics[category.trim().toLowerCase()] || topics.resources;
+  setTone(heading,{color,lightColor});
+  heading.insertAdjacentHTML('afterbegin','<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg>');
+}
 function formatArticleOpening(root, page, title, descriptions) {
   const heading=root.querySelector('.page-title');
   const category=page?.closest('.folder')?.querySelector('.folder-title')?.textContent.trim().toLowerCase();
@@ -16,14 +25,11 @@ function formatArticleOpening(root, page, title, descriptions) {
   const header=document.createElement('header');
   header.className='article-opening';
   heading.before(header);
-  if(topic){
-    const [label,color,lightColor,path]=topic;
-    header.style.setProperty('--topic-dark',color);
-    header.style.setProperty('--topic-light',lightColor);
+  if(category){
     const kicker=document.createElement('div');
     kicker.className='article-topic';
-    kicker.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg>';
-    kicker.append(label);
+    kicker.textContent=topic?.[0] || category;
+    addCategoryIcon(kicker,category);
     header.append(kicker);
   }
   header.append(heading);
@@ -98,10 +104,6 @@ function renderCards(welcome, descriptions) {
    counts.set(label,(counts.get(label)||0)+1);
    return {page,name,label,color,lightColor,path};
   });
-  function setTone(element,{color,lightColor}){
-    element.style.setProperty('--light-tone',lightColor);
-    element.style.setProperty('--tone','color-mix(in srgb,'+color+' 62%,var(--heading))');
-  }
   function tile(item,featured){
    const {page,name,label,path}=item;
    const card=d.createElement('a');
@@ -187,5 +189,5 @@ function renderCards(welcome, descriptions) {
   };
   apply();window.scrollTo(0,history.state?.homeScroll ?? 0);
  }
-return {renderCards, formatArticleOpening};
+return {renderCards, formatArticleOpening, addCategoryIcon};
 })();

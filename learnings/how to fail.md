@@ -16,6 +16,21 @@ Before deciding how to respond to a failure, we need to understand what kind it 
 	- it's informed by what we already know (a hypothesis, not a gamble)
 	- it's as small as possible while still teaching us something
 
+# The nature of the work matters
+
+What constitutes a failure, how preventable it was and what we can reasonably expect people to have known in advance all depend partly on the nature of the work.
+
+In _Teaming_, Amy Edmondson describes a spectrum of work based on how much is already known about how to achieve a desired outcome.
+
+| Type of work   | Characteristics                                                                                            | Examples                                                                                      |
+| -------------- | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| **Routine**    | Established procedures produce predictable results.                                                        | Working on an assembly line, preparing fast food, processing invoices.                        |
+| **Complex**    | Established practices provide a foundation for responding to unpredictable circumstances and interactions. | Coordinating emergency care, managing a global supply chain, operating a nuclear power plant. |
+| **Innovative** | Much of the knowledge needed to achieve the desired outcome has yet to be discovered.                      | Developing a new vehicle technology, discovering a new medical treatment, creating a movie.   |
+
+A single organization, team or individual may engage in all three kinds of work.
+
+Even in highly innovative work, some failures are entirely preventable. And even in highly routine work, we occasionally encounter situations nobody anticipated.
 
 # good decisions can have bad outcomes
 
@@ -76,7 +91,7 @@ Some useful questions:
 
 The aim is not just to understand why something went wrong, but to understand how the system normally works, including the ways people adapt to its shortcomings.
 
-**Making learning a regular practice**
+## Making learning a regular practice
 
 We don't need to wait for something to go seriously wrong to learn from it. Near misses, everyday friction, unexpected successes and things that turned out differently than anticipated can all reveal something useful about the way we work.
 
@@ -97,12 +112,14 @@ We don't need to wait for something to go seriously wrong to learn from it. Near
 > >- Who else could benefit from what we learned? Where can they find the relevant decisions, data and resources?
 >
 
-**Closing the learning loop**
+## identifying patterns over time
+An individual incident may seem like an isolated event, but looking at several incidents together can help idenfify recurring patterns that aren't obvious when examining them separately.
+
+## Closing the learning loop
 
 A retrospective that produces a list of action items isn't necessarily a successful retrospective. The value comes from what we learn, what changes as a result, and whether those changes actually help.
 
-# identifying patterns over time
-An individual incident may seem like an isolated event, but looking at several incidents together can help idenfify recurring patterns that aren't obvious when examining them separately.
+&&Related: [[a learning mindset]]
 
 ### links & resources
 

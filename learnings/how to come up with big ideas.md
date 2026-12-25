@@ -25,9 +25,25 @@ Expecting people to bring solutions rather than problems can also prevent us fro
 
 Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered, but this requires treating ideas as starting points rather than finished proposals.
 
+# Creativity needs input
+
+> From an empty world, nothing can be built (Germán Reina Carmona, Art Discipline: [If You Are Boring, Your Art is Boring](https://artdiscipline.substack.com/p/art-discipline-30))
+
+If creativity involves making connections between seemingly unrelated things, it helps to have a considerable variety of things to connect.
+
+The books we read, places we visit, people we meet, hobbies we pick up and experiences we have outside our immediate field of expertise all contribute to the possibilities available to us.
+
+And we rarely know in advance which of those experiences will turn out to be useful.
+
+There's something slightly counterproductive about expecting people to come up with original ideas while organizing their work in ways that leave very little room for encountering anything unfamiliar.
+
+**If we want people to think outside the box, how much time do they actually get to spend outside it?**
+
+&&Related: [[a learning mindset]], [[designing for information flow]]
+
 # diversity of thought
 
-> In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction.
+> In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction. (rutger bregman, moral ambition)
 
 Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
 

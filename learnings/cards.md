@@ -26,7 +26,7 @@ The invisible glue between teams.
 
 ## leadership without authority
 
-How do you lead when nobody reports to you?
+What does leadership look like when nobody reports to you?
 
 ## the hidden cost of complexity
 

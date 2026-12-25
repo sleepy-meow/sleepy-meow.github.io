@@ -156,7 +156,17 @@ Perhaps people were generous with their time, shared unfinished work, openly dis
 
 At some point, someone started doing those things. Other people responded in ways that encouraged them to continue. Eventually, they became part of how people worked together.
 
-> ?A culture isn’t something that we should just assume will always be there. It doesn’t happen just automatically. A strong culture is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
+> “This experiment in democracy is not self-executing. It doesn’t happen just automatically.”
+> 
+> […]
+> 
+> Democracy is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
+>
+> — Commentary on Barack Obama's CNN interview, 2021
+
+I feel that much the same applies, on a considerably smaller scale, to organizational culture.
+
+The longer we've enjoyed the benefits of a particular culture, the easier it becomes to take them for granted and lose sight of the individual efforts that sustain them.
 
 We can also draw on our experiences of what we wish had been different.
 

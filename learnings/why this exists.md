@@ -1,52 +1,27 @@
-> ?There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
-
-_"We give each other honest feedback"_ and _"we disagree openly and stay a team"_ only work if people actually know how.
+_“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people actually know how and feel safe doing so.
 
 The behaviours behind these statements are concrete, teachable skills.
 
-%%
-> when you have a value printed on posters hanging on the walls, but you don't dig into the behaviors that support it and teach people those behaviors, you're in bullshit territory
+Or, as Brené Brown puts it a lot more bluntly…
+> When you have a value printed on posters hanging in the halls but you don’t dig into the behaviors that support it and teach people those behaviors, you’re in BS territory. (Brené Brown, Dare to Lead)
 
-%%
-How do we give feedback that actually helps someone improve? How do we work through disagreements, make decisions together, or create an environment where people feel comfortable challenging our thinking?
+Yet it's not always obvious where to learn these skills. The idea behind this collection is to make useful knowledge and practical tools easier to find, and to lower the effort it takes to pick them up.
 
-And how do we design our ways of working so that people can do their best work together?
+> There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
 
-It's not always obvious where to look for help with these questions. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
-
-%%
+Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of it is hidden behind book covers that don't always do their contents justice.
 > story
-> A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
+> Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.
+>
+> But that's the thing about ADHD hyperfocus, at least in my experience. Given the right conditions, one day you're minding your own business and your brain just decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've read more books and research papers about how people work together than you care to admit.
 > 
-> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
-
-%%
-Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring book covers that don't quite do their contents justice. 
-> story
-> several friends have actually asked me “Why the hell are you reading this book about organizational design?” only to regret asking about thirty seconds into my enthusiastic explanation.
+> The trouble is finding people to nerd out about it with (compared to, say, trains) and figuring out what the hell to do with all that information in your head.
 > 
-> To be fair, I don't really know why either. For some reason, culture just seemed like a fascinating topic in itself, so I kept learning without thinking too much about where it might lead.
-
-Of course, not everything can be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give a better starting point for learning through experience.
-
-%%
-> story
-> Take *The Fearless Organization* by Amy Edmondson. 
+> You can unlearn habits, but it's harder to unread books.
 > 
-> Most people outside organizational psychology would probably never pick it up. Yet it's helped me make sense of how the world works in ways few other books have.
-> 
-> It makes me wonder how much useful knowledge we miss simply because we don't think of it as belonging to our field.
+> So I built a website.
 
-%%
+Of course, reading about a difficult conversation is very different from having one. But having some tools and language to draw on can give us a starting point for learning through experience. And there can be a big difference between having a starting point and having none at all.
 
+I don't think there's a universally right answer to any of this. But the better we understand **how different approaches work, why they work and under what conditions**, the better equipped we are to adapt them to our own circumstances.
 
-
-
-
-%%
-> It also turned out that culture is a fascinating topic in itself, so I just kept learning without thinking too much about where it might lead.
-
-%%
-# footer
-quote sources:
-simon sinek, leaders eat last

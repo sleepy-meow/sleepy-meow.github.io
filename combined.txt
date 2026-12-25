@@ -19,7 +19,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - [developer user experience](#developer-user-experience) - Our ways of working have a user experience, too.
 - [feeling safe and trusted](#feeling-safe-and-trusted) - What might a quiet room be costing your team?
 - [cross team connectors](#cross-team-connectors) - The invisible glue between teams.
-- [leadership without authority](#leadership-without-authority) - How do you lead when nobody reports to you?
+- [leadership without authority](#leadership-without-authority) - What does leadership look like when nobody reports to you?
 
 ### other pages
 

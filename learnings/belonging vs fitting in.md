@@ -33,6 +33,8 @@ We might also consider sharing questions in advance, allowing time for reflectio
 
 _How often do we ask people to adapt to our ways of working before questioning whether our ways of working could accommodate them?_
 
+> [!LINK] Resources · Stephanie Walter: [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
+
 # "it's just a job."
 
 There's something healthy about remembering that work is only one part of our lives.
@@ -128,6 +130,22 @@ Once they've joined, we may inadvertently spend just as much effort teaching the
 
 People often have the freshest perspective on an organization when they're most concerned with being accepted by it.
 
+In _Originals_, Adam Grant describes a variation on the exit interview. An _entry interview_ gives people a chance to share their observations while much of what we take for granted still strikes them as unusual.
+
+A few weeks in, we might ask _“What’s something you found surprising here that nobody else seemed to find surprising?”_
+
 _How much do we learn from people before they learn how to fit in?_
 
-Related: [[how to come up with big ideas#culture fit vs culture contribution|culture fit vs culture contribution]], [[cross team connectors]]
+# Culture fit vs culture contribution
+
+When we say we could easily imagine working with someone, how much of that feeling comes from recognizing something of ourselves in them? In an interview, this _similarity bias_ can influence who we see as a good fit.
+
+Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
+
+Sharing values can give us a foundation for working together, without requiring us to share perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
+
+> When we default to “culture fit,” we’re not just choosing teammates—we’re choosing the boundaries of belonging. And too often, those boundaries exclude people who would challenge, stretch, and _transform_ us for the better.
+
+> [!LINK] Article · Dr. Victoria Verlezza: [The problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+
+Related: [[how to come up with big ideas#ideas emerge through connections|ideas emerge through connections]], [[cross team connectors]]

@@ -1,4 +1,4 @@
-> ?The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
+> Your company should be your best product, since it’s the product that produces all the others. (Jason Fried, Signal v. Noise)
 
 Most of us understand the value of UX in the products we build. An often overlooked opportunity is to apply that same knowledge to the systems through which we build them: our tools, processes, and ways of working.
 # the accumulating cost of friction

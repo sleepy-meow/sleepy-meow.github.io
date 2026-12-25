@@ -17,7 +17,7 @@ Sometimes the most useful thing we can leave behind for someone else is a few se
 
 Asked by whom? Does that include the change I'm about to make? Who could I talk to if I think we've overlooked something?
 
-Much like the [[feedback without ownership|invisible army in feedback]], an unnamed group of people can be surprisingly difficult to have a conversation with.
+%%Much like the [[feedback without ownership|invisible army in feedback]], an unnamed group of people can be surprisingly difficult to have a conversation with.%%
 
 The person passing on a decision may have had very little say in it. It helps if they can point us to whoever made it. If a group made the decision together, they can explain their reasoning and let us know who can answer questions on their behalf.
 

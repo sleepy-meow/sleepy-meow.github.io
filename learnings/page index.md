@@ -8,16 +8,16 @@
 [[challenging our thinking]] !!
 # psychological safety
 [[feeling safe and trusted]] !!
-[[belonging vs fitting in]] !! ?
+%%[[belonging vs fitting in]] !! ?%%
 [[building psychological safety]] !!
 [[lowering the bar for participation]] !!
 [[courage is contagious]] !!
 
 # feedback
 [[clear is kind]] !!
-[[feedback without ownership]] !!
+%%[[feedback without ownership]] !! %%
 [[feedback checklists]] !!
-[[receiving feedback]] !! ?
+%%[[receiving feedback]] !! ?%%
 # designing ways of working
 [[developer user experience]] !!
 [[understanding the problem]] !!

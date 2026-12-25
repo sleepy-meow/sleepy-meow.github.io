@@ -1,3 +1,10 @@
+There are many reasons why someone might hesitate to give feedback directly.
+
+They may be concerned about damaging a working relationship, unsure how to articulate their experience, or worried about the consequences of speaking up.
+
+Sometimes the opportunity to share something anonymously is the only reason we hear about it at all.
+
+At the same time, understanding someone's experience, questioning our interpretation of it and figuring out what to do differently are considerably easier when we can have a conversation.
 # the limitations of anonymous feedback
 Anonymous feedback comes with structural limitations: you can't have a direct conversation with the person whose experience the feedback describes. It's also hard to resolve conflict if you don't know who to talk with.
 
@@ -20,20 +27,7 @@ Anonymous upwards feedback can be useful as a signal that would otherwise never 
 
 When the person giving feedback holds more power than the recipient, the balance of risks is different. Anonymity may offer less necessary protection while making it harder for the recipient to understand and discuss the assessment.
 
-%%
-> good leaders should aspire to have their fingerprints all over hard decisions
-
-%%
-%%
-The same problem applies to [[logging decisions#decisions without ownership|decisions without ownership]]: when something 'has been decided' without anyone owning the reasoning or answering questions. 
-%%
-
-%%
-Giving downward feedback comes with a greater duty to be specific, evidence-based, actionable, and fair. People giving upward feedback may need protection from retaliation and room to describe an experience without presenting a polished case. Having more to lose in a situation [[feeling safe and trusted|can get in the way of communicating clearly]].
-%%
 # passing on feedback is not a neutral act
-Just passing anonymous feedback on may feel neutral, but choosing to repeat a judgment gives it an audience and, depending on your role, authority.
-
 There's a difference between communicating that a concern has been raised and endorsing someone else's interpretation as an accurate assessment. Before passing feedback on, ask what the recipient can reasonably do with it. Is there enough context to understand it, question it, and learn from it?
 
 Protecting the identity of the person giving feedback doesn't remove our responsibility for how we use that information.
@@ -52,15 +46,6 @@ Rather than removing the option of anonymity, the more interesting challenge is 
 
 > [!LINK] Article · Tom Geraghty: [Anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
 
-%%
-> [!LINK] Article · Corporate Rebels: [Ditch Annual Performance Reviews. Here's How Netflix Did It.](https://www.corporate-rebels.com/blog/annual-performance-reviews)
-
-%%
-
 > [!BOOK] Peter Block & Peter Koestenbaum - Confronting Our Freedom
 > A good take on 360 reviews, anonymous surveys, and accountability
 
-# footer
-quote sources:
-brene brown, dare to lead
-mike monteiro, ruined by design

@@ -5,7 +5,7 @@ Some of our assumptions we can question ourselves. Others are difficult to recog
 **How well we question our own thinking depends partly on how easy we make it for others to question it.**
 
 # find people who challenge your thinking
-> ?We learn more from people who challenge our thought process than those who affirm our conclusions. (Adam Grant, Think Again)
+> We learn more from people who challenge our thought process than those who affirm our conclusions. (Adam Grant, Think Again)
 
 Some of our assumptions are particularly difficult to question because it never occurs to us that we're making them.
 
@@ -57,6 +57,16 @@ We might hesitate to question a decision because we're unsure of our judgement, 
 The longer nobody does, the more convinced we may become that we're the only ones having doubts. This is a form of [pluralistic ignorance](https://en.wikipedia.org/wiki/Pluralistic_ignorance).
 
 Interestingly, it can take just one person expressing a different opinion to interrupt this dynamic. In [Solomon Asch's experiments](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf), a single dissenting voice considerably reduced conformity, even when the dissenter was also wrong.
+
+When maintaining agreement becomes more important than critically examining our decisions, we risk falling into groupthink.
+
+A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
+
+> story
+> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
+
+> [!LINK] Article · Atlassian: [How to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
 
 Every time someone challenges a decision, the rest of the group gets to observe what happens to people who challenge decisions.
 

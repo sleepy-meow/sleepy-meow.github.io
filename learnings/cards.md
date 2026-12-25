@@ -6,7 +6,7 @@ Match headings to page names. Unlisted pages follow in sidebar order. %%
 
 ## how to come up with big ideas
 
-What if the ingredients for a great idea are spread across several people?
+What conditions help great ideas emerge?
 
 ## designing for information flow
 
@@ -26,7 +26,7 @@ The invisible glue between teams.
 
 ## leadership without authority
 
-What does leadership look like when nobody reports to you?
+When are we already exercising leadership without realising it?
 
 ## the hidden cost of complexity
 

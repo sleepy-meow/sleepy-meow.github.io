@@ -130,8 +130,6 @@ Trust develops through experience. When it's damaged, explaining our intentions 
 
 People need new experiences that give them reason to update their expectations.
 
-**The goal isn't to convince people to trust us again, but to create conditions in which trusting us makes sense.**
-
 > [!TIP|flame]- what meaningful repair can involve
 >
 >**Addressing ongoing difficulties**

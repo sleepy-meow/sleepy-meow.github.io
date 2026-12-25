@@ -1,12 +1,6 @@
 
 
-> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
-
-%%
-
 > ?We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results—the results of feeling safe and trusted among the people with whom we work. (simon sinek, leaders eat last)
-
-%%
 
 # It's hard to do your best work when you're afraid
 
@@ -24,24 +18,7 @@ Even when we have something valuable to contribute, we may hesitate to share it.
 
 We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
 
-%%
-# why it matters
-It's hard for anyone to do their best work when they're afraid.
 
-> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. (amy edmondson, the fearless organization)
-
-In other words, low psychological safety *(i.e. the fear of being thrown under the bus for speaking your mind)* can get in the way of nearly every aspect of getting work done.
-
-
-
-Fear limits both what people are capable of contributing and what they're willing to contribute, and much of that lost potential remains invisible.
-
-We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing. Or as Brené Brown puts it, _“No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.”_
-%%
-%%
-> Bad news doesn't travel up the hierarchy. But what we found is that people err so far on the side of caution at work that they routinely hold back great ideas. (amy edmondson, the fearless organization)
-
-%%
 # what low psychological safety feels like
 
 > The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common. (amy edmondson, the fearless organization)
@@ -187,13 +164,6 @@ We can encourage people to be braver. We can also take a closer look at why cont
 
 → [[building psychological safety]]
 
-%%
-# psychological safety on a larger scale
-A "team climate" is not an isolated bubble, but affected by the organization around it (and by the broader environment, etc.) 
-
-> [!LINK] Article · Psychological Safety: [The organisational fabric of psychological safety](https://psychsafety.com/the-organisational-fabric-of-psychological-safety/)
-
-%%
 
 ### links and resources
 

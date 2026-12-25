@@ -1,29 +1,8 @@
-> ?It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
+> It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_
 
-> Creativity generally involves crossing the boundaries of domains. 
-
-Having different kinds of expertise is not the same as being able to use them together.
-
-It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
-
-> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
-
-> Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
-
-Ideas evolve as people build on each other’s observations, make unexpected connections and discover possibilities that none of them might have considered independently.
-# ideas need room to be unfinished
-
-_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional lawnmower._
-
-If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
-
-Expecting people to bring solutions rather than problems can also prevent us from collectively exploring what actually needs solving.
-
-> We know true collaboration happened when the idea can no longer be traced to one person.
-
-Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered, but this requires treating ideas as starting points rather than finished proposals.
+Maybe all the ingredients are already there, just distributed between different people. How likely are those people to discover what they could come up with together?
 
 # Creativity needs input
 
@@ -39,59 +18,81 @@ There's something slightly counterproductive about expecting people to come up w
 
 **If we want people to think outside the box, how much time do they actually get to spend outside it?**
 
-&&Related: [[a learning mindset]], [[designing for information flow]]
+# Ideas emerge through connections
 
-# diversity of thought
+> Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
 
-> In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction. (rutger bregman, moral ambition)
+Something we’ve been struggling with for months may be a familiar problem to someone working in an entirely different field. Neither of us has much reason to suspect we should be talking to each other.
 
-Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+That’s one of the difficulties with bringing the right people together. We often only discover whose experience is relevant once we’ve started talking about the problem.
 
-If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
+**Diversity of thought** also changes which problems we notice in the first place. When we’ve had similar experiences, we’re likely to share some of the same blind spots. What seems inevitable to everyone in the room might strike someone else as a rather odd way of doing things.
 
-This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
+How often does someone get to ask _“Why do we do it that way?”_ while there’s still room to change what we’re doing?
 
-This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
+Related: [[designing for information flow]], [[cross team connectors]]
 
-> [!LINK] Resources · Stephanie Walter: [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
+# Ideas need room to be unfinished
 
-A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
+_“Bring me solutions, not problems”_ sounds like a reasonable thing to ask. But what if the most useful thing I can contribute is an observation I can’t yet make sense of?
 
-> story
-> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
+In _Originals_, Adam Grant points out that some of the most original people also come up with an extraordinary number of bad ideas. The sheer number of ideas they explore gives them more chances to stumble across an exceptional one.
 
-> [!LINK] Article · Atlassian: [How to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+_How many ideas would you share if you felt your colleagues were judging your competence with every suggestion?_
 
-A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
+If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense.
 
-# culture fit vs culture contribution
-Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
+We can also lose much of the benefit of bringing together people who think differently if we expect everyone to contribute in the same way.
 
-Sharing values can give us a foundation for working together, without requiring us to share perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
+If the only opportunity to contribute is to think out loud in a meeting, what happens to the idea someone has on the walk home?
 
-> When we default to “culture fit,” we’re not just choosing teammates—we’re choosing the boundaries of belonging. And too often, those boundaries exclude people who would challenge, stretch, and _transform_ us for the better.
+Related: [[lowering the bar for participation]], [[building psychological safety]]
 
+# Recognizing good ideas is a different skill
 
-> [!LINK] Article · Dr. Victoria Verlezza: [The problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+A team can be exceptionally good at coming up with original ideas and still struggle to recognize which ones are worth pursuing.
 
-# the cost of the ideas we never pursue
+There’s something useful about being close enough to the work to imagine what an unfinished idea could become, while having enough distance to see where it might fall apart.
 
-When we invest in an unsuccessful idea, the cost is usually fairly visible. We know how much time, money and effort went into it.
+_Who gets to weigh in on a colleague’s idea before someone decides its fate?_
 
-When we reject a promising idea, we may never discover what it could have become.
+It’s also worth considering what happens to whoever makes that decision when they get it wrong.
 
-This creates an asymmetry in how we evaluate the quality of our decisions. We have considerably more information about the mistakes we made by doing something than the mistakes we made by deciding against it.
+Approve an idea that fails and we can usually account for the time, money and effort that went into it. Turn down a promising idea and we may never discover what it could have become.
 
-Over time, an organization may become increasingly effective at avoiding visible failures while becoming less effective at recognizing opportunities.
+If you’re expected to explain the first kind of mistake and nobody ever finds out about the second, you have a fairly good reason to be cautious, however much you’d like to see people try something new.
 
-_How would we know if we had become too good at saying no?_
-# creating the conditions
+One way to give an unfamiliar idea a fair hearing is to ask a smaller question.
 
+_What would we need to learn to decide whether this is worth pursuing?_
 
+We can say yes to an experiment while we’re still unsure about the idea.
 
-Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
+# Creating the conditions
 
-Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it's something that can be deliberately designed.
+When a team struggles to produce original ideas, it's worth understanding where in the process those ideas are getting lost.
+
+Are we struggling to come up with them? Are people keeping them to themselves? Are we overlooking their potential when they're shared?
+
+**The conditions that help people generate original ideas and the conditions that help organizations recognize them are two separate design problems.**
+
+We might give people considerable freedom to explore, bring together people with different perspectives and create an environment where everyone feels comfortable sharing unfinished ideas.
+
+And still have a decision-making process that consistently favours the familiar.
+
+One way to explore this is to work backwards from a recent decision. What possibilities did people consider along the way? Which ones made it into the discussion? Which were dismissed, by whom, and on what grounds?
+
+_How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
+
+Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it’s something that can be deliberately designed.
+
+> The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
+
+### Links & resources
+
+Related: [[a learning mindset]], [[how to fail#making it safer to experiment|making it safer to experiment]]
+
+> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
 %%
 ### links and resources
@@ -100,17 +101,4 @@ Creating the conditions for creativity is itself part of creative work. And unli
 > [!LINK] Article · 52 Weeks of UX: [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
 
 %%
-    
-
-
-# footer
-quote sources:
-Mihaly Csikszentmihalyi - Creativity: Flow and the Psychology of Discovery and Invention
-simon sinek - start with why
-reid hoffman, masters of scale
-
-stanley mcchrystal - team of teams
-adam grant, originals
-brene brown, braving the wilderness
-
 

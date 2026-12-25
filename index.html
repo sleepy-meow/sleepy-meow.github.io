@@ -2938,7 +2938,10 @@ function formatComparisons(root) {
           (first === 'Who we ask' && second === "What they're hoping for")) {
         table.classList.add('roles');
       }
-      if (first === 'Question' && second === 'What to consider') table.classList.add('questions');
+      if ((first === 'Question' && second === 'What to consider') ||
+          (first === '' && second === 'Questions worth asking')) {
+        table.classList.add('questions');
+      }
       const checklist = first === 'Focus' && second === 'Ask yourself';
       const phrasing = first === 'Instead of' && second === 'Consider';
       if (checklist || phrasing) {

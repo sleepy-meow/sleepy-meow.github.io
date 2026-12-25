@@ -22,20 +22,28 @@
           "tags": [],
           "headings": [
             {
-              "title": "ideas need room to be unfinished"
+              "title": "Creativity needs input"
             },
             {
-              "title": "diversity of thought"
+              "title": "Ideas emerge through connections"
             },
             {
-              "title": "culture fit vs culture contribution"
+              "title": "Ideas need room to be unfinished"
             },
             {
-              "title": "the cost of the ideas we never pursue"
+              "title": "Recognizing good ideas is a different skill"
             },
             {
-              "title": "creating the conditions"
+              "title": "Creating the conditions"
             }
+          ],
+          "links": [
+            "learnings/designing for information flow.md",
+            "learnings/cross team connectors.md",
+            "learnings/lowering the bar for participation.md",
+            "learnings/building psychological safety.md",
+            "learnings/a learning mindset.md",
+            "learnings/how to fail.md"
           ],
           "done": true
         },
@@ -45,7 +53,14 @@
           "tags": [],
           "headings": [
             {
-              "title": "creating opportunities for curiosity"
+              "title": "The curiosity gap"
+            },
+            {
+              "title": "Choosing what to learn",
+              "sub": [
+                "the shelf life of knowledge",
+                "Choosing what others have to learn"
+              ]
             },
             {
               "title": "learning through sharing"
@@ -54,18 +69,18 @@
               "title": "creating the conditions for learning"
             },
             {
-              "title": "different kinds of work"
-            },
-            {
               "title": "creating predictability can be highly unpredictable work"
             },
             {
-              "title": "what happens when we learn something?"
+              "title": "What happens when we learn something?"
             }
           ],
           "links": [
             "learnings/designing for information flow.md",
-            "learnings/cross team connectors.md"
+            "learnings/cross team connectors.md",
+            "learnings/developer user experience.md",
+            "learnings/the hidden cost of complexity.md",
+            "learnings/how to fail.md"
           ],
           "done": true
         },
@@ -78,6 +93,9 @@
               "title": "different kinds of failures"
             },
             {
+              "title": "The nature of the work matters"
+            },
+            {
               "title": "good decisions can have bad outcomes"
             },
             {
@@ -87,16 +105,19 @@
               "title": "making it safer to experiment"
             },
             {
-              "title": "learning from failures"
-            },
-            {
-              "title": "identifying patterns over time"
+              "title": "learning from failures",
+              "sub": [
+                "Making learning a regular practice",
+                "identifying patterns over time",
+                "Closing the learning loop"
+              ]
             }
           ],
           "links": [
             "learnings/logging decisions.md",
             "learnings/feeling safe and trusted.md",
-            "learnings/belonging vs fitting in.md"
+            "learnings/belonging vs fitting in.md",
+            "learnings/a learning mindset.md"
           ],
           "done": true
         },
@@ -179,44 +200,6 @@
           "links": [
             "learnings/building psychological safety.md"
           ],
-          "done": true
-        },
-        {
-          "name": "belonging vs fitting in",
-          "path": "learnings/belonging vs fitting in.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "the difference between belonging and fitting in"
-            },
-            {
-              "title": "\"it's just a job.\""
-            },
-            {
-              "title": "the invisible effort of fitting in"
-            },
-            {
-              "title": "how do we know we belong?",
-              "sub": [
-                "more than our performance",
-                "a shared future"
-              ]
-            },
-            {
-              "title": "belonging and disagreement"
-            },
-            {
-              "title": "what do we lose when everyone fits in?"
-            }
-          ],
-          "links": [
-            "learnings/feeling safe and trusted.md",
-            "learnings/courage is contagious.md",
-            "learnings/conflict avoidance.md",
-            "learnings/how to come up with big ideas.md",
-            "learnings/cross team connectors.md"
-          ],
-          "draft": true,
           "done": true
         },
         {
@@ -331,40 +314,13 @@
             },
             {
               "title": "giving people a chance to succeed"
+            },
+            {
+              "title": "what about anonymous feedback?"
             }
           ],
           "links": [
-            "learnings/belonging vs fitting in.md",
             "learnings/people are doing the best they can with what they have.md"
-          ],
-          "done": true
-        },
-        {
-          "name": "feedback without ownership",
-          "path": "learnings/feedback without ownership.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "the limitations of anonymous feedback"
-            },
-            {
-              "title": "the invisible army: speaking on behalf of others"
-            },
-            {
-              "title": "how anonymity can make repair harder"
-            },
-            {
-              "title": "the direction of feedback matters"
-            },
-            {
-              "title": "passing on feedback is not a neutral act"
-            },
-            {
-              "title": "how responsibility disappears as feedback travels"
-            },
-            {
-              "title": "anonymity as a symptom"
-            }
           ],
           "done": true
         },
@@ -391,50 +347,8 @@
           ],
           "links": [
             "learnings/clear is kind.md",
-            "learnings/feedback without ownership.md",
             "learnings/building psychological safety.md"
           ],
-          "done": true
-        },
-        {
-          "name": "receiving feedback",
-          "path": "learnings/receiving feedback.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "noticing defensiveness"
-            },
-            {
-              "title": "understanding before evaluating"
-            },
-            {
-              "title": "it's ok to ask for time"
-            },
-            {
-              "title": "making sense of the feedback"
-            },
-            {
-              "title": "whose feedback counts"
-            },
-            {
-              "title": "making it easier to give us feedback"
-            },
-            {
-              "title": "what we teach people about giving us feedback"
-            },
-            {
-              "title": "feedback on giving feedback"
-            }
-          ],
-          "links": [
-            "learnings/how to listen.md",
-            "learnings/what makes a good question.md",
-            "learnings/feedback without ownership.md",
-            "learnings/lowering the bar for participation.md",
-            "learnings/why to thank the messenger.md",
-            "learnings/conflict avoidance.md"
-          ],
-          "draft": true,
           "done": true
         }
       ]

@@ -117,9 +117,7 @@ A sense of purpose comes less from hearing the mission statement than from being
 
 When we don't explain why, people will often fill in the blanks themselves. How generously they interpret our intentions will depend, in part, on how much trust we've earned.
 
-Perhaps the worst thing we can do is offer an explanation that sounds insincere. Now people are left wondering both why the decision was made and why we felt the need to give them a different reason.
-
-> When we suspect the leaders of a company are saying things to make themselves or the company look better than they are or to avoid humiliation or accountability, our trust in them falters. (Simon Sinek, Leaders Eat Last)
+An explanation that appears inconsistent with what people can observe may leave them with two questions. Why was the decision made, and how much confidence can we place in the explanation?
 
 # recognition is more than praise
 

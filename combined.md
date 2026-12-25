@@ -12,12 +12,12 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 ### favorites
 
-- [how to come up with big ideas](#how-to-come-up-with-big-ideas) - What if the ingredients for a great idea are spread across several people?
+- [how to come up with big ideas](#how-to-come-up-with-big-ideas) - What conditions help great ideas emerge?
 - [designing for information flow](#designing-for-information-flow) - How information flow enables adaptability.
 - [developer user experience](#developer-user-experience) - Our ways of working have a user experience, too.
 - [feeling safe and trusted](#feeling-safe-and-trusted) - What might a quiet room be costing your team?
 - [cross team connectors](#cross-team-connectors) - The invisible glue between teams.
-- [leadership without authority](#leadership-without-authority) - What does leadership look like when nobody reports to you?
+- [leadership without authority](#leadership-without-authority) - When are we already exercising leadership without realising it?
 
 ### other pages
 
@@ -36,7 +36,6 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 **Feedback**
 
 - [clear is kind](#clear-is-kind) - How can a well-meant attempt to soften feedback leave someone guessing?
-- [feedback without ownership](#feedback-without-ownership) - What can you do with feedback when you can’t ask the person who gave it?
 - [feedback checklists](#feedback-checklists) - Practical things to consider before, during and after a feedback conversation.
 
 **Designing ways of working**
@@ -86,7 +85,6 @@ A collection of ideas and practical tools about culture, collaboration, and lear
   - [courage is contagious](#courage-is-contagious)
 - **feedback**
   - [clear is kind](#clear-is-kind)
-  - [feedback without ownership](#feedback-without-ownership)
   - [feedback checklists](#feedback-checklists)
 - **designing ways of working**
   - [developer user experience](#developer-user-experience)
@@ -151,97 +149,101 @@ I don't think there's a universally right answer to any of this. But the better 
 
 ### how to come up with big ideas
 
-> ?It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
+> It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_
 
-> Creativity generally involves crossing the boundaries of domains. 
+Maybe all the ingredients are already there, just distributed between different people. How likely are those people to discover what they could come up with together?
 
-Having different kinds of expertise is not the same as being able to use them together.
+#### Creativity needs input
 
-It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
+> From an empty world, nothing can be built (Germán Reina Carmona, Art Discipline: [If You Are Boring, Your Art is Boring](https://artdiscipline.substack.com/p/art-discipline-30))
 
-> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
+If creativity involves making connections between seemingly unrelated things, it helps to have a considerable variety of things to connect.
+
+The books we read, places we visit, people we meet, hobbies we pick up and experiences we have outside our immediate field of expertise all contribute to the possibilities available to us.
+
+And we rarely know in advance which of those experiences will turn out to be useful.
+
+There's something slightly counterproductive about expecting people to come up with original ideas while organizing their work in ways that leave very little room for encountering anything unfamiliar.
+
+**If we want people to think outside the box, how much time do they actually get to spend outside it?**
+
+#### Ideas emerge through connections
 
 > Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
 
-Ideas evolve as people build on each other’s observations, make unexpected connections and discover possibilities that none of them might have considered independently.
-#### ideas need room to be unfinished
+Something we’ve been struggling with for months may be a familiar problem to someone working in an entirely different field. Neither of us has much reason to suspect we should be talking to each other.
 
-_Just like a plant sapling, new ideas are often fragile and need to be shielded from the occasional lawnmower._
+That’s one of the difficulties with bringing the right people together. We often only discover whose experience is relevant once we’ve started talking about the problem.
 
-If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else's perspective before they could make sense.
+**Diversity of thought** also changes which problems we notice in the first place. When we’ve had similar experiences, we’re likely to share some of the same blind spots. What seems inevitable to everyone in the room might strike someone else as a rather odd way of doing things.
 
-Expecting people to bring solutions rather than problems can also prevent us from collectively exploring what actually needs solving.
+How often does someone get to ask _“Why do we do it that way?”_ while there’s still room to change what we’re doing?
 
-> We know true collaboration happened when the idea can no longer be traced to one person.
+Related: [designing for information flow](#designing-for-information-flow), [cross team connectors](#cross-team-connectors)
 
-Someone's observation may trigger an idea in someone else, which challenges an assumption a third person had been making. Even disagreement can uncover possibilities neither person had considered, but this requires treating ideas as starting points rather than finished proposals.
+#### Ideas need room to be unfinished
 
-#### diversity of thought
+_“Bring me solutions, not problems”_ sounds like a reasonable thing to ask. But what if the most useful thing I can contribute is an observation I can’t yet make sense of?
 
-> In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction.
+In _Originals_, Adam Grant points out that some of the most original people also come up with an extraordinary number of bad ideas. The sheer number of ideas they explore gives them more chances to stumble across an exceptional one.
 
-Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+_How many ideas would you share if you felt your colleagues were judging your competence with every suggestion?_
 
-If everyone has similar life experiences, knowledge, and biases, the blind spots will be the same for everyone. Different perspectives help us notice things we wouldn't have noticed on our own.
+If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense.
 
-This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
+We can also lose much of the benefit of bringing together people who think differently if we expect everyone to contribute in the same way.
 
-This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
+If the only opportunity to contribute is to think out loud in a meeting, what happens to the idea someone has on the walk home?
 
-> [!LINK] Resources · Stephanie Walter: [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
+Related: [lowering the bar for participation](#lowering-the-bar-for-participation), [building psychological safety](#building-psychological-safety)
 
-A desire for harmony or conformity can also lead to _groupthink_, where maintaining agreement becomes more important than questioning our collective thinking, and leads to dysfunctional decision-making.
+#### Recognizing good ideas is a different skill
 
-> story
-> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
+A team can be exceptionally good at coming up with original ideas and still struggle to recognize which ones are worth pursuing.
 
-> [!LINK] Article · Atlassian: [How to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+There’s something useful about being close enough to the work to imagine what an unfinished idea could become, while having enough distance to see where it might fall apart.
 
-A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
+_Who gets to weigh in on a colleague’s idea before someone decides its fate?_
 
-#### culture fit vs culture contribution
-Hiring for _culture fit_ asks whether someone fits into the culture we already have. Hiring for _culture contribution_ asks what they might bring to it that we're currently missing.
+It’s also worth considering what happens to whoever makes that decision when they get it wrong.
 
-Sharing values can give us a foundation for working together, without requiring us to share perspectives or ways of thinking. A healthy culture should be able to evolve through the people who join it, rather than expecting everyone who joins to adapt to it.
+Approve an idea that fails and we can usually account for the time, money and effort that went into it. Turn down a promising idea and we may never discover what it could have become.
 
-> When we default to “culture fit,” we’re not just choosing teammates—we’re choosing the boundaries of belonging. And too often, those boundaries exclude people who would challenge, stretch, and _transform_ us for the better.
+If you’re expected to explain the first kind of mistake and nobody ever finds out about the second, you have a fairly good reason to be cautious, however much you’d like to see people try something new.
 
+One way to give an unfamiliar idea a fair hearing is to ask a smaller question.
 
-> [!LINK] Article · Dr. Victoria Verlezza: [The problem with culture fit](https://drvictoriaverlezza.substack.com/p/the-problem-with-culture-fit-how)
+_What would we need to learn to decide whether this is worth pursuing?_
 
-#### the cost of the ideas we never pursue
+We can say yes to an experiment while we’re still unsure about the idea.
 
-When we invest in an unsuccessful idea, the cost is usually fairly visible. We know how much time, money and effort went into it.
+#### Creating the conditions
 
-When we reject a promising idea, we may never discover what it could have become.
+When a team struggles to produce original ideas, it's worth understanding where in the process those ideas are getting lost.
 
-This creates an asymmetry in how we evaluate the quality of our decisions. We have considerably more information about the mistakes we made by doing something than the mistakes we made by deciding against it.
+Are we struggling to come up with them? Are people keeping them to themselves? Are we overlooking their potential when they're shared?
 
-Over time, an organization may become increasingly effective at avoiding visible failures while becoming less effective at recognizing opportunities.
+**The conditions that help people generate original ideas and the conditions that help organizations recognize them are two separate design problems.**
 
-_How would we know if we had become too good at saying no?_
-#### creating the conditions
+We might give people considerable freedom to explore, bring together people with different perspectives and create an environment where everyone feels comfortable sharing unfinished ideas.
 
+And still have a decision-making process that consistently favours the familiar.
 
+One way to explore this is to work backwards from a recent decision. What possibilities did people consider along the way? Which ones made it into the discussion? Which were dismissed, by whom, and on what grounds?
 
-Perhaps a more useful question than "How can we get people to be more creative?" is "What might be getting in the way?"
+_How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
 
-Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it's something that can be deliberately designed.
+Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it’s something that can be deliberately designed.
 
+> The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
 
-    
+###### Links & resources
 
+Related: [a learning mindset](#a-learning-mindset), [making it safer to experiment](#how-to-fail)
 
-quote sources:
-Mihaly Csikszentmihalyi - Creativity: Flow and the Psychology of Discovery and Invention
-simon sinek - start with why
-reid hoffman, masters of scale
-
-stanley mcchrystal - team of teams
-adam grant, originals
-brene brown, braving the wilderness
+> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
 ---
 
@@ -253,17 +255,12 @@ A learning mindset reframes _“Did you do it right?”_ to _“What did we lear
 
 Many of the things we ask people to accomplish require knowledge they don't yet have. Sometimes that knowledge doesn't exist anywhere in the organization. Occasionally, it doesn't exist anywhere at all.
 
-We rarely know every step in advance, and even the goal can change as we discover more about the problem we're trying to solve.
-
-> ?We are not easily able to conceive of future inventions. If we were, they would have already been invented. (Nassim Nicholas Taleb, The Black Swan)
+> We are not easily able to conceive of future inventions. If we were, they would have already been invented. (Nassim Nicholas Taleb, The Black Swan)
 
 In these circumstances, our ability to make progress depends in part on how quickly we can recognize mistaken assumptions, discover new possibilities and adapt our approach.
 
 **Learning is part of the work itself.**
-#### creating opportunities for curiosity
-
-> In the absence of data we will always make up stories – it’s how our brains function. (brene brown, dare to lead)
-
+#### The curiosity gap
 Curiosity arises when we notice a gap between what we know and what we want to understand. A good question can make that gap visible.
 
 Interestingly, we need some knowledge of a subject before we can become curious about it. _We can't wonder about something we're entirely unaware of._
@@ -274,17 +271,60 @@ When people's exposure is largely limited to their immediate responsibilities, t
 
 **How we distribute information also influences what people become curious about.**
 
+Which raises an interesting question: *How much of what people become interested in is influenced by what we give them opportunities to encounter?*
+
 &&Related: [designing for information flow](#designing-for-information-flow), [cross team connectors](#cross-team-connectors)
 
-> [!LINK] Paper · Carnegie Mellon University: [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
+> [!LINK] Paper: [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
+
+#### Choosing what to learn
+
+There's considerably more worth learning than any of us will ever have time for.
+
+One way of deciding what to learn is to look at the things we repeatedly find ourselves struggling with.
+
+As a technical artist, for example, I could probably spend the rest of my career deepening my understanding of computer graphics without ever running out of things to learn.
+
+But if the biggest difficulties I encounter in my work have to do with understanding people's needs, getting different disciplines to agree on a problem or helping people adopt a new way of working, I might benefit considerably more from picking up a book on user research or facilitation instead.
+
+**The knowledge that would help us become better at our jobs isn't necessarily found within our own domain.**
+
+Of course, there's also considerable value in following our curiosity without having to justify its immediate usefulness. Some of the most interesting connections between ideas only become apparent once we've encountered both of them.
+
+##### the shelf life of knowledge
+
+Working in technology, it's totally normal for some of our learnings to become obsolete over time.
+
+Of course, something doesn't need to remain useful for the next twenty years to be worth learning. Sometimes knowing how to use a particular tool can save us weeks of work tomorrow.
+
+But it's worth occasionally asking ourselves: **How much of what I'm learning today will make it easier for me to learn whatever comes next?**
+
+##### Choosing what others have to learn
+We also make decisions about what other people have to learn, often without realizing it.
+
+Every time we introduce a new tool, process or way of working, we make a claim on other people's limited time and attention.
+
+A few extra days spent making a tool easier to understand could collectively save other people months of learning how to use it.
+
+These costs accumulate across every tool, process and practice we introduce into an organization.
+
+**How much of our collective capacity for learning are we consuming simply by making it unnecessarily difficult to work here?**
+
+&&Related: [developer user experience](#developer-user-experience), [the hidden cost of complexity](#the-hidden-cost-of-complexity)
 
 #### learning through sharing
+
+> Give away everything you know, and more will come back to you. – If you give away everything, you are left with nothing. This forces you to look, to be aware, to replenish. (paul arden, .)
 
 Sometimes it's only when we try to explain something to someone else that we realise how little we understand it ourselves.
 
 Sharing what we've learned can itself be a great way of learning. *(which i guess is what i'm doing right now by putting this page together)*
 
+
+
 Sometimes this happens before we've shared anything at all. Writing down how we solved a problem can reveal how much of our reasoning we've taken for granted. We may know what worked, yet struggle to explain why it worked or when we'd recommend doing the same thing again.
+
+Two people reading the same book may walk away with entirely different insights. Bringing them together to discuss what they found interesting might reveal things that neither would have discovered independently.
 
 > [!TIP]- A practical example: creating your own book index
 > In *The Gifts of Imperfection*, Brené Brown introduces a lovely practice of creating an alternative index for the books she reads, using categories that are personally meaningful to her.
@@ -306,68 +346,54 @@ Sometimes this happens before we've shared anything at all. Writing down how we 
 >
 > [Brené Brown – The Integration Index](https://brenebrown.com/integration-index/)
 
-Two people attending the same presentation may walk away with entirely different insights. Bringing them together to discuss what they found interesting might reveal things that neither would have discovered independently.
-
 Whether people have time to explore unfamiliar ideas, question existing assumptions, experiment with alternatives and reflect on what they've learned depends considerably on how their work is organized.
 
+> The value of our knowledge multiplies when we share what we know with others.
+
 #### creating the conditions for learning
+> Organizational learning should be an ongoing activity, but best practices imply it has reached an endpoint. (Adam Grant, Think Again)
+
 When we already know how to achieve a particular outcome, it makes sense to organize work around consistency, efficiency and the reduction of errors.
 
 When we're still figuring out how to achieve it, the same practices can get in the way of discovering better approaches.
 
 In _Teaming_, Amy Edmondson explores this distinction between _organizing to execute_ and _organizing to learn_.
 
-| Management approach | Organizing to execute | Organizing to learn |
-|---|---|---|
-| Hiring | Conformers, rule followers. | Problem solvers, experimenters. |
-| Training | Learning before doing. | Learning from doing. |
-| Measuring performance | Did YOU do it right? | Did WE learn? |
-| Structuring work | Separate expertise. | Integrate expertise. |
-| Employee discretion allowed | Choose among options. | Experiment through trial and error. |
-| Empowerment means | Employees can deviate from the script if special circumstances make it necessary. | There is no script. Improvise! |
-| Process goal | Drive out variance. | Use variance to analyze and improve. |
-| Watercooler conversation | About the weather. | About the work. |
-| Business goal | Make money now. | Make money later. |
-| Works when | Path forward is clear. | *Path forward is not clear.* |
+
+
+| Management approach   | Organizing to execute       | Organizing to learn                  |
+| --------------------- | --------------------------- | ------------------------------------ |
+| Hiring                | Conformers, rule followers. | Problem solvers, experimenters.      |
+| Training              | Learning before doing.      | Learning from doing.                 |
+| Measuring performance | Did YOU do it right?        | Did WE learn?                        |
+| Structuring work      | Separate expertise.         | Integrate expertise.                 |
+| Process goal          | Drive out variance.         | Use variance to analyze and improve. |
+| Works when            | Path forward is clear.      | *Path forward is not clear.*         |
+
 
 Most organizations need both approaches, often within the same team or project.
 
-#### different kinds of work
+> The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity. (amy edmondson, teaming)
 
-In _Teaming_, Amy Edmondson describes a spectrum of work based on how much is already known about how to achieve a desired outcome.
-
-|Type of work|Characteristics|Examples|
-|---|---|---|
-|**Routine**|Established procedures produce predictable results.|Working on an assembly line, preparing fast food, processing invoices.|
-|**Complex**|Established practices provide a foundation for responding to unpredictable circumstances and interactions.|Coordinating emergency care, managing a global supply chain, operating a nuclear power plant.|
-|**Innovative**|Much of the knowledge needed to achieve the desired outcome has yet to be discovered.|Developing a new vehicle technology, discovering a new medical treatment, creating a movie.|
-
-These distinctions apply to the nature of the work itself. A single organization, team or individual may engage in all three.
-
-> ?The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity. (amy edmondson, teaming)
+&&Related: [how to fail](#how-to-fail)
 
 #### creating predictability can be highly unpredictable work
-In game development, we continuously learn both about the game we're making and how best to make it.
+> story
+> One of the things I've noticed working in technical art is how much exploratory work can go into making something appear remarkably simple and predictable to everyone else.
 
-Some aspects of development, such as building and deploying the game, benefit from being predictable and repeatable. Often, the goal is to automate as much of the routine work as possible.
+Building and deploying a game, for example, is something we'd ideally like to make predictable, repeatable and automated.
 
 Figuring out how to do so reliably can itself involve considerable experimentation, problem-solving and collaboration across disciplines.
 
-As technology advances, teams grow and the needs of the game change, even well-established practices may need revisiting.
+#### What happens when we learn something?
 
-> One of the things I've noticed working in technical art is how much exploratory work can go into making something appear remarkably simple and predictable to everyone else.
+> They reward employees for important lessons learned, even if a project doesn’t meet its original goals. (Carol Dweck, [What Having a “Growth Mindset” Actually Means](https://hbr.org/2016/01/what-having-a-growth-mindset-actually-means))
 
-Improving the predictability of individual activities also gives us more opportunities to explore the aspects of development that remain uncertain.
+Sometimes we discover that we're solving the wrong problem, that an existing practice has outlived its usefulness, or that something we've invested considerable effort in developing isn't having the intended effect.
 
-#### what happens when we learn something?
+Acting on those discoveries can be difficult. Commitments have been made, other teams have planned around them, and considerable work may already be underway.
 
-An organization can invest considerably in research, experimentation and knowledge sharing. How much it benefits from those investments depends partly on what happens when people discover something that challenges existing plans or assumptions.
-
-Learning sometimes means discovering that a different problem is worth solving, that an existing practice has outlived its usefulness, or that something we've invested considerable effort in developing isn't having the intended effect.
-
-Acting on those discoveries can be difficult. People have made commitments, other teams have planned around them, and considerable work may already be underway.
-
-This makes it particularly important to recognize the value of discovering when something is worth reconsidering, alongside the ability to deliver what we originally planned.
+Do we recognize the value of discovering that something is worth reconsidering as much as we recognize delivering what we originally planned?
 
 **Part of creating the conditions for learning is leaving room for what we learn to influence what we do next.**
 
@@ -395,6 +421,21 @@ Before deciding how to respond to a failure, we need to understand what kind it 
 	- it's informed by what we already know (a hypothesis, not a gamble)
 	- it's as small as possible while still teaching us something
 
+#### The nature of the work matters
+
+What constitutes a failure, how preventable it was and what we can reasonably expect people to have known in advance all depend partly on the nature of the work.
+
+In _Teaming_, Amy Edmondson describes a spectrum of work based on how much is already known about how to achieve a desired outcome.
+
+| Type of work   | Characteristics                                                                                            | Examples                                                                                      |
+| -------------- | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| **Routine**    | Established procedures produce predictable results.                                                        | Working on an assembly line, preparing fast food, processing invoices.                        |
+| **Complex**    | Established practices provide a foundation for responding to unpredictable circumstances and interactions. | Coordinating emergency care, managing a global supply chain, operating a nuclear power plant. |
+| **Innovative** | Much of the knowledge needed to achieve the desired outcome has yet to be discovered.                      | Developing a new vehicle technology, discovering a new medical treatment, creating a movie.   |
+
+A single organization, team or individual may engage in all three kinds of work.
+
+Even in highly innovative work, some failures are entirely preventable. And even in highly routine work, we occasionally encounter situations nobody anticipated.
 
 #### good decisions can have bad outcomes
 
@@ -455,7 +496,7 @@ Some useful questions:
 
 The aim is not just to understand why something went wrong, but to understand how the system normally works, including the ways people adapt to its shortcomings.
 
-**Making learning a regular practice**
+##### Making learning a regular practice
 
 We don't need to wait for something to go seriously wrong to learn from it. Near misses, everyday friction, unexpected successes and things that turned out differently than anticipated can all reveal something useful about the way we work.
 
@@ -476,12 +517,14 @@ We don't need to wait for something to go seriously wrong to learn from it. Near
 > >- Who else could benefit from what we learned? Where can they find the relevant decisions, data and resources?
 >
 
-**Closing the learning loop**
+##### identifying patterns over time
+An individual incident may seem like an isolated event, but looking at several incidents together can help idenfify recurring patterns that aren't obvious when examining them separately.
+
+##### Closing the learning loop
 
 A retrospective that produces a list of action items isn't necessarily a successful retrospective. The value comes from what we learn, what changes as a result, and whether those changes actually help.
 
-#### identifying patterns over time
-An individual incident may seem like an isolated event, but looking at several incidents together can help idenfify recurring patterns that aren't obvious when examining them separately.
+&&Related: [a learning mindset](#a-learning-mindset)
 
 ###### links & resources
 
@@ -509,7 +552,7 @@ Some of our assumptions we can question ourselves. Others are difficult to recog
 **How well we question our own thinking depends partly on how easy we make it for others to question it.**
 
 #### find people who challenge your thinking
-> ?We learn more from people who challenge our thought process than those who affirm our conclusions. (Adam Grant, Think Again)
+> We learn more from people who challenge our thought process than those who affirm our conclusions. (Adam Grant, Think Again)
 
 Some of our assumptions are particularly difficult to question because it never occurs to us that we're making them.
 
@@ -561,6 +604,16 @@ We might hesitate to question a decision because we're unsure of our judgement, 
 The longer nobody does, the more convinced we may become that we're the only ones having doubts. This is a form of [pluralistic ignorance](https://en.wikipedia.org/wiki/Pluralistic_ignorance).
 
 Interestingly, it can take just one person expressing a different opinion to interrupt this dynamic. In [Solomon Asch's experiments](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf), a single dissenting voice considerably reduced conformity, even when the dissenter was also wrong.
+
+When maintaining agreement becomes more important than critically examining our decisions, we risk falling into groupthink.
+
+A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
+
+> story
+> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
+
+> [!LINK] Article · Atlassian: [How to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
 
 Every time someone challenges a decision, the rest of the group gets to observe what happens to people who challenge decisions.
 
@@ -703,9 +756,7 @@ Ray Dalio, Masters of Scale
 
 ### feeling safe and trusted
 
-> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
-
-
+> ?We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results—the results of feeling safe and trusted among the people with whom we work. (simon sinek, leaders eat last)
 
 #### It's hard to do your best work when you're afraid
 
@@ -722,7 +773,6 @@ Even when we have something valuable to contribute, we may hesitate to share it.
 **Much of this lost potential remains invisible.**
 
 We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
-
 
 
 #### what low psychological safety feels like
@@ -858,7 +908,6 @@ We can encourage people to be braver. We can also take a closer look at why cont
 **What could we change about the way we work together that would make speaking up a little less risky?**
 
 → [building psychological safety](#building-psychological-safety)
-
 
 
 ###### links and resources
@@ -1344,8 +1393,6 @@ Trust develops through experience. When it's damaged, explaining our intentions 
 
 People need new experiences that give them reason to update their expectations.
 
-**The goal isn't to convince people to trust us again, but to create conditions in which trusting us makes sense.**
-
 > [!TIP|flame]- what meaningful repair can involve
 >
 >**Addressing ongoing difficulties**
@@ -1430,12 +1477,11 @@ The goal isn't to create a culture where everyone constantly needs to be brave. 
 
 ### clear is kind
 
-> [!TODO]-
-> add something about fear can get in the way of articulating the concern clearly especially when you don't have all the information, and how much the words we choose matter during a conversation to signal that you are safe here) (maybe link empathy misses)
-
 _Good feedback is specific, actionable, contextual, and open to dialogue._
 
-Sometimes all we have is an observation, a concern, or a sense that something isn't working. Fear and uncertainty can make it particularly difficult to articulate what's wrong.
+Giving someone difficult feedback can involve considerable uncertainty. We may be unsure whether we've interpreted a situation correctly, whether our expectations were reasonable, or how to communicate a concern without unnecessarily hurting someone we care about.
+
+Sometimes we're still figuring out what we think ourselves.
 
 We don't need all the details or a ready-made solution before starting a conversation. Clarity can emerge through the conversation itself.
 
@@ -1454,8 +1500,6 @@ This goes both ways, but greater influence over someone's work, reputation or li
 
 Discovering that concerns have been accumulating without our knowledge can undermine that trust, even when withholding feedback was motivated by discomfort or conflict avoidance.
 
-Once that trust is damaged, the absence of negative feedback may no longer be reassuring.
-
 > [!INFO] BS Disclaimers, Invisible Armies, and the Importance of the Words We Choose (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/11pvNbFqM2T5woIbFtFn7h?si=P3z90f1xQ8m272KRr5Kbpg&utm_source=copy-link)
 #### communicating confidence in someone's ability to grow
 
@@ -1473,7 +1517,7 @@ Coyle suggests that it communicates three things:
 
 When receiving difficult feedback, someone may simultaneously be trying to understand what's wrong with their work, what the person giving the feedback thinks of them, and what the implications are for their future.
 
-A conversation intended to help someone improve their work can easily become a conversation in which they're trying to establish whether they still belong. (Related: belonging cues)
+A conversation intended to help someone improve their work can easily become a conversation in which they're trying to establish whether they still belong. 
 
 Helping someone understand where they're falling short is only part of helping them improve. It can be equally important to communicate why we believe they're capable of getting there.
 
@@ -1508,8 +1552,6 @@ Calling something feedback doesn't turn an assumption into evidence, a personal 
 
 Particularly when feedback comes from someone in a position of authority, the distinction matters.
 
-There is also a difference between communicating expectations to help someone succeed and communicating them retrospectively to explain why they haven't succeeded.
-
 When feedback makes a consequential claim about someone’s work or behaviour, some useful questions to explore are:
 - What happened?
 - What led us to that interpretation?
@@ -1520,11 +1562,6 @@ When feedback makes a consequential claim about someone’s work or behaviour, s
 We don't necessarily need to have all the answers before starting a conversation. These questions can help us develop a shared understanding of the issue, examine our assumptions, and identify what might need to change.
 
 The goal is to make the reasoning behind the feedback accessible to the recipient, rather than asking them to act on a conclusion they have no way of examining.
-
-
-
-
-
 
 #### Separating observation from interpretation
 Good feedback separates what happened from the story we tell ourselves about why it happened.
@@ -1548,8 +1585,6 @@ The further feedback moves from observable behaviour toward inferred motives, pe
 Understanding the circumstances behind a behaviour helps us determine what actually needs to change, and whether feedback, support, or a change to the environment would be most useful.
 
 See also: [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
-
-
 
 
 #### giving people a chance to succeed
@@ -1579,72 +1614,20 @@ Once we've formed an impression of someone, we may find it easier to notice evid
 
 If we're asking someone to change their behaviour, it's worth considering how we'll recognise that change when it happens.
 
+#### what about anonymous feedback?
+Anonymous feedback can bring important concerns to our attention that we might otherwise never hear about.
 
+It also comes with structural limitations. It's difficult to clarify misunderstandings, resolve conflicts or make amends when we don't know who to have that conversation with.
 
-quote sources:
-brene brown, dare to lead
+When feedback is left to someone else to deliver, we can't assume it reached the recipient or that it conveyed what we intended.
 
----
+**How do we distinguish between a concern worth investigating and a conclusion we're confident enough to act on?**
 
-<!-- learnings/feedback without ownership.md -->
+The risks associated with giving and receiving feedback also aren't necessarily distributed equally. Protecting the identity of the person giving feedback doesn't remove our responsibility for how we use that information.
 
-### feedback without ownership
-
-#### the limitations of anonymous feedback
-Anonymous feedback comes with structural limitations: you can't have a direct conversation with the person whose experience the feedback describes. It's also hard to resolve conflict if you don't know who to talk with.
-
-Anonymous information can be useful as a signal, but shouldn't automatically become conclusions.
-
-When feedback is left to someone else to deliver, you can’t assume it reached the recipient or that it conveyed what you intended.
-#### the invisible army: speaking on behalf of others
-> "We don't want to change course," or "We don't like the direction you're taking the project." Voicing and owning our concern is brave. Pretending that we represent a lot of folks when we don't is cheap-seat behavior. (brene brown, dare to lead)
-
-*Feedback needs to support a conversation.* The person responsible for the assessment must be available to explain and discuss it.
-
-#### how anonymity can make repair harder
-Accountability means: *owning your mistakes, apologizing, and making amends*. 
-Anonymity can limit direct repair: you may be unable to ask the person what the experience cost them, apologize privately, or check with them whether things have improved. 
-
-#### the direction of feedback matters
-*The case for anonymity depends partly on who needs protection from whom.*
-
-Anonymous upwards feedback can be useful as a signal that would otherwise never arrive at all. Someone reporting concerns about a person who controls their review, opportunities, or employment has a clear reason to fear consequences. 
-
-When the person giving feedback holds more power than the recipient, the balance of risks is different. Anonymity may offer less necessary protection while making it harder for the recipient to understand and discuss the assessment.
-
-
-
-
-
-#### passing on feedback is not a neutral act
-Just passing anonymous feedback on may feel neutral, but choosing to repeat a judgment gives it an audience and, depending on your role, authority.
-
-There's a difference between communicating that a concern has been raised and endorsing someone else's interpretation as an accurate assessment. Before passing feedback on, ask what the recipient can reasonably do with it. Is there enough context to understand it, question it, and learn from it?
-
-Protecting the identity of the person giving feedback doesn't remove our responsibility for how we use that information.
-
-#### how responsibility disappears as feedback travels
-When several people share a concern, each [tends to assume someone else will raise it](https://en.wikipedia.org/wiki/Diffusion_of_responsibility), or already has. Anonymity makes this more likely: feedback without a name has no owner, so nobody explains it, follows up, or checks whether anything changed.  
-Responsibility also thins out as feedback travels. One person writes it, another collects it, a third passes it on. Each step feels neutral, but at the end nobody owns the judgment, and the feedback received is the result of a telephone game.
-
-#### anonymity as a symptom
-
-Maybe the real question is: what makes anonymity the preferred option in the first place?
-
-Rather than removing the option of anonymity, the more interesting challenge is to understand and address what makes it necessary.
-
-###### links and resources
 
 > [!LINK] Article · Tom Geraghty: [Anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
-
-
-
-> [!BOOK] Peter Block & Peter Koestenbaum - Confronting Our Freedom
-> A good take on 360 reviews, anonymous surveys, and accountability
-
-quote sources:
-brene brown, dare to lead
-mike monteiro, ruined by design
+> A stronger argument against anonymous feedback, exploring how anonymity can obscure bias and discourage everyday conversations.
 
 ---
 
@@ -1713,7 +1696,7 @@ _Would the way I handled this conversation make it easier or harder for this per
 
 ##### further reading
 
-These checklists draw on ideas explored throughout this collection, particularly [clear is kind](#clear-is-kind), [feedback without ownership](#feedback-without-ownership) and [building psychological safety](#building-psychological-safety).
+These checklists draw on ideas explored throughout this collection, particularly [clear is kind](#clear-is-kind), and [building psychological safety](#building-psychological-safety).
 
 > [!LINK] Article · Psychological Safety: [Giving feedback with psychological safety](https://psychsafety.com/giving-feedback-with-psychological-safety/)
 
@@ -1734,7 +1717,7 @@ These checklists draw on ideas explored throughout this collection, particularly
 
 ### developer user experience
 
-> ?The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
+> Your company should be your best product, since it’s the product that produces all the others. (Jason Fried, Signal v. Noise)
 
 Most of us understand the value of UX in the products we build. An often overlooked opportunity is to apply that same knowledge to the systems through which we build them: our tools, processes, and ways of working.
 #### the accumulating cost of friction
@@ -3587,7 +3570,7 @@ Sometimes the most useful thing we can leave behind for someone else is a few se
 
 Asked by whom? Does that include the change I'm about to make? Who could I talk to if I think we've overlooked something?
 
-Much like the [invisible army in feedback](#feedback-without-ownership), an unnamed group of people can be surprisingly difficult to have a conversation with.
+Much like the invisible army in feedback, an unnamed group of people can be surprisingly difficult to have a conversation with.
 
 The person passing on a decision may have had very little say in it. It helps if they can point us to whoever made it. If a group made the decision together, they can explain their reasoning and let us know who can answer questions on their behalf.
 
@@ -3746,9 +3729,6 @@ Someone who has spent years in a hierarchical organization may instinctively see
 Rather than expecting people to simply behave differently, we may need to give them opportunities to experience, understand, and practise different ways of working.
 
 #### the cost of understanding
-
-> It is difficult to get a man to understand something, when his salary depends upon his not understanding it. (upton sinclair, .)
-
 Sometimes understanding something comes at a cost.
 
 Acknowledging a problem may threaten not only our professional interests, but also relationships, our sense of belonging, or our understanding of an institution we depend on.
@@ -3901,9 +3881,7 @@ A sense of purpose comes less from hearing the mission statement than from being
 
 When we don't explain why, people will often fill in the blanks themselves. How generously they interpret our intentions will depend, in part, on how much trust we've earned.
 
-Perhaps the worst thing we can do is offer an explanation that sounds insincere. Now people are left wondering both why the decision was made and why we felt the need to give them a different reason.
-
-> When we suspect the leaders of a company are saying things to make themselves or the company look better than they are or to avoid humiliation or accountability, our trust in them falters. (Simon Sinek, Leaders Eat Last)
+An explanation that appears inconsistent with what people can observe may leave them with two questions. Why was the decision made, and how much confidence can we place in the explanation?
 
 #### recognition is more than praise
 

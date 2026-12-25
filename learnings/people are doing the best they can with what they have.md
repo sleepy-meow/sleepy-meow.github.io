@@ -33,9 +33,6 @@ Someone who has spent years in a hierarchical organization may instinctively see
 Rather than expecting people to simply behave differently, we may need to give them opportunities to experience, understand, and practise different ways of working.
 
 # the cost of understanding
-
-> It is difficult to get a man to understand something, when his salary depends upon his not understanding it. (upton sinclair, .)
-
 Sometimes understanding something comes at a cost.
 
 Acknowledging a problem may threaten not only our professional interests, but also relationships, our sense of belonging, or our understanding of an institution we depend on.

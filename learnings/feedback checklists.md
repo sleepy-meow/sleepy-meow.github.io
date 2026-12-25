@@ -59,7 +59,7 @@ _Would the way I handled this conversation make it easier or harder for this per
 
 ## further reading
 
-These checklists draw on ideas explored throughout this collection, particularly [[clear is kind]], [[feedback without ownership]] and [[building psychological safety]].
+These checklists draw on ideas explored throughout this collection, particularly [[clear is kind]], and [[building psychological safety]].
 
 > [!LINK] Article · Psychological Safety: [Giving feedback with psychological safety](https://psychsafety.com/giving-feedback-with-psychological-safety/)
 

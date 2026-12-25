@@ -74,7 +74,7 @@ Automated tests, isolated development environments, gradual rollouts and the abi
 
 _How much more willing would we be to try something new if we knew how easy it would be to recover if it didn't work?_
 
-Related: [[feeling safe and trusted]], [[belonging vs fitting in]]
+Related: [[feeling safe and trusted]]
 
 # learning from failures
 

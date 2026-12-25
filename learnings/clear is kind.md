@@ -1,9 +1,8 @@
-> [!TODO]-
-> add something about fear can get in the way of articulating the concern clearly especially when you don't have all the information, and how much the words we choose matter during a conversation to signal that you are safe here) (maybe link empathy misses)
-
 _Good feedback is specific, actionable, contextual, and open to dialogue._
 
-Sometimes all we have is an observation, a concern, or a sense that something isn't working. Fear and uncertainty can make it particularly difficult to articulate what's wrong.
+Giving someone difficult feedback can involve considerable uncertainty. We may be unsure whether we've interpreted a situation correctly, whether our expectations were reasonable, or how to communicate a concern without unnecessarily hurting someone we care about.
+
+Sometimes we're still figuring out what we think ourselves.
 
 We don't need all the details or a ready-made solution before starting a conversation. Clarity can emerge through the conversation itself.
 
@@ -22,8 +21,6 @@ This goes both ways, but greater influence over someone's work, reputation or li
 
 Discovering that concerns have been accumulating without our knowledge can undermine that trust, even when withholding feedback was motivated by discomfort or conflict avoidance.
 
-Once that trust is damaged, the absence of negative feedback may no longer be reassuring.
-
 > [!INFO] BS Disclaimers, Invisible Armies, and the Importance of the Words We Choose (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/11pvNbFqM2T5woIbFtFn7h?si=P3z90f1xQ8m272KRr5Kbpg&utm_source=copy-link)
 # communicating confidence in someone's ability to grow
 
@@ -41,7 +38,7 @@ Coyle suggests that it communicates three things:
 
 When receiving difficult feedback, someone may simultaneously be trying to understand what's wrong with their work, what the person giving the feedback thinks of them, and what the implications are for their future.
 
-A conversation intended to help someone improve their work can easily become a conversation in which they're trying to establish whether they still belong. (Related: [[belonging vs fitting in#how do we know we belong?|belonging cues]])
+A conversation intended to help someone improve their work can easily become a conversation in which they're trying to establish whether they still belong. 
 
 Helping someone understand where they're falling short is only part of helping them improve. It can be equally important to communicate why we believe they're capable of getting there.
 
@@ -76,8 +73,6 @@ Calling something feedback doesn't turn an assumption into evidence, a personal 
 
 Particularly when feedback comes from someone in a position of authority, the distinction matters.
 
-There is also a difference between communicating expectations to help someone succeed and communicating them retrospectively to explain why they haven't succeeded.
-
 When feedback makes a consequential claim about someone’s work or behaviour, some useful questions to explore are:
 - What happened?
 - What led us to that interpretation?
@@ -88,47 +83,6 @@ When feedback makes a consequential claim about someone’s work or behaviour, s
 We don't necessarily need to have all the answers before starting a conversation. These questions can help us develop a shared understanding of the issue, examine our assumptions, and identify what might need to change.
 
 The goal is to make the reasoning behind the feedback accessible to the recipient, rather than asking them to act on a conclusion they have no way of examining.
-
-
-%%
-# not everything we call feedback is feedback
-The word *feedback* is often used for almost any reaction to someone’s work or behaviour. Developmental feedback means information offered to help someone understand their work or behaviour, its effects, and what they might continue or change.
-
-Several other kinds of messages may appear in a feedback conversation, but they are not the same:
-
-**An observation** describes what you noticed:
-*“You spoke three times during the meeting.”*
-
-**An interpretation** assigns meaning or motive:
-*“You wanted to dominate the discussion.”*
-
-**An impact** describes what happened as a result: 
-*“We didn’t hear from two people who had relevant information.”*
-
-**A preference** expresses what you personally favour:
-*“I prefer shorter updates.”*
-
-**An expectation** describes a standard someone is being asked to meet:
-*“Project updates should identify the current blocker.”*
-
-**A request or instruction** asks for an action:
-*“Send the revised draft by Friday.”*
-
-**Venting** expresses frustration:
-*“I’m so tired of having this conversation.”*
-
-**A personal judgment** labels someone:
-*“You’re difficult.”*
-
-Any of these might have a valid place in a conversation, but calling something feedback does not turn an assumption into evidence, a preference into a requirement, or an insult into guidance.
-
-Feedback aimed at improvement needs to give the recipient something they can understand and work with, while leaving room for their context and response. **Usable feedback does not have to prescribe the solution.** It gives the recipient enough information to understand the concern, examine the interpretation, and take a meaningful next step.
-
-Other conversations have legitimate purposes of their own. Someone raising a concern, describing harm, or setting a boundary does not have to turn their experience into a development opportunity for the person they are addressing.
-
-%%
-
-
 
 # Separating observation from interpretation
 Good feedback separates what happened from the story we tell ourselves about why it happened.
@@ -153,15 +107,6 @@ Understanding the circumstances behind a behaviour helps us determine what actua
 
 See also: [[people are doing the best they can with what they have]]
 
-
-%%
-Someone missing meetings might be disengaged. They might also be overloaded, unclear about which priority takes precedence, dealing with conflicting responsibilities, or operating under constraints you do not know about. The behaviour may still need to change, but understanding why it happened helps identify what change or support is actually needed.
-
-Difficulty can reflect a gap in skill or commitment. It can also reflect unclear expectations, competing priorities, missing information, inadequate support, or adversity outside the observer’s view. Good feedback therefore anchors itself in what can be observed, explains the impact, and stays curious about the explanation.
-
-> [!LINK] Article · Psychological Safety: [Local rationality](https://psychsafety.com/local-rationality/)
-
-%%
 
 # giving people a chance to succeed
 
@@ -190,27 +135,21 @@ Once we've formed an impression of someone, we may find it easier to notice evid
 
 If we're asking someone to change their behaviour, it's worth considering how we'll recognise that change when it happens.
 
+# what about anonymous feedback?
+Anonymous feedback can bring important concerns to our attention that we might otherwise never hear about.
+
+It also comes with structural limitations. It's difficult to clarify misunderstandings, resolve conflicts or make amends when we don't know who to have that conversation with.
+
+When feedback is left to someone else to deliver, we can't assume it reached the recipient or that it conveyed what we intended.
+
+**How do we distinguish between a concern worth investigating and a conclusion we're confident enough to act on?**
+
+The risks associated with giving and receiving feedback also aren't necessarily distributed equally. Protecting the identity of the person giving feedback doesn't remove our responsibility for how we use that information.
+
+
+> [!LINK] Article · Tom Geraghty: [Anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
+> A stronger argument against anonymous feedback, exploring how anonymity can obscure bias and discourage everyday conversations.
 
 %%
-> Getting fired should never come as a surprise. (Mike Monteiro, Design Is a Job)
-
-
-# what is still open to change?
-
-Imagine being told that unless something changes in the next two weeks, you might lose your job.
-
-You take the feedback seriously, ask for help and put considerable effort into making the changes you've agreed on.
-
-What you don't know is that the people involved have already decided they'd prefer to part ways.
-
-When we ask someone to improve, we're giving them reason to believe that what they do next can influence the outcome.
-
-**What would we need to see to change our minds?**
-
-Can we describe that to the person involved? Is it achievable in the time available? Is the person who'll make the decision still willing to reconsider?
-
-If the decision has already been made, we owe it to them to say so. They might have quite different plans for those two weeks if they knew.
-%%
-# footer
-quote sources:
-brene brown, dare to lead
+# the invisible army: speaking on behalf of others
+> "We don't want to change course," or "We don't like the direction you're taking the project." Voicing and owning our concern is brave. Pretending that we represent a lot of folks when we don't is cheap-seat behavior. (brene brown, dare to lead)

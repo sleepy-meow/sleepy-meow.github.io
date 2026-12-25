@@ -2969,7 +2969,7 @@ function formatComparisons(root) {
     }
     if (headers?.length !== 3 || table.tBodies.length !== 1) continue;
     const topic = headers[0].textContent.trim();
-    if (topic === 'Responsibility' && headers[1].textContent.trim() === 'Technical artist’s view') {
+    if (topic === 'Responsibility' && Array.from(headers).slice(1).every(h => h.textContent.trim().endsWith('view'))) {
       formatResponsibility(table);
       continue;
     }

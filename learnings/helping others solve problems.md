@@ -16,15 +16,17 @@ We might be comfortable in all three roles. It's worth checking which one the ot
 
 # who's doing the thinking?
 
-Try answering these questions separately, then compare notes. Which responsibilities do we each expect to take on, and which do we expect to share?
+Try writing down separately who you think is responsible for each part of the work, then compare notes. Here's how two people's answers might look side by side.
 
-- Who defines the problem?
-- Who chooses how to investigate it?
-- Who does the investigating?
-- Who makes sense of what we find?
-- Who decides what to change?
-- Who makes the changes?
-- Who checks whether they helped?
+| Responsibility | Alex’s view | Sam’s view |
+| --- | --- | --- |
+| Defining the problem | Shared | Shared |
+| Choosing how to investigate it | Alex | Alex |
+| Investigating the problem | Alex | Alex |
+| Interpreting the findings | Shared | Alex |
+| Deciding what to change | Sam | Shared |
+| Making the changes | Sam | Alex |
+| Checking whether the changes helped | Unclear | Unclear |
 
 **Is there anything we're both expecting the other person to do?**
 

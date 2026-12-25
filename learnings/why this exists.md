@@ -1,9 +1,8 @@
+We can put considerable thought into defining our shared values without giving quite as much thought to how we help each other put them into practice.
+
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people actually know how and feel safe doing so.
 
 The behaviours behind these statements are concrete, teachable skills.
-
-Or, as Brené Brown puts it a lot more bluntly…
-> When you have a value printed on posters hanging in the halls but you don’t dig into the behaviors that support it and teach people those behaviors, you’re in BS territory. (Brené Brown, Dare to Lead)
 
 Yet it's not always obvious where to learn these skills. The idea behind this collection is to make useful knowledge and practical tools easier to find, and to lower the effort it takes to pick them up.
 
@@ -13,7 +12,7 @@ Much of what's useful here isn't exclusive to any particular job title, or even 
 > story
 > Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.
 >
-> But that's the thing about ADHD hyperfocus, at least in my experience. Given the right conditions, one day you're minding your own business and your brain just decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've read more books and research papers about how people work together than you care to admit.
+> The thing about ADHD hyperfocus, at least in my experience. Given the right conditions, one day you're minding your own business and your brain just decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've read more books and research papers about how people work together than you care to admit.
 > 
 > The trouble is finding people to nerd out about it with (compared to, say, trains) and figuring out what the hell to do with all that information in your head.
 > 

@@ -143,7 +143,7 @@
           "tags": [],
           "headings": [
             {
-              "title": "why it matters"
+              "title": "It's hard to do your best work when you're afraid"
             },
             {
               "title": "what low psychological safety feels like"
@@ -158,6 +158,9 @@
               "title": "Why it's bad for business"
             },
             {
+              "title": "How fear filters information"
+            },
+            {
               "title": "the illusion of alignment",
               "sub": [
                 "when things get better, they might initially look worse"
@@ -167,11 +170,14 @@
               "title": "Laziness vs. anxiety"
             },
             {
-              "title": "the things we can control"
+              "title": "the stakes for speaking up are not equal"
             },
             {
-              "title": "the stakes for speaking up are not equal"
+              "title": "Making it easier to speak up"
             }
+          ],
+          "links": [
+            "learnings/building psychological safety.md"
           ],
           "done": true
         },
@@ -274,7 +280,10 @@
               "title": "having a reason to be brave"
             },
             {
-              "title": "how courage spreads",
+              "title": "how courage spreads"
+            },
+            {
+              "title": "being the first follower",
               "sub": [
                 "being the second voice",
                 "how we respond to courage"
@@ -477,50 +486,6 @@
           "done": true
         },
         {
-          "name": "helping others solve problems",
-          "path": "learnings/helping others solve problems.md",
-          "tags": [],
-          "headings": [
-            {
-              "title": "what kind of help are we asking for?"
-            },
-            {
-              "title": "who's doing the thinking?"
-            },
-            {
-              "title": "who are we actually working for?"
-            },
-            {
-              "title": "what do we need from each other?"
-            },
-            {
-              "title": "when expectations contradict each other"
-            },
-            {
-              "title": "the problem behind the problem"
-            },
-            {
-              "title": "paying attention to how we're working together"
-            },
-            {
-              "title": "when the person asking for help is our boss"
-            },
-            {
-              "title": "why good recommendations go nowhere"
-            },
-            {
-              "title": "what happens the next time?"
-            }
-          ],
-          "links": [
-            "learnings/start with the users.md",
-            "learnings/understanding the problem.md",
-            "learnings/building psychological safety.md"
-          ],
-          "draft": true,
-          "done": true
-        },
-        {
           "name": "understanding the problem",
           "path": "learnings/understanding the problem.md",
           "tags": [],
@@ -612,6 +577,9 @@
               "title": "shared consciousness: autonomy requires context"
             },
             {
+              "title": "when different ways of organizing meet"
+            },
+            {
               "title": "barriers to information flow"
             },
             {
@@ -644,9 +612,10 @@
             "learnings/a learning mindset.md",
             "learnings/distributed decision-making.md",
             "learnings/logging decisions.md",
-            "learnings/helping others grow.md",
-            "learnings/feeling safe and trusted.md",
             "learnings/cross team connectors.md",
+            "learnings/feeling safe and trusted.md",
+            "learnings/the hidden cost of complexity.md",
+            "learnings/helping others grow.md",
             "learnings/rigid teams vs teaming.md",
             "learnings/developer user experience.md"
           ],
@@ -762,19 +731,16 @@
               "title": "the leadership we don't notice"
             },
             {
-              "title": "the advantages of having no authority"
+              "title": "the benefits of having no authority"
             },
             {
               "title": "making room for leadership"
             },
             {
-              "title": "who's taking care of it?"
+              "title": "who does the work when everyone is responsible?"
             },
             {
-              "title": "acknowledging the limits of our role"
-            },
-            {
-              "title": "i was only asked to implement it"
+              "title": "Providing cover from above"
             },
             {
               "title": "designing our working environment"
@@ -785,9 +751,7 @@
           ],
           "links": [
             "learnings/helping others grow.md",
-            "learnings/designing for information flow.md",
-            "learnings/distributed decision-making.md",
-            "learnings/feeling safe and trusted.md"
+            "learnings/distributed decision-making.md"
           ],
           "done": true
         },
@@ -809,7 +773,7 @@
               ]
             },
             {
-              "title": "making room to practise"
+              "title": "Making room to practise"
             },
             {
               "title": "when someone knows more than we do"
@@ -818,15 +782,55 @@
               "title": "making yourself redundant"
             },
             {
-              "title": "what does a leader leave behind?"
+              "title": "What does a leader leave behind?"
             }
           ],
           "links": [
-            "learnings/emergent facilitation.md",
             "learnings/logging decisions.md",
-            "learnings/distributed decision-making.md",
-            "learnings/challenging our thinking.md",
-            "learnings/clear is kind.md"
+            "learnings/emergent facilitation.md",
+            "learnings/challenging our thinking.md"
+          ],
+          "done": true
+        },
+        {
+          "name": "helping others solve problems",
+          "path": "learnings/helping others solve problems.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "what kind of help are we asking for?"
+            },
+            {
+              "title": "who's doing the thinking?"
+            },
+            {
+              "title": "who are we actually working for?"
+            },
+            {
+              "title": "what do we need from each other?"
+            },
+            {
+              "title": "when expectations contradict each other"
+            },
+            {
+              "title": "the problem behind the problem"
+            },
+            {
+              "title": "paying attention to how we're working together"
+            },
+            {
+              "title": "when the person asking for help is our boss"
+            },
+            {
+              "title": "why good recommendations go nowhere"
+            },
+            {
+              "title": "what happens the next time?"
+            }
+          ],
+          "links": [
+            "learnings/understanding the problem.md",
+            "learnings/building psychological safety.md"
           ],
           "done": true
         },
@@ -836,7 +840,16 @@
           "tags": [],
           "headings": [
             {
-              "title": "how to do it"
+              "title": "How much authority are we delegating?"
+            },
+            {
+              "title": "what exactly are we delegating?"
+            },
+            {
+              "title": "the advice process",
+              "sub": [
+                "how it works"
+              ]
             },
             {
               "title": "what if they don't take our advice?"
@@ -849,6 +862,7 @@
             }
           ],
           "links": [
+            "learnings/helping others solve problems.md",
             "learnings/logging decisions.md"
           ],
           "done": true

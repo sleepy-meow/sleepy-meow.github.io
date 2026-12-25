@@ -10,8 +10,6 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 > *If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
 
-> I read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) and figured I'd try and make some useful bits easier to find. — Laura
-
 ### favorites
 
 - [how to come up with big ideas](#how-to-come-up-with-big-ideas) - What if the ingredients for a great idea are spread across several people?
@@ -57,6 +55,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - [distributed decision-making](#distributed-decision-making) - Who has the knowledge and context to make this decision?
 - [helping others grow](#helping-others-grow) - What does growth look like when a promotion isn’t the next step?
 - [logging decisions](#logging-decisions) - Will we remember why this choice made sense six months from now?
+- [helping others solve problems](#helping-others-solve-problems) - When is a good question more useful than an answer?
 
 **Understanding behaviour**
 
@@ -102,6 +101,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - **leadership & decision-making**
   - [leadership without authority](#leadership-without-authority)
   - [helping others grow](#helping-others-grow)
+  - [helping others solve problems](#helping-others-solve-problems)
   - [distributed decision-making](#distributed-decision-making)
   - [logging decisions](#logging-decisions)
 - **understanding behavior**
@@ -117,41 +117,31 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 ## why this exists
 
-> ?There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
+We can put considerable thought into defining our shared values without giving quite as much thought to how we help each other put them into practice.
 
-_"We give each other honest feedback"_ and _"we disagree openly and stay a team"_ only work if people actually know how.
+_“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people actually know how and feel safe doing so.
 
 The behaviours behind these statements are concrete, teachable skills.
 
+Yet it's not always obvious where to learn these skills. The idea behind this collection is to make useful knowledge and practical tools easier to find, and to lower the effort it takes to pick them up.
 
-How do we give feedback that actually helps someone improve? How do we work through disagreements, make decisions together, or create an environment where people feel comfortable challenging our thinking?
+> There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
 
-And how do we design our ways of working so that people can do their best work together?
-
-It's not always obvious where to look for help with these questions. The idea behind this collection is to make useful knowledge and practical tools easier to discover, and to lower the effort it takes to pick them up.
-
+Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of it is hidden behind book covers that don't always do their contents justice.
 > story
-> A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
+> Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.
+>
+> The thing about ADHD hyperfocus, at least in my experience. Given the right conditions, one day you're minding your own business and your brain just decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've read more books and research papers about how people work together than you care to admit.
 > 
-> Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
-
-Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of useful knowledge is just hidden behind boring book covers that don't quite do their contents justice. 
-> story
-> several friends have actually asked me “Why the hell are you reading this book about organizational design?” only to regret asking about thirty seconds into my enthusiastic explanation.
+> The trouble is finding people to nerd out about it with (compared to, say, trains) and figuring out what the hell to do with all that information in your head.
 > 
-> To be fair, I don't really know why either. For some reason, culture just seemed like a fascinating topic in itself, so I kept learning without thinking too much about where it might lead.
+> You can unlearn habits, but it's harder to unread books.
+> 
+> So I built a website.
 
-Of course, not everything can be learned from books alone. Reading about a difficult conversation is different from having one, but having some tools and language can give a better starting point for learning through experience.
+Of course, reading about a difficult conversation is very different from having one. But having some tools and language to draw on can give us a starting point for learning through experience. And there can be a big difference between having a starting point and having none at all.
 
-
-
-
-
-
-
-
-quote sources:
-simon sinek, leaders eat last
+I don't think there's a universally right answer to any of this. But the better we understand **how different approaches work, why they work and under what conditions**, the better equipped we are to adapt them to our own circumstances.
 
 ---
 
@@ -713,37 +703,43 @@ Ray Dalio, Masters of Scale
 
 ### feeling safe and trusted
 
-> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. 
+> ?We can't demand people to trust us, or instruct them to come up with big ideas. and certainly can't demand people to cooperate. these are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 
 
-#### why it matters
-It's hard for anyone to do their best work when they're afraid.
 
-> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult.
+#### It's hard to do your best work when you're afraid
 
-In other words, low psychological safety *(i.e. the fear of being thrown under the bus for speaking your mind)* can get in the way of nearly every aspect of getting work done.
+Fear limits both what people are capable of contributing and what they're willing to contribute.
+
+> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. (Amy Edmondson, The Fearless Organization)
+
+In other words, low psychological safety _(i.e. the fear of being thrown under the bus for speaking your mind)_ can get in the way of nearly every aspect of getting work done.
 
 <img src="pasted%20images/brain-capacity-charcoal.png" alt="brain-capacity-charcoal.png" width="426">
 
-Fear limits both what people are capable of contributing and what they're willing to contribute, and much of that lost potential remains invisible.
-> No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.
+Even when we have something valuable to contribute, we may hesitate to share it. Or as Brené Brown puts it, _“No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.”_
+
+**Much of this lost potential remains invisible.**
+
+We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
+
 
 
 #### what low psychological safety feels like
 
-> The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common.
+> The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common. (amy edmondson, the fearless organization)
 
 From the outside, it's easy to mistake silence for agreement, a lack of ideas, or a lack of interest. When actually someone may spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the risk.
 
 In a psychologically safe environment, much less energy goes into making these calculations. Questions, disagreements, half-formed ideas, and admissions of mistakes become ordinary parts of working together.
 
-> This kind of fear cannot be directly seen. Silence - when voice was possible - rarely announces itself!
+We rarely notice the moment someone decides it's safer to keep something to themselves.
 
 
 #### what causes the fear
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
-> Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety.
+> Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety. (amy edmondson, the fearless organization)
 
 The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become. This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
 
@@ -759,7 +755,7 @@ You believe it’s safe to raise a concern but get punished when you do. This is
 
 It's difficult to feel safe when we can't predict how honesty will be received.
 
-> Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs.
+> Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, psychsafety.org)
 
 > [!LINK] Article · Psychological Safety: [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
 
@@ -768,7 +764,22 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 
 #### Why it's bad for business
-> ?Your greatest fear as a CEO is that people aren't telling you the truth.
+> When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside. (simon sinek, leaders eat last)
+
+<img src="pasted%20images/Pasted%20image%2020260908202757.png" alt="Pasted image 20260908202757.png" width="356">
+
+Every organization faces two sets of dangers:
+
+- **Outside:** competitors, changes in the market, a technology that makes your product obsolete.
+- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead.
+
+While we have limited control over many external threats, we have considerable influence over the ones we create ourselves.
+
+**The time and energy people spend protecting themselves from each other is time and energy unavailable for solving problems together.**
+
+#### How fear filters information
+
+> Your greatest fear as a CEO is that people aren't telling you the truth.
 > — Mark Costa
 
 The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
@@ -817,21 +828,10 @@ If we mistake anxiety for complacency, we may respond by increasing pressure, in
 
 Before asking how we can get better performance out of someone, it's worth asking what is getting in the way.
 
-#### the things we can control
-
-> ?When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside.
-
-<img src="pasted%20images/Pasted%20image%2020260908202757.png" alt="Pasted image 20260908202757.png" width="356">
-
-Every organization faces two sets of dangers:
-- **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
-- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but *variable, and well within our control.*
-
-Fear doesn't vanish when there's nothing to fear inside, it just gets turned somewhere useful.
 
 #### the stakes for speaking up are not equal
 
->  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing.
+>  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
 
 But sharing the same needs doesn't mean sharing the same risks.
 
@@ -841,12 +841,23 @@ Even within the same team, differences in power, status, employment security and
 
 Although there's nothing inherently wrong with encouraging people to be braver, the goal should be to make speaking up require less courage in the first place.
 
-> We can't ask the people we're protecting to be braver than we're willing to be.
+> We can't ask the people we're protecting to be braver than we're willing to be. (mike monteiro, ruined by design)
 
 > [!LINK] Article · Psychological Safety: [Psychological bravery](https://psychsafety.com/psychological-bravery/)
 
 <img src="pasted%20images/courage-charcoal.png" alt="courage-charcoal.png" width="498">
 
+#### Making it easier to speak up
+
+We rarely get to find out what someone would have contributed under different circumstances.
+
+The idea that might have changed the direction of a project. The question that might have exposed a faulty assumption. The concern that might have prevented months of unnecessary work.
+
+We can encourage people to be braver. We can also take a closer look at why contributing requires so much courage in the first place.
+
+**What could we change about the way we work together that would make speaking up a little less risky?**
+
+→ [building psychological safety](#building-psychological-safety)
 
 
 
@@ -862,15 +873,6 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 > [!BOOK] Amy Edmondson - The Fearless Organization
 > One of those books that makes you wish everyone had read it. based on how often it comes up in other books, i'm probably not alone
-
-
-
-quote sources:
-simon sinek, leaders eat last
-brene brown, the call to courage
-amy edmondson, the fearless organization
-psychsafety.org
-mike monteiro, ruined by design
 
 ---
 
@@ -3093,7 +3095,7 @@ _What happens when they go on holiday?_
 
 **The people who make an organization more effective can also make it harder to see where it's struggling.**
 
-#### acknowledging the limits of our role
+#### Providing cover from above
 
 Everyone can contribute to creating a better working environment, but people have considerably different abilities to change the conditions they're working under.
 
@@ -3103,15 +3105,25 @@ An organization can [distribute decision-making authority](#distributed-decision
 
 **Having limited authority over a decision doesn't necessarily mean we have limited insight into its consequences.**
 
+Someone may be particularly well positioned to recognize a problem, bring the right people together and help them find a solution, while having very little influence over the priorities preventing them from addressing it.
+
+This is where having someone in a position of authority willing to support their initiative can make a considerable difference.
+
+> The responsibility of a leader is to provide cover from above for their people who are working below. (Simon Sinek, Leaders Eat Last)
+
+Sometimes that involves making time available for the work. Sometimes it involves challenging a decision further up in the organization. Sometimes it simply means making it clear that someone has our support when their initiative encounters resistance.
+
+**One of the things we can do with formal authority is make it easier for people to exercise leadership without it.**
+
 #### designing our working environment
 
 Jared Spool makes an interesting observation about who participates in the design of a product.
 
-> Anyone who influences what the design becomes is the designer. This includes developers, PMs, even corporate legal. All are the designers. (Jared Spool)
+> Anyone who influences what the design becomes is the designer. This includes developers, PMs, even corporate legal. All are the designers. (Jared Spool, .)
 
 Commenting on Spool's observation, Mike Monteiro writes:
 
-> Everyone who influences the final thing, be it a product or a service, is designing. (Mike Monteiro, [This Design Generation Has Failed](https://www.brandknewmag.com/this-design-generation-has-failed/))
+> Everyone who influences the final thing, be it a product or a service, is designing. (mike monteiro, design is a job)
 
 One of the things that has a considerable influence on what the final product becomes is the environment in which it's created.
 
@@ -3129,8 +3141,6 @@ Interestingly, Amy Edmondson describes much the same activity when she talks abo
 
 We often associate leadership with bringing about change.
 
-
-
 There's also considerable leadership involved in preserving something worth keeping.
 
 Think about some of the things you've particularly appreciated about places you've worked.
@@ -3139,7 +3149,17 @@ Perhaps people were generous with their time, shared unfinished work, openly dis
 
 At some point, someone started doing those things. Other people responded in ways that encouraged them to continue. Eventually, they became part of how people worked together.
 
-> ?A culture isn’t something that we should just assume will always be there. It doesn’t happen just automatically. A strong culture is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
+> “This experiment in democracy is not self-executing. It doesn’t happen just automatically.”
+> 
+> […]
+> 
+> Democracy is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
+>
+> — Commentary on Barack Obama's CNN interview, 2021
+
+I feel that much the same applies, on a considerably smaller scale, to organizational culture.
+
+The longer we've enjoyed the benefits of a particular culture, the easier it becomes to take them for granted and lose sight of the individual efforts that sustain them.
 
 We can also draw on our experiences of what we wish had been different.
 
@@ -3158,123 +3178,113 @@ We can also draw on our experiences of what we wish had been different.
 
 > ?I start with the premise that the function of leadership is to produce more leaders, not more followers. (Ralph Nader, 1976)
 
-Imagine an artist asking you to sit in on an art review they're running.
-
-> “I can usually tell when something looks off. I'm having a really hard time explaining *why* to someone else. I keep ending up with the pen in my hand.”
-
-You agree to come along. Halfway through the review you notice that you've got the pen.
-
-It's surprisingly easy to do, particularly when you know how to solve the problem and everyone's in a bit of a hurry.
-
-_Whose work were you there to help with?_
+When someone asks us for help, it's surprisingly easy to take over the very part of the work they'd like to get better at. Particularly when we know how to do it and everyone's in a hurry.
 
 #### what would they like to get better at?
 
-Perhaps the artist would like to get better at explaining what they see. Perhaps they'd like to get through a review without feeling personally responsible for fixing everything that comes up.
-
-There's a fairly easy way to find out.
-
-> “What would you like me to pay attention to? Is there anything you'd like me to point out during the review, or would you prefer to compare notes afterwards?”
-
 Sometimes someone else recognizes a capability in us long before we recognize it ourselves. Being asked to take the lead on something we wouldn't have thought to volunteer for can change our understanding of what we're capable of.
+
+> story
+> One of my former leads pointed out that I had a particular ability to see connections between things that, to other people, seemed largely unrelated.
+>
+> It hadn't really occurred to me that this was a skill. I thought I was just interested in a slightly unreasonable number of different things.
 
 It's also quite possible to spend a great deal of effort helping someone get better at something they'd be delighted to do less of.
 
 *If your job title stayed exactly the same for the next five years, what would a really good five years of professional development look like?*
 
-For one artist that might involve helping other artists develop their craft. Another might want to figure out why an asset looks different in the game than it does in the editor. If they succeed, they might save every artist on the team quite a bit of work.
+People change. So do the things they find rewarding, the problems they're curious about and the responsibilities they're interested in taking on.
+
+It's worth revisiting whether the professional development goals we're helping someone work towards are still theirs.
+
+> story
+> That same lead had also asked me to write down my professional development goals across a few different categories.
+>
+> What struck me when I looked back at them a year later was how much the overarching theme had shifted towards helping others.
+> 
+> Maybe that was a natural byproduct of the work I was doing at the time, but I wouldn't underestimate the influence of the people I was surrounded by.
 
 #### developing independent judgement
 
-Suppose the two of you are preparing for a review of Mia's work. You're looking at a screenshot together. The player is supposed to notice a staircase, but your eye keeps going to an exit sign on the other side of the room.
+We usually get to see what other people decided. We have considerably less visibility into [the reasoning behind those decisions](#logging-decisions).
 
-> “Could you tone down the exit sign a bit?”
+What did they notice that we missed? Which alternatives did they consider? What might have changed their mind?
 
-That might be all the artist needs. If they're curious about how you spotted the problem, there's quite a bit more you could show them.
+It can be particularly useful to compare notes while we're both still making up our minds. Once we know what someone with considerably more experience thinks, it can be surprisingly difficult to work out what we'd have thought ourselves.
 
-| What you did                                                   | What the artist gets to see                                                           |
-| -------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| Asked where the player was supposed to look first              | How you worked out what mattered in this particular scene                             |
-| Shrunk the screenshot until you could barely make anything out | A quick way to see what still draws your attention when most of the detail disappears |
-| Tried darkening the sign and then lighting the stairs instead  | Two ways of drawing attention to the same place                                       |
-| Watched someone play through the room                          | Whether the stairs were still easy to miss when the camera was moving                 |
+> **In Conversation, Resist the Temptation to Reflexively Add Value:**
+> The most important part of creating vulnerability often resides not in what you say but in what you do _not_ say. This means having the willpower to forgo easy opportunities to offer solutions and make suggestions. (daniel coyle, the culture code)
+	
+With experience, we can often see several ways to improve someone else's work. It's worth considering what happens if we offer all of them.
 
-One of the difficulties with learning from other people's decisions is that we usually get to see what they decided. We have considerably less visibility into [the reasoning behind those decisions], which alternatives they considered or what might have changed their mind.
-
-Sometimes picking up the pen and drawing something together is an excellent way to help someone develop their judgement.
-
-*It would be unfortunate if the lesson someone took away from all this was to stop picking up pens.*
+**When does helping someone improve their work get in the way of helping them develop their own judgement?**
 
 #### where do we learn how to lead?
 
-One of the advantages of working with other artists is that we regularly get to see each other's work in progress. We can watch someone approach a problem differently, ask how they achieved something and compare techniques.
+When we get to see each other's work in progress, we can watch someone approach a problem differently, ask how they achieved something and compare techniques.
 
 How often do we get to do the same with leadership?
 
 Much of it happens in private conversations. Even when we're in the room, we may have very little idea of what someone is paying attention to.
 
-Someone who's only experienced feedback as criticism may have very little idea of what a useful development conversation looks like. Someone who's never seen a lead openly acknowledge a mistake may have learned that admitting uncertainty undermines authority.
-
 _What if the person you're supposed to learn from has never had the opportunity to learn either?_
 
 One of the advantages of learning from peers is that we're likely to have worked with quite different people. We can make some of what we've learned visible to each other.
 
-- Practise a difficult conversation together. Swap roles and compare what each of you understood you'd agreed on.
-- Watch how a colleague [facilitates a discussion](#emergent-facilitation). Ask afterwards what prompted them to change the subject just when you thought you were getting somewhere.
-- Revisit a difficult decision together. [Share the reasoning behind it](#logging-decisions), including what you were uncertain about at the time.
+We can practise together, take turns [facilitating a discussion](#emergent-facilitation) or revisit a difficult decision. It helps to ask each other what we noticed, what we were uncertain about and why we chose to act when we did.
 
-Think of someone whose feedback you've found particularly useful. Ask if you can sit in on one of their reviews. Afterwards, pick a moment that puzzled you.
+> As leaders, we should think of ourselves as teachers and try to create companies in which teaching is seen as a valued way to contribute to the success of the whole. (ed catmull, creativity inc)
 
-> “I could see you noticed the lighting issue straight away. How come you spent the first ten minutes asking about the gameplay?”
+We might encourage experienced people to share their knowledge while continuing to evaluate their contribution primarily through what they produce themselves.
 
-Then swap places. Have them sit in on one of your reviews and compare notes afterwards.
+**Teaching and learning both take time.** If we value them, we need to make room for them in people's workloads.
 
 ##### learning while being evaluated
 
-How comfortable would you feel asking someone to help you practise a difficult conversation if you knew they were still making up their mind about whether you could handle difficult conversations?
+In many professions, we make a fairly clear distinction between practising something and performing it.
 
-Imagine the artist who asked you to sit in on their review is also hoping you'll recommend them for a senior role.
+How often do we make that distinction when learning to lead?
 
-It's quite tempting to make a mental note. *Still needs help giving feedback.*
+How comfortable would you feel asking someone to help you practise a skill if you knew they were still making up their mind about how good you were at it?
 
-Here's something else you could make a note of. This person has noticed a pattern in how they work, figured out where they're getting stuck and invited you to come and see it happen. That's rather useful information about their ability to learn.
+A request for help can tell us quite a bit about someone's ability to recognise where they're getting stuck and seek out opportunities to learn.
 
-*If asking for help counts against them, how much longer do you think you'll get invited to these things?*
+If asking for help counts against us, one of the first things we may learn is to hide what we're struggling with.
 
-#### making room to practise
+#### Making room to practise
 
-Suppose you've agreed that the artist will run the next few reviews. Whenever there's a disagreement, everyone still turns to you. You give them an answer and the meeting moves on.
+Giving someone a smaller version of a responsibility doesn't necessarily give them an opportunity to practise the parts they'll find most difficult when they take on the larger one.
 
-At the end of the month, how much have you learned about the artist's ability to help people work through a disagreement?
+When someone takes on a new responsibility, a few things are worth agreeing on together.
 
-A few things worth agreeing on before the next review:
-
-- Which [decisions can the artist make](#distributed-decision-making) without checking with you?
+- Which decisions can they make without checking with you?
 - When would they like you to step in?
 - What can you take off their plate so they have time to prepare and follow up?
-- When will you compare notes, and whose experience of the review would be useful to hear about?
+- When will you compare notes, and whose feedback would be useful?
 
 If you're wondering whether someone is ready for more responsibility, it's worth looking back at the last few opportunities they had to try it.
 
-*How often did they get to make the difficult part of the decision themselves?*
+_How often did they get to make the difficult part of the decision themselves?_
+
+When someone struggles with a new responsibility, it's natural to wonder whether we were right about their readiness to take it on. We might give considerably less thought to how well we prepared them for it.
+
+**What did we expect them to know how to do, and where did we expect them to have learned it?**
 
 #### when someone knows more than we do
 
-“I'd love to hire someone who's better at this than I am.”
+> Always try to hire people who are smarter than you. Always take a chance on better, even if it seems like a potential threat. (ed catmull, creativity inc)
 
-How easy is that to say when *this* is the very thing we've built our professional reputation on?
+How comfortable are we with someone knowing more than we do about the very thing we've built our professional reputation on?
 
-Imagine a new colleague spotting a problem with a workflow we spent several years developing. They've put together a simpler approach and would like to try it with the team.
-
-It's quite possible to be curious about what they've come up with and a little disappointed we didn't think of it ourselves.
-
-One way to [question our own thinking](#challenging-our-thinking) is to ask whether we'd be insisting on quite so much evidence before trying their idea if someone else had designed the original workflow.
+One way to [question our own thinking](#challenging-our-thinking) is to ask whether we'd expect quite so much evidence in favour of someone else's approach if we had less invested in our own.
 
 If we do a good job of helping people grow, they may eventually become considerably better at something than we are.
 
 **How easy have we made it for them to demonstrate that?**
 
 #### making yourself redundant
+
+> It sounds counterintuitive, but what got us promoted in the first place, and what made us indispensable to the organization, can get in the way of good leadership skills. (Brené Brown, Dare to Lead)
 
 One of the more interesting challenges of leadership is that becoming exceptionally good at solving other people's problems can gradually turn you into one of the organization's biggest bottlenecks.
 
@@ -3284,26 +3294,144 @@ The more indispensable someone becomes, the less time they have to help others b
 
 > story
 > So I recently got myself a boat (and I don't mean a fancy yacht. It floats and isn't full of mold, which seemed good enough to learn the ropes).
-> 
+>
 > But it quite quickly came with the realization that _“well shit, this means I'm completely responsible for the safety of everyone on board”_, followed quite naturally by _“well, I'd better get my shit together.”_
 >
 > One of the other obvious reasons to make yourself redundant as a captain is that someone else on board should probably know how to fish you out of the water if you fall overboard.
 
 Being responsible for something can be a particularly good reason to make sure other people know how to do it too.
 
-One place to start is to pay attention to the questions people keep coming to us with. Sometimes there's a technique we could show someone. Sometimes we know two people who would benefit from knowing each other. Sometimes everyone has to wait for our approval and nobody can remember why.
+> The sharing of responsibilities generates redundancy. But this overlap and redundancy—these inefficiencies—are precisely what imbues teams with high-level adaptability and efficacy. (stanley mcchrystal, team of teams)
 
-#### what does a leader leave behind?
+#### What does a leader leave behind?
 
-Imagine the artist who asked you to sit in on their review getting this message a few weeks later.
+> What if we judge a leader not on what they do when they are holding the torch but on what happens after they pass it on? (Simon Sinek, Leaders Eat Last)
 
-> “Remember that trick you showed Mia with the tiny screenshots? She used it to figure out why people kept missing the entrance to the cave. Then she showed it to the rest of us.”
+_Perhaps one of the most useful measures of our leadership is how much better equipped others are to lead as a result of working with us._
 
-That's a lovely bit of [feedback](#clear-is-kind) to get on an otherwise unremarkable Tuesday.
+---
 
-It took a couple of minutes to write. Without it, the artist might never have found out what came of that review.
+<!-- learnings/helping others solve problems.md -->
 
-*Perhaps one of the most useful measures of our leadership is how much better equipped others are to lead as a result of working with us.*
+### helping others solve problems
+
+We can agree on the problem we're trying to solve and still have quite different ideas about what we've agreed to do for each other.
+
+**When we offer to help, what does the other person think we've just offered to do?**
+
+#### what kind of help are we asking for?
+
+In *Flawless Consulting*, Peter Block describes three roles we might find ourselves in when someone asks for our help. You might recognise all three from working with your own colleagues.
+
+| Role | What the team might have in mind |
+| --- | --- |
+| A pair of hands | The team has chosen an approach and needs help carrying it out. |
+| An expert | The team wants us to investigate the problem and recommend what to do. |
+| A collaborative partner | We work with the team to understand the problem and decide together how to tackle it. |
+
+We might be comfortable in all three roles. It's worth checking which one the other person is counting on us to take.
+
+#### who's doing the thinking?
+
+Try answering these questions separately, then compare notes. Which responsibilities do we each expect to take on, and which do we expect to share?
+
+- Who defines the problem?
+- Who chooses how to investigate it?
+- Who does the investigating?
+- Who makes sense of what we find?
+- Who decides what to change?
+- Who makes the changes?
+- Who checks whether they helped?
+
+**Is there anything we're both expecting the other person to do?**
+
+Adapted from Peter Block's [Assessing the Balance of Responsibility](https://designedlearning.com/wp-content/uploads/2022/12/Checklist-1_23.pdf).
+
+#### who are we actually working for?
+
+The person asking for our help, the person whose problem we're trying to solve and the person evaluating our performance may be three different people.
+
+In *Flawless Consulting*, Peter Block points out that by the time two colleagues sit down to discuss how they'll work together, their respective managers may already have made commitments on their behalf.
+
+It helps to find out what we've already promised each other, what we're free to renegotiate and who can help us if we can't meet all those expectations in the time we have.
+
+#### what do we need from each other?
+
+Most of us are quite comfortable asking someone what they need from us. How comfortable are we telling them what we'll need from them?
+
+Block calls the process of reaching an agreement about how we'll work together *contracting*. Sometimes a few minutes of conversation is enough.
+
+- What would you like to be able to do once we're done?
+- What have you already decided, and what's still open to discussion?
+- Who do we need to involve, and can they spare the time?
+- What are we each going to do with what we find out?
+
+It helps to distinguish between what would make our work easier and what we need to have a reasonable chance of succeeding.
+
+**What am I already counting on the other person to do that I haven't asked them about?**
+
+#### when expectations contradict each other
+
+Even when our expectations come from the same person, it can be difficult to meet them all at once.
+
+Much of professional judgement involves knowing how to balance competing priorities. We can agree on what matters and still have quite different ideas about where to draw the line.
+
+We can be quite confident in our ability to decide how to go about the work and still need to ask what someone is counting on us to accomplish.
+
+**How often do we interpret a difference in expectations as a shortcoming in someone's judgement?**
+
+#### the problem behind the problem
+
+Block suggests paying attention to two things when we're [trying to understand a problem](#understanding-the-problem). What's going wrong, and how are people dealing with it?
+
+People may have understood the problem perfectly well and already explored several ways of solving it. What prevented them from taking the work further?
+
+It's worth asking how people have learned to work around the problem in the meantime. How visible is the effort that takes to the people deciding whether it's worth fixing?
+
+**If we manage to get a change made that someone else has been advocating for years, what did we have access to that they didn't?**
+
+#### paying attention to how we're working together
+
+Sometimes we get to experience first-hand what's making a problem difficult to solve.
+
+When we run into a difficulty, it can be useful to describe what we've noticed and ask whether the people we're working with run into it too.
+
+It's worth paying attention to who we leave out, too. Who will be hearing our conclusions for the first time when we present them? Whose perspective might have changed those conclusions if we'd involved them earlier?
+
+#### when the person asking for help is our boss
+
+How comfortable would we feel telling our boss that one of their own decisions contributed to the problem they've asked us to investigate?
+
+The person who could do the most with that information may also be the person deciding what opportunities we'll have next.
+
+In *The Fearless Organization*, Amy Edmondson describes how a leader can set a direction while inviting people to question it. If we're the ones asking for help, we can make it a little easier by putting our own decisions up for discussion.
+
+What we do when we hear the answer will tell people a great deal about [how safe it is to bring us the next one](#building-psychological-safety).
+
+#### why good recommendations go nowhere
+
+We can spend a great deal of time explaining the benefits of a change without finding out what the people making it would have to give up.
+
+**“What would make this change difficult for you?”**
+
+It helps to leave enough time to talk through the answer. We might discover that the person who can renegotiate an existing commitment is missing from the conversation.
+
+Before we leave, it's worth checking what each of us thinks we've agreed to do next.
+
+#### what happens the next time?
+
+**What have we made easier for people to do together the next time a problem comes up?**
+
+###### links and resources
+
+> [!BOOK] Peter Block - Flawless Consulting: A Guide to Getting Your Expertise Used
+
+> [!BOOK] Mike Monteiro - Design Is a Job (second edition)
+
+> [!BOOK] Amy Edmondson - The Fearless Organization
+
+> [!LINK] Designed Learning · [Helpful checklists and worksheets](https://designedlearning.com/helpful-checklists-and-worksheets/)
+> Questions to consider before and after agreeing on the work, exploring the problem together and putting changes into practice.
 
 ---
 
@@ -3318,43 +3446,62 @@ People closest to a problem are often particularly well positioned to recognize 
 Yet the consequences of their decisions may extend well beyond their own area of expertise or responsibility.
 
 Requiring every decision to travel up the hierarchy introduces delays and can separate decision-making authority from the knowledge needed to make good decisions. Requiring everyone to agree introduces its own difficulties.
-##### the advice process
 
-One approach to distributing decision-making authority is the _advice process_.
+#### How much authority are we delegating?
 
-The underlying idea is simple. A person can take responsibility for making a decision while drawing on the knowledge and experience of others, without requiring their approval.
+Two people can walk away from the same conversation with very different understandings of what _“I'll leave that up to you”_ means.
+
+One might expect to be consulted before a decision is made. The other might reasonably assume they're free to go ahead.
+
+Jurgen Appelo's [seven levels of delegation](https://management30.com/practice/delegation-poker/) offer a useful vocabulary for making these expectations explicit.
+
+> [!LIST]- Seven levels of delegation
+> |Level|What we agree on|
+> |---|---|
+> |**1. Tell**|I decide and let you know.|
+> |**2. Sell**|I decide and try to convince you of the merits of my decision.|
+> |**3. Consult**|I seek your advice before deciding.|
+> |**4. Agree**|We make the decision together.|
+> |**5. Advise**|You seek my advice before deciding.|
+> |**6. Inquire**|You decide and I ask about it afterwards.|
+> |**7. Delegate**|You decide without any expectation of reporting back to me.|
+
+Different decisions may warrant different levels of delegation, even between the same two people.
+
+An artist might have complete freedom over how they approach their work, agree on visual direction together with the art director and be consulted on changes to the production schedule.
+
+**What happens when the art director thinks they've agreed on level 3 (Consult) and the artist thinks they've agreed on level 5 (Advise)?**
+
+Both expect a conversation before a decision is made. Both expect their input to be taken seriously. Both believe the final decision is theirs.
+
+#### what exactly are we delegating?
+
+When we ask someone to take responsibility for solving a problem, how much of the problem have we already solved on their behalf?
+
+Have we decided what the problem is? What a good solution would look like? How they should go about finding one? Which trade-offs they're allowed to make?
+
+In [Helping others solve problems](#helping-others-solve-problems), we look at how two people can agree on what needs doing and still have quite different ideas about who's responsible for each part of the work.
+
+Someone might have complete freedom to choose how to investigate a problem, share responsibility for interpreting the findings and have very little influence over what gets changed as a result.
+
+**How much of the outcome can we reasonably hold someone accountable for, given the decisions they were able to make?**
+
+#### the advice process
+
+In the _advice process_, whoever makes the decision seeks advice from two groups of people.
+
+- People who will be meaningfully affected by the decision.
+- People with relevant expertise.
+
+The decision-maker takes that advice seriously and can still choose a different course of action. Seniority alone doesn't give an adviser a veto.
 
 ##### how it works
 
-Within the boundaries of their decision-making authority, anyone can make a decision after seeking advice from:
-
-1. People who will be meaningfully affected by the decision.
-2. People with relevant expertise.
-
-Sometimes it's useful to include in the first group people who have different perspectives as well as people who have expertise from a single specialist perspective.
-
-Advice must be taken seriously, but it's only advice. Advice does not give someone a veto simply because they are more senior.
-
-*Ownership of the issue stays clearly with one person: the decision maker.* Convinced of having made the best possible decision, they can see things through and accept responsibility for mistakes.
-
-> *If someone tells you what to decide, they are making that decision, not you. You may be responsible for carrying it out, but ownership of the choice belongs to them. That should be explicit, so people know whose reasoning shaped the decision and who can answer for it.*
-
-#### how to do it
-
-1. **Defining the decision.**  
-   Explaining the problem, what you’re considering, and the constraints, and being clear about what is within your authority.
-
-2. **Seeking advice while it can still change your thinking.**  
-   Asking affected people and people with relevant expertise, and including perspectives that could reveal something you’ve missed.
-
-3. **Weighing the advice and deciding.**  
-   Understanding the different concerns and trade-offs when advice conflicts. You don’t need everyone to agree, but you should be able to explain why you chose one option over another.
-
-4. **Communicating the decision and its reasoning.**  
-   Telling affected people what will happen and why, and explaining how significant concerns were considered, especially when you chose against the advice given. Preserving useful context in a [decision log](#logging-decisions).
-
-5. **Following through and revisiting when needed.**  
-   Checking the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
+1. **Define the decision.** Explain the problem, the constraints and what you have the authority to decide.
+2. **Seek advice while it can still change your thinking.** Ask the people affected and those with relevant expertise. Who might see something you've missed?
+3. **Weigh the advice and decide.** When recommendations conflict, try to understand which trade-offs matter to each person.
+4. **Explain your reasoning.** Tell people what will happen and how you considered their concerns, especially when you chose against their advice. Preserve useful context in a [decision log](#logging-decisions).
+5. **Follow through.** Check what happened and revisit the decision if you learn something that changes your understanding of the problem.
 
 #### what if they don't take our advice?
 
@@ -3370,6 +3517,7 @@ We might have considerable expertise, legitimate concerns and very good reasons 
 - Are we as interested in discovering that we were wrong as we are in discovering that we were right?
 
 One of the more valuable things we can offer someone whose decision we disagree with is our continued willingness to help them succeed.
+
 #### the invisible decision-maker
 
 Imagine spending several weeks exploring alternatives with the people affected by a decision. You've made your choice and the team is ready to start work.
@@ -3395,17 +3543,15 @@ If our decisions are repeatedly overturned, asking for permission in advance bec
 
 It's relatively easy to support someone's autonomy when we agree with their decisions and everything works out as expected.
 
-Suppose an artist is responsible for getting a level running smoothly before the next playtest. The team has agreed that the artist can decide which visual compromises to make. After discussing the options with the level designer, the artist simplifies some of the scenery.
+When things go wrong, it's worth asking what we knew at the time. Given the information available and the priorities we'd agreed on, was the decision reasonable?
 
-The level runs smoothly. During the playtest, several players get lost in the same place. It turns out that one of the buildings the artist removed was a particularly useful landmark.
-
-When the art director asks why it's gone, there's quite a difference between *“you'll have to ask the artist, it was their decision”* and *“we agreed that getting the level running smoothly was our biggest priority going into this playtest. We've just learned something quite useful about how people find their way around.”*
-
-We can disagree with the choice of building and still take responsibility for the priorities we set and the discretion we gave someone to act on them.
+We can disagree with someone's choice and still take responsibility for the priorities we set and the discretion we gave them to act on those priorities.
 
 *How much autonomy do people actually have if they need to be certain we'd agree with their decision before making it?*
 
 ###### further reading
+
+> [!BOOK] Peter Block - Flawless Consulting: A Guide to Getting Your Expertise Used
 
 > [!BOOK] Mike Monteiro - Design Is a Job
 > See “The Invisible Stakeholder” in the appendix on managing feedback.

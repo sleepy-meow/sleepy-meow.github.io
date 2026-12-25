@@ -617,6 +617,7 @@
     background: color-mix(in srgb, var(--tone) 7%, var(--bg));
     border-color: color-mix(in srgb, var(--tone) 24%, var(--bg));
   }
+  :root[data-theme] .md .callout[data-callout="list"] { --tone: var(--text); }
   :root:not(.mono) .md .callout:is(
     [data-callout="warning"], [data-callout="attention"], [data-callout="caution"],
     [data-callout="question"], [data-callout="help"], [data-callout="faq"]) { --tone: var(--warning); }
@@ -2251,6 +2252,7 @@ const CALLOUT_ICONS = {
   'wand': '<path d="M6 21l15 -15l-3 -3l-15 15l3 3"/><path d="M15 6l3 3"/><path d="M9 3a2 2 0 0 0 2 2a2 2 0 0 0 -2 2a2 2 0 0 0 -2 -2a2 2 0 0 0 2 -2"/><path d="M19 13a2 2 0 0 0 2 2a2 2 0 0 0 -2 2a2 2 0 0 0 -2 -2a2 2 0 0 0 2 -2"/>',
 };
 const CALLOUTS = {
+  list:      { hue: 217, icon: 'list',      label: 'List' },
   book:      { hue: 217, icon: 'openBook', label: 'Book' },
   note:      { hue: 217, icon: 'pencil',    label: 'Note' },
   abstract:  { hue: 168, icon: 'clipboard', label: 'Abstract' },
@@ -2960,7 +2962,9 @@ function formatComparisons(root) {
         }
         table.prepend(columns);
       }
-      if (headers[0].textContent.trim() === 'Boundary') table.classList.add('boundaries');
+      if (first === 'Boundary' || (first === 'Level' && second === 'What we agree on')) {
+        table.classList.add('boundaries');
+      }
       continue;
     }
     if (headers?.length !== 3 || table.tBodies.length !== 1) continue;

@@ -5,43 +5,62 @@ People closest to a problem are often particularly well positioned to recognize 
 Yet the consequences of their decisions may extend well beyond their own area of expertise or responsibility.
 
 Requiring every decision to travel up the hierarchy introduces delays and can separate decision-making authority from the knowledge needed to make good decisions. Requiring everyone to agree introduces its own difficulties.
-## the advice process
 
-One approach to distributing decision-making authority is the _advice process_.
+# How much authority are we delegating?
 
-The underlying idea is simple. A person can take responsibility for making a decision while drawing on the knowledge and experience of others, without requiring their approval.
+Two people can walk away from the same conversation with very different understandings of what _“I'll leave that up to you”_ means.
+
+One might expect to be consulted before a decision is made. The other might reasonably assume they're free to go ahead.
+
+Jurgen Appelo's [seven levels of delegation](https://management30.com/practice/delegation-poker/) offer a useful vocabulary for making these expectations explicit.
+
+> [!LIST]- Seven levels of delegation
+> |Level|What we agree on|
+> |---|---|
+> |**1. Tell**|I decide and let you know.|
+> |**2. Sell**|I decide and try to convince you of the merits of my decision.|
+> |**3. Consult**|I seek your advice before deciding.|
+> |**4. Agree**|We make the decision together.|
+> |**5. Advise**|You seek my advice before deciding.|
+> |**6. Inquire**|You decide and I ask about it afterwards.|
+> |**7. Delegate**|You decide without any expectation of reporting back to me.|
+
+Different decisions may warrant different levels of delegation, even between the same two people.
+
+An artist might have complete freedom over how they approach their work, agree on visual direction together with the art director and be consulted on changes to the production schedule.
+
+**What happens when the art director thinks they've agreed on level 3 (Consult) and the artist thinks they've agreed on level 5 (Advise)?**
+
+Both expect a conversation before a decision is made. Both expect their input to be taken seriously. Both believe the final decision is theirs.
+
+# what exactly are we delegating?
+
+When we ask someone to take responsibility for solving a problem, how much of the problem have we already solved on their behalf?
+
+Have we decided what the problem is? What a good solution would look like? How they should go about finding one? Which trade-offs they're allowed to make?
+
+In [[helping others solve problems|Helping others solve problems]], we look at how two people can agree on what needs doing and still have quite different ideas about who's responsible for each part of the work.
+
+Someone might have complete freedom to choose how to investigate a problem, share responsibility for interpreting the findings and have very little influence over what gets changed as a result.
+
+**How much of the outcome can we reasonably hold someone accountable for, given the decisions they were able to make?**
+
+# the advice process
+
+In the _advice process_, whoever makes the decision seeks advice from two groups of people.
+
+- People who will be meaningfully affected by the decision.
+- People with relevant expertise.
+
+The decision-maker takes that advice seriously and can still choose a different course of action. Seniority alone doesn't give an adviser a veto.
 
 ## how it works
 
-Within the boundaries of their decision-making authority, anyone can make a decision after seeking advice from:
-
-1. People who will be meaningfully affected by the decision.
-2. People with relevant expertise.
-
-Sometimes it's useful to include in the first group people who have different perspectives as well as people who have expertise from a single specialist perspective.
-
-Advice must be taken seriously, but it's only advice. Advice does not give someone a veto simply because they are more senior.
-
-*Ownership of the issue stays clearly with one person: the decision maker.* Convinced of having made the best possible decision, they can see things through and accept responsibility for mistakes.
-
-> *If someone tells you what to decide, they are making that decision, not you. You may be responsible for carrying it out, but ownership of the choice belongs to them. That should be explicit, so people know whose reasoning shaped the decision and who can answer for it.*
-
-# how to do it
-
-1. **Defining the decision.**  
-   Explaining the problem, what you’re considering, and the constraints, and being clear about what is within your authority.
-
-2. **Seeking advice while it can still change your thinking.**  
-   Asking affected people and people with relevant expertise, and including perspectives that could reveal something you’ve missed.
-
-3. **Weighing the advice and deciding.**  
-   Understanding the different concerns and trade-offs when advice conflicts. You don’t need everyone to agree, but you should be able to explain why you chose one option over another.
-
-4. **Communicating the decision and its reasoning.**  
-   Telling affected people what will happen and why, and explaining how significant concerns were considered, especially when you chose against the advice given. Preserving useful context in a [[logging decisions|decision log]].
-
-5. **Following through and revisiting when needed.**  
-   Checking the effects of the decision. Owning it includes recognizing when new information or changed circumstances call for a different choice.
+1. **Define the decision.** Explain the problem, the constraints and what you have the authority to decide.
+2. **Seek advice while it can still change your thinking.** Ask the people affected and those with relevant expertise. Who might see something you've missed?
+3. **Weigh the advice and decide.** When recommendations conflict, try to understand which trade-offs matter to each person.
+4. **Explain your reasoning.** Tell people what will happen and how you considered their concerns, especially when you chose against their advice. Preserve useful context in a [[logging decisions|decision log]].
+5. **Follow through.** Check what happened and revisit the decision if you learn something that changes your understanding of the problem.
 
 # what if they don't take our advice?
 
@@ -57,6 +76,7 @@ We might have considerable expertise, legitimate concerns and very good reasons 
 - Are we as interested in discovering that we were wrong as we are in discovering that we were right?
 
 One of the more valuable things we can offer someone whose decision we disagree with is our continued willingness to help them succeed.
+
 # the invisible decision-maker
 
 Imagine spending several weeks exploring alternatives with the people affected by a decision. You've made your choice and the team is ready to start work.
@@ -82,17 +102,15 @@ If our decisions are repeatedly overturned, asking for permission in advance bec
 
 It's relatively easy to support someone's autonomy when we agree with their decisions and everything works out as expected.
 
-Suppose an artist is responsible for getting a level running smoothly before the next playtest. The team has agreed that the artist can decide which visual compromises to make. After discussing the options with the level designer, the artist simplifies some of the scenery.
+When things go wrong, it's worth asking what we knew at the time. Given the information available and the priorities we'd agreed on, was the decision reasonable?
 
-The level runs smoothly. During the playtest, several players get lost in the same place. It turns out that one of the buildings the artist removed was a particularly useful landmark.
-
-When the art director asks why it's gone, there's quite a difference between *“you'll have to ask the artist, it was their decision”* and *“we agreed that getting the level running smoothly was our biggest priority going into this playtest. We've just learned something quite useful about how people find their way around.”*
-
-We can disagree with the choice of building and still take responsibility for the priorities we set and the discretion we gave someone to act on them.
+We can disagree with someone's choice and still take responsibility for the priorities we set and the discretion we gave them to act on those priorities.
 
 *How much autonomy do people actually have if they need to be certain we'd agree with their decision before making it?*
 
 ### further reading
+
+> [!BOOK] Peter Block - Flawless Consulting: A Guide to Getting Your Expertise Used
 
 > [!BOOK] Mike Monteiro - Design Is a Job
 > See “The Invisible Stakeholder” in the appendix on managing feedback.
@@ -100,9 +118,3 @@ We can disagree with the choice of building and still take responsibility for th
 > [!LINK] Article · Medium: [Advice process - A simple tool for group decision making](https://medium.com/enspiral-tales/use-advice-process-to-work-better-together-4cb127c83a39)
 
 > [!LINK] Wiki · Reinventing Organizations Wiki: [Decision-making](https://reinventingorganizationswiki.com/en/theory/decision-making/#:~:text=In%20Practice)
-
-
-
-
-
-

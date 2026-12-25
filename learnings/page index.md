@@ -20,7 +20,6 @@
 [[receiving feedback]] !! ?
 # designing ways of working
 [[developer user experience]] !!
-[[helping others solve problems]] !! ?
 [[understanding the problem]] !!
 [[emergent facilitation]] !!
 [[start with the users]] !!
@@ -33,6 +32,7 @@
 # leadership & decision-making
 [[leadership without authority]] !!
 [[helping others grow]] !!
+[[helping others solve problems]] !!
 [[distributed decision-making]] !!
 [[logging decisions]] !!
 

@@ -39,6 +39,7 @@ But if the biggest difficulties I encounter in my work have to do with understan
 Of course, there's also considerable value in following our curiosity without having to justify its immediate usefulness. Some of the most interesting connections between ideas only become apparent once we've encountered both of them.
 
 ## the shelf life of knowledge
+
 Working in technology, it's totally normal for some of our learnings to become obsolete over time.
 
 Of course, something doesn't need to remain useful for the next twenty years to be worth learning. Sometimes knowing how to use a particular tool can save us weeks of work tomorrow.
@@ -46,22 +47,13 @@ Of course, something doesn't need to remain useful for the next twenty years to 
 But it's worth occasionally asking ourselves: **How much of what I'm learning today will make it easier for me to learn whatever comes next?**
 
 ## Choosing what others have to learn
-
 We also make decisions about what other people have to learn, often without realizing it.
 
 Every time we introduce a new tool, process or way of working, we make a claim on other people's limited time and attention.
 
-%%
-> The minute you encourage someone to use a piece of technology, you are inherently responsible for it. (Whitney Wolfe Herd, Masters of Scale)
-
-%%
-
-
-Learning about colour management, for example, might benefit an artist throughout their career. Learning the fourteen steps required to configure colour management in a particular internal tool might have a considerably shorter shelf life.
-
 A few extra days spent making a tool easier to understand could collectively save other people months of learning how to use it.
 
-And these costs accumulate across every tool, process and practice we introduce into an organization.
+These costs accumulate across every tool, process and practice we introduce into an organization.
 
 **How much of our collective capacity for learning are we consuming simply by making it unnecessarily difficult to work here?**
 
@@ -75,7 +67,10 @@ Sometimes it's only when we try to explain something to someone else that we rea
 
 Sharing what we've learned can itself be a great way of learning. *(which i guess is what i'm doing right now by putting this page together)*
 
+%%
 > If you’re thinking without writing, you only think you’re thinking.
+
+%%
 
 Sometimes this happens before we've shared anything at all. Writing down how we solved a problem can reveal how much of our reasoning we've taken for granted. We may know what worked, yet struggle to explain why it worked or when we'd recommend doing the same thing again.
 
@@ -151,7 +146,7 @@ Figuring out how to do so reliably can itself involve considerable experimentati
 
 # What happens when we learn something?
 
-> For many people, changing course is also a sign of weakness, tantamount to admitting that you don’t know what you are doing. [...] This strikes me as particularly bizarre—personally, I think the person who can’t change his or her mind is dangerous. (ed catmull, creativity inc)
+> They reward employees for important lessons learned, even if a project doesn’t meet its original goals. (Carol Dweck, [What Having a “Growth Mindset” Actually Means](https://hbr.org/2016/01/what-having-a-growth-mindset-actually-means))
 
 Sometimes we discover that we're solving the wrong problem, that an existing practice has outlived its usefulness, or that something we've invested considerable effort in developing isn't having the intended effect.
 

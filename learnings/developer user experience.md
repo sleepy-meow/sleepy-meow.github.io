@@ -157,6 +157,7 @@ The goal is not necessarily to standardize how people work, but to make it easie
 
 > [!LINK] Article · Ubisoft: [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 
+> [!LINK] Resources · Stephanie Walter: [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
 
 
 

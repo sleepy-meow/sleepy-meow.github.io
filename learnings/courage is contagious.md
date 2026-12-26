@@ -1,9 +1,6 @@
-> ?The level of collective courage in an organization is the absolute best predictor of that organization's ability to be successful in terms of its culture, to develop leaders, and to meet its mission. (brene brown, dare to lead)
+> The level of collective courage in an organization is the absolute best predictor of that organization's ability to be successful in terms of its culture, to develop leaders, and to meet its mission. (brene brown, dare to lead)
 
 Every time someone admits a mistake, asks for help, questions an assumption or says something others have been afraid to say, they create a little more room for others to do the same.
-
-But courage is shaped by what happens next. How we respond to someone else's courage influences how much courage it will take for them, and everyone watching, to do something similar in the future.
-
 # everyday acts of courage
 
 Courage doesn't necessarily involve doing anything particularly dramatic. Much of it happens in small, ordinary moments.

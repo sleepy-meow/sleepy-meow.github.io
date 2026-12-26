@@ -1,50 +1,59 @@
 > It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
 
-Maybe all the ingredients are already there, just distributed between different people. How likely are those people to discover what they could come up with together?
+Having different kinds of expertise is not the same as being able to use them together.
+
+It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
+
+> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
 # Creativity needs input
 
 > From an empty world, nothing can be built (Germán Reina Carmona, Art Discipline: [If You Are Boring, Your Art is Boring](https://artdiscipline.substack.com/p/art-discipline-30))
 
-If creativity involves making connections between seemingly unrelated things, it helps to have a considerable variety of things to connect.
+Creativity involves making connections between seemingly unrelated things, so it helps to have a bigger variety of things to connect.
 
 The books we read, places we visit, people we meet, hobbies we pick up and experiences we have outside our immediate field of expertise all contribute to the possibilities available to us.
 
 And we rarely know in advance which of those experiences will turn out to be useful.
 
-There's something slightly counterproductive about expecting people to come up with original ideas while organizing their work in ways that leave very little room for encountering anything unfamiliar.
+%%
+> Creativity generally involves crossing the boundaries of domains. 
 
-**If we want people to think outside the box, how much time do they actually get to spend outside it?**
+%%
+
+
 
 # Ideas emerge through connections
 
 > Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
 
-Something we’ve been struggling with for months may be a familiar problem to someone working in an entirely different field. Neither of us has much reason to suspect we should be talking to each other.
+Creativity generally involves crossing the boundaries of domains. Something we’ve been struggling with for months may be a familiar problem to someone working in an entirely different field. Neither of us has much reason to suspect we should be talking to each other.
 
-That’s one of the difficulties with bringing the right people together. We often only discover whose experience is relevant once we’ve started talking about the problem.
+That’s one of the difficulties with bringing the right people together. We often only discover whose experiences are relevant once we’ve started talking about it.
 
-**Diversity of thought** also changes which problems we notice in the first place. When we’ve had similar experiences, we’re likely to share some of the same blind spots. What seems inevitable to everyone in the room might strike someone else as a rather odd way of doing things.
+# diversity of thought
 
-How often does someone get to ask _“Why do we do it that way?”_ while there’s still room to change what we’re doing?
+> In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction. (rutger bregman, moral ambition)
 
-Related: [[designing for information flow]], [[cross team connectors]]
+Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+
+When we’ve had similar experiences, we’re likely to share some of the same blind spots. Different perspectives help us notice things we wouldn't have noticed on our own.
+
+This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
+
+This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
+
+Related: [[developer user experience]]
 
 # Ideas need room to be unfinished
 
-_“Bring me solutions, not problems”_ sounds like a reasonable thing to ask. But what if the most useful thing I can contribute is an observation I can’t yet make sense of?
-
 In _Originals_, Adam Grant points out that some of the most original people also come up with an extraordinary number of bad ideas. The sheer number of ideas they explore gives them more chances to stumble across an exceptional one.
-
-_How many ideas would you share if you felt your colleagues were judging your competence with every suggestion?_
 
 If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense.
 
 We can also lose much of the benefit of bringing together people who think differently if we expect everyone to contribute in the same way.
-
-If the only opportunity to contribute is to think out loud in a meeting, what happens to the idea someone has on the walk home?
 
 Related: [[lowering the bar for participation]], [[building psychological safety]]
 
@@ -68,6 +77,26 @@ _What would we need to learn to decide whether this is worth pursuing?_
 
 We can say yes to an experiment while we’re still unsure about the idea.
 
+Related: [[how to fail]]
+
+# How ideas spread
+
+One of the difficulties with introducing a new idea is that we often try to convince the people who are least likely to be convinced by it.
+
+In _Diffusion of Innovations_, Everett Rogers describes how people differ in their willingness to adopt something new.
+
+Some are excited by the possibility of what an idea could become. Others would quite reasonably like to see it working somewhere else first.
+
+**The evidence some people need before they're willing to try something new can only be produced by people willing to try it without that evidence.**
+
+This has interesting implications for how we introduce new ideas within organizations.
+
+If we require widespread agreement before allowing anyone to experiment, we may inadvertently make it considerably harder for unfamiliar ideas to get anywhere.
+
+Sometimes a more useful question than _“How do we get everyone on board?”_ is _“Who would be interested in trying this with us?”_
+
+> [!LINK] Video · [Simon Sinek - How to Create Change](https://www.youtube.com/watch?v=fDILpuiLuAI)
+
 # Creating the conditions
 
 When a team struggles to produce original ideas, it's worth understanding where in the process those ideas are getting lost.
@@ -80,19 +109,22 @@ We might give people considerable freedom to explore, bring together people with
 
 And still have a decision-making process that consistently favours the familiar.
 
+%%
 One way to explore this is to work backwards from a recent decision. What possibilities did people consider along the way? Which ones made it into the discussion? Which were dismissed, by whom, and on what grounds?
 
 _How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
+%%
 
 Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it’s something that can be deliberately designed.
 
 > The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
 
+
 ### Links & resources
 
 Related: [[a learning mindset]], [[how to fail#making it safer to experiment|making it safer to experiment]]
 
-> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
+
 
 %%
 ### links and resources

@@ -144,7 +144,7 @@ What feels like a casual disagreement to one person may feel like risking their 
 
 Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.
 
-Although there's nothing inherently wrong with encouraging people to be braver, the goal should be to make speaking up require less courage in the first place.
+Although there's nothing inherently wrong with [[courage is contagious|encouraging people to be braver]], the goal should be to make speaking up require less courage in the first place.
 
 > We can't ask the people we're protecting to be braver than we're willing to be. (mike monteiro, ruined by design)
 
@@ -156,9 +156,7 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 We rarely get to find out what someone would have contributed under different circumstances.
 
-The idea that might have changed the direction of a project. The question that might have exposed a faulty assumption. The concern that might have prevented months of unnecessary work.
-
-We can encourage people to be braver. We can also take a closer look at why contributing requires so much courage in the first place.
+There's nothing inherently wrong about encouraging people to be braver, but we can also take a closer look at why contributing requires so much courage in the first place.
 
 **What could we change about the way we work together that would make speaking up a little less risky?**
 

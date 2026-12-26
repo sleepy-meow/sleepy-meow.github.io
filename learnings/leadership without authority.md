@@ -28,11 +28,20 @@ Whenever the actor behaved dismissively or aggressively, Jonathan would respond 
 
 Some of the most valuable contributions to a team's ability to work together can be remarkably difficult to see.
 
-- A misunderstanding that was cleared up before it became a conflict.
-- An idea that might otherwise have remained unspoken.
-- A colleague who gradually developed the confidence to take on something more challenging.
+It's considerably easier to notice a conflict than a misunderstanding someone cleared up before it became one. Or to appreciate a good idea than to recognise the contribution of the person who made it easier to share.
 
-_How do we recognize the contribution of someone whose presence makes everyone else more effective?_
+Sometimes all it takes to make a difference is a few words.
+
+|Situation|What leadership might sound like|
+|---|---|
+|Someone raises an unpopular concern|_“I've been wondering about that too.”_|
+|Someone gets interrupted|_“I was curious to hear the rest of what you were saying.”_|
+|Two people are talking past each other|_“I wonder if we're trying to solve two different problems.”_|
+|Someone shares an unfinished idea|_“There's something interesting in that. Can you tell me more?”_|
+|A decision affects someone who isn't present|_“Would it be worth asking them before we decide?”_|
+|Someone admits a mistake|_“I'm glad you brought that up.”_|
+
+_How much of what we think of as simply being a good colleague might also be leadership?_
 
 # the benefits of having no authority
 
@@ -57,15 +66,21 @@ Having no formal authority over someone can give us certain advantages.
 - We can help someone explore a decision without them having to establish whether we've already made it for them.
 
 **Sometimes the absence of authority is precisely what makes our involvement valuable.**
-# making room for leadership
 
-One of the more unfortunate consequences of associating leadership primarily with management positions is that we may inadvertently discourage people from exercising it elsewhere.
 
-We might encourage people to take initiative while expecting them to ask for permission before doing anything outside their immediate responsibilities.
+# What makes people hesitate to take initiative?
 
-We might encourage people to think beyond their own team's interests while evaluating their performance exclusively on their contributions to their own team.
+It's quite possible to notice something that would benefit from someone's attention and simultaneously wonder whether you're the right person to do anything about it.
 
-We might encourage people to challenge established practices while interpreting disagreement as a lack of alignment.
+Particularly when the problem falls outside your immediate responsibilities, involves people considerably more experienced than you or concerns a decision somebody else has made.
+
+You don't need to have a particularly good understanding of someone else's job to be curious about what makes it difficult.
+
+You don't need to have a solution to bring attention to a problem.
+
+And you don't need to be responsible for making a decision to have useful information about its consequences.
+
+**There's a considerable difference between taking initiative and making decisions on someone else's behalf.**
 
 Inviting someone from another team to help investigate a problem is one thing. Promising a week of their time on their behalf is another.
 
@@ -73,19 +88,17 @@ Yet when teams have different expectations about who can approach whom, even the
 
 Was it the commitment we objected to, or did we expect them to ask permission before starting the conversation?
 
-_If we want more people to exercise leadership, it helps to recognize it when they're already doing it._
+One of the difficulties with encouraging people to exercise leadership is that we can inadvertently discourage the very behaviours we're hoping to see.
 
-Some questions worth considering:
-- What happens when someone identifies a problem outside their area of responsibility?
-- Do we make time available for work that improves other people's ability to do theirs?
-- How do we respond when someone takes initiative and gets it wrong?
+- We might encourage people to take initiative while expecting them to ask for permission before doing anything outside their immediate responsibilities.
+- We might encourage people to think beyond their own team's interests while evaluating their performance exclusively on their contributions to their own team.
+- We might encourage people to challenge established practices while interpreting disagreement as a lack of alignment.
+
+Under those circumstances, hesitating to take initiative can be a perfectly reasonable response.
 
 _Would we interpret someone's behaviour differently if they had a different job title?_
 
-# who does the work when everyone is responsible?
-
-Removing a management position doesn't remove the work associated with it.
-
+# Removing the role doesn't remove the work
 Someone still needs to notice when people are struggling, bring up difficult topics, coordinate dependencies and make sure decisions are made.
 
 In a self-managing team, these responsibilities can be shared according to people's capabilities, interests and circumstances.
@@ -154,25 +167,30 @@ Think about some of the things you've particularly appreciated about places you'
 
 Perhaps people were generous with their time, shared unfinished work, openly discussed mistakes, challenged each other's thinking or made a particular effort to make newcomers feel welcome.
 
-At some point, someone started doing those things. Other people responded in ways that encouraged them to continue. Eventually, they became part of how people worked together.
+It's remarkably easy to think of these things as characteristics of a company, and forget that they depend on people repeatedly choosing to do them.
 
-> “This experiment in democracy is not self-executing. It doesn’t happen just automatically.”
-> 
-> […]
-> 
-> Democracy is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
+> “This experiment in democracy is not self-executing. It doesn’t happen just automatically.” […] Democracy is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
 >
 > — Commentary on Barack Obama's CNN interview, 2021
 
-I feel that much the same applies, on a considerably smaller scale, to organizational culture.
+Much the same applies, just on a smaller scale, to a company culture.
 
-The longer we've enjoyed the benefits of a particular culture, the easier it becomes to take them for granted and lose sight of the individual efforts that sustain them.
+There's a fairly common belief that as companies grow, some degree of enshittification cannot be avoided.
 
-We can also draw on our experiences of what we wish had been different.
+I'd argue that while it's a fairly predictable consequence of leaving certain things unattended, it's far from inevitable. 
 
-- If you've struggled to get useful feedback, learn to give it.
-- If you've experienced how difficult it is to join an established team, help someone else find their feet.
-- If you've struggled to get your ideas heard, help someone else get theirs heard.
-- If someone once recognized potential in you that you hadn't recognized yourself, look for opportunities to do the same for others.
+**Preserving what's good about a culture takes deliberate effort.**
+And perhaps the most overlooked part of that is knowing how (and, arguably more importantly, why it's worth doing).
 
-> ?Let us all be the leaders we wish we had. (Simon Sinek, Leaders Eat Last)
+%%
+> story
+> (todo: add some specific reading recommendations about this, it's too broad of a topic to condense)
+
+%%
+
+It's something worth learning for all of us, even when some of us have considerably more influence over the outcome than others.
+
+> Let us all be the leaders we wish we had. (Simon Sinek, Leaders Eat Last)
+
+> [!BOOK] Daniel Coyle - The Culture Playbook
+> If you're wondering what you can do to contribute to the kind of culture you'd like to work in, Daniel Coyle offers 60 practical ideas and exercises to experiment with together.

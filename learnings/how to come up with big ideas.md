@@ -41,6 +41,22 @@ The same applies to how we organize ourselves. Team boundaries, shared spaces an
 
 &&Related: [[designing for information flow]], [[cross team connectors]]
 
+# Constraints can fuel creativity
+
+> Limits force us to rethink how we are working and push us to new heights of creativity. (Ed Catmull, Creativity, Inc.)
+
+It's tempting to assume that the more freedom we have, the more creative we'll be.
+
+But as long as our familiar ways of solving a problem remain available to us, we may have little reason to look for alternatives.
+
+Sometimes introducing a constraint is enough to get us thinking in an entirely different direction.
+
+_How would we solve this if we couldn't hire more people? What if we couldn't add another meeting? What if we had to make it work without instructions?_
+
+Of course, how we impose constraints matters. There's a difference between limiting the resources available to solve a problem and limiting the ways in which people are allowed to solve it.
+
+> [!LINK] Article · 52 Weeks of UX: [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity?utm_source=chatgpt.com)
+
 # diversity of thought
 
 > In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction. (rutger bregman, moral ambition)

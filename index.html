@@ -959,6 +959,7 @@
   .md .comparison.numbered thead th:first-child { width: 3.75rem; }
   .md .comparison.numbered :is(th, td):first-child { text-align: center; }
   .md .comparison.questions:not(.checklist) thead th:first-child { width: 31%; }
+  .md .comparison.leadership-examples thead th:first-child { width: 42%; }
   .md .comparison.phrasing col:first-child { width: 36%; }
   .md .comparison.roles thead th:first-child { width: 28%; }
   .md .comparison.roles td:first-child { vertical-align: middle; }
@@ -2941,6 +2942,9 @@ function formatComparisons(root) {
       if ((first === 'Question' && second === 'What to consider') ||
           (first === '' && second === 'Questions worth asking')) {
         table.classList.add('questions');
+      }
+      if (first === 'Situation' && second === 'What leadership might sound like') {
+        table.classList.add('leadership-examples');
       }
       const checklist = first === 'Focus' && second === 'Ask yourself';
       const phrasing = first === 'Instead of' && second === 'Consider';

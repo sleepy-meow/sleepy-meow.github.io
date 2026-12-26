@@ -11,4 +11,4 @@ python3 build-index.py
 URL="http://localhost:$PORT/"
 echo "Serving at $URL  (Ctrl+C to stop)"
 (sleep 1 && open "$URL") &
-python3 -m http.server "$PORT"
+exec python3 preview-server.py "$PORT"

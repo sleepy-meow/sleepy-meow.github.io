@@ -1,56 +1,80 @@
-> ?The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
+> The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
-In complex environments, we don't know in advance what information or expertise will turn out to be useful.
+**There's a considerable difference between what an organization collectively knows and what it's capable of making use of.**
 
-An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know, and act on what it learns.
+The information that could change a decision, help solve a problem or inspire a new idea may already exist somewhere in the organization.
 
-Designing for information flow can improve the speed and quality of decisions, enable innovation through unexpected connections, and help learnings accumulate organizational knowledge.
+How we organize our work, how we communicate and how we design our information systems all influence the likelihood of that information reaching someone who can make use of it.
+# Complicated vs complex systems
 
-The challenge is to enable information to travel across organizational boundaries without overwhelming our limited attention.
+In _Team of Teams_, Stanley McChrystal makes a useful distinction between complicated and complex systems.
 
+A system can be extraordinarily _complicated_ and still be predictable, provided we understand how its parts fit together.
+
+In [_complex_ systems](https://en.wikipedia.org/wiki/Complex_adaptive_system), even small changes can have far-reaching consequences that are difficult to anticipate.
+
+> Complex systems and environments—like weather systems, ecosystems and global financial systems—are _fundamentally unpredictable._ Technology has only increased the speed of change to the point where a minor event could create ripples worldwide in just minutes or hours. (Readingraphics.com, [team of teams summary](https://readingraphics.com/book-summary-team-of-teams/))
+
+**The less predictable our environment becomes, the more important our ability to adapt.**
+
+An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know and act on what it learns.
+
+Yet we rarely know in advance what information or expertise will turn out to be useful, or to whom.
 # efficiency vs adaptability
-
 When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
 
-> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
+> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking. (stanley mcchrystal, team of teams)
+
 
 Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [[a learning mindset#creating the conditions for learning|a learning mindset]])
 
-Efficiency in terms of reducing unnecessary friction, can create more room for learning and experimentation. However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
+_Reducing unnecessary friction can create more room for learning and experimentation._ However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
 
-# a team of teams
+Spending time understanding another team's work, sharing an unfinished experiment or documenting the reasoning behind a decision may contribute very little to our immediate output.
 
-As an organization grows, specialization across multiple teams becomes necessary. But great teams that don't talk to each other aren't a great organization; they're silos with good morale.
+The value of these activities may only become apparent months later, when someone encounters an unexpected problem.
 
-> Complex environments are, by definition, too complicated for any one person to grasp fully.
+**Some of the activities that make an organization more adaptable can appear remarkably inefficient when evaluated in isolation.**
 
-In *Team of Teams*, Stanley McChrystal explores how individual brain capacity limits hierarchical communication and decision-making structures.
+# The limits of centralized decision-making
+> Complex environments are, by definition, too complicated for any one person to grasp fully. (stanley mcchrystal, team of teams)
 
-Rather than expecting a small number of people to integrate all the knowledge and coordinate everyone's actions, we can distribute the capacity to make sense of information and respond to it throughout the organization.
+
+As an organization grows, so does the amount of information available to the people responsible for coordinating its activities.
+
+Unfortunately, appointing someone to a more senior position doesn't appear to come with a corresponding increase in their brain capacity.
+
+We can give people better reporting tools, more comprehensive dashboards and increasingly sophisticated ways of summarizing information.
+
+But there's still a limit to how many things a person can meaningfully pay attention to, how much context they can retain and how many decisions they can make.
+
+**When an organization's ability to coordinate depends on the attention of a small number of people, their individual cognitive limitations become organizational limitations.**
+
+One way of addressing this is to distribute the work of making sense of information, connecting ideas and making decisions throughout the organization.
 
 An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
 
-> The most effective teams are those that can rapidly adapt to the ever-changing environment.
+![[team-of-teams.svg|535]]
 
 # shared consciousness: autonomy requires context
 
-> Free flow of information is a fundamental prerequisite for self-managing organizations.
+> Free flow of information is a fundamental prerequisite for self-managing organizations. (Frédéric Laloux, Reinventing Organizations)
 
 Giving people the authority to make decisions is only one part of enabling autonomy. They also need the context to make those decisions well.
 
 McChrystal describes two complementary principles:
 
-**Shared consciousness**  
+***Shared consciousness***
 People understand enough of the broader organizational context, goals and interdependencies to make informed decisions.
 
-**Empowered execution**  
+***Empowered execution***
 People can act on that understanding without constantly asking permission.
 
 Autonomy doesn't remove the need for coordination. Shared understanding makes it possible to coordinate without every decision requiring centralized approval.
 
 Making the reasoning behind decisions visible helps others learn to make similar decisions themselves.
 
-> “…it allowed all members of the organization to see problems being solved in real time and to understand the perspective of the senior leadership team. This gave them the skills and confidence to solve their own similar problem without the need for further guidance or clarification.”
+> …it allowed all members of the organization to see problems being solved in real time and to understand the perspective of the senior leadership team. This gave them the skills and confidence to solve their own similar problem without the need for further guidance or clarification. (stanley mcchrystal, team of teams)
 
 Transparency, in this sense, is an investment in the organization's future decision-making capacity.
 
@@ -59,11 +83,14 @@ Not everyone needs to know everyone or everything, but there need to be enough c
 
 See also: [[distributed decision-making]] & [[logging decisions]]
 
-![[team-of-teams.svg|535]]
 
-> [!BOOK] Stanley McChrystal - Team of Teams: New Rules of Engagement in a Complex World
-> [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
+**Distributing decision-making doesn't make the limitations of human attention disappear. It changes whose attention we need to consider.**
 
+If making informed decisions requires a broader understanding of what's happening elsewhere in the organization, there's a fairly compelling argument for making information as widely available as possible.
+
+Our capacity to produce and share information has, however, grown considerably faster than our capacity to pay attention to it.
+
+_How do we make the collective knowledge of an organization more readily available without overwhelming the people within it?_
 # attention is a limited resource
 
 > A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
@@ -72,25 +99,110 @@ When evaluating a communication process or information system, it's worth consid
 
 A reporting process might save one person's time while requiring twenty others to spend time compiling information.
 
-> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
+It takes considerably less effort to send a message to 200 people than it takes 200 people to determine whether that message is relevant to them.
 
-**Attention is also about what we choose to ignore.**  
-Being selective about information becomes increasingly important as its abundance grows.
+Individually, each request may be perfectly reasonable. Collectively, they compete for the same limited supply of attention.
 
-**Making information accessible doesn't mean demanding everyone's attention.**  
-We can increase the amount of information available to people while reducing the demands on their attention.
+**Making information accessible doesn't mean demanding everyone's attention.**
 
-This requires distinguishing between information that may be useful to someone, information that someone needs to know, and information that requires someone to act.
+There's a considerable difference between information that:
 
-> No matter how quickly computers can process information, human attention remains a limiting factor.
+- Someone might find useful.
+- Someone needs to know.
+- Someone needs to act on.
 
-Rather than everyone independently navigating the same abundance of information, we can build on each other's discoveries, recommendations and connections between ideas.
+How we communicate these different kinds of information determines how much attention people need to spend figuring out which is which.
 
-The attention one person invests in exploring and making sense of information can benefit many others.
+> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole. (chris hayes, the sirens' call)
 
-> [!BOOK] Chris Hayes - The Sirens' Call: How Attention Became the World's Most Endangered Resource
-> 
-> _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
+# barriers to information flow
+
+When useful information isn't reaching the people who need it, a fairly common response is to encourage people to communicate more.
+
+But there are considerably different reasons why information might go unshared.
+
+**Lack of psychological safety**  
+Sharing information may mean exposing mistakes, raising uncomfortable issues or challenging someone's judgment.
+
+**Assumptions about relevance**  
+We assume others already know what we know, or fail to recognize who might benefit from it.
+
+**Organizational silos**  
+People lack natural points of contact outside their immediate team.
+
+**The cost of sharing**  
+Information goes unshared if it takes too much effort to document or present.
+
+**Misaligned incentives**  
+Sharing knowledge may come at a personal cost if people are rewarded primarily for individual or team performance, or if exclusive knowledge is a source of influence.
+
+**Permission and ownership**  
+People feel they need approval to share information, or that it's someone else's responsibility.
+
+**Differences in language and context**  
+Information that is meaningful within one discipline may be difficult to interpret outside it.
+
+**Making it easier to share information, making it safer to share information and making it worth someone's time to share information are three quite different design problems.**
+# how information gets lost
+
+## the telephone game
+Much like in the children's game of telephone, information can gradually change as it passes from one person to another.
+
+The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
+
+Each step in the communication chain can introduce delays, additional work and loss of context, slowing down the organization's ability to respond.
+
+> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
+> — Ed Catmull, Creativity, Inc.
+
+It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
+## let people explain their own work
+
+An artist spends several weeks investigating why it takes so long to get new environments into the game. Their lead presents a proposed change to the export tool at a department meeting.
+
+“Wouldn't that break all the levels we've already built?”
+
+The artist tried it on three of the oldest levels last week. Their lead doesn't know that. Everyone agrees it's too risky to go ahead until someone's looked into it.
+
+Had the artist been in the room, they could have answered the question in a few seconds. They might even have had the test results handy.
+
+There's also a cost in the other direction. Suppose someone in that meeting knows of a fourth level that uses a completely different export process.
+
+**What does the artist miss out on learning when we have that conversation on their behalf?**
+
+Sometimes [[helping others grow]] is as simple as making room for them in a conversation we'd usually have without them.
+
+## we don't always know what's relevant to someone else
+
+When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
+
+
+Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
+
+There's also a difference between what people consider relevant and what they consider safe to pass on.
+
+In environments with [[feeling safe and trusted|low psychological safety]], uncomfortable information can gradually become less uncomfortable as it travels upwards through the organization.
+
+Unfortunately, it can also become considerably less useful.
+
+Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
+
+## shared information bias
+**A group of people can collectively possess all the information needed to make a good decision and still make a poor one.**
+
+Research on group decision-making shows that groups tend to over-discuss information they already share more than information known only to individual members.
+
+_The information that is most valuable to share may be the least likely to enter the conversation._
+
+How discussions are facilitated, and how safe people feel contributing unfamiliar or contradictory information, influence how effectively the group makes use of its collective knowledge.
+
+&source: [Twenty-five years of hidden profiles in group decision making: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/21896790/)
+
+![[shared-information.svg|472]]
+
+The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
+
+> [!LINK] Article · Medium: [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
 # the UX of information sharing
 
@@ -103,6 +215,22 @@ This relates to Conway's Law:
 > Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.
 
 This can create a feedback loop: organizational silos shape the information architecture, and the information architecture in turn reinforces those silos.
+
+### The UX of sending vs receiving
+
+It takes considerably less effort to send a message to 200 people than it takes 200 people to determine whether that message is relevant to them.
+
+Many of our communication tools have become exceptionally good at reducing the effort required to initiate communication.
+
+The cost of receiving it is distributed among everyone on the receiving end.
+
+A similar thing happens when we introduce a new reporting process, request another recurring update or invite an entire department to a meeting, just in case.
+
+Individually, each request may be perfectly reasonable. Collectively, they compete for the same limited supply of attention.
+
+**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.**
+
+When evaluating a communication process, whose experience are we evaluating?
 
 ## accessibility vs discoverability
 
@@ -166,89 +294,7 @@ When the boundaries of acceptable behaviour are unclear, people may learn to err
 
 Related: [[feeling safe and trusted#Ambiguity and predictability|ambiguity and predictability]], [[distributed decision-making]], [[the hidden cost of complexity]]
 %%
-# barriers to information flow
 
-Information doesn't necessarily flow freely just because channels for sharing it exist.
-
-**Lack of psychological safety**  
-Sharing information may mean exposing mistakes, raising uncomfortable issues or challenging someone's judgment.
-
-**Assumptions about relevance**  
-We assume others already know what we know, or fail to recognize who might benefit from it.
-
-**Organizational silos**  
-People lack natural points of contact outside their immediate team.
-
-**The cost of sharing**  
-Information goes unshared if it takes too much effort to document or present.
-
-**Misaligned incentives**  
-Sharing knowledge may come at a personal cost if people are rewarded primarily for individual or team performance, or if exclusive knowledge is a source of influence.
-
-**Permission and ownership**  
-People feel they need approval to share information, or that it's someone else's responsibility.
-
-**Differences in language and context**  
-Information that is meaningful within one discipline may be difficult to interpret outside it.
-
-When communication isn't working, it's worth investigating what's getting in the way.
-
-# how information gets lost
-
-## the telephone game
-Much like in the children's game of telephone, information can gradually change as it passes from one person to another.
-
-The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
-
-Each step in the communication chain can introduce delays, additional work and loss of context, slowing down the organization's ability to respond.
-
-> A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
-> — Ed Catmull, Creativity, Inc.
-
-It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
-## let people explain their own work
-
-An artist spends several weeks investigating why it takes so long to get new environments into the game. Their lead presents a proposed change to the export tool at a department meeting.
-
-“Wouldn't that break all the levels we've already built?”
-
-The artist tried it on three of the oldest levels last week. Their lead doesn't know that. Everyone agrees it's too risky to go ahead until someone's looked into it.
-
-Had the artist been in the room, they could have answered the question in a few seconds. They might even have had the test results handy.
-
-There's also a cost in the other direction. Suppose someone in that meeting knows of a fourth level that uses a completely different export process.
-
-**What does the artist miss out on learning when we have that conversation on their behalf?**
-
-Sometimes [[helping others grow]] is as simple as making room for them in a conversation we'd usually have without them.
-
-## we don't always know what's relevant to someone else
-
-When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
-
-Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
-
-This effect is amplified when information travels upwards in an organization with [[feeling safe and trusted|low psychological safety]], causing people to make judgments about what feels safe to pass on, and uncomfortable information gets watered down before it reaches the people who could act on it.
-
-Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
-
-## shared information bias
-
-Bringing people with different knowledge together doesn't guarantee that their knowledge will be combined.
-
-Research on group decision-making shows that groups tend to over-discuss information they already share more than information known only to individual members.
-
-_The information that is most valuable to share may be the least likely to enter the conversation._
-
-How discussions are facilitated, and how safe people feel contributing unfamiliar or contradictory information, influence how effectively the group makes use of its collective knowledge.
-
-&source: [Twenty-five years of hidden profiles in group decision making: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/21896790/)
-
-![[shared-information.svg|472]]
-
-The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
-
-> [!LINK] Article · Medium: [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
 # designing for adaptability
 
@@ -288,6 +334,12 @@ Rather than expecting people to adapt their behaviour to our information systems
 
 
 ### links & resources
+
+> [!BOOK] Stanley McChrystal - Team of Teams: New Rules of Engagement in a Complex World
+
+> [!BOOK] Chris Hayes - The Sirens' Call: How Attention Became the World's Most Endangered Resource
+>
+> _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
 
 > [!BOOK] Mike Monteiro - Design Is a Job
 > “Presenting Work” makes the case for explaining your own work to the people deciding what happens to it.

@@ -1,18 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="528" height="465" viewBox="0 0 528 465">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="618" viewBox="0 0 800 618">
   <title>From command to a team of teams</title>
   <desc>A hierarchy becomes a set of internally connected teams. Direct connections between teams then allow information to travel without going through a central manager.</desc>
   <defs>
-    <g id="command">
-      <path d="M0 13V26M-81 37V26H81V37M-27 26V37M27 26V37" stroke="#b8b8b8" stroke-width="1.1" fill="none"/>
-      <rect x="-10" y="-10" width="20" height="20" fill="#dedede" stroke="#dedede" stroke-width="1.55"/>
+    <g id="command" stroke="#36332f" fill="none">
+      <rect x="-11" y="-11" width="22" height="22" stroke-width="1.4"/>
+      <path d="M0 14V26M-79 35V26H79V35M-26 26V35M26 26V35"/>
     </g>
-    <g id="branch">
-      <path d="M0 10V22M-18 27V22H18V27M-6 22V27M6 22V27" fill="none" stroke="#b8b8b8" stroke-width="1.05"/>
-      <rect x="-7" y="-7" width="14" height="14"/>
-      <rect x="-21.5" y="29.5" width="7" height="7"/>
-      <rect x="-9.5" y="29.5" width="7" height="7"/>
-      <rect x="2.5" y="29.5" width="7" height="7"/>
-      <rect x="14.5" y="29.5" width="7" height="7"/>
+    <g id="branch" stroke="#36332f" fill="none">
+      <rect x="-7.5" y="-7.5" width="15" height="15" stroke-width="1.4"/>
+      <path d="M0 12V22M-17 27V22H17V27M-6 22V27M6 22V27"/>
+      <path d="M-20 30h6v6h-6zM-9 30h6v6h-6zM3 30h6v6H3zM14 30h6v6h-6z" stroke-width="1.25"/>
     </g>
     <g id="nodes-1">
       <polygon points="464.00,77.46 468.35,80.58 466.69,85.67 461.31,85.67 459.65,80.58"/>
@@ -104,52 +101,62 @@
       <polygon points="494.00,451.22 499.59,461.36 488.41,461.36"/>
     </g>
   </defs>
-  <rect width="528" height="465" fill="#30302f"/>
-  <g transform="translate(127 23)">
-    <use href="#command"/>
-    <use href="#branch" x="-81" y="48" fill="#dedede" stroke="#dedede" stroke-width="1.45"/>
-    <use href="#branch" x="-27" y="48" fill="#dedede" stroke="#dedede" stroke-width="1.45"/>
-    <use href="#branch" x="27" y="48" fill="#dedede" stroke="#dedede" stroke-width="1.45"/>
-    <use href="#branch" x="81" y="48" fill="#dedede" stroke="#dedede" stroke-width="1.45"/>
+  <rect width="800" height="618" fill="#efe6d8"/>
+  <g fill="#938b80">
+    <path d="M249 105C313 2 412 25 514 94M702 212C826 367 757 423 565 415" fill="none" stroke="#938b80" stroke-width="4.3"/>
+    <path d="M527 103L504 100L516 83Z M549 414L570 404L570 425Z"/>
   </g>
-  <g transform="translate(401 23)">
-    <use href="#command"/>
-    <g transform="translate(0 65) scale(.91) translate(-577 -99)">
-    <path d="M464 82L492 82 496 104 473 119 459 112 464 82M454 97L492 82M454 97L478 95 496 104 459 112M464 82L473 119" fill="none" stroke="#b8b8b8" stroke-opacity=".86" stroke-width="1.05"/>
-    <path d="M545 81L521 105 532 118 569 100 566 84 529 90 532 118M545 81L569 100 538 103 566 84M529 90L538 103 565 113M521 105L553 119 550 99 566 84M545 81L550 99 532 118" fill="none" stroke="#b8b8b8" stroke-opacity=".86" stroke-width="1.05"/>
-    <path d="M611 79L629 101 613 119 596 106 597 86 625 85 613 119 611 97 597 86M611 79L611 97 625 116 596 106M625 85L611 97 596 106M597 86L625 116" fill="none" stroke="#b8b8b8" stroke-opacity=".86" stroke-width="1.05"/>
-    <path d="M661 86L686 82 700 101 657 108 661 86 668 118 700 101M686 82L691 117 661 86M668 118L686 82M657 108L676 96 700 101" fill="none" stroke="#b8b8b8" stroke-opacity=".86" stroke-width="1.05"/>
-    <use href="#nodes-1" fill="#dedede" stroke="#dedede" stroke-width="1.55" stroke-linejoin="round"/>
-    <use href="#nodes-2" fill="#dedede" stroke="#dedede" stroke-width="1.55" stroke-linejoin="round"/>
-    <use href="#nodes-3" fill="#dedede" stroke="#dedede" stroke-width="1.55" stroke-linejoin="round"/>
-    <use href="#nodes-4" fill="#dedede" stroke="#dedede" stroke-width="1.55" stroke-linejoin="round"/>
+  <g transform="translate(188 185) scale(1.15) translate(-188 -185)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <use href="#command" x="199" y="112"/>
+    <use href="#branch" x="120" y="160"/>
+    <use href="#branch" x="173" y="160"/>
+    <use href="#branch" x="225" y="160"/>
+    <use href="#branch" x="278" y="160"/>
+    <text fill="#201e1b" font-size="18" font-weight="bold" x="188" y="220">Command</text>
+    <g fill="#48443e" font-size="14" font-style="italic">
+      <text x="188" y="240">A traditional top-down structure. The</text>
+      <text x="188" y="257">connections that matter are between</text>
+      <text x="188" y="274">workers and their managers.</text>
     </g>
   </g>
-  <path d="M246 68H282M275 61L282 68 275 75M457 223Q457 272 371 272m8 -8l-8 8 8 8" stroke="#b8b8b8" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <g transform="translate(264 294) scale(.94) translate(-396 -395)">
-    <path d="M305 346L311 364 318 328 351 327 357 354 340 419 344 435 357 354M305 346L334 343 351 327 419 410 397 398 386 382 443 359 357 354 311 364 291 424 305 441 286 444 298 459 325 462 457 421 462 350 351 327M305 346L305 441 317 415 321 437 298 459 340 452 386 414 397 398 344 435 466 459 506 442 483 356 462 330 462 350 443 359 442 334 480 336 466 376 489 415 494 457 457 421 475 433 506 442M326 373L334 343 372 393 386 382 386 414 419 410 442 334 326 373 446 376 451 446 457 421M318 328L357 354 326 373 340 419 305 441M291 424L340 419 397 398M317 415L298 459 344 435 475 433 466 459 457 421 402 380 351 327M321 437L344 435 325 462M386 414L321 437M372 393L419 410 417 393 402 380 446 376 462 350 481 374 489 415 506 442 451 446 403 419M442 334L466 376 483 356 481 374 417 393 457 421 489 415M494 457L475 433M357 354L451 446M480 336L483 356 462 350M372 393L386 414" fill="none" stroke="#b8b8b8" stroke-opacity=".86" stroke-width="1.05"/>
-    <use href="#nodes-5" fill="#dedede" stroke="#dedede" stroke-width="1.55" stroke-linejoin="round"/>
-    <use href="#nodes-6" fill="#dedede" stroke="#dedede" stroke-width="1.55" stroke-linejoin="round"/>
-    <use href="#nodes-7" fill="#dedede" stroke="#dedede" stroke-width="1.55" stroke-linejoin="round"/>
-    <use href="#nodes-8" fill="#dedede" stroke="#dedede" stroke-width="1.55" stroke-linejoin="round"/>
+  <g transform="translate(569 185) scale(1.15) translate(-585 -185)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <use href="#command" x="578" y="112"/>
+    <g transform="translate(0 74)">
+    <g stroke="#545049" stroke-width="1" fill="none">
+      <path d="M464 82L492 82 496 104 473 119 459 112 464 82M454 97L492 82M454 97L478 95 496 104 459 112M464 82L473 119"/>
+      <path d="M545 81L521 105 532 118 569 100 566 84 529 90 532 118M545 81L569 100 538 103 566 84M529 90L538 103 565 113M521 105L553 119 550 99 566 84M545 81L550 99 532 118"/>
+      <path d="M611 79L629 101 613 119 596 106 597 86 625 85 613 119 611 97 597 86M611 79L611 97 625 116 596 106M625 85L611 97 596 106M597 86L625 116"/>
+      <path d="M661 86L686 82 700 101 657 108 661 86 668 118 700 101M686 82L691 117 661 86M668 118L686 82M657 108L676 96 700 101"/>
+    </g>
+    <g stroke="#292724" stroke-width="1.25" fill="#efe6d8" stroke-linejoin="round">
+      <use href="#nodes-1"/>
+      <use href="#nodes-2"/>
+      <use href="#nodes-3"/>
+      <use href="#nodes-4"/>
+    </g>
+    </g>
+    <text fill="#201e1b" font-size="18" font-weight="bold" x="585" y="221">Command of Teams</text>
+    <g fill="#48443e" font-size="14" font-style="italic">
+      <text x="585" y="240">Small teams operate independently</text>
+      <text x="585" y="257">but still within a more rigid</text>
+      <text x="585" y="274">superstructure</text>
+    </g>
   </g>
-  <g text-anchor="middle" fill="#efe9df" style="font:600 17px system-ui, sans-serif">
-    <text x="127" y="145">Command</text>
-    <text x="401" y="145">Command of Teams</text>
-    <text x="264" y="388">Team of Teams</text>
-  </g>
-  <g text-anchor="middle" fill="#d0d0d0" font-family="Arial, sans-serif" font-size="14" font-style="italic">
-    <text x="127" y="167">A traditional top-down structure. The
-      <tspan x="127" dy="17">connections that matter are between</tspan>
-      <tspan x="127" dy="17">workers and their managers.</tspan>
-    </text>
-    <text x="401" y="167">Small teams operate independently
-      <tspan x="401" dy="17">but still within a more rigid</tspan>
-      <tspan x="401" dy="17">superstructure</tspan>
-    </text>
-    <text x="264" y="410">The relationship among teams
-      <tspan x="264" dy="17">resembles the closeness among</tspan>
-      <tspan x="264" dy="17">individuals on those teams.</tspan>
-    </text>
+  <g transform="translate(401 410) scale(1.15) translate(-401 -410)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <g stroke="#545049" stroke-width="1" fill="none">
+      <path d="M305 346L311 364 318 328 351 327 357 354 340 419 344 435 357 354M305 346L334 343 351 327 419 410 397 398 386 382 443 359 357 354 311 364 291 424 305 441 286 444 298 459 325 462 457 421 462 350 351 327M305 346L305 441 317 415 321 437 298 459 340 452 386 414 397 398 344 435 466 459 506 442 483 356 462 330 462 350 443 359 442 334 480 336 466 376 489 415 494 457 457 421 475 433 506 442M326 373L334 343 372 393 386 382 386 414 419 410 442 334 326 373 446 376 451 446 457 421M318 328L357 354 326 373 340 419 305 441M291 424L340 419 397 398M317 415L298 459 344 435 475 433 466 459 457 421 402 380 351 327M321 437L344 435 325 462M386 414L321 437M372 393L419 410 417 393 402 380 446 376 462 350 481 374 489 415 506 442 451 446 403 419M442 334L466 376 483 356 481 374 417 393 457 421 489 415M494 457L475 433M357 354L451 446M480 336L483 356 462 350M372 393L386 414"/>
+    </g>
+    <g stroke="#292724" stroke-width="1.25" fill="#efe6d8" stroke-linejoin="round">
+      <use href="#nodes-5"/>
+      <use href="#nodes-6"/>
+      <use href="#nodes-7"/>
+      <use href="#nodes-8"/>
+    </g>
+    <text fill="#201e1b" font-size="18" font-weight="bold" x="401" y="489">Team of Teams</text>
+    <g fill="#48443e" font-size="14" font-style="italic">
+      <text x="401" y="511">The relationship among teams</text>
+      <text x="401" y="528">resembles the closeness among</text>
+      <text x="401" y="545">individuals on those teams.</text>
+    </g>
   </g>
 </svg>

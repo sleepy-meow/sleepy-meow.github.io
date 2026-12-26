@@ -33,6 +33,14 @@ Creativity generally involves crossing the boundaries of domains. Something we�
 
 That’s one of the difficulties with bringing the right people together. We often only discover whose experiences are relevant once we’ve started talking about it.
 
+Even the architecture of an office influences whose ideas we're exposed to. Where we sit, where we get our coffee and who we happen to bump into on our way there all affect which conversations are likely to take place.
+
+**We can’t predict which chance encounters will lead to something useful, but we can influence how likely they are to happen.**
+
+The same applies to how we organize ourselves. Team boundaries, shared spaces and communication channels all influence who regularly encounters whose work.
+
+&&Related: [[designing for information flow]], [[cross team connectors]]
+
 # diversity of thought
 
 > In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction. (rutger bregman, moral ambition)
@@ -77,7 +85,7 @@ _What would we need to learn to decide whether this is worth pursuing?_
 
 We can say yes to an experiment while we’re still unsure about the idea.
 
-Related: [[how to fail]]
+Related: [[how to fail#making it safer to experiment|making it safer to experiment]], [[a learning mindset]]
 
 # How ideas spread
 
@@ -119,10 +127,6 @@ Creating the conditions for creativity is itself part of creative work. And unli
 
 > The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
 
-
-### Links & resources
-
-Related: [[a learning mindset]], [[how to fail#making it safer to experiment|making it safer to experiment]]
 
 
 

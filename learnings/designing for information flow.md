@@ -204,6 +204,90 @@ The article below explains how AI can amplify this effect, and practical ways to
 
 > [!LINK] Article · Medium: [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
+
+# The UX of information sharing
+
+The way we structure, present and distribute information influences both the likelihood of someone encountering it and the amount of attention it takes to determine whether it's relevant to them.
+
+## The UX of sending vs receiving
+
+Many of our communication tools have become exceptionally good at reducing the effort required to initiate communication.
+
+Considerably less thought sometimes goes into reducing the effort required to receive and interpret it.
+
+**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.**
+
+Consider how much of a message someone needs to read before they can determine:
+
+- Is this relevant to me?
+- What's changed?
+- Am I expected to do something about it?
+- Can I safely ignore it?
+
+The ability to quickly determine that something _doesn't_ require our attention is a particularly useful feature of an information system.
+
+## Information architecture and organizational boundaries
+
+_How much do you need to know about the structure of an organization to find information within it?_
+
+Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures.
+
+Knowing what you're looking for may be insufficient if you also need to know which team owns it, what they call it and where they happen to keep it.
+
+This relates to Conway's Law.
+
+> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure. (Melvin Conway, How Do Committees Invent?)
+
+**Organizational silos can shape our information architecture, which in turn reinforces those silos.**
+
+## Accessibility vs discoverability
+
+There's a considerable difference between being able to access information and being likely to encounter it.
+
+Search is useful when we know what we're looking for. But how do we discover information we wouldn't have thought to search for?
+
+What appears on a homepage, which conversations are visible outside a team, how documents are linked together and what shows up in recommendations all influence what we're exposed to.
+
+Even something as simple as the title of a document can determine whether someone outside the team that produced it recognizes its relevance.
+
+## Designing for different levels of attention
+
+We don't necessarily need everyone to read everything we share.
+
+Sometimes it's enough for someone to know that an investigation has taken place, that a particular approach has been tried or that someone has experience with a problem they might encounter in the future.
+
+Information can be structured to accommodate different levels of interest.
+
+A descriptive title allows someone to recognize that information exists. A short summary helps them determine its relevance. Access to the underlying material allows them to investigate further.
+
+This is an application of a UX principle known as _progressive disclosure_.
+
+**We can make more information available without requiring everyone to consume more of it.**
+
+## Automating the receiving end
+
+We've become quite good at automating the production and distribution of information. Increasingly, we can also automate parts of receiving it.
+
+We can ask AI to summarize discussions, identify changes relevant to our work, surface connections between projects and flag decisions that might affect us.
+
+This can be particularly useful in organizations where keeping up with everything happening around us would constitute a full-time job in itself.
+
+(Of course if I'm using AI to turn a handful of bullet points into a lengthy email, and you're using AI to turn it back into a handful of bullet points, it's perhaps worth asking *what we're doing?*)
+
+**How do we determine what's relevant to someone when part of the value of information lies in discovering connections nobody has anticipated?**
+
+A system that understands my current responsibilities might be quite good at identifying information relevant to the work I'm already doing.
+
+It might be considerably less successful at identifying information that would change my understanding of what I should be doing in the first place.
+
+There's also a risk that increasingly personalized information feeds recreate some of the very silos we're trying to break down.
+
+**If everyone individually optimizes for receiving only information that's immediately relevant to them, what happens to the organization's collective awareness?**
+
+
+
+
+%%
 # the UX of information sharing
 
 The design of our information platforms can steer us towards particular communication structures, either reinforcing existing organizational boundaries or making it easier to work across them.
@@ -252,9 +336,10 @@ Small inconveniences in sharing and finding information, multiplied across an or
 An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
 
 Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
+%%
 # shared attention shapes culture
 
-> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
+> One way of defining culture is simply what everyone pays attention to and what they pay attention to together. (Chris Hayes, The Sirens' Call)
 
 Just as personalized social media feeds expose people to different realities, organizational silos can create increasingly separate informational worlds.
 
@@ -264,8 +349,9 @@ Understanding what others are working on, struggling with and excited about help
 
 What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
 
-
 %%
+
+
 # when different ways of organizing meet
 
 Different parts of the same organization may operate according to considerably different assumptions about how decisions are made, who can communicate with whom, and where responsibility begins and ends.
@@ -295,8 +381,65 @@ When the boundaries of acceptable behaviour are unclear, people may learn to err
 Related: [[feeling safe and trusted#Ambiguity and predictability|ambiguity and predictability]], [[distributed decision-making]], [[the hidden cost of complexity]]
 %%
 
+# Designing for adaptability
 
-# designing for adaptability
+One way to understand how information flows within an organization is to trace the journey of a particular piece of information.
+
+Think of a recent decision that would have benefited from something someone in the organization already knew.
+
+Who knew it? Who needed to know it? What would have needed to happen for the information to reach them in time?
+
+Some other questions worth exploring:
+
+<div class="description-list">
+
+> [!QUESTION]- How does information travel?
+>
+> - How much of people's work consists of relaying information between people who could communicate directly?
+> - Where does information tend to get delayed, filtered or lose context?
+> - What information stops travelling when a particular person goes on holiday?
+
+> [!QUESTION]- How easily can people find what they need?
+>
+> - How much knowledge of the organizational structure does finding information require?
+> - How often do people need to know someone who knows someone?
+> - Can people tell whether the information they find is still relevant and up to date?
+
+> [!QUESTION]- What makes information worth sharing?
+>
+> - How much effort does it take to share something useful?
+> - What might someone stand to lose by sharing what they know?
+> - How do people find out whether something they shared was useful to someone else?
+
+> [!QUESTION]- Whose attention are we spending?
+>
+> - Whose time does a particular communication process save, and whose time does it consume?
+> - How easily can people distinguish between information they can ignore and information they need to act on?
+> - What recurring communication could we eliminate by making information available where it's needed?
+
+> [!QUESTION]- How does learning travel?
+>
+> - How likely is one team to benefit from another team's failed experiment?
+> - How do people encounter ideas and expertise they wouldn't have thought to look for?
+> - What opportunities do people have to learn from decisions they weren't personally involved in?
+
+> [!QUESTION]- What are we collectively paying attention to?
+>
+> - How much do people know about the challenges facing other parts of the organization?
+> - What receives disproportionate attention because it's easy to measure or communicate?
+> - What might be going unnoticed because nobody is looking across organizational boundaries?
+
+</div>
+
+---
+
+Sometimes the most effective way to improve information flow is to reduce the need for communication in the first place.
+
+**Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.**
+
+
+%%
+# designing for adaptability old
 
 Understanding how information currently flows within an organization is a useful starting point for improving it. Sometimes the best intervention is to reduce the need for communication in the first place.
 
@@ -331,7 +474,7 @@ Making what people learn useful beyond those directly involved.
 Making it easy to keep information current and distinguish established guidance from historical information and unfinished ideas.
 
 Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
-
+%%
 
 ### links & resources
 
@@ -339,7 +482,7 @@ Rather than expecting people to adapt their behaviour to our information systems
 
 > [!BOOK] Chris Hayes - The Sirens' Call: How Attention Became the World's Most Endangered Resource
 >
-> _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
+> The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper [Designing Organizations for an Information-Rich World](https://gwern.net/doc/design/1971-simon.pdf), much of which remains surprisingly relevant today.
 
 > [!BOOK] Mike Monteiro - Design Is a Job
 > “Presenting Work” makes the case for explaining your own work to the people deciding what happens to it.
@@ -349,13 +492,3 @@ Rather than expecting people to adapt their behaviour to our information systems
 > [!BOOK] Amy Edmondson - Teaming
 
 Related pages: [[cross team connectors]], [[rigid teams vs teaming]], [[developer user experience]], [[a learning mindset]]
-# footer
-
-quote sources:
-Stanley McChrystal et al. – Team of Teams
-Amy Edmondson – The Fearless Organization
-Chris Hayes – The Sirens' Call
-Ed Catmull – Creativity, Inc.
-Melvin Conway – How Do Committees Invent?
-Art Fry – 3M, A Century of Innovation
-

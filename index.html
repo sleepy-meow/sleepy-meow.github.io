@@ -2952,6 +2952,27 @@ function formatNoteLinks(root) {
 function formatDescriptionLists(root) {
   let id = 0;
   for (const list of root.querySelectorAll('.description-list')) {
+    // Keep native folding in Obsidian and use the site's plain disclosure rows here.
+    const questions = list.querySelectorAll(':scope > details[data-callout="question"]');
+    if (questions.length) {
+      const ul = document.createElement('ul');
+      questions[0].before(ul);
+      for (const question of questions) {
+        const li = document.createElement('li');
+        const title = document.createElement('p');
+        const strong = document.createElement('strong');
+        strong.textContent = question.querySelector('summary span').textContent;
+        title.append(strong);
+        li.append(title);
+        for (const item of question.querySelectorAll('.callout-body > ul > li')) {
+          const p = document.createElement('p');
+          p.append(...item.childNodes);
+          li.append(p);
+        }
+        ul.append(li);
+        question.remove();
+      }
+    }
     for (const li of list.querySelectorAll(':scope > ul > li')) {
       const [title, ...blocks] = li.children;
       if (!title || !blocks.length) continue;
@@ -3242,10 +3263,10 @@ function formatQuoteCredits(root) {
     const source = p.lastElementChild;
     if (source?.matches('.dim-paren') && !source.nextSibling?.textContent.trim()) {
       const credit = source.textContent.slice(1, -1);
-      if (/^[\p{L}.’-]+(?: [\p{L}.’-]+){0,4}(?:, | - )\S/u.test(credit) ||
+      if (/^[\p{L}.’-]+(?: [\p{L}.’-]+){0,4}(?:,\s*| - )\S/u.test(credit) ||
           /^(?:[A-Z]\. ){1,3}\p{Lu}\p{L}+$/u.test(credit)) {
         // Edit only the surrounding parentheses so source links stay clickable.
-        source.firstChild.replaceData(0, 1, '— ');
+        source.firstChild.data = source.firstChild.data.replace(/^\(/, '— ').replace(/,\s*/, ', ');
         source.lastChild.deleteData(source.lastChild.length - 1, 1);
         source.classList.add('quote-credit');
         continue;

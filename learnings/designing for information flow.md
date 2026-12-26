@@ -5,6 +5,7 @@
 The information that could change a decision, help solve a problem or inspire a new idea may already exist somewhere in the organization.
 
 How we organize our work, how we communicate and how we design our information systems all influence the likelihood of that information reaching someone who can make use of it.
+
 # Complicated vs complex systems
 
 In _Team of Teams_, Stanley McChrystal makes a useful distinction between complicated and complex systems.
@@ -121,26 +122,37 @@ When useful information isn't reaching the people who need it, a fairly common r
 
 But there are considerably different reasons why information might go unshared.
 
-**Lack of psychological safety**  
-Sharing information may mean exposing mistakes, raising uncomfortable issues or challenging someone's judgment.
+<div class="description-list">
 
-**Assumptions about relevance**  
-We assume others already know what we know, or fail to recognize who might benefit from it.
+> [!QUESTION]- Lack of psychological safety
+>
+> - Sharing information may mean exposing mistakes, raising uncomfortable issues or challenging someone's judgment.
 
-**Organizational silos**  
-People lack natural points of contact outside their immediate team.
+> [!QUESTION]- Assumptions about relevance
+>
+> - We assume others already know what we know, or fail to recognize who might benefit from it.
 
-**The cost of sharing**  
-Information goes unshared if it takes too much effort to document or present.
+> [!QUESTION]- Organizational silos
+>
+> - People lack natural points of contact outside their immediate team.
 
-**Misaligned incentives**  
-Sharing knowledge may come at a personal cost if people are rewarded primarily for individual or team performance, or if exclusive knowledge is a source of influence.
+> [!QUESTION]- The cost of sharing
+>
+> - Information goes unshared if it takes too much effort to document or present.
 
-**Permission and ownership**  
-People feel they need approval to share information, or that it's someone else's responsibility.
+> [!QUESTION]- Misaligned incentives
+>
+> - Sharing knowledge may come at a personal cost if people are rewarded primarily for individual or team performance, or if exclusive knowledge is a source of influence.
 
-**Differences in language and context**  
-Information that is meaningful within one discipline may be difficult to interpret outside it.
+> [!QUESTION]- Permission and ownership
+>
+> - People feel they need approval to share information, or that it's someone else's responsibility.
+
+> [!QUESTION]- Differences in language and context
+>
+> - Information that is meaningful within one discipline may be difficult to interpret outside it.
+
+</div>
 
 **Making it easier to share information, making it safer to share information and making it worth someone's time to share information are three quite different design problems.**
 # how information gets lost
@@ -477,18 +489,22 @@ Rather than expecting people to adapt their behaviour to our information systems
 %%
 
 ### links & resources
+> [!LINK] Article · Frederick Vanbrabant: [People, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
-> [!BOOK] Stanley McChrystal - Team of Teams: New Rules of Engagement in a Complex World
+> [!BOOK] Stanley McChrystal - Team of Teams
+> New Rules of Engagement in a Complex World
 
-> [!BOOK] Chris Hayes - The Sirens' Call: How Attention Became the World's Most Endangered Resource
+> [!BOOK] Chris Hayes - The Sirens' Call
+> How Attention Became the World's Most Endangered Resource
 >
 > The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper [Designing Organizations for an Information-Rich World](https://gwern.net/doc/design/1971-simon.pdf), much of which remains surprisingly relevant today.
 
 > [!BOOK] Mike Monteiro - Design Is a Job
 > “Presenting Work” makes the case for explaining your own work to the people deciding what happens to it.
 
-> [!LINK] Article · Frederick Vanbrabant: [People, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
 > [!BOOK] Amy Edmondson - Teaming
+> How Organizations Learn, Innovate, and Compete in the Knowledge Economy
+
 
 Related pages: [[cross team connectors]], [[rigid teams vs teaming]], [[developer user experience]], [[a learning mindset]]

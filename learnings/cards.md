@@ -16,6 +16,10 @@ How information flow enables adaptability.
 
 Our ways of working have a user experience, too.
 
+## what are we accidentally automating away?
+
+What do we learn from the work we’d happily hand over to AI?
+
 ## feeling safe and trusted
 
 What might a quiet room be costing your team?

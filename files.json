@@ -28,10 +28,19 @@
               "title": "Ideas emerge through connections"
             },
             {
+              "title": "Constraints can fuel creativity"
+            },
+            {
+              "title": "diversity of thought"
+            },
+            {
               "title": "Ideas need room to be unfinished"
             },
             {
               "title": "Recognizing good ideas is a different skill"
+            },
+            {
+              "title": "How ideas spread"
             },
             {
               "title": "Creating the conditions"
@@ -40,10 +49,11 @@
           "links": [
             "learnings/designing for information flow.md",
             "learnings/cross team connectors.md",
+            "learnings/developer user experience.md",
             "learnings/lowering the bar for participation.md",
             "learnings/building psychological safety.md",
-            "learnings/a learning mindset.md",
-            "learnings/how to fail.md"
+            "learnings/how to fail.md",
+            "learnings/a learning mindset.md"
           ],
           "done": true
         },
@@ -116,7 +126,6 @@
           "links": [
             "learnings/logging decisions.md",
             "learnings/feeling safe and trusted.md",
-            "learnings/belonging vs fitting in.md",
             "learnings/a learning mindset.md"
           ],
           "done": true
@@ -198,6 +207,7 @@
             }
           ],
           "links": [
+            "learnings/courage is contagious.md",
             "learnings/building psychological safety.md"
           ],
           "done": true
@@ -400,6 +410,33 @@
           "done": true
         },
         {
+          "name": "what are we accidentally automating away?",
+          "path": "learnings/what are we accidentally automating away.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "who else was learning?"
+            },
+            {
+              "title": "getting to know who knows what"
+            },
+            {
+              "title": "where did you learn to do that?"
+            },
+            {
+              "title": "what would we like to keep?"
+            }
+          ],
+          "links": [
+            "learnings/start with the users.md",
+            "learnings/cross team connectors.md",
+            "learnings/challenging our thinking.md",
+            "learnings/helping others grow.md",
+            "learnings/designing for information flow.md"
+          ],
+          "done": true
+        },
+        {
           "name": "understanding the problem",
           "path": "learnings/understanding the problem.md",
           "tags": [],
@@ -491,7 +528,17 @@
               "title": "shared consciousness: autonomy requires context"
             },
             {
-              "title": "when different ways of organizing meet"
+              "title": "attention is a limited resource"
+            },
+            {
+              "title": "the UX of information sharing",
+              "sub": [
+                "accessibility vs discoverability",
+                "cross-pollination of ideas"
+              ]
+            },
+            {
+              "title": "shared attention shapes culture"
             },
             {
               "title": "barriers to information flow"
@@ -506,19 +553,6 @@
               ]
             },
             {
-              "title": "attention is a limited resource"
-            },
-            {
-              "title": "the UX of information sharing",
-              "sub": [
-                "accessibility vs discoverability",
-                "cross-pollination of ideas"
-              ]
-            },
-            {
-              "title": "shared attention shapes culture"
-            },
-            {
               "title": "designing for adaptability"
             }
           ],
@@ -527,9 +561,8 @@
             "learnings/distributed decision-making.md",
             "learnings/logging decisions.md",
             "learnings/cross team connectors.md",
-            "learnings/feeling safe and trusted.md",
-            "learnings/the hidden cost of complexity.md",
             "learnings/helping others grow.md",
+            "learnings/feeling safe and trusted.md",
             "learnings/rigid teams vs teaming.md",
             "learnings/developer user experience.md"
           ],
@@ -648,10 +681,10 @@
               "title": "the benefits of having no authority"
             },
             {
-              "title": "making room for leadership"
+              "title": "What makes people hesitate to take initiative?"
             },
             {
-              "title": "who does the work when everyone is responsible?"
+              "title": "Removing the role doesn't remove the work"
             },
             {
               "title": "Providing cover from above"
@@ -809,7 +842,6 @@
             }
           ],
           "links": [
-            "learnings/feedback without ownership.md",
             "learnings/the hidden cost of complexity.md",
             "learnings/challenging our thinking.md"
           ],

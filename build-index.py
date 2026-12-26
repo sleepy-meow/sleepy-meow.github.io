@@ -318,6 +318,10 @@ def folders_from_index(index_path: str, notes: dict):
                 current = {"name": "", "files": []}
                 folders.append(current)
             entry = dict(note)          # copy: a note may be listed twice
+            # A sidebar alias can include punctuation unsuitable for filenames.
+            alias = m.group(0).split("]]", 1)[0].partition("|")[2].strip()
+            if alias:
+                entry["name"] = alias
             marker = re.sub(r"[ \t]", "", m.group(2))
             if "<3" in marker:
                 entry["heart"] = True

@@ -59,12 +59,85 @@ Not everyone needs to know everyone or everything, but there need to be enough c
 
 See also: [[distributed decision-making]] & [[logging decisions]]
 
-![[team-of-teams.svg|528]]
+![[team-of-teams.svg|535]]
 
 > [!BOOK] Stanley McChrystal - Team of Teams: New Rules of Engagement in a Complex World
 > [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
 
+# attention is a limited resource
 
+> A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
+
+When evaluating a communication process or information system, it's worth considering its collective attentional cost.
+
+A reporting process might save one person's time while requiring twenty others to spend time compiling information.
+
+> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
+
+**Attention is also about what we choose to ignore.**  
+Being selective about information becomes increasingly important as its abundance grows.
+
+**Making information accessible doesn't mean demanding everyone's attention.**  
+We can increase the amount of information available to people while reducing the demands on their attention.
+
+This requires distinguishing between information that may be useful to someone, information that someone needs to know, and information that requires someone to act.
+
+> No matter how quickly computers can process information, human attention remains a limiting factor.
+
+Rather than everyone independently navigating the same abundance of information, we can build on each other's discoveries, recommendations and connections between ideas.
+
+The attention one person invests in exploring and making sense of information can benefit many others.
+
+> [!BOOK] Chris Hayes - The Sirens' Call: How Attention Became the World's Most Endangered Resource
+> 
+> _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
+
+# the UX of information sharing
+
+The design of our information platforms can steer us towards particular communication structures, either reinforcing existing organizational boundaries or making it easier to work across them.
+
+Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures. This can mean that finding information requires knowing which team owns it, rather than simply knowing what we're looking for.
+
+This relates to Conway's Law:
+
+> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.
+
+This can create a feedback loop: organizational silos shape the information architecture, and the information architecture in turn reinforces those silos.
+
+## accessibility vs discoverability
+
+_People don't know what they don't know._
+
+Search is useful when we know what we're looking for, but much of the value of cross-team information sharing comes from unexpected discoveries.
+
+Just as the architecture of an office influences who happens to bump into whom, the information architecture of our digital workspaces influences which ideas, conversations and discoveries we happen to encounter.
+
+We don't always need the knowledge itself. Sometimes knowing that it exists, and who to turn to when we need it, is enough. (see [[cross team connectors]])
+
+Small inconveniences in sharing and finding information, multiplied across an organization and over time, can significantly influence its ability to learn and adapt.
+
+## cross-pollination of ideas
+
+> We never throw an idea away because you never know when someone else may need it.  
+> — Art Fry, co-inventor of the Post-it Note (_3M: A Century of Innovation_)
+
+An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
+
+Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
+# shared attention shapes culture
+
+> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
+
+Just as personalized social media feeds expose people to different realities, organizational silos can create increasingly separate informational worlds.
+
+While the division of labour enables specialization, it can also disconnect us from each other's work, the bigger picture and the impact of our contributions.
+
+Understanding what others are working on, struggling with and excited about helps create a sense of being part of something larger, even when it isn't immediately relevant to our own work.
+
+What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
+
+
+%%
 # when different ways of organizing meet
 
 Different parts of the same organization may operate according to considerably different assumptions about how decisions are made, who can communicate with whom, and where responsibility begins and ends.
@@ -92,7 +165,7 @@ This introduces another source of ambiguity. Even when people understand what's 
 When the boundaries of acceptable behaviour are unclear, people may learn to err on the side of caution, even when nobody has explicitly discouraged them from speaking up.
 
 Related: [[feeling safe and trusted#Ambiguity and predictability|ambiguity and predictability]], [[distributed decision-making]], [[the hidden cost of complexity]]
-
+%%
 # barriers to information flow
 
 Information doesn't necessarily flow freely just because channels for sharing it exist.
@@ -177,78 +250,6 @@ The article below explains how AI can amplify this effect, and practical ways to
 
 > [!LINK] Article · Medium: [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
-# attention is a limited resource
-
-> A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
-
-When evaluating a communication process or information system, it's worth considering its collective attentional cost.
-
-A reporting process might save one person's time while requiring twenty others to spend time compiling information.
-
-> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
-
-**Attention is also about what we choose to ignore.**  
-Being selective about information becomes increasingly important as its abundance grows.
-
-**Making information accessible doesn't mean demanding everyone's attention.**  
-We can increase the amount of information available to people while reducing the demands on their attention.
-
-This requires distinguishing between information that may be useful to someone, information that someone needs to know, and information that requires someone to act.
-
-> No matter how quickly computers can process information, human attention remains a limiting factor.
-
-Rather than everyone independently navigating the same abundance of information, we can build on each other's discoveries, recommendations and connections between ideas.
-
-The attention one person invests in exploring and making sense of information can benefit many others.
-
-> [!BOOK] Chris Hayes - The Sirens' Call: How Attention Became the World's Most Endangered Resource
-> 
-> _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
-
-# the UX of information sharing
-
-The design of our information platforms can steer us towards particular communication structures, either reinforcing existing organizational boundaries or making it easier to work across them.
-
-Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures. This can mean that finding information requires knowing which team owns it, rather than simply knowing what we're looking for.
-
-This relates to Conway's Law:
-
-> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.
-
-This can create a feedback loop: organizational silos shape the information architecture, and the information architecture in turn reinforces those silos.
-
-## accessibility vs discoverability
-
-_People don't know what they don't know._
-
-Search is useful when we know what we're looking for, but much of the value of cross-team information sharing comes from unexpected discoveries.
-
-Just as the architecture of an office influences who happens to bump into whom, the information architecture of our digital workspaces influences which ideas, conversations and discoveries we happen to encounter.
-
-We don't always need the knowledge itself. Sometimes knowing that it exists, and who to turn to when we need it, is enough. (see [[cross team connectors]])
-
-Small inconveniences in sharing and finding information, multiplied across an organization and over time, can significantly influence its ability to learn and adapt.
-
-## cross-pollination of ideas
-
-> We never throw an idea away because you never know when someone else may need it.  
-> — Art Fry, co-inventor of the Post-it Note (_3M: A Century of Innovation_)
-
-An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
-
-Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
-# shared attention shapes culture
-
-> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
-
-Just as personalized social media feeds expose people to different realities, organizational silos can create increasingly separate informational worlds.
-
-While the division of labour enables specialization, it can also disconnect us from each other's work, the bigger picture and the impact of our contributions.
-
-Understanding what others are working on, struggling with and excited about helps create a sense of being part of something larger, even when it isn't immediately relevant to our own work.
-
-What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
-
 # designing for adaptability
 
 Understanding how information currently flows within an organization is a useful starting point for improving it. Sometimes the best intervention is to reduce the need for communication in the first place.
@@ -284,6 +285,7 @@ Making what people learn useful beyond those directly involved.
 Making it easy to keep information current and distinguish established guidance from historical information and unfinished ideas.
 
 Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
+
 
 ### links & resources
 

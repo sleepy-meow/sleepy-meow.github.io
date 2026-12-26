@@ -40,6 +40,10 @@ To not end up doing things a certain way because nobody remembers why we started
 
 Applying the same UX principles to our ways of working as we do to the products we're building
 
+**what are we accidentally automating away?**
+
+What do we learn from the work we’d happily hand over to AI?
+
 **helping others solve problems**
 
 When someone asks for our help, how do we find out what we're each expecting the other person to do?

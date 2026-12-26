@@ -2650,6 +2650,23 @@ function scrollToHeading(anchor) {
 }
 
 let currentPath = null;
+// Hash navigation replaces the article after the browser would restore scroll.
+// Each visit gets its own position, even when two entries have the same URL.
+history.scrollRestoration = 'manual';
+const readingPositions = new Map();
+let visitCounter = 0;
+let activeVisit = null;
+function beginVisit() {
+  if (activeVisit !== null && currentPath && !content.querySelector('.loading-article')) {
+    readingPositions.set(activeVisit, window.scrollY);
+  }
+  activeVisit = history.state?.visit;
+  if (activeVisit == null) {
+    activeVisit = performance.timeOrigin + ':' + ++visitCounter;
+    history.replaceState({...history.state, visit: activeVisit}, '');
+  }
+  return readingPositions.get(activeVisit);
+}
 const outline = document.getElementById('page-outline');
 let chapters = [];
 
@@ -2667,7 +2684,10 @@ function buildOutline(path) {
     if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
     closeNav();
-    if (location.hash !== start.hash) history.pushState(null, '', start.hash);
+    if (location.hash !== start.hash) {
+      history.pushState(null, '', start.hash);
+      beginVisit();
+    }
     window.scrollTo(0, 0);
     updateChapter();
   };
@@ -3083,11 +3103,15 @@ window.addEventListener('scroll', hideOptionalTips, {passive: true});
 window.addEventListener('resize', hideOptionalTips);
 window.addEventListener('keydown', e => { if (e.key === 'Escape') hideOptionalTips(); });
 
-async function loadFile(path, anchor, reload = false) {
+async function loadFile(path, anchor, reload = false, savedY) {
+  const visit = activeVisit;
   // Same note, different section - just scroll, don't re-fetch.
   closeNav();
   if (!reload && path === currentPath && !body.classList.contains('is-welcome') &&
-      scrollToHeading(anchor)) return;
+      !content.querySelector('.loading-article')) {
+    if (savedY !== undefined) return window.scrollTo(0, savedY);
+    if (scrollToHeading(anchor)) return;
+  }
   currentPath = path;
   setActive(path);
   body.classList.remove('is-welcome');
@@ -3101,7 +3125,7 @@ async function loadFile(path, anchor, reload = false) {
     ]);
     if (!res.ok) throw new Error(res.status);
     const raw = await res.text();
-    if (path !== currentPath) return;
+    if (path !== currentPath || visit !== activeVisit) return;
     const title = titleFor(path);
     document.title = title + ' · ' + (manifest.title || 'Notes');
     const heading = '<h1 class="page-title">' +
@@ -3162,10 +3186,19 @@ async function loadFile(path, anchor, reload = false) {
         });
       });
     }
-    if (!scrollToHeading(anchor)) window.scrollTo(0, 0);
+    if (savedY !== undefined) {
+      window.scrollTo(0, savedY);
+      // A late image can change the document height. Don't interrupt a reader
+      // who has already started scrolling while the images load.
+      const initialY = window.scrollY;
+      const pending = [...content.querySelectorAll('img')].filter(img => !img.complete);
+      if (pending.length) Promise.allSettled(pending.map(img => img.decode?.())).then(() => {
+        if (visit === activeVisit && window.scrollY === initialY) window.scrollTo(0, savedY);
+      });
+    } else if (!scrollToHeading(anchor)) window.scrollTo(0, 0);
     buildOutline(path);
   } catch (e) {
-    if (path !== currentPath) return;
+    if (path !== currentPath || visit !== activeVisit) return;
     showList(false);
     content.innerHTML = '<div class="welcome"><h1>Couldn’t load that note</h1>' +
       '<p>' + path + '</p></div>';
@@ -3737,6 +3770,7 @@ wipCheck.addEventListener('change', () => {
 });
 
 function route() {
+  const savedY = beginVisit();
   if (compare.open) compare.close();
   const hash = decodeURIComponent(location.hash.slice(1));
   if (!hash) { showWelcome(); return; }
@@ -3748,15 +3782,17 @@ function route() {
   // Rewrite old folder-qualified links to the short form, in place.
   const canon = encodeURIComponent(slugFor(path)) +
     (anchor ? ':' + encodeURIComponent(anchor) : '');
-  if (location.hash.slice(1) !== canon) history.replaceState(null, '', '#' + canon);
-  loadFile(path, anchor);
+  if (location.hash.slice(1) !== canon) history.replaceState(history.state, '', '#' + canon);
+  loadFile(path, anchor, false, savedY);
 }
 window.addEventListener('hashchange', route);
 // A link to the section already in the address bar changes no hash - scroll
 // back to it anyway.
 content.addEventListener('click', e => {
   const a = e.target.closest('a[href^="#"]');
-  if (a && a.getAttribute('href') === location.hash && location.hash.includes(':')) route();
+  if (a && a.getAttribute('href') === location.hash && location.hash.includes(':')) {
+    scrollToHeading(slugify(decodeURIComponent(location.hash.split(':')[1])));
+  }
 });
 
 // Wikipedia-style preview: hovering (or focusing) a link to another note

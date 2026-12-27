@@ -24,8 +24,10 @@ Yet we rarely know in advance what information or expertise will turn out to be 
 # efficiency vs adaptability
 When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
 
+%%
 > In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking. (stanley mcchrystal, team of teams)
 
+%%
 
 Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [[a learning mindset#creating the conditions for learning|a learning mindset]])
 

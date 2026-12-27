@@ -519,7 +519,7 @@
           "tags": [],
           "headings": [
             {
-              "title": "complex vs complicated"
+              "title": "Complicated vs complex systems"
             },
             {
               "title": "efficiency vs adaptability"
@@ -534,16 +534,6 @@
               "title": "attention is a limited resource"
             },
             {
-              "title": "the UX of information sharing",
-              "sub": [
-                "accessibility vs discoverability",
-                "cross-pollination of ideas"
-              ]
-            },
-            {
-              "title": "shared attention shapes culture"
-            },
-            {
               "title": "barriers to information flow"
             },
             {
@@ -556,16 +546,29 @@
               ]
             },
             {
-              "title": "designing for adaptability"
+              "title": "The UX of information sharing",
+              "sub": [
+                "The UX of sending vs receiving",
+                "Information architecture and organizational boundaries",
+                "Accessibility vs discoverability",
+                "Designing for different levels of attention",
+                "Automating the receiving end"
+              ]
+            },
+            {
+              "title": "shared attention shapes culture"
+            },
+            {
+              "title": "Designing for adaptability"
             }
           ],
           "links": [
             "learnings/a learning mindset.md",
             "learnings/distributed decision-making.md",
             "learnings/logging decisions.md",
-            "learnings/cross team connectors.md",
             "learnings/helping others grow.md",
             "learnings/feeling safe and trusted.md",
+            "learnings/cross team connectors.md",
             "learnings/rigid teams vs teaming.md",
             "learnings/developer user experience.md"
           ],

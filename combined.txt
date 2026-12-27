@@ -115,8 +115,6 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 ## why this exists
 
-We can put considerable thought into defining our shared values without giving quite as much thought to how we help each other put them into practice.
-
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people actually know how and feel safe doing so.
 
 The behaviours behind these statements are concrete, teachable skills.
@@ -126,20 +124,26 @@ Yet it's not always obvious where to learn these skills. The idea behind this co
 > There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
 
 Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of it is hidden behind book covers that don't always do their contents justice.
-> story
-> Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.
->
-> The thing about ADHD hyperfocus, at least in my experience. Given the right conditions, one day you're minding your own business and your brain just decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've read more books and research papers about how people work together than you care to admit.
-> 
-> The trouble is finding people to nerd out about it with (compared to, say, trains) and figuring out what the hell to do with all that information in your head.
-> 
-> You can unlearn habits, but it's harder to unread books.
-> 
-> So I built a website.
 
 Of course, reading about a difficult conversation is very different from having one. But having some tools and language to draw on can give us a starting point for learning through experience. And there can be a big difference between having a starting point and having none at all.
 
 I don't think there's a universally right answer to any of this. But the better we understand **how different approaches work, why they work and under what conditions**, the better equipped we are to adapt them to our own circumstances.
+
+> story
+>
+> Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.
+>
+> The thing about ADHD hyperfocus (in my experience) is that given the right conditions, something you might otherwise find unbearably tedious can become relaxing evening reading.
+> 
+> One day you're minding your own business and your brain decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've read more books and research papers about how people work together than you care to admit.
+>
+> The trouble is finding people to nerd out about it with (compared to, say, trains). It turns out that people with similar reading lists tend to be rather busy people.
+> 
+> Which leaves me wondering what the hell to do with all that information in my head.
+> 
+> You can unlearn habits, but it's harder to unread books.
+> 
+> So I built a website.
 
 ---
 
@@ -151,51 +155,81 @@ I don't think there's a universally right answer to any of this. But the better 
 
 > It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
 
-Maybe all the ingredients are already there, just distributed between different people. How likely are those people to discover what they could come up with together?
+Having different kinds of expertise is not the same as being able to use them together.
+
+It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
+
+> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
 #### Creativity needs input
 
 > From an empty world, nothing can be built (Germán Reina Carmona, Art Discipline: [If You Are Boring, Your Art is Boring](https://artdiscipline.substack.com/p/art-discipline-30))
 
-If creativity involves making connections between seemingly unrelated things, it helps to have a considerable variety of things to connect.
+Creativity involves making connections between seemingly unrelated things, so it helps to have a bigger variety of things to connect.
 
 The books we read, places we visit, people we meet, hobbies we pick up and experiences we have outside our immediate field of expertise all contribute to the possibilities available to us.
 
 And we rarely know in advance which of those experiences will turn out to be useful.
 
-There's something slightly counterproductive about expecting people to come up with original ideas while organizing their work in ways that leave very little room for encountering anything unfamiliar.
 
-**If we want people to think outside the box, how much time do they actually get to spend outside it?**
+
+
 
 #### Ideas emerge through connections
 
 > Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
 
-Something we’ve been struggling with for months may be a familiar problem to someone working in an entirely different field. Neither of us has much reason to suspect we should be talking to each other.
+Creativity generally involves crossing the boundaries of domains. Something we’ve been struggling with for months may be a familiar problem to someone working in an entirely different field. Neither of us has much reason to suspect we should be talking to each other.
 
-That’s one of the difficulties with bringing the right people together. We often only discover whose experience is relevant once we’ve started talking about the problem.
+That’s one of the difficulties with bringing the right people together. We often only discover whose experiences are relevant once we’ve started talking about it.
 
-**Diversity of thought** also changes which problems we notice in the first place. When we’ve had similar experiences, we’re likely to share some of the same blind spots. What seems inevitable to everyone in the room might strike someone else as a rather odd way of doing things.
+Even the architecture of an office influences whose ideas we're exposed to. Where we sit, where we get our coffee and who we happen to bump into on our way there all affect which conversations are likely to take place.
 
-How often does someone get to ask _“Why do we do it that way?”_ while there’s still room to change what we’re doing?
+**We can’t predict which chance encounters will lead to something useful, but we can influence how likely they are to happen.**
 
-Related: [designing for information flow](#designing-for-information-flow), [cross team connectors](#cross-team-connectors)
+The same applies to how we organize ourselves. Team boundaries, shared spaces and communication channels all influence who regularly encounters whose work.
+
+&&Related: [designing for information flow](#designing-for-information-flow), [cross team connectors](#cross-team-connectors)
+
+#### Constraints can fuel creativity
+
+> Limits force us to rethink how we are working and push us to new heights of creativity. (Ed Catmull, Creativity, Inc.)
+
+It's tempting to assume that the more freedom we have, the more creative we'll be.
+
+But as long as our familiar ways of solving a problem remain available to us, we may have little reason to look for alternatives.
+
+Sometimes introducing a constraint is enough to get us thinking in an entirely different direction.
+
+_How would we solve this if we couldn't hire more people? What if we couldn't add another meeting? What if we had to make it work without instructions?_
+
+Of course, how we impose constraints matters. There's a difference between limiting the resources available to solve a problem and limiting the ways in which people are allowed to solve it.
+
+> [!LINK] Article · 52 Weeks of UX: [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity?utm_source=chatgpt.com)
+
+#### diversity of thought
+
+> In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction. (rutger bregman, moral ambition)
+
+Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+
+When we’ve had similar experiences, we’re likely to share some of the same blind spots. Different perspectives help us notice things we wouldn't have noticed on our own.
+
+This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
+
+This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
+
+Related: [developer user experience](#developer-user-experience)
 
 #### Ideas need room to be unfinished
 
-_“Bring me solutions, not problems”_ sounds like a reasonable thing to ask. But what if the most useful thing I can contribute is an observation I can’t yet make sense of?
-
 In _Originals_, Adam Grant points out that some of the most original people also come up with an extraordinary number of bad ideas. The sheer number of ideas they explore gives them more chances to stumble across an exceptional one.
-
-_How many ideas would you share if you felt your colleagues were judging your competence with every suggestion?_
 
 If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense.
 
 We can also lose much of the benefit of bringing together people who think differently if we expect everyone to contribute in the same way.
-
-If the only opportunity to contribute is to think out loud in a meeting, what happens to the idea someone has on the walk home?
 
 Related: [lowering the bar for participation](#lowering-the-bar-for-participation), [building psychological safety](#building-psychological-safety)
 
@@ -219,6 +253,26 @@ _What would we need to learn to decide whether this is worth pursuing?_
 
 We can say yes to an experiment while we’re still unsure about the idea.
 
+Related: [making it safer to experiment](#how-to-fail), [a learning mindset](#a-learning-mindset)
+
+#### How ideas spread
+
+One of the difficulties with introducing a new idea is that we often try to convince the people who are least likely to be convinced by it.
+
+In _Diffusion of Innovations_, Everett Rogers describes how people differ in their willingness to adopt something new.
+
+Some are excited by the possibility of what an idea could become. Others would quite reasonably like to see it working somewhere else first.
+
+**The evidence some people need before they're willing to try something new can only be produced by people willing to try it without that evidence.**
+
+This has interesting implications for how we introduce new ideas within organizations.
+
+If we require widespread agreement before allowing anyone to experiment, we may inadvertently make it considerably harder for unfamiliar ideas to get anywhere.
+
+Sometimes a more useful question than _“How do we get everyone on board?”_ is _“Who would be interested in trying this with us?”_
+
+> [!LINK] Video · [Simon Sinek - How to Create Change](https://www.youtube.com/watch?v=fDILpuiLuAI)
+
 #### Creating the conditions
 
 When a team struggles to produce original ideas, it's worth understanding where in the process those ideas are getting lost.
@@ -231,19 +285,11 @@ We might give people considerable freedom to explore, bring together people with
 
 And still have a decision-making process that consistently favours the familiar.
 
-One way to explore this is to work backwards from a recent decision. What possibilities did people consider along the way? Which ones made it into the discussion? Which were dismissed, by whom, and on what grounds?
 
-_How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
 
 Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it’s something that can be deliberately designed.
 
 > The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
-
-###### Links & resources
-
-Related: [a learning mindset](#a-learning-mindset), [making it safer to experiment](#how-to-fail)
-
-> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
 ---
 
@@ -479,7 +525,7 @@ Automated tests, isolated development environments, gradual rollouts and the abi
 
 _How much more willing would we be to try something new if we knew how easy it would be to recover if it didn't work?_
 
-Related: [feeling safe and trusted](#feeling-safe-and-trusted), belonging vs fitting in
+Related: [feeling safe and trusted](#feeling-safe-and-trusted)
 
 #### learning from failures
 
@@ -889,7 +935,7 @@ What feels like a casual disagreement to one person may feel like risking their 
 
 Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.
 
-Although there's nothing inherently wrong with encouraging people to be braver, the goal should be to make speaking up require less courage in the first place.
+Although there's nothing inherently wrong with [encouraging people to be braver](#courage-is-contagious), the goal should be to make speaking up require less courage in the first place.
 
 > We can't ask the people we're protecting to be braver than we're willing to be. (mike monteiro, ruined by design)
 
@@ -901,9 +947,7 @@ Although there's nothing inherently wrong with encouraging people to be braver, 
 
 We rarely get to find out what someone would have contributed under different circumstances.
 
-The idea that might have changed the direction of a project. The question that might have exposed a faulty assumption. The concern that might have prevented months of unnecessary work.
-
-We can encourage people to be braver. We can also take a closer look at why contributing requires so much courage in the first place.
+There's nothing inherently wrong about encouraging people to be braver, but we can also take a closer look at why contributing requires so much courage in the first place.
 
 **What could we change about the way we work together that would make speaking up a little less risky?**
 
@@ -1261,12 +1305,9 @@ _Inviting input and repeatedly ignoring it teaches people that participation is 
 
 ### courage is contagious
 
-> ?The level of collective courage in an organization is the absolute best predictor of that organization's ability to be successful in terms of its culture, to develop leaders, and to meet its mission. (brene brown, dare to lead)
+> The level of collective courage in an organization is the absolute best predictor of that organization's ability to be successful in terms of its culture, to develop leaders, and to meet its mission. (brene brown, dare to lead)
 
 Every time someone admits a mistake, asks for help, questions an assumption or says something others have been afraid to say, they create a little more room for others to do the same.
-
-But courage is shaped by what happens next. How we respond to someone else's courage influences how much courage it will take for them, and everyone watching, to do something similar in the future.
-
 #### everyday acts of courage
 
 Courage doesn't necessarily involve doing anything particularly dramatic. Much of it happens in small, ordinary moments.
@@ -1876,6 +1917,7 @@ The goal is not necessarily to standardize how people work, but to make it easie
 
 > [!LINK] Article · Ubisoft: [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 
+> [!LINK] Resources · Stephanie Walter: [Neurodiversity and UX: Essential Resources for Cognitive Accessibility](https://stephaniewalter.design/blog/neurodiversity-and-ux-essential-resources-for-cognitive-accessibility/)
 
 
 
@@ -2284,59 +2326,84 @@ The goal isn't to build better tools for their own sake, but to make the work ea
 
 ### designing for information flow
 
-> ?The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
+> The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
-In complex environments, we don't know in advance what information or expertise will turn out to be useful.
+**There's a considerable difference between what an organization collectively knows and what it's capable of making use of.**
 
-An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know, and act on what it learns.
+The information that could change a decision, help solve a problem or inspire a new idea may already exist somewhere in the organization.
 
-Designing for information flow can improve the speed and quality of decisions, enable innovation through unexpected connections, and help learnings accumulate organizational knowledge.
+How we organize our work, how we communicate and how we design our information systems all influence the likelihood of that information reaching someone who can make use of it.
 
-The challenge is to enable information to travel across organizational boundaries without overwhelming our limited attention.
+#### Complicated vs complex systems
 
+In _Team of Teams_, Stanley McChrystal makes a useful distinction between complicated and complex systems.
+
+A system can be extraordinarily _complicated_ and still be predictable, provided we understand how its parts fit together.
+
+In [_complex_ systems](https://en.wikipedia.org/wiki/Complex_adaptive_system), even small changes can have far-reaching consequences that are difficult to anticipate.
+
+> Complex systems and environments—like weather systems, ecosystems and global financial systems—are _fundamentally unpredictable._ Technology has only increased the speed of change to the point where a minor event could create ripples worldwide in just minutes or hours. (Readingraphics.com, [team of teams summary](https://readingraphics.com/book-summary-team-of-teams/))
+
+**The less predictable our environment becomes, the more important our ability to adapt.**
+
+An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know and act on what it learns.
+
+Yet we rarely know in advance what information or expertise will turn out to be useful, or to whom.
 #### efficiency vs adaptability
-
 When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
 
-> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking.
+> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking. (stanley mcchrystal, team of teams)
+
 
 Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [a learning mindset](#a-learning-mindset))
 
-Efficiency in terms of reducing unnecessary friction, can create more room for learning and experimentation. However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
+_Reducing unnecessary friction can create more room for learning and experimentation._ However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
 
-#### a team of teams
+Spending time understanding another team's work, sharing an unfinished experiment or documenting the reasoning behind a decision may contribute very little to our immediate output.
 
-As an organization grows, specialization across multiple teams becomes necessary. But great teams that don't talk to each other aren't a great organization; they're silos with good morale.
+The value of these activities may only become apparent months later, when someone encounters an unexpected problem.
 
-> Complex environments are, by definition, too complicated for any one person to grasp fully.
+**Some of the activities that make an organization more adaptable can appear remarkably inefficient when evaluated in isolation.**
 
-In *Team of Teams*, Stanley McChrystal explores how individual brain capacity limits hierarchical communication and decision-making structures.
+#### The limits of centralized decision-making
+> Complex environments are, by definition, too complicated for any one person to grasp fully. (stanley mcchrystal, team of teams)
 
-Rather than expecting a small number of people to integrate all the knowledge and coordinate everyone's actions, we can distribute the capacity to make sense of information and respond to it throughout the organization.
+
+As an organization grows, so does the amount of information available to the people responsible for coordinating its activities.
+
+Unfortunately, appointing someone to a more senior position doesn't appear to come with a corresponding increase in their brain capacity.
+
+We can give people better reporting tools, more comprehensive dashboards and increasingly sophisticated ways of summarizing information.
+
+But there's still a limit to how many things a person can meaningfully pay attention to, how much context they can retain and how many decisions they can make.
+
+**When an organization's ability to coordinate depends on the attention of a small number of people, their individual cognitive limitations become organizational limitations.**
+
+One way of addressing this is to distribute the work of making sense of information, connecting ideas and making decisions throughout the organization.
 
 An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
 
-> The most effective teams are those that can rapidly adapt to the ever-changing environment.
+<img src="pasted%20images/team-of-teams.svg" alt="team-of-teams.svg" width="535">
 
 #### shared consciousness: autonomy requires context
 
-> Free flow of information is a fundamental prerequisite for self-managing organizations.
+> Free flow of information is a fundamental prerequisite for self-managing organizations. (Frédéric Laloux, Reinventing Organizations)
 
 Giving people the authority to make decisions is only one part of enabling autonomy. They also need the context to make those decisions well.
 
 McChrystal describes two complementary principles:
 
-**Shared consciousness**  
+***Shared consciousness***
 People understand enough of the broader organizational context, goals and interdependencies to make informed decisions.
 
-**Empowered execution**  
+***Empowered execution***
 People can act on that understanding without constantly asking permission.
 
 Autonomy doesn't remove the need for coordination. Shared understanding makes it possible to coordinate without every decision requiring centralized approval.
 
 Making the reasoning behind decisions visible helps others learn to make similar decisions themselves.
 
-> “…it allowed all members of the organization to see problems being solved in real time and to understand the perspective of the senior leadership team. This gave them the skills and confidence to solve their own similar problem without the need for further guidance or clarification.”
+> …it allowed all members of the organization to see problems being solved in real time and to understand the perspective of the senior leadership team. This gave them the skills and confidence to solve their own similar problem without the need for further guidance or clarification. (stanley mcchrystal, team of teams)
 
 Transparency, in this sense, is an investment in the organization's future decision-making capacity.
 
@@ -2345,67 +2412,77 @@ Not everyone needs to know everyone or everything, but there need to be enough c
 
 See also: [distributed decision-making](#distributed-decision-making) & [logging decisions](#logging-decisions)
 
-<img src="pasted%20images/team-of-teams.svg" alt="team-of-teams.svg" width="528">
 
-> [!BOOK] Stanley McChrystal - Team of Teams: New Rules of Engagement in a Complex World
-> [book summary](https://readingraphics.com/book-summary-team-of-teams/) / [key takeaways](https://beaugordon.medium.com/key-takeaways-from-team-of-teams-by-general-stanley-mcchrystal-eac0b37520b9)
+**Distributing decision-making doesn't make the limitations of human attention disappear. It changes whose attention we need to consider.**
 
+If making informed decisions requires a broader understanding of what's happening elsewhere in the organization, there's a fairly compelling argument for making information as widely available as possible.
 
-#### when different ways of organizing meet
+Our capacity to produce and share information has, however, grown considerably faster than our capacity to pay attention to it.
 
-Different parts of the same organization may operate according to considerably different assumptions about how decisions are made, who can communicate with whom, and where responsibility begins and ends.
+_How do we make the collective knowledge of an organization more readily available without overwhelming the people within it?_
+#### attention is a limited resource
 
-What one team considers initiative, another may consider overstepping. What one considers efficient collaboration, another may experience as bypassing leadership.
+> A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
 
-|One team's interpretation|Another team's interpretation|
-|---|---|
-|Taking ownership|Overstepping responsibilities|
-|Collaborating directly|Bypassing the appropriate channels|
-|Seeking alignment|Introducing unnecessary approvals|
-|Respecting decision-making authority|Waiting to be told what to do|
-|Challenging assumptions|Interfering with another team's work|
+When evaluating a communication process or information system, it's worth considering its collective attentional cost.
 
-People may be behaving entirely consistently with what's expected of them within their own teams, while repeatedly frustrating the people they need to collaborate with.
+A reporting process might save one person's time while requiring twenty others to spend time compiling information.
 
-<img src="pasted%20images/mixed-team-structures.svg" alt="mixed-team-structures.svg" width="355">
+It takes considerably less effort to send a message to 200 people than it takes 200 people to determine whether that message is relevant to them.
 
-This can be a particularly challenging environment for [cross-team connectors](#cross-team-connectors) to navigate in, whose work depends on moving between teams with different, often unspoken expectations. 
+Individually, each request may be perfectly reasonable. Collectively, they compete for the same limited supply of attention.
 
-This introduces another source of ambiguity. Even when people understand what's expected of them within their own team, they may have little idea how the same behaviour will be received elsewhere in the organization.
+**Making information accessible doesn't mean demanding everyone's attention.**
 
-**Psychological safety within individual teams doesn't necessarily translate into psychological safety between them.**
+There's a considerable difference between information that:
 
-When the boundaries of acceptable behaviour are unclear, people may learn to err on the side of caution, even when nobody has explicitly discouraged them from speaking up.
+- Someone might find useful.
+- Someone needs to know.
+- Someone needs to act on.
 
-Related: [ambiguity and predictability](#feeling-safe-and-trusted), [distributed decision-making](#distributed-decision-making), [the hidden cost of complexity](#the-hidden-cost-of-complexity)
+How we communicate these different kinds of information determines how much attention people need to spend figuring out which is which.
+
+> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole. (chris hayes, the sirens' call)
 
 #### barriers to information flow
 
-Information doesn't necessarily flow freely just because channels for sharing it exist.
+When useful information isn't reaching the people who need it, a fairly common response is to encourage people to communicate more.
 
-**Lack of psychological safety**  
-Sharing information may mean exposing mistakes, raising uncomfortable issues or challenging someone's judgment.
+But there are considerably different reasons why information might go unshared.
 
-**Assumptions about relevance**  
-We assume others already know what we know, or fail to recognize who might benefit from it.
+<div class="description-list">
 
-**Organizational silos**  
-People lack natural points of contact outside their immediate team.
+> [!QUESTION]- Lack of psychological safety
+>
+> - Sharing information may mean exposing mistakes, raising uncomfortable issues or challenging someone's judgment.
 
-**The cost of sharing**  
-Information goes unshared if it takes too much effort to document or present.
+> [!QUESTION]- Assumptions about relevance
+>
+> - We assume others already know what we know, or fail to recognize who might benefit from it.
 
-**Misaligned incentives**  
-Sharing knowledge may come at a personal cost if people are rewarded primarily for individual or team performance, or if exclusive knowledge is a source of influence.
+> [!QUESTION]- Organizational silos
+>
+> - People lack natural points of contact outside their immediate team.
 
-**Permission and ownership**  
-People feel they need approval to share information, or that it's someone else's responsibility.
+> [!QUESTION]- The cost of sharing
+>
+> - Information goes unshared if it takes too much effort to document or present.
 
-**Differences in language and context**  
-Information that is meaningful within one discipline may be difficult to interpret outside it.
+> [!QUESTION]- Misaligned incentives
+>
+> - Sharing knowledge may come at a personal cost if people are rewarded primarily for individual or team performance, or if exclusive knowledge is a source of influence.
 
-When communication isn't working, it's worth investigating what's getting in the way.
+> [!QUESTION]- Permission and ownership
+>
+> - People feel they need approval to share information, or that it's someone else's responsibility.
 
+> [!QUESTION]- Differences in language and context
+>
+> - Information that is meaningful within one discipline may be difficult to interpret outside it.
+
+</div>
+
+**Making it easier to share information, making it safer to share information and making it worth someone's time to share information are three quite different design problems.**
 #### how information gets lost
 
 ##### the telephone game
@@ -2439,15 +2516,19 @@ Sometimes [helping others grow](#helping-others-grow) is as simple as making roo
 
 When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
 
+
 Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
 
-This effect is amplified when information travels upwards in an organization with [low psychological safety](#feeling-safe-and-trusted), causing people to make judgments about what feels safe to pass on, and uncomfortable information gets watered down before it reaches the people who could act on it.
+There's also a difference between what people consider relevant and what they consider safe to pass on.
+
+In environments with [low psychological safety](#feeling-safe-and-trusted), uncomfortable information can gradually become less uncomfortable as it travels upwards through the organization.
+
+Unfortunately, it can also become considerably less useful.
 
 Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
 
 ##### shared information bias
-
-Bringing people with different knowledge together doesn't guarantee that their knowledge will be combined.
+**A group of people can collectively possess all the information needed to make a good decision and still make a poor one.**
 
 Research on group decision-making shows that groups tend to over-discuss information they already share more than information known only to individual members.
 
@@ -2463,69 +2544,93 @@ The article below explains how AI can amplify this effect, and practical ways to
 
 > [!LINK] Article · Medium: [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
-#### attention is a limited resource
 
-> A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
+#### The UX of information sharing
 
-When evaluating a communication process or information system, it's worth considering its collective attentional cost.
+The way we structure, present and distribute information influences both the likelihood of someone encountering it and the amount of attention it takes to determine whether it's relevant to them.
 
-A reporting process might save one person's time while requiring twenty others to spend time compiling information.
+##### The UX of sending vs receiving
 
-> For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole.
+Many of our communication tools have become exceptionally good at reducing the effort required to initiate communication.
 
-**Attention is also about what we choose to ignore.**  
-Being selective about information becomes increasingly important as its abundance grows.
+Considerably less thought sometimes goes into reducing the effort required to receive and interpret it.
 
-**Making information accessible doesn't mean demanding everyone's attention.**  
-We can increase the amount of information available to people while reducing the demands on their attention.
+**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.**
 
-This requires distinguishing between information that may be useful to someone, information that someone needs to know, and information that requires someone to act.
+Consider how much of a message someone needs to read before they can determine:
 
-> No matter how quickly computers can process information, human attention remains a limiting factor.
+- Is this relevant to me?
+- What's changed?
+- Am I expected to do something about it?
+- Can I safely ignore it?
 
-Rather than everyone independently navigating the same abundance of information, we can build on each other's discoveries, recommendations and connections between ideas.
+The ability to quickly determine that something _doesn't_ require our attention is a particularly useful feature of an information system.
 
-The attention one person invests in exploring and making sense of information can benefit many others.
+##### Information architecture and organizational boundaries
 
-> [!BOOK] Chris Hayes - The Sirens' Call: How Attention Became the World's Most Endangered Resource
-> 
-> _The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper_ [_Designing Organizations for an Information-Rich World_](https://gwern.net/doc/design/1971-simon.pdf)_, much of which remains surprisingly relevant today._
+_How much do you need to know about the structure of an organization to find information within it?_
 
-#### the UX of information sharing
+Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures.
 
-The design of our information platforms can steer us towards particular communication structures, either reinforcing existing organizational boundaries or making it easier to work across them.
+Knowing what you're looking for may be insufficient if you also need to know which team owns it, what they call it and where they happen to keep it.
 
-Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures. This can mean that finding information requires knowing which team owns it, rather than simply knowing what we're looking for.
+This relates to Conway's Law.
 
-This relates to Conway's Law:
+> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure. (Melvin Conway, How Do Committees Invent?)
 
-> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.
+**Organizational silos can shape our information architecture, which in turn reinforces those silos.**
 
-This can create a feedback loop: organizational silos shape the information architecture, and the information architecture in turn reinforces those silos.
+##### Accessibility vs discoverability
 
-##### accessibility vs discoverability
+There's a considerable difference between being able to access information and being likely to encounter it.
 
-_People don't know what they don't know._
+Search is useful when we know what we're looking for. But how do we discover information we wouldn't have thought to search for?
 
-Search is useful when we know what we're looking for, but much of the value of cross-team information sharing comes from unexpected discoveries.
+What appears on a homepage, which conversations are visible outside a team, how documents are linked together and what shows up in recommendations all influence what we're exposed to.
 
-Just as the architecture of an office influences who happens to bump into whom, the information architecture of our digital workspaces influences which ideas, conversations and discoveries we happen to encounter.
+Even something as simple as the title of a document can determine whether someone outside the team that produced it recognizes its relevance.
 
-We don't always need the knowledge itself. Sometimes knowing that it exists, and who to turn to when we need it, is enough. (see [cross team connectors](#cross-team-connectors))
+##### Designing for different levels of attention
 
-Small inconveniences in sharing and finding information, multiplied across an organization and over time, can significantly influence its ability to learn and adapt.
+We don't necessarily need everyone to read everything we share.
 
-##### cross-pollination of ideas
+Sometimes it's enough for someone to know that an investigation has taken place, that a particular approach has been tried or that someone has experience with a problem they might encounter in the future.
 
-> We never throw an idea away because you never know when someone else may need it.  
-> — Art Fry, co-inventor of the Post-it Note (_3M: A Century of Innovation_)
+Information can be structured to accommodate different levels of interest.
 
-An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
+A descriptive title allows someone to recognize that information exists. A short summary helps them determine its relevance. Access to the underlying material allows them to investigate further.
 
-Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
+This is an application of a UX principle known as _progressive disclosure_.
+
+**We can make more information available without requiring everyone to consume more of it.**
+
+##### Automating the receiving end
+
+We've become quite good at automating the production and distribution of information. Increasingly, we can also automate parts of receiving it.
+
+We can ask AI to summarize discussions, identify changes relevant to our work, surface connections between projects and flag decisions that might affect us.
+
+This can be particularly useful in organizations where keeping up with everything happening around us would constitute a full-time job in itself.
+
+(Of course if I'm using AI to turn a handful of bullet points into a lengthy email, and you're using AI to turn it back into a handful of bullet points, it's perhaps worth asking *what we're doing?*)
+
+**How do we determine what's relevant to someone when part of the value of information lies in discovering connections nobody has anticipated?**
+
+A system that understands my current responsibilities might be quite good at identifying information relevant to the work I'm already doing.
+
+It might be considerably less successful at identifying information that would change my understanding of what I should be doing in the first place.
+
+There's also a risk that increasingly personalized information feeds recreate some of the very silos we're trying to break down.
+
+**If everyone individually optimizes for receiving only information that's immediately relevant to them, what happens to the organization's collective awareness?**
+
+
+
+
+
 #### shared attention shapes culture
 
-> One way of defining culture is simply what everyone pays attention to and what they pay attention to together.
+> One way of defining culture is simply what everyone pays attention to and what they pay attention to together. (Chris Hayes, The Sirens' Call)
 
 Just as personalized social media feeds expose people to different realities, organizational silos can create increasingly separate informational worlds.
 
@@ -2535,60 +2640,87 @@ Understanding what others are working on, struggling with and excited about help
 
 What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
 
-#### designing for adaptability
 
-Understanding how information currently flows within an organization is a useful starting point for improving it. Sometimes the best intervention is to reduce the need for communication in the first place.
 
-**Observing actual behaviour**  
-Watching how people share and find information, where they encounter difficulties and how they work around shortcomings in the system.
+#### Designing for adaptability
 
-**Defaulting to openness**  
-Where confidentiality isn't necessary, making information accessible without requiring people to justify why they need it.
+One way to understand how information flows within an organization is to trace the journey of a particular piece of information.
 
-**Reducing the cost of sharing**  
-Making it easy to share information within existing workflows, without requiring excessive polish.
+Think of a recent decision that would have benefited from something someone in the organization already knew.
 
-**Designing around information needs**  
-Organizing knowledge around how people use it, not just who produces it.
+Who knew it? Who needed to know it? What would have needed to happen for the information to reach them in time?
 
-**Preserving context**  
-Documenting the reasoning behind decisions and linking summaries to underlying information.
+Some other questions worth exploring:
 
-**Designing for cross-pollination**  
-Creating opportunities for people to encounter and build on discoveries made elsewhere.
+<div class="description-list">
 
-**Distributing understanding**  
-Helping people understand the bigger picture and how their work relates to it.
+> [!QUESTION]- How does information travel?
+>
+> - How much of people's work consists of relaying information between people who could communicate directly?
+> - Where does information tend to get delayed, filtered or lose context?
+> - What information stops travelling when a particular person goes on holiday?
 
-**Protecting people's attention**  
-Distinguishing between information that is available and information that requires attention or action. Making responsibility explicit where action is needed.
+> [!QUESTION]- How easily can people find what they need?
+>
+> - How much knowledge of the organizational structure does finding information require?
+> - How often do people need to know someone who knows someone?
+> - Can people tell whether the information they find is still relevant and up to date?
 
-**Making learning travel**  
-Making what people learn useful beyond those directly involved.
+> [!QUESTION]- What makes information worth sharing?
+>
+> - How much effort does it take to share something useful?
+> - What might someone stand to lose by sharing what they know?
+> - How do people find out whether something they shared was useful to someone else?
 
-**Designing for maintenance**  
-Making it easy to keep information current and distinguish established guidance from historical information and unfinished ideas.
+> [!QUESTION]- Whose attention are we spending?
+>
+> - Whose time does a particular communication process save, and whose time does it consume?
+> - How easily can people distinguish between information they can ignore and information they need to act on?
+> - What recurring communication could we eliminate by making information available where it's needed?
 
-Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
+> [!QUESTION]- How does learning travel?
+>
+> - How likely is one team to benefit from another team's failed experiment?
+> - How do people encounter ideas and expertise they wouldn't have thought to look for?
+> - What opportunities do people have to learn from decisions they weren't personally involved in?
+
+> [!QUESTION]- What are we collectively paying attention to?
+>
+> - How much do people know about the challenges facing other parts of the organization?
+> - What receives disproportionate attention because it's easy to measure or communicate?
+> - What might be going unnoticed because nobody is looking across organizational boundaries?
+
+</div>
+
+---
+
+Sometimes the most effective way to improve information flow is to reduce the need for communication in the first place.
+
+**Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.**
+
+
+
 
 ###### links & resources
+> [!LINK] Article · Frederick Vanbrabant: [People, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
+
+> [!BOOK] Stanley McChrystal - Team of Teams
+> New Rules of Engagement in a Complex World
+
+> [!BOOK] Chris Hayes - The Sirens' Call
+> How Attention Became the World's Most Endangered Resource
+>
+> The book explores attention as a scarce resource and draws on Herbert Simon's 1971 paper [Designing Organizations for an Information-Rich World](https://gwern.net/doc/design/1971-simon.pdf), much of which remains surprisingly relevant today.
 
 > [!BOOK] Mike Monteiro - Design Is a Job
 > “Presenting Work” makes the case for explaining your own work to the people deciding what happens to it.
 
-> [!LINK] Article · Frederick Vanbrabant: [People, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)
 
 > [!BOOK] Amy Edmondson - Teaming
+> How Organizations Learn, Innovate, and Compete in the Knowledge Economy
+
 
 Related pages: [cross team connectors](#cross-team-connectors), [rigid teams vs teaming](#rigid-teams-vs-teaming), [developer user experience](#developer-user-experience), [a learning mindset](#a-learning-mindset)
-
-quote sources:
-Stanley McChrystal et al. – Team of Teams
-Amy Edmondson – The Fearless Organization
-Chris Hayes – The Sirens' Call
-Ed Catmull – Creativity, Inc.
-Melvin Conway – How Do Committees Invent?
-Art Fry – 3M, A Century of Innovation
 
 ---
 
@@ -3004,11 +3136,20 @@ Whenever the actor behaved dismissively or aggressively, Jonathan would respond 
 
 Some of the most valuable contributions to a team's ability to work together can be remarkably difficult to see.
 
-- A misunderstanding that was cleared up before it became a conflict.
-- An idea that might otherwise have remained unspoken.
-- A colleague who gradually developed the confidence to take on something more challenging.
+It's considerably easier to notice a conflict than a misunderstanding someone cleared up before it became one. Or to appreciate a good idea than to recognise the contribution of the person who made it easier to share.
 
-_How do we recognize the contribution of someone whose presence makes everyone else more effective?_
+Sometimes all it takes to make a difference is a few words.
+
+|Situation|What leadership might sound like|
+|---|---|
+|Someone raises an unpopular concern|_“I've been wondering about that too.”_|
+|Someone gets interrupted|_“I was curious to hear the rest of what you were saying.”_|
+|Two people are talking past each other|_“I wonder if we're trying to solve two different problems.”_|
+|Someone shares an unfinished idea|_“There's something interesting in that. Can you tell me more?”_|
+|A decision affects someone who isn't present|_“Would it be worth asking them before we decide?”_|
+|Someone admits a mistake|_“I'm glad you brought that up.”_|
+
+_How much of what we think of as simply being a good colleague might also be leadership?_
 
 #### the benefits of having no authority
 
@@ -3033,15 +3174,21 @@ Having no formal authority over someone can give us certain advantages.
 - We can help someone explore a decision without them having to establish whether we've already made it for them.
 
 **Sometimes the absence of authority is precisely what makes our involvement valuable.**
-#### making room for leadership
 
-One of the more unfortunate consequences of associating leadership primarily with management positions is that we may inadvertently discourage people from exercising it elsewhere.
 
-We might encourage people to take initiative while expecting them to ask for permission before doing anything outside their immediate responsibilities.
+#### What makes people hesitate to take initiative?
 
-We might encourage people to think beyond their own team's interests while evaluating their performance exclusively on their contributions to their own team.
+It's quite possible to notice something that would benefit from someone's attention and simultaneously wonder whether you're the right person to do anything about it.
 
-We might encourage people to challenge established practices while interpreting disagreement as a lack of alignment.
+Particularly when the problem falls outside your immediate responsibilities, involves people considerably more experienced than you or concerns a decision somebody else has made.
+
+You don't need to have a particularly good understanding of someone else's job to be curious about what makes it difficult.
+
+You don't need to have a solution to bring attention to a problem.
+
+And you don't need to be responsible for making a decision to have useful information about its consequences.
+
+**There's a considerable difference between taking initiative and making decisions on someone else's behalf.**
 
 Inviting someone from another team to help investigate a problem is one thing. Promising a week of their time on their behalf is another.
 
@@ -3049,19 +3196,17 @@ Yet when teams have different expectations about who can approach whom, even the
 
 Was it the commitment we objected to, or did we expect them to ask permission before starting the conversation?
 
-_If we want more people to exercise leadership, it helps to recognize it when they're already doing it._
+One of the difficulties with encouraging people to exercise leadership is that we can inadvertently discourage the very behaviours we're hoping to see.
 
-Some questions worth considering:
-- What happens when someone identifies a problem outside their area of responsibility?
-- Do we make time available for work that improves other people's ability to do theirs?
-- How do we respond when someone takes initiative and gets it wrong?
+- We might encourage people to take initiative while expecting them to ask for permission before doing anything outside their immediate responsibilities.
+- We might encourage people to think beyond their own team's interests while evaluating their performance exclusively on their contributions to their own team.
+- We might encourage people to challenge established practices while interpreting disagreement as a lack of alignment.
+
+Under those circumstances, hesitating to take initiative can be a perfectly reasonable response.
 
 _Would we interpret someone's behaviour differently if they had a different job title?_
 
-#### who does the work when everyone is responsible?
-
-Removing a management position doesn't remove the work associated with it.
-
+#### Removing the role doesn't remove the work
 Someone still needs to notice when people are struggling, bring up difficult topics, coordinate dependencies and make sure decisions are made.
 
 In a self-managing team, these responsibilities can be shared according to people's capabilities, interests and circumstances.
@@ -3130,28 +3275,29 @@ Think about some of the things you've particularly appreciated about places you'
 
 Perhaps people were generous with their time, shared unfinished work, openly discussed mistakes, challenged each other's thinking or made a particular effort to make newcomers feel welcome.
 
-At some point, someone started doing those things. Other people responded in ways that encouraged them to continue. Eventually, they became part of how people worked together.
+It's remarkably easy to think of these things as characteristics of a company, and forget that they depend on people repeatedly choosing to do them.
 
-> “This experiment in democracy is not self-executing. It doesn’t happen just automatically.”
-> 
-> […]
-> 
-> Democracy is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
+> “This experiment in democracy is not self-executing. It doesn’t happen just automatically.” […] Democracy is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
 >
 > — Commentary on Barack Obama's CNN interview, 2021
 
-I feel that much the same applies, on a considerably smaller scale, to organizational culture.
+Much the same applies, just on a smaller scale, to a company culture.
 
-The longer we've enjoyed the benefits of a particular culture, the easier it becomes to take them for granted and lose sight of the individual efforts that sustain them.
+There's a fairly common belief that as companies grow, some degree of enshittification cannot be avoided.
 
-We can also draw on our experiences of what we wish had been different.
+I'd argue that while it's a fairly predictable consequence of leaving certain things unattended, it's far from inevitable. 
 
-- If you've struggled to get useful feedback, learn to give it.
-- If you've experienced how difficult it is to join an established team, help someone else find their feet.
-- If you've struggled to get your ideas heard, help someone else get theirs heard.
-- If someone once recognized potential in you that you hadn't recognized yourself, look for opportunities to do the same for others.
+**Preserving what's good about a culture takes deliberate effort.**
+And perhaps the most overlooked part of that is knowing how (and, arguably more importantly, why it's worth doing).
 
-> ?Let us all be the leaders we wish we had. (Simon Sinek, Leaders Eat Last)
+
+
+It's something worth learning for all of us, even when some of us have considerably more influence over the outcome than others.
+
+> Let us all be the leaders we wish we had. (Simon Sinek, Leaders Eat Last)
+
+> [!BOOK] Daniel Coyle - The Culture Playbook
+> If you're wondering what you can do to contribute to the kind of culture you'd like to work in, Daniel Coyle offers 60 practical ideas and exercises to experiment with together.
 
 ---
 
@@ -3570,7 +3716,7 @@ Sometimes the most useful thing we can leave behind for someone else is a few se
 
 Asked by whom? Does that include the change I'm about to make? Who could I talk to if I think we've overlooked something?
 
-Much like the invisible army in feedback, an unnamed group of people can be surprisingly difficult to have a conversation with.
+
 
 The person passing on a decision may have had very little say in it. It helps if they can point us to whoever made it. If a group made the decision together, they can explain their reasoning and let us know who can answer questions on their behalf.
 

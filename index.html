@@ -3124,11 +3124,11 @@ window.addEventListener('scroll', hideOptionalTips, {passive: true});
 window.addEventListener('resize', hideOptionalTips);
 window.addEventListener('keydown', e => { if (e.key === 'Escape') hideOptionalTips(); });
 
-async function loadFile(path, anchor, reload = false, savedY) {
+async function loadFile(path, anchor, savedY) {
   const visit = activeVisit;
   // Same note, different section - just scroll, don't re-fetch.
   closeNav();
-  if (!reload && path === currentPath && !body.classList.contains('is-welcome') &&
+  if (path === currentPath && !body.classList.contains('is-welcome') &&
       !content.querySelector('.loading-article')) {
     if (savedY !== undefined) return window.scrollTo(0, savedY);
     if (scrollToHeading(anchor)) return;
@@ -3141,7 +3141,7 @@ async function loadFile(path, anchor, reload = false, savedY) {
   showList(preferChapters);
   try {
     const [res, {descriptions}] = await Promise.all([
-      fetch(encodeURI(path), { cache: reload ? 'reload' : 'no-cache' }),
+      fetch(encodeURI(path), { cache: 'no-cache' }),
       manifest.landing ? readCardCopy() : {descriptions: new Map()}
     ]);
     if (!res.ok) throw new Error(res.status);
@@ -3193,20 +3193,6 @@ async function loadFile(path, anchor, reload = false, savedY) {
     });
     highlightReview(content, path);
     formatArticleOpening(content, nav.querySelector('a.active'), title, descriptions);
-    if (!wipToggle.hidden && res.headers.get('X-Local-Editor') === '1' &&
-        /^learnings\/[^/]+\.md$/.test(path)) {
-      const header = content.querySelector('.article-opening');
-      import('./local-editor.js?inline=1').then(({ attachEditor }) => {
-        if (!header?.isConnected) return;
-        attachEditor(header, path, raw, async () => {
-          await refreshManifest();
-          if (currentPath !== path) return;
-          const y = window.scrollY;
-          await loadFile(path, null, true);
-          if (currentPath === path) window.scrollTo(0, y);
-        });
-      });
-    }
     if (savedY !== undefined) {
       window.scrollTo(0, savedY);
       // A late image can change the document height. Don't interrupt a reader
@@ -3804,7 +3790,7 @@ function route() {
   const canon = encodeURIComponent(slugFor(path)) +
     (anchor ? ':' + encodeURIComponent(anchor) : '');
   if (location.hash.slice(1) !== canon) history.replaceState(history.state, '', '#' + canon);
-  loadFile(path, anchor, false, savedY);
+  loadFile(path, anchor, savedY);
 }
 window.addEventListener('hashchange', route);
 // A link to the section already in the address bar changes no hash - scroll

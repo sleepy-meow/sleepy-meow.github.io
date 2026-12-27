@@ -31,7 +31,7 @@ Spending time understanding another team's work, sharing an unfinished experimen
 
 The value of these activities may only become apparent months later, when someone encounters an unexpected problem.
 
-**Some of the activities that make an organization more adaptable can appear remarkably inefficient when evaluated in isolation.**b
+**Some of the activities that make an organization more adaptable can appear remarkably inefficient when evaluated in isolation.**abc
 
 # The limits of centralized decision-making
 > Complex environments are, by definition, too complicated for any one person to grasp fully. (stanley mcchrystal, team of teams)

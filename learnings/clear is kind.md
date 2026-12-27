@@ -13,13 +13,9 @@ We don't need all the details or a ready-made solution before starting a convers
 > Most of us avoid clarity because we tell ourselves that we're being kind, when what we're actually doing is being unkind and unfair. Feeding people half-truths or bullshit to make them feel better - which is almost always about making ourselves feel more comfortable - is unkind. 
 > 
 > Not getting clear with a colleague about your expectations because it feels too hard, yet holding them accountable or blaming them for not delivering is unkind.
-> (brene brown, dare to lead)
+> brene brown, dare to lead)
 
-Part of feeling safe is being able to speak up ourselves. Another part is trusting that others will tell us when something is wrong, while we still have an opportunity to do something about it.
-
-This goes both ways, but greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
-
-Discovering that concerns have been accumulating without our knowledge can undermine that trust, even when withholding feedback was motivated by discomfort or conflict avoidance.
+Part of [[feeling safe and trusted|feeling safe]] is trusting that others will tell us when something's wrong, even when having that conversation might be uncomfortable.
 
 > [!INFO] BS Disclaimers, Invisible Armies, and the Importance of the Words We Choose (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/11pvNbFqM2T5woIbFtFn7h?si=P3z90f1xQ8m272KRr5Kbpg&utm_source=copy-link)
 # communicating confidence in someone's ability to grow
@@ -121,6 +117,8 @@ Suppose you've been running a weekly meeting for six months. At your performance
 Your lead may have seen this happen twenty times. You're hearing about it for the first time.
 
 **How many opportunities have you had to act on that feedback?**
+
+If someone's livelihood depends on meeting our expectations, the least we can do is let them know when they're falling short while they still have an opportunity to do something about it.
 
 When a concern is likely to influence a decision about someone's career, it's worth asking ourselves a few questions.
 

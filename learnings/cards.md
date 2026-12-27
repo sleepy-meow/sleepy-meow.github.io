@@ -16,7 +16,7 @@ Our ways of working have a user experience, too.
 
 ## feeling safe and trusted
 
-What might a quiet room be costing your team?
+The hidden cost of a quiet room.
 
 ## cross team connectors
 

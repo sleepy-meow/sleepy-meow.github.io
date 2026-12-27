@@ -78,6 +78,8 @@ Related: [[feeling safe and trusted]]
 
 # learning from failures
 
+> The primary result of responding to failures in a negative way is that you don't hear about them. (amy edmondson, the fearless organization)
+
 A useful approach to learn from failures is to reconstruct the situation from the perspectives of the people involved, based on what they knew at the time.
 
 Some useful questions:

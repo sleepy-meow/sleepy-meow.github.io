@@ -1,60 +1,48 @@
 
 
-> ?We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results—the results of feeling safe and trusted among the people with whom we work. (simon sinek, leaders eat last)
+> We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 
+We can encourage people to share unfinished ideas, challenge our thinking and tell us when something's going wrong.
+
+_What reasons might we be giving them to do the opposite?_
 # It's hard to do your best work when you're afraid
 
 Fear limits both what people are capable of contributing and what they're willing to contribute.
 
-> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. (Amy Edmondson, The Fearless Organization)
+> Fear inhibits learning, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. (Amy Edmondson, The Fearless Organization)
 
-In other words, low psychological safety _(i.e. the fear of being thrown under the bus for speaking your mind)_ can get in the way of nearly every aspect of getting work done.
+Psychological safety describes how safe we feel taking interpersonal risks, such as admitting a mistake, asking for help or disagreeing with someone.
+
+Even when we have something valuable to contribute, we may hesitate to share it. **Much of this lost potential remains invisible.** We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
+
+---
+
 
 ![[brain-capacity-charcoal.png|426]]
 
-Even when we have something valuable to contribute, we may hesitate to share it. Or as Brené Brown puts it, _“No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.”_
-
-**Much of this lost potential remains invisible.**
-
-We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
 
 
-# what low psychological safety feels like
+# What psychological safety feels like
 
-> The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common. (amy edmondson, the fearless organization)
+> The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common. (Amy Edmondson, The Fearless Organization)
 
-From the outside, it's easy to mistake silence for agreement, a lack of ideas, or a lack of interest. When actually someone may spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the risk.
+**When psychological safety is low**, you might spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the risk. By the time you've settled on a reasonably diplomatic version, everyone may have moved on to the next topic.
 
-In a psychologically safe environment, much less energy goes into making these calculations. Questions, disagreements, half-formed ideas, and admissions of mistakes become ordinary parts of working together.
+**When psychological safety is high**, much less energy goes into making these calculations. You can ask a question without worrying about appearing incompetent or share an idea before you've figured out whether it's any good.
 
-We rarely notice the moment someone decides it's safer to keep something to themselves.
+_How much of your attention goes into figuring out what to say, and how much goes into figuring out whether you can say it?_
 
+# What psychological safety looks like from the outside
 
-# what causes the fear
-Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
+We rarely notice the moment someone decides it's safer to keep something to themselves. It's easy to mistake their silence for agreement, a lack of ideas or a lack of interest.
 
-> Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety. (amy edmondson, the fearless organization)
+A team where people are afraid to disagree can appear remarkably harmonious. There's a curious absence of disagreement, particularly around the subjects you'd expect people to have strong opinions about.
 
-The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become. This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
+**A psychologically safe team, meanwhile, can look surprisingly argumentative.**
 
-Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
-# Ambiguity and predictability
-Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
+People question each other's assumptions, point out shortcomings in each other's work and disagree about how to proceed. Someone might interrupt a discussion to admit they haven't understood something everyone else seems to have taken for granted.
 
-**The usual gap: feeling less safe than you actually are**
-The default bias, most people systematically underweight how safe it really is. A leader can't just be safe: they have to actively, repeatedly demonstrate it, because people walk in assuming risk.
-
-**The dangerous gap: feeling safer than you actually are**
-You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two bad experiences to teach a whole group the real lesson.
-
-It's difficult to feel safe when we can't predict how honesty will be received.
-
-> Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, psychsafety.org)
-
-> [!LINK] Article · Psychological Safety: [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
-
-> [!TODO] link to the other side of speaking up
-
+*Where do disagreements happen? In the meeting, in the hallway afterwards, or nowhere at all?*
 
 
 # Why it's bad for business
@@ -64,8 +52,8 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 Every organization faces two sets of dangers:
 
-- **Outside:** competitors, changes in the market, a technology that makes your product obsolete.
-- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead.
+**Outside:** competitors, changes in the market, a technology that makes your product obsolete.
+**Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead.
 
 While we have limited control over many external threats, we have considerable influence over the ones we create ourselves.
 
@@ -76,18 +64,18 @@ While we have limited control over many external threats, we have considerable i
 > Your greatest fear as a CEO is that people aren't telling you the truth.
 > — Mark Costa
 
-The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
+The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it.
 
-When people feel comfortable sharing uncertainties, mistakes and concerns, we have a better chance of noticing problems while they're still relatively easy to solve.
+**We can get remarkably good at reducing the number of mistakes we hear about without reducing the number of mistakes we make.**
 
-> The primary result of responding to failures in a negative way is that you don't hear about them.
-
-A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan. Identifying shortcomings early gives us more opportunities to prevent larger failures or reduce their impact.
+One thing I'd be curious about is how often people hear about problems _before_ shit hits the fan, while there's still something we can do about them.
 
 # the illusion of alignment
-> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
+> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
 
-When expressing doubt about a plan is interpreted as expressing doubt about the person leading it, it becomes increasingly difficult to distinguish genuine confidence from the appearance of alignment. 
+When questioning someone's plan is interpreted as questioning their loyalty, people have a fairly good reason to keep their reservations to themselves.
+
+_If nobody disagrees, how confident are we that everyone agrees?_
 
 | What we observe           | What might be happening                               |
 | ------------------------- | ----------------------------------------------------- |
@@ -97,57 +85,89 @@ When expressing doubt about a plan is interpreted as expressing doubt about the 
 | Few requests for help     | People are afraid of appearing incompetent.           |
 | Smooth meetings           | Difficult conversations happen elsewhere.             |
 
-When most people remain silent, those who do raise concerns may appear to be outliers rather than messengers of a more widely shared experience.
+**The one person who's willing to tell you there's a problem can easily come across as the only person who has a problem.**
 
-This becomes self-reinforcing: the less safe people feel speaking up, the less evidence leaders receive that something needs to change.
+→ [[challenging our thinking#how silence reinforces itself|How silence reinforces itself]]
 
-## when things get better, they might initially look worse
+## When more bad news is good news
 
-As psychological safety improves, we may initially become aware of more problems rather than fewer. More mistakes are acknowledged, disagreements become visible, and previously avoided issues are discussed.
+*If you've been working on improving psychological safety and the number of reported problems has doubled, how do you know whether things have gotten worse or your efforts are paying off?*
 
-What looks like a deterioration in culture may instead be a sign that previously hidden problems are becoming visible.
+How you respond may influence how many problems you hear about in the future.
 
-If we mistake increased visibility for an increase in problems, we risk undermining the very progress we've made. How we respond will help determine whether people continue bringing problems to our attention.
-# Laziness vs. anxiety
-> Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
+
+# The hidden cost of ambiguity
+
+You don't need to have been punished for speaking up to feel apprehensive about doing so. Sometimes it's enough to have no idea how someone will react. We learn what's safe to say from how people respond to us, what happens to others and what our organization rewards.
+
+A considerable amount of uncertainty can also arise when following an organization's stated principles appears to be a risky career move.
+
+**Feeling less safe than you actually are**
+We tend to err on the side of caution when deciding whether to speak up. Even if you genuinely welcome disagreement, people may need to see you respond well to it on several occasions before they're comfortable disagreeing with you themselves.
+
+**Feeling safer than you actually are**
+Imagine being actively encouraged to raise concerns, only to find yourself penalised for doing so.
+
+_How much reassurance would you need before trying again? And what might your colleagues have learned from watching this happen?_
+
+
+> Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/))
+
+
+## The other side of speaking up
+
+_If you were doing something that was causing problems for your colleagues, how confident would you be that someone would tell you?_
+
+Discovering that concerns have been accumulating for months without your knowledge can make it considerably harder to judge how your everyday interactions are being received.
+
+→ [[clear is kind#giving people a chance to succeed|Giving people a chance to succeed]]
+
+
+
+
+# What if people aren't lazy?
+If someone appears reluctant to take initiative, how confident are we that we know why? How would we distinguish someone who's afraid of making a mistake from someone who simply can't be bothered?
 
 Edmondson talks about four different zones:
 
 |                           | low standards | high standards                   |
 | ------------------------- | ------------- | -------------------------------- |
-| high psychological safety | *Comfort Zone*  | *Learning & High Performance Zone* |
-| low psychological safety  | *Apathy Zone*   | *Anxiety Zone*                     |
+| high psychological safety | Comfort Zone  | Learning & High Performance Zone |
+| low psychological safety  | Apathy Zone   | Anxiety Zone                     |
 
-If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
+Getting this wrong can be quite expensive. Increasing the pressure on someone who's already anxious about their performance may make it even harder for them to do their job.
 
-Before asking how we can get better performance out of someone, it's worth asking what is getting in the way.
+> Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance. (amy edmondson, the fearless organization)
+
 
 
 # the stakes for speaking up are not equal
 
->  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
+You might be quite comfortable disagreeing with a colleague over lunch and considerably less comfortable making the same argument to the person evaluating your performance.
 
-But sharing the same needs doesn't mean sharing the same risks.
+> Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety. (Amy Edmondson, The Fearless Organization)
 
-What feels like a casual disagreement to one person may feel like risking their livelihood to another.
+Even two people working for the same manager can have very different ideas about how safe it is to disagree. One might have worked with them for ten years. The other might be three weeks into their probationary period.
 
-Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.
+Differences in employment security, professional reputation and personal circumstances can make what feels like a casual disagreement to one person feel like risking their livelihood to another.
 
-Although there's nothing inherently wrong with [[courage is contagious|encouraging people to be braver]], the goal should be to make speaking up require less courage in the first place.
+**It's easy to underestimate the cost of speaking up when you don't have to pay it yourself.**
+
+Leaders have much the same need to feel safe and trusted as anyone else. But the more influence we have over someone's working life, the greater our responsibility for making it safe for them to be honest with us.
+
+Even the most supportive manager may struggle to make it safe to speak up if the organization rewards people for keeping quiet.
+
+---
+
+![[courage-charcoal.png|446]]
+# Making it easier to speak up
+
+While there's nothing inherently wrong with [[courage is contagious|encouraging people to be braver]], ***what could we change to make speaking up require less courage in the first place?***
+
+If someone on your team raises a concern about a decision made by your own manager, how comfortable would you feel bringing it up with them?
 
 > We can't ask the people we're protecting to be braver than we're willing to be. (mike monteiro, ruined by design)
 
-> [!LINK] Article · Psychological Safety: [Psychological bravery](https://psychsafety.com/psychological-bravery/)
-
-![[courage-charcoal.png|498]]
-
-# Making it easier to speak up
-
-We rarely get to find out what someone would have contributed under different circumstances.
-
-There's nothing inherently wrong about encouraging people to be braver, but we can also take a closer look at why contributing requires so much courage in the first place.
-
-**What could we change about the way we work together that would make speaking up a little less risky?**
 
 → [[building psychological safety]]
 
@@ -159,6 +179,8 @@ There's nothing inherently wrong about encouraging people to be braver, but we c
 
 > [!LINK] Interactive map · Psychological Safety: [Explore psychological safety](https://explore.psychsafety.com/)
 > A cool network diagram to demonstrate the actual complexity of the topic
+
+> [!LINK] Article · Psychological Safety: [Psychological bravery](https://psychsafety.com/psychological-bravery/)
 
 > [!LINK] Article · Simon Sinek: [The circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
 

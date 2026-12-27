@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="738" height="648" viewBox="0 0 738 648" role="img" aria-labelledby="title description">
+  <title id="title">Circle of safety</title>
+  <desc id="description">An inner circle and four smaller groups feel safe, with danger between them and outside the organization.</desc>
+  <defs>
+    <!-- Hand-lettered outlines centred on each label's rotation point. -->
+    <path id="danger" stroke-width="5.6" d="
+      M-84 13 L-85 -13 C-61 -17 -61 14 -84 13
+      M-57 13 L-49 -13 L-40 13 M-54 4 L-43 3
+      M-27 13 L-28 -13 L-12 12 L-12 -14
+      M18 -10 C3 -23 -6 15 13 13 Q20 13 19 1 L12 1
+      M48 -13 L35 -13 L36 13 L49 12 M36 0 L46 -1
+      M65 13 L64 -13 C85 -17 86 0 65 0 M73 0 L85 13"/>
+    <path id="safe" stroke-width="4.8" d="
+      M-23 -13 C-29 -19 -36 -8 -29 -3 C-12 10 -28 20 -33 12
+      M-17 15 L-11 -15 L-4 14 M-15 5 L-6 5
+      M3 15 L2 -15 L13 -15 M3 -1 L11 -1
+      M31 -15 L21 -15 L22 14 L33 14 M22 -1 L30 -1"/>
+    <path id="island" stroke-width="6" d="M-1 -48 C24 -49 46 -27 46 1 C47 28 25 48 1 48 C-25 49 -46 29 -46 0 C-47 -26 -26 -47 -1 -48 Z"/>
+  </defs>
+  <g fill="none" stroke="#ecc2a8" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="8" d="M344 49 C435 45 530 94 587 164 C627 213 642 265 639 324 C641 399 599 469 538 517 C487 557 426 578 359 575 C281 573 216 546 159 489 C110 440 87 382 89 311 C93 231 130 165 195 113 C235 81 286 52 344 49Z"/>
+    <use xlink:href="#danger" transform="translate(111 112) rotate(-41)"/>
+    <use xlink:href="#danger" transform="translate(600 76) rotate(30)"/>
+    <use xlink:href="#danger" transform="translate(139 540) rotate(42)"/>
+    <use xlink:href="#danger" transform="translate(593 551) rotate(-42)"/>
+    <use xlink:href="#danger" transform="translate(347 149) rotate(-41) scale(.96)"/>
+    <use xlink:href="#danger" transform="translate(565 290) rotate(82) scale(.94)"/>
+    <use xlink:href="#danger" transform="translate(195 337) rotate(-38) scale(.95)"/>
+    <use xlink:href="#danger" transform="translate(360 511) rotate(-15) scale(.96)"/>
+    <g transform="translate(200 220) rotate(-5)">
+      <use xlink:href="#island"/><use xlink:href="#safe"/>
+    </g>
+    <g transform="translate(478 180) rotate(10)">
+      <use xlink:href="#island"/><use xlink:href="#safe"/>
+    </g>
+    <g transform="translate(260 436) rotate(-21)">
+      <use xlink:href="#island"/><use xlink:href="#safe"/>
+    </g>
+    <g transform="translate(520 442) rotate(-6)">
+      <use xlink:href="#island"/><use xlink:href="#safe"/>
+    </g>
+    <path stroke-width="6" d="M369 239 C422 239 461 274 461 323 C462 373 424 411 373 410 C324 410 284 378 285 324 C284 274 321 241 369 239Z"/>
+    <g stroke-width="4.8">
+      <!-- INNER -->
+      <path d="M337 264 L336 289 M347 289 L347 264 L358 289 L359 263 M369 289 L370 264 L381 289 L382 264 M402 264 L392 264 L393 289 L403 289 M393 276 L400 276 M413 290 L412 264 C428 261 429 278 413 277 M418 277 L427 289"/>
+      <!-- CIRCLE -->
+      <path d="M341 306 C327 300 325 335 340 330 M350 306 L349 330 M360 330 L360 305 C375 302 377 318 360 318 M366 318 L374 330 M392 306 C379 300 376 335 391 330 M401 305 L402 330 L412 330 M431 305 L421 305 L422 330 L432 330 M422 317 L429 317"/>
+      <path d="M337 346 Q323 362 336 380 M423 346 Q437 363 423 380"/>
+    </g>
+    <use xlink:href="#safe" transform="translate(380 363) scale(1.05 .89)"/>
+  </g>
+</svg>

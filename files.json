@@ -176,13 +176,10 @@
               "title": "It's hard to do your best work when you're afraid"
             },
             {
-              "title": "what low psychological safety feels like"
+              "title": "What psychological safety feels like"
             },
             {
-              "title": "what causes the fear"
-            },
-            {
-              "title": "Ambiguity and predictability"
+              "title": "What psychological safety looks like from the outside"
             },
             {
               "title": "Why it's bad for business"
@@ -193,11 +190,17 @@
             {
               "title": "the illusion of alignment",
               "sub": [
-                "when things get better, they might initially look worse"
+                "When more bad news is good news"
               ]
             },
             {
-              "title": "Laziness vs. anxiety"
+              "title": "The hidden cost of ambiguity",
+              "sub": [
+                "The other side of speaking up"
+              ]
+            },
+            {
+              "title": "What if people aren't lazy?"
             },
             {
               "title": "the stakes for speaking up are not equal"
@@ -207,6 +210,8 @@
             }
           ],
           "links": [
+            "learnings/challenging our thinking.md",
+            "learnings/clear is kind.md",
             "learnings/courage is contagious.md",
             "learnings/building psychological safety.md"
           ],
@@ -330,6 +335,7 @@
             }
           ],
           "links": [
+            "learnings/feeling safe and trusted.md",
             "learnings/people are doing the best they can with what they have.md"
           ],
           "done": true

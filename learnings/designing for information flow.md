@@ -29,7 +29,9 @@ Quite possibly, you haven't. The value of that conversation may only become appa
 
 **Some of the activities that make an organization more adaptable can appear remarkably inefficient when evaluated in isolation.**
 
-Wouldn't it be more efficient to have one person keep track of what other teams are doing on behalf of the rest of the team?
+And if spending an hour learning about another team's work seems inefficient, having ten people do it might seem downright wasteful.
+
+Wouldn't it make more sense to have one person do it on everyone's behalf?
 # The limits of centralized decision-making
 > Complex environments are, by definition, too complicated for any one person to grasp fully. (stanley mcchrystal, team of teams)
 

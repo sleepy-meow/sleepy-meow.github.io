@@ -84,13 +84,7 @@ Perhaps a more useful question than "How can we get people to be more creative?"
 
 Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it's something that can be deliberately designed.
 
-%%
-### links and resources
-> [!LINK] Article · Think Jar Collective: [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
-> [!LINK] Article · 52 Weeks of UX: [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
-
-%%
     
 
 

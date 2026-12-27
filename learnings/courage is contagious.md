@@ -175,20 +175,7 @@ Seeing how difficulties are addressed can help people update their expectations 
 
 Where appropriate, and respecting people's privacy, making constructive responses and changes visible can contribute to rebuilding trust beyond those directly involved.
 
-%%
-# the courage to reconnect
 
-Disconnection is an inevitable part of human relationships. When addressed, it can also become an opportunity for growth.
-
-> When an injured person, particularly one who has less power, can represent their experience of disconnection or pain to the more powerful person, and be responded to with interest or concern, the less powerful hurt person has a sense of mattering, of having an effect on the other. (Judith Jordan, relational-cultural theory)
-
-There's courage in telling someone they've hurt us, and in being willing to hear that we have.
-
-Knowing that we can influence the people and institutions that have influence over us strengthens our sense of agency, mattering and belonging.
-
-_Perhaps one of the most reassuring things we can learn about a relationship is that it has room for repair._
-
-%%
 
 # courage doesn't mean enduring everything
 Courage isn't always about persevering.

@@ -67,10 +67,7 @@ Sometimes it's only when we try to explain something to someone else that we rea
 
 Sharing what we've learned can itself be a great way of learning. *(which i guess is what i'm doing right now by putting this page together)*
 
-%%
-> If you’re thinking without writing, you only think you’re thinking.
 
-%%
 
 Sometimes this happens before we've shared anything at all. Writing down how we solved a problem can reveal how much of our reasoning we've taken for granted. We may know what worked, yet struggle to explain why it worked or when we'd recommend doing the same thing again.
 
@@ -109,16 +106,7 @@ When we're still figuring out how to achieve it, the same practices can get in t
 
 In _Teaming_, Amy Edmondson explores this distinction between _organizing to execute_ and _organizing to learn_.
 
-%%
 
-| Management approach   | Organizing to execute  | Organizing to learn                  |
-| --------------------- | ---------------------- | ------------------------------------ |
-| Training              | Learning before doing. | Learning from doing.                 |
-| Measuring performance | Did YOU do it right?   | Did WE learn?                        |
-| Structuring work      | Separate expertise.    | Integrate expertise.                 |
-| Process goal          | Drive out variance.    | Use variance to analyze and improve. |
-| Works when            | Path forward is clear. | Path forward is not clear.           |
-%%
 
 | Management approach   | Organizing to execute       | Organizing to learn                  |
 | --------------------- | --------------------------- | ------------------------------------ |

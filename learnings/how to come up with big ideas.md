@@ -18,10 +18,7 @@ The books we read, places we visit, people we meet, hobbies we pick up and exper
 
 And we rarely know in advance which of those experiences will turn out to be useful.
 
-%%
-> Creativity generally involves crossing the boundaries of domains. 
 
-%%
 
 
 
@@ -133,11 +130,7 @@ We might give people considerable freedom to explore, bring together people with
 
 And still have a decision-making process that consistently favours the familiar.
 
-%%
-One way to explore this is to work backwards from a recent decision. What possibilities did people consider along the way? Which ones made it into the discussion? Which were dismissed, by whom, and on what grounds?
 
-_How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
-%%
 
 Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it’s something that can be deliberately designed.
 
@@ -146,11 +139,5 @@ Creating the conditions for creativity is itself part of creative work. And unli
 
 
 
-%%
-### links and resources
-> [!LINK] Article · Think Jar Collective: [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
 
-> [!LINK] Article · 52 Weeks of UX: [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity)
-
-%%
 

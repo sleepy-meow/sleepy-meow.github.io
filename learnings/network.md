@@ -1,17 +1,4 @@
-%%
-The site's "network of topics" page is drawn from this note.
 
-- Each "# heading" is a group of related ideas, kept together on the diagram.
-- Each line is one idea, then ":", then the ideas it connects to, separated by commas.
-- A [[page|Label]] link makes that idea clickable on the network page. Without
-  "|Label" it shows the page name. Plain text is an idea without a page.
-- An idea belongs to the group of the first line it starts. Ideas only ever
-  mentioned after a ":" go into the group they're first mentioned in.
-- Connections only need to be written once, from either end.
-- Names match regardless of capitals, so "speaking up" and "Speaking up" are
-  the same idea. Names can't contain commas or colons.
-- Bigger dots are ideas with more connections - nothing to set by hand.
-%%
 
 # psychological safety
 

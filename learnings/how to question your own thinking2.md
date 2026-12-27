@@ -81,11 +81,4 @@ quote sources:
 kim nordström - up down up
 reid hoffman, masters of scale
 
-%%
-# Doomscrolling
-As mentioned in [[feeling safe and trusted]], Fear hijacks the brain, and reading the daily news is great at instilling fear, (because of negativity bias, i.e. people paying more attention to negative things, news companies, social media, etc. are incentivized to focus on the negative.
 
-News articles are also often inclined to come up with narratives and causation where there is none / where it's unknown at the time, to get a catchy headline.
-
-In addition, it can simply make you worry about the wrong things, for example when small events get a disproportionate amount of attention.
-%%

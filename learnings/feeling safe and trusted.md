@@ -29,13 +29,7 @@ In a psychologically safe environment, much less energy goes into making these c
 
 We rarely notice the moment someone decides it's safer to keep something to themselves.
 
-%%
-## What a safe environment looks like
-Speaking up is received with appreciation and curiosity, and engaging in meaningful dialogue doesn't require profound courage or encouragement. There's plenty of debate, questions, admitting mistakes early, half-formed ideas and suggestions, challenging each others thinking, and disagreeing openly, and bad news travels up fast.
 
-## Red flags 
-Everyone is just very "nice", spicy topics are avoided or met with silence, the same few people talk all the time in meetings, reaching fast consensus with no dissent. Concerns come up in the hallway instead of meetings. Bad news gets watered down upwards, and people seem to be walking around on eggshells.
-%%
 # what causes the fear
 Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
@@ -61,12 +55,7 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 > [!TODO] link to the other side of speaking up
 
-%%
-A gap between stated values and everyday behaviour can also affect this. When people's lived experiences contradict those principles, it becomes harder to navigate what they can safely do or say.
 
-> If we as leaders of our own company can not follow our own principles, then we will destroy the trust of the teams and it would destroy our culture.
-
-%%
 
 # Why it's bad for business
 > When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside. (simon sinek, leaders eat last)

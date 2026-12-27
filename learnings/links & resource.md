@@ -80,9 +80,5 @@ my recent [reading list](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b2
 - Strong Ground (Brené Brown)
 
 
-%%
-> [!LINK] Toolkit · Sociocracy 3.0: [Sociocracy 3.0](https://sociocracy30.org/)
-> A toolkit for how people work and make decisions together
 
-%%
 

@@ -182,11 +182,7 @@ I'd argue that while it's a fairly predictable consequence of leaving certain th
 **Preserving what's good about a culture takes deliberate effort.**
 And perhaps the most overlooked part of that is knowing how (and, arguably more importantly, why it's worth doing).
 
-%%
-> story
-> (todo: add some specific reading recommendations about this, it's too broad of a topic to condense)
 
-%%
 
 It's something worth learning for all of us, even when some of us have considerably more influence over the outcome than others.
 

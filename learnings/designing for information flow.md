@@ -24,10 +24,7 @@ Yet we rarely know in advance what information or expertise will turn out to be 
 # efficiency vs adaptability
 When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
 
-%%
-> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking. (stanley mcchrystal, team of teams)
 
-%%
 
 Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [[a learning mindset#creating the conditions for learning|a learning mindset]])
 
@@ -301,56 +298,7 @@ There's also a risk that increasingly personalized information feeds recreate so
 
 
 
-%%
-# the UX of information sharing
 
-The design of our information platforms can steer us towards particular communication structures, either reinforcing existing organizational boundaries or making it easier to work across them.
-
-Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures. This can mean that finding information requires knowing which team owns it, rather than simply knowing what we're looking for.
-
-This relates to Conway's Law:
-
-> Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure.
-
-This can create a feedback loop: organizational silos shape the information architecture, and the information architecture in turn reinforces those silos.
-
-### The UX of sending vs receiving
-
-It takes considerably less effort to send a message to 200 people than it takes 200 people to determine whether that message is relevant to them.
-
-Many of our communication tools have become exceptionally good at reducing the effort required to initiate communication.
-
-The cost of receiving it is distributed among everyone on the receiving end.
-
-A similar thing happens when we introduce a new reporting process, request another recurring update or invite an entire department to a meeting, just in case.
-
-Individually, each request may be perfectly reasonable. Collectively, they compete for the same limited supply of attention.
-
-**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.**
-
-When evaluating a communication process, whose experience are we evaluating?
-
-## accessibility vs discoverability
-
-_People don't know what they don't know._
-
-Search is useful when we know what we're looking for, but much of the value of cross-team information sharing comes from unexpected discoveries.
-
-Just as the architecture of an office influences who happens to bump into whom, the information architecture of our digital workspaces influences which ideas, conversations and discoveries we happen to encounter.
-
-We don't always need the knowledge itself. Sometimes knowing that it exists, and who to turn to when we need it, is enough. (see [[cross team connectors]])
-
-Small inconveniences in sharing and finding information, multiplied across an organization and over time, can significantly influence its ability to learn and adapt.
-
-## cross-pollination of ideas
-
-> We never throw an idea away because you never know when someone else may need it.  
-> — Art Fry, co-inventor of the Post-it Note (_3M: A Century of Innovation_)
-
-An abandoned prototype, failed experiment or seemingly irrelevant observation may be exactly what someone else needs.
-
-Not every discovery needs to receive attention today, but it can be worth making it discoverable tomorrow.
-%%
 # shared attention shapes culture
 
 > One way of defining culture is simply what everyone pays attention to and what they pay attention to together. (Chris Hayes, The Sirens' Call)
@@ -363,37 +311,7 @@ Understanding what others are working on, struggling with and excited about help
 
 What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
 
-%%
 
-
-# when different ways of organizing meet
-
-Different parts of the same organization may operate according to considerably different assumptions about how decisions are made, who can communicate with whom, and where responsibility begins and ends.
-
-What one team considers initiative, another may consider overstepping. What one considers efficient collaboration, another may experience as bypassing leadership.
-
-|One team's interpretation|Another team's interpretation|
-|---|---|
-|Taking ownership|Overstepping responsibilities|
-|Collaborating directly|Bypassing the appropriate channels|
-|Seeking alignment|Introducing unnecessary approvals|
-|Respecting decision-making authority|Waiting to be told what to do|
-|Challenging assumptions|Interfering with another team's work|
-
-People may be behaving entirely consistently with what's expected of them within their own teams, while repeatedly frustrating the people they need to collaborate with.
-
-![[mixed-team-structures.svg|355]]
-
-This can be a particularly challenging environment for [[cross team connectors|cross-team connectors]] to navigate in, whose work depends on moving between teams with different, often unspoken expectations. 
-
-This introduces another source of ambiguity. Even when people understand what's expected of them within their own team, they may have little idea how the same behaviour will be received elsewhere in the organization.
-
-**Psychological safety within individual teams doesn't necessarily translate into psychological safety between them.**
-
-When the boundaries of acceptable behaviour are unclear, people may learn to err on the side of caution, even when nobody has explicitly discouraged them from speaking up.
-
-Related: [[feeling safe and trusted#Ambiguity and predictability|ambiguity and predictability]], [[distributed decision-making]], [[the hidden cost of complexity]]
-%%
 
 # Designing for adaptability
 
@@ -452,43 +370,7 @@ Sometimes the most effective way to improve information flow is to reduce the ne
 **Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.**
 
 
-%%
-# designing for adaptability old
 
-Understanding how information currently flows within an organization is a useful starting point for improving it. Sometimes the best intervention is to reduce the need for communication in the first place.
-
-**Observing actual behaviour**  
-Watching how people share and find information, where they encounter difficulties and how they work around shortcomings in the system.
-
-**Defaulting to openness**  
-Where confidentiality isn't necessary, making information accessible without requiring people to justify why they need it.
-
-**Reducing the cost of sharing**  
-Making it easy to share information within existing workflows, without requiring excessive polish.
-
-**Designing around information needs**  
-Organizing knowledge around how people use it, not just who produces it.
-
-**Preserving context**  
-Documenting the reasoning behind decisions and linking summaries to underlying information.
-
-**Designing for cross-pollination**  
-Creating opportunities for people to encounter and build on discoveries made elsewhere.
-
-**Distributing understanding**  
-Helping people understand the bigger picture and how their work relates to it.
-
-**Protecting people's attention**  
-Distinguishing between information that is available and information that requires attention or action. Making responsibility explicit where action is needed.
-
-**Making learning travel**  
-Making what people learn useful beyond those directly involved.
-
-**Designing for maintenance**  
-Making it easy to keep information current and distinguish established guidance from historical information and unfinished ideas.
-
-Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.
-%%
 
 ### links & resources
 > [!LINK] Article · Frederick Vanbrabant: [People, processes, technology and information](https://frederickvanbrabant.com/blog/2025-05-16-people-processes-technology-and-information/)

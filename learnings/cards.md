@@ -1,6 +1,4 @@
-%% Move each ## heading together with its description to reorder the cards.
-The first six published pages appear in Favorites. The rest of the grid groups all pages by sidebar topic.
-Match headings to page names. Unlisted pages follow in sidebar order. %%
+
 
 > ?*If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
 

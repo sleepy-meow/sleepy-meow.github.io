@@ -150,6 +150,3 @@ The risks associated with giving and receiving feedback also aren't necessarily 
 > [!LINK] Article · Tom Geraghty: [Anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
 > A stronger argument against anonymous feedback, exploring how anonymity can obscure bias and discourage everyday conversations.
 
-%%
-# the invisible army: speaking on behalf of others
-> "We don't want to change course," or "We don't like the direction you're taking the project." Voicing and owning our concern is brave. Pretending that we represent a lot of folks when we don't is cheap-seat behavior. (brene brown, dare to lead)

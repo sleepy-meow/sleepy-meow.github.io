@@ -118,35 +118,7 @@ One small improvement is to distinguish between *this might interest you*, *you'
 > [!BOOK] Chris Hayes - The Sirens' Call: How Attention Became the World's Most Endangered Resource
 > Chapter 6 draws on Herbert Simon's paper [Designing Organizations for an Information-Rich World](https://gwern.net/doc/design/1971-simon.pdf), much of which remains surprisingly relevant today.
 
-%%
-# when different ways of organizing meet
 
-Different parts of the same organization may operate according to considerably different assumptions about how decisions are made, who can communicate with whom, and where responsibility begins and ends.
-
-What one team considers initiative, another may consider overstepping. What one considers efficient collaboration, another may experience as bypassing leadership.
-
-|One team's interpretation|Another team's interpretation|
-|---|---|
-|Taking ownership|Overstepping responsibilities|
-|Collaborating directly|Bypassing the appropriate channels|
-|Seeking alignment|Introducing unnecessary approvals|
-|Respecting decision-making authority|Waiting to be told what to do|
-|Challenging assumptions|Interfering with another team's work|
-
-People may be behaving entirely consistently with what's expected of them within their own teams, while repeatedly frustrating the people they need to collaborate with.
-
-![[mixed-team-structures.svg|355]]
-
-This can be a particularly challenging environment for [[cross team connectors|cross-team connectors]] to navigate in, whose work depends on moving between teams with different, often unspoken expectations.
-
-This introduces another source of ambiguity. Even when people understand what's expected of them within their own team, they may have little idea how the same behaviour will be received elsewhere in the organization.
-
-**Psychological safety within individual teams doesn't necessarily translate into psychological safety between them.**
-
-When the boundaries of acceptable behaviour are unclear, people may learn to err on the side of caution, even when nobody has explicitly discouraged them from speaking up.
-
-Related: [[feeling safe and trusted#Ambiguity and predictability|ambiguity and predictability]], [[distributed decision-making]], [[the hidden cost of complexity]]
-%%
 
 # how information gets lost
 

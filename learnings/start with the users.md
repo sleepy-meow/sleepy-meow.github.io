@@ -175,10 +175,7 @@ Every tool we introduce also becomes something that people need to learn, mainta
 
 The goal isn't to build better tools for their own sake, but to make the work easier.
 
-%%
-> "the minute you encourage someone to use a piece of technology, you are inherently responsible for it" (reid hoffman, masters of scale)
 
-%%
 ### Resources
 > [!BOOK] Reid Hoffman - Masters of Scale
 

@@ -18,20 +18,7 @@ Organizational boundaries shape not only how we solve problems, but which proble
 
 These boundaries also shape what we consider possible. People working together tend to develop shared assumptions about what's normal or worth doing. Something one team takes for granted may be something another team has never considered. Exposure to different contexts gives us a wider range of possibilities to draw from.
 
-%%
-# oddly shaped problems
-The boundaries along which we organize people and expertise don't necessarily correspond to the shape of the problems we encounter. And as the work evolves, so does the shape of those problems.
 
-Each team may be dealing with a different symptom of the same underlying problem, without realizing that others are experiencing it too.
-
-Some organizational problems remain invisible precisely because nobody is looking across the boundaries. The information needed to recognize a problem may already exist within the organization, but in separate pockets. (This is one of the reasons why [information flow](#designing-for-information-flow) matters)
-
-Though even when these problems become visible, they may not fit neatly within any single team's responsibilities or area of expertise.
-
-Rather than trying to fit the problem into an existing team's scope, [teaming](#rigid-teams-vs-teaming) allows the group of people working on it to emerge as our understanding of the problem develops.
-
-Connectors can help both in making these problems visible and in bringing together the people needed to address them.
-%%
 
 > story
 > One of the most interesting things about technical art is working at the intersection of different disciplines that don't necessarily share the same terminology or mental models, despite ultimately working towards the same goal.

@@ -89,12 +89,6 @@ a structured large-group planning method that brings diverse stakeholders togeth
 quote sources:
 peter block - community
 
-%%
 
-# other links
-https://participedia.net/method/dynamic-facilitation
-
-Future Search
-%%
 
 

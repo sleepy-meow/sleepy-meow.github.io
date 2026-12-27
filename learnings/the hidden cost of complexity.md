@@ -34,10 +34,7 @@ Hiring also requires some of the capacity we're trying to increase. Existing tea
 > [!LINK] Article · Psychological Safety: [Dunbar’s number, psychological safety and team size](https://psychsafety.com/psychological-safety-82-dunbars-number-and-team-size/)
 
 # Culture transfer rate
-%%
-> ?So goes the leader, so goes the culture. So goes the culture, so goes the company. (simon sinek, .)
 
-%%
 
 Much of what makes a team work well exists in shared experiences, relationships, unwritten agreements and habits developed over time.
 
@@ -139,24 +136,7 @@ _What we choose to measure can influence the complexity we accumulate._
 
 
 
-%%
-# when principles collide
 
-An organization can have a clearly articulated set of values, and widespread agreement about their importance, while still having considerable disagreement about how to act.
-
-- What happens when autonomy conflicts with alignment?
-- When speed conflicts with quality?
-- When transparency conflicts with confidentiality?
-- When individual accountability conflicts with collective ownership?
-- When creative ambition conflicts with financial sustainability?
-
-The situations in which we most need our values to guide us are often precisely those in which several of them point in different directions.
-
-Without a shared understanding of how to navigate these trade-offs, people can make entirely different decisions while believing they're acting in accordance with the same organizational values.
-
-_What happens when two of our values are in conflict may tell us more about our culture than the values themselves._
-
-%%
 
 # "This ship can never sink."
 

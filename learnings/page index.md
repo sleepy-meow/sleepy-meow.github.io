@@ -8,16 +8,16 @@
 [[challenging our thinking]] !!
 # psychological safety
 [[feeling safe and trusted]] !!
-%%[[belonging vs fitting in]] !! ?%%
+
 [[building psychological safety]] !!
 [[lowering the bar for participation]] !!
 [[courage is contagious]] !!
 
 # feedback
 [[clear is kind]] !!
-%%[[feedback without ownership]] !! %%
+
 [[feedback checklists]] !!
-%%[[receiving feedback]] !! ?%%
+
 # designing ways of working
 [[developer user experience]] !!
 [[what are we accidentally automating away|what are we accidentally automating away?]] ?

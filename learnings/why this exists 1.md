@@ -4,10 +4,7 @@ _"We give each other honest feedback"_ and _"we disagree openly and stay a team"
 
 The behaviours behind these statements are concrete, teachable skills.
 
-%%
-> when you have a value printed on posters hanging on the walls, but you don't dig into the behaviors that support it and teach people those behaviors, you're in bullshit territory
 
-%%
 But even a group of highly skilled, well-intentioned people can find themselves working in ways that make it unnecessarily difficult to succeed together.
 
 How much of what we attribute to individual behaviour is influenced by the environment in which it takes place?

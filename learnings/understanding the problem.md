@@ -58,15 +58,11 @@ Exploring different ways of defining the same problem. This can involve looking 
 > [!LINK] Guide · Digital.gov: [Reframing – Human-Centered Design Guide](https://digital.gov/guides/hcd/discovery-operations/reframing)
 
 
-%%
-[Problem framing – MITRE Innovation Toolkit](https://itk.mitre.org/toolkit-tools/problem-framing/)
-%%
+
 
 **Appreciative inquiry**  
 Exploring when things already work well and understanding the conditions that make those experiences possible. Not every improvement needs to start with a problem.  
-%%
-[Appreciative inquiry – SessionLab](https://www.sessionlab.com/methods/appreciative-inquiry)
-%%
+
 > [!LINK] Exercise · SessionLab: [Appreciative inquiry: root causes of success](https://www.sessionlab.com/methods/appreciative-inquiry-root-causes-of-success)
 
 # understanding enough to move forward

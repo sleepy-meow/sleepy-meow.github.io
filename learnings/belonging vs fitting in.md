@@ -1,7 +1,4 @@
-%%
-> ?We have to belong to ourselves as much as we need to belong to others. Any belonging that asks us to betray ourselves is not true belonging. (Brené Brown, Atlas of the Heart)
 
-%%
 
 > ?True belonging doesn't require us to change who we are; it requires us to be who we are.(brene brown, braving the wilderness)
 

@@ -1,10 +1,14 @@
 > The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
-**There's a considerable difference between what an organization collectively knows and what it's capable of making use of.**
+**How much more capable would an organization be if it could make better use of what its people already know?**
 
-The information that could help solve a problem or inspire a new idea may already exist somewhere in the organization.
+What's a discovery for one team may be common knowledge to another.
 
-How we organize our work, how we communicate and how we design our information systems all influence whether that information reaches someone who can use it.
+How we organize our work, how we communicate and how we design our information systems all influence whether people benefit from what others have learned.
+
+If we knew in advance who needed to know what, we could design our communication channels accordingly.
+
+How well that works depends on how predictable our environment is.
 # Complicated vs complex systems
 
 A system can be extraordinarily _complicated_ and still be predictable, provided we understand how its parts fit together.
@@ -17,7 +21,7 @@ In [_complex_ systems](https://en.wikipedia.org/wiki/Complex_adaptive_system), e
 
 An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know and act on what it learns.
 
-Yet we rarely know in advance what information or expertise will turn out to be useful, or to whom.
+The more unpredictable our work becomes, the less we can rely on predefined communication channels alone.
 # efficiency vs adaptability
 When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
 
@@ -30,6 +34,8 @@ Quite possibly, you haven't.
 The value of that conversation may only become apparent months later, when someone encounters an unexpected problem.
 
 **Some of the activities that make an organization more adaptable can appear remarkably inefficient when evaluated in isolation.**
+
+==But isn't keeping track of what other teams are doing precisely what we have managers for?==
 # The limits of centralized decision-making
 > Complex environments are, by definition, too complicated for any one person to grasp fully. (stanley mcchrystal, team of teams)
 
@@ -102,7 +108,9 @@ How we communicate these different kinds of information determines how much atte
 
 # barriers to information flow
 
-When useful information isn't reaching the people who need it, a fairly common response is to encourage people to communicate more.
+You can spend half your working day catching up on messages and still miss something that would have changed a decision you made that morning.
+
+When useful information isn't reaching the people who need it, a common response is to encourage people to communicate more.
 
 But there are considerably different reasons why information might go unshared.
 
@@ -168,22 +176,10 @@ There's also a cost in the other direction. Suppose someone in that meeting know
 
 Sometimes [[helping others grow]] is as simple as making room for them in a conversation we'd usually have without them.
 
-## we don't always know what's relevant to someone else
-
-When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
-
-
-Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
-
-There's also a difference between what people consider relevant and what they consider safe to pass on.
-
-If you're worried about how your manager will react to bad news, you might soften the message.
-
-Your manager may do the same when passing it on.
-
-Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
 
 ## shared information bias
+Even getting everyone in the same room doesn't guarantee that what they know will enter the conversation.
+
 Research on group decision-making shows that groups tend to spend more time discussing information they already share than information known only to individual members.
 
 Which is rather unfortunate, considering that the information most valuable to share may be the least likely to enter the conversation.
@@ -199,6 +195,22 @@ _“Is there anything you know about this that you suspect the rest of us might 
 The article below explains how AI can amplify this effect, and practical ways to counteract it (with or without AI).
 
 > [!LINK] Article · Medium: [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
+
+
+## we don't always know what's relevant to someone else
+
+When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
+
+
+Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
+
+There's also a difference between what people consider relevant and what they consider safe to pass on.
+
+If you're worried about how your manager will react to bad news, you might soften the message.
+
+Your manager may do the same when passing it on.
+
+Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
 
 
 # The UX of information sharing

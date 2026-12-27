@@ -2,9 +2,9 @@
 
 > We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 
-We can encourage people to share unfinished ideas, challenge our thinking and tell us when something's going wrong.
+We hire people for their knowledge, judgement and creativity. We encourage them to share unfinished ideas, challenge our thinking and tell us when something's going wrong.
 
-_What reasons might we be giving them to do the opposite?_
+_How much of what we hired them for do we lose when they have to worry about what speaking up might cost them?_
 # It's hard to do your best work when you're afraid
 
 Fear limits both what people are capable of contributing and what they're willing to contribute.

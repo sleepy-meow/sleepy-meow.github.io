@@ -2,10 +2,9 @@
 
 **There's a considerable difference between what an organization collectively knows and what it's capable of making use of.**
 
-The information that could change a decision, help solve a problem or inspire a new idea may already exist somewhere in the organization.
+The information that could help solve a problem or inspire a new idea may already exist somewhere in the organization.
 
 How we organize our work, how we communicate and how we design our information systems all influence the likelihood of that information reaching someone who can make use of it.
-
 # Complicated vs complex systems
 
 In _Team of Teams_, Stanley McChrystal makes a useful distinction between complicated and complex systems.
@@ -24,9 +23,7 @@ Yet we rarely know in advance what information or expertise will turn out to be 
 # efficiency vs adaptability
 When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
 
-
-
-Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [[a learning mindset#creating the conditions for learning|a learning mindset]])
+Amy Edmondson makes a similar distinction between [[a learning mindset#creating the conditions for learning|organizing to execute and organizing to learn]]
 
 _Reducing unnecessary friction can create more room for learning and experimentation._ However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
 

@@ -11,7 +11,7 @@ Fear limits both what people are capable of contributing and what they're willin
 
 > Fear inhibits learning, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. (Amy Edmondson, The Fearless Organization)
 
-Psychological safety describes how safe we feel taking interpersonal risks, such as admitting a mistake, asking for help or disagreeing with someone.
+**Psychological safety describes how safe we feel taking interpersonal risks**, such as admitting a mistake, asking for help or disagreeing with someone.
 
 Even when we have something valuable to contribute, we may hesitate to share it. **Much of this lost potential remains invisible.** We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
 

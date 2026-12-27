@@ -35,7 +35,7 @@ The value of that conversation may only become apparent months later, when someo
 
 **Some of the activities that make an organization more adaptable can appear remarkably inefficient when evaluated in isolation.**
 
-==But isn't keeping track of what other teams are doing precisely what we have managers for?==
+Wouldn't it be more efficient to have one person keep track of what other teams are doing on behalf of the rest of the team?
 # The limits of centralized decision-making
 > Complex environments are, by definition, too complicated for any one person to grasp fully. (stanley mcchrystal, team of teams)
 

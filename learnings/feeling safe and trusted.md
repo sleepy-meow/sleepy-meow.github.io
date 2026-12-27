@@ -98,17 +98,17 @@ How you respond may influence how many problems you hear about in the future.
 
 # The hidden cost of ambiguity
 
-You don't need to have been punished for speaking up to feel apprehensive about doing so. Sometimes it's enough to have no idea how someone will react. We learn what's safe to say from how people respond to us, what happens to others and what our organization rewards.
+You don't need to have been punished for speaking up to feel hesitant about doing so. **Sometimes it's enough to have no idea how someone will react**. We learn what's safe to say from how people respond to us, what happens to others and what our organization rewards.
 
-A considerable amount of uncertainty can also arise when following an organization's stated principles appears to be a risky career move.
+How safe we feel taking an interpersonal risk and how safe it actually is are two different things.
 
-**Feeling less safe than you actually are**
-We tend to err on the side of caution when deciding whether to speak up. Even if you genuinely welcome disagreement, people may need to see you respond well to it on several occasions before they're comfortable disagreeing with you themselves.
+**The usual gap: feeling less safe than you actually are**
+We tend to err on the side of caution when deciding whether to speak up. A leader can't just be safe: they have to actively, repeatedly demonstrate it, because people walk in assuming risk.
 
-**Feeling safer than you actually are**
-Imagine being actively encouraged to raise concerns, only to find yourself penalised for doing so.
+**The dangerous gap: feeling safer than you actually are**
+You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two bad experiences to teach a whole group the real lesson.
 
-_How much reassurance would you need before trying again? And what might your colleagues have learned from watching this happen?_
+_How much reassurance would you need before trying again?_
 
 
 > Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/))

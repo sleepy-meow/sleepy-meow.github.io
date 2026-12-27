@@ -1080,6 +1080,23 @@
     text-wrap: pretty;
   }
   .md .comparison:not(.grouped) tbody tr + tr td { border-top: 1px solid var(--rule); }
+  .md table.comparison.observations {
+    --rule: color-mix(in srgb, var(--border) 68%, transparent);
+    margin-block: 1.75rem;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--text);
+  }
+  .md table.comparison.observations :is(th, td) {
+    background: transparent;
+    border: 0;
+    padding: 9px 0;
+    vertical-align: top;
+  }
+  .md .comparison.observations :is(th, td):first-child { padding-right: clamp(12px, 3vw, 24px); }
+  .md .comparison.observations thead th { color: var(--heading); }
+  .md table.comparison.observations tbody td { border-top: 1px solid var(--rule); }
   .md .comparison.grouped td { padding-top: 0; }
   .md .comparison.grouped tbody th {
     background: transparent;

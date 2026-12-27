@@ -4,10 +4,8 @@
 
 The information that could help solve a problem or inspire a new idea may already exist somewhere in the organization.
 
-How we organize our work, how we communicate and how we design our information systems all influence the likelihood of that information reaching someone who can make use of it.
+How we organize our work, how we communicate and how we design our information systems all influence whether that information reaches someone who can use it.
 # Complicated vs complex systems
-
-In _Team of Teams_, Stanley McChrystal makes a useful distinction between complicated and complex systems.
 
 A system can be extraordinarily _complicated_ and still be predictable, provided we understand how its parts fit together.
 
@@ -25,14 +23,13 @@ When the path forward is known, we can focus on executing tasks as efficiently a
 
 Amy Edmondson makes a similar distinction between [[a learning mindset#creating the conditions for learning|organizing to execute and organizing to learn]]
 
-_Reducing unnecessary friction can create more room for learning and experimentation._ However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
+How much more productive have you been today because you spent an hour understanding what another team is working on?
 
-Spending time understanding another team's work, sharing an unfinished experiment or documenting the reasoning behind a decision may contribute very little to our immediate output.
+Quite possibly, you haven't.
 
-The value of these activities may only become apparent months later, when someone encounters an unexpected problem.
+The value of that conversation may only become apparent months later, when someone encounters an unexpected problem.
 
 **Some of the activities that make an organization more adaptable can appear remarkably inefficient when evaluated in isolation.**
-
 # The limits of centralized decision-making
 > Complex environments are, by definition, too complicated for any one person to grasp fully. (stanley mcchrystal, team of teams)
 
@@ -41,15 +38,15 @@ As an organization grows, so does the amount of information available to the peo
 
 Unfortunately, appointing someone to a more senior position doesn't appear to come with a corresponding increase in their brain capacity.
 
-We can give people better reporting tools, more comprehensive dashboards and increasingly sophisticated ways of summarizing information.
+We can give people better reporting tools and more detailed dashboards.
 
-But there's still a limit to how many things a person can meaningfully pay attention to, how much context they can retain and how many decisions they can make.
+There's still a limit to how much context one person can retain and how many decisions they can make.
 
 **When an organization's ability to coordinate depends on the attention of a small number of people, their individual cognitive limitations become organizational limitations.**
 
 One way of addressing this is to distribute the work of making sense of information, connecting ideas and making decisions throughout the organization.
 
-An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
+An organization can have highly adaptable teams and still struggle to adapt as a whole.
 
 ![[team-of-teams.svg|535]]
 
@@ -73,7 +70,6 @@ Making the reasoning behind decisions visible helps others learn to make similar
 
 > …it allowed all members of the organization to see problems being solved in real time and to understand the perspective of the senior leadership team. This gave them the skills and confidence to solve their own similar problem without the need for further guidance or clarification. (stanley mcchrystal, team of teams)
 
-Transparency, in this sense, is an investment in the organization's future decision-making capacity.
 
 Not everyone needs to know everyone or everything, but there need to be enough connections for information to travel where it's needed.
 
@@ -83,22 +79,14 @@ See also: [[distributed decision-making]] & [[logging decisions]]
 
 **Distributing decision-making doesn't make the limitations of human attention disappear. It changes whose attention we need to consider.**
 
-If making informed decisions requires a broader understanding of what's happening elsewhere in the organization, there's a fairly compelling argument for making information as widely available as possible.
-
-Our capacity to produce and share information has, however, grown considerably faster than our capacity to pay attention to it.
-
-_How do we make the collective knowledge of an organization more readily available without overwhelming the people within it?_
+We can produce and share information much faster than we can absorb it.
 # attention is a limited resource
 
 > A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
 
-When evaluating a communication process or information system, it's worth considering its collective attentional cost.
-
 A reporting process might save one person's time while requiring twenty others to spend time compiling information.
 
-It takes considerably less effort to send a message to 200 people than it takes 200 people to determine whether that message is relevant to them.
-
-Individually, each request may be perfectly reasonable. Collectively, they compete for the same limited supply of attention.
+You can have a good reason for requesting each report and still ask for more than anyone has time to read.
 
 **Making information accessible doesn't mean demanding everyone's attention.**
 
@@ -150,11 +138,13 @@ But there are considerably different reasons why information might go unshared.
 
 </div>
 
-**Making it easier to share information, making it safer to share information and making it worth someone's time to share information are three quite different design problems.**
+Making it easier to share information, making it safer to share information and making it worth someone's time to share information are three quite different design problems.
+
+A better documentation tool won't help someone who's afraid of sharing bad news.
 # how information gets lost
 
 ## the telephone game
-Much like in the children's game of telephone, information can gradually change as it passes from one person to another.
+Each time you pass a message on, you choose which details to include.
 
 The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
 
@@ -163,7 +153,7 @@ Each step in the communication chain can introduce delays, additional work and l
 > A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
 > — Ed Catmull, Creativity, Inc.
 
-It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
+How much of your working week do you spend passing messages between people who could talk to each other?
 ## let people explain their own work
 
 An artist spends several weeks investigating why it takes so long to get new environments into the game. Their lead presents a proposed change to the export tool at a department meeting.
@@ -171,8 +161,6 @@ An artist spends several weeks investigating why it takes so long to get new env
 “Wouldn't that break all the levels we've already built?”
 
 The artist tried it on three of the oldest levels last week. Their lead doesn't know that. Everyone agrees it's too risky to go ahead until someone's looked into it.
-
-Had the artist been in the room, they could have answered the question in a few seconds. They might even have had the test results handy.
 
 There's also a cost in the other direction. Suppose someone in that meeting knows of a fourth level that uses a completely different export process.
 
@@ -189,20 +177,20 @@ Summaries reduce attentional demands, but someone with a different context, expe
 
 There's also a difference between what people consider relevant and what they consider safe to pass on.
 
-In environments with [[feeling safe and trusted|low psychological safety]], uncomfortable information can gradually become less uncomfortable as it travels upwards through the organization.
+If you're worried about how your manager will react to bad news, you might soften the message.
 
-Unfortunately, it can also become considerably less useful.
+Your manager may do the same when passing it on.
 
 Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
 
 ## shared information bias
-**A group of people can collectively possess all the information needed to make a good decision and still make a poor one.**
+Research on group decision-making shows that groups tend to spend more time discussing information they already share than information known only to individual members.
 
-Research on group decision-making shows that groups tend to over-discuss information they already share more than information known only to individual members.
+Which is rather unfortunate, considering that the information most valuable to share may be the least likely to enter the conversation.
 
-_The information that is most valuable to share may be the least likely to enter the conversation._
+As a facilitator, you might ask the group:
 
-How discussions are facilitated, and how safe people feel contributing unfamiliar or contradictory information, influence how effectively the group makes use of its collective knowledge.
+_“Is there anything you know about this that you suspect the rest of us might not?”_
 
 &source: [Twenty-five years of hidden profiles in group decision making: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/21896790/)
 
@@ -215,13 +203,11 @@ The article below explains how AI can amplify this effect, and practical ways to
 
 # The UX of information sharing
 
-The way we structure, present and distribute information influences both the likelihood of someone encountering it and the amount of attention it takes to determine whether it's relevant to them.
+## Sending vs receiving
 
-## The UX of sending vs receiving
+You spend two minutes writing an email to 200 people.
 
-Many of our communication tools have become exceptionally good at reducing the effort required to initiate communication.
-
-Considerably less thought sometimes goes into reducing the effort required to receive and interpret it.
+If each recipient spends 30 seconds figuring out whether it concerns them, you've spent 100 minutes of their time.
 
 **A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.**
 
@@ -232,7 +218,7 @@ Consider how much of a message someone needs to read before they can determine:
 - Am I expected to do something about it?
 - Can I safely ignore it?
 
-The ability to quickly determine that something _doesn't_ require our attention is a particularly useful feature of an information system.
+I appreciate an email I can dismiss after reading the subject line.
 
 ## Information architecture and organizational boundaries
 
@@ -240,7 +226,7 @@ _How much do you need to know about the structure of an organization to find inf
 
 Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures.
 
-Knowing what you're looking for may be insufficient if you also need to know which team owns it, what they call it and where they happen to keep it.
+Even when you know what you're looking for, you may have no idea which team owns it or what they call it.
 
 This relates to Conway's Law.
 
@@ -249,8 +235,6 @@ This relates to Conway's Law.
 **Organizational silos can shape our information architecture, which in turn reinforces those silos.**
 
 ## Accessibility vs discoverability
-
-There's a considerable difference between being able to access information and being likely to encounter it.
 
 Search is useful when we know what we're looking for. But how do we discover information we wouldn't have thought to search for?
 
@@ -264,33 +248,25 @@ We don't necessarily need everyone to read everything we share.
 
 Sometimes it's enough for someone to know that an investigation has taken place, that a particular approach has been tried or that someone has experience with a problem they might encounter in the future.
 
-Information can be structured to accommodate different levels of interest.
-
 A descriptive title allows someone to recognize that information exists. A short summary helps them determine its relevance. Access to the underlying material allows them to investigate further.
 
-This is an application of a UX principle known as _progressive disclosure_.
-
-**We can make more information available without requiring everyone to consume more of it.**
+In UX design, this is known as _progressive disclosure_.
 
 ## Automating the receiving end
 
-We've become quite good at automating the production and distribution of information. Increasingly, we can also automate parts of receiving it.
+In some organizations, keeping up with what everyone else is doing could be a full-time job.
 
-We can ask AI to summarize discussions, identify changes relevant to our work, surface connections between projects and flag decisions that might affect us.
+We can ask AI to summarize discussions and flag decisions that might affect our work.
 
-This can be particularly useful in organizations where keeping up with everything happening around us would constitute a full-time job in itself.
+(Of course if I'm using AI to turn a handful of bullet points into a lengthy email, and you're using AI to turn it back into a handful of bullet points, it might be worth asking *what we're doing?*)
 
-(Of course if I'm using AI to turn a handful of bullet points into a lengthy email, and you're using AI to turn it back into a handful of bullet points, it's perhaps worth asking *what we're doing?*)
+I can ask AI to find information relevant to my current responsibilities.
 
-**How do we determine what's relevant to someone when part of the value of information lies in discovering connections nobody has anticipated?**
-
-A system that understands my current responsibilities might be quite good at identifying information relevant to the work I'm already doing.
-
-It might be considerably less successful at identifying information that would change my understanding of what I should be doing in the first place.
+I'm less confident it'll show me something that makes me reconsider what those responsibilities should be.
 
 There's also a risk that increasingly personalized information feeds recreate some of the very silos we're trying to break down.
 
-**If everyone individually optimizes for receiving only information that's immediately relevant to them, what happens to the organization's collective awareness?**
+If we each filter out everything that seems irrelevant to our own work, what happens to our shared understanding of what's going on?
 
 
 
@@ -300,11 +276,11 @@ There's also a risk that increasingly personalized information feeds recreate so
 
 > One way of defining culture is simply what everyone pays attention to and what they pay attention to together. (Chris Hayes, The Sirens' Call)
 
-Just as personalized social media feeds expose people to different realities, organizational silos can create increasingly separate informational worlds.
+Much like two people scrolling through their own social media feeds, two people working for the same company can have remarkably different ideas about what's going on.
 
-While the division of labour enables specialization, it can also disconnect us from each other's work, the bigger picture and the impact of our contributions.
+The more we specialize, the easier it becomes to lose sight of how our work fits together.
 
-Understanding what others are working on, struggling with and excited about helps create a sense of being part of something larger, even when it isn't immediately relevant to our own work.
+Part of what makes us feel we belong somewhere is knowing what the people around us are struggling with and what they're excited about.
 
 What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
 
@@ -312,13 +288,9 @@ What leaders and colleagues ask about, celebrate or consistently overlook also s
 
 # Designing for adaptability
 
-One way to understand how information flows within an organization is to trace the journey of a particular piece of information.
-
 Think of a recent decision that would have benefited from something someone in the organization already knew.
 
 Who knew it? Who needed to know it? What would have needed to happen for the information to reach them in time?
-
-Some other questions worth exploring:
 
 <div class="description-list">
 
@@ -362,9 +334,9 @@ Some other questions worth exploring:
 
 ---
 
-Sometimes the most effective way to improve information flow is to reduce the need for communication in the first place.
+If you're wondering where to start, ask someone who joined the organization recently what they've had trouble finding.
 
-**Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.**
+Preferably before they've been around long enough to forget.
 
 
 

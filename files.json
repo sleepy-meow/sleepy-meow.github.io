@@ -548,7 +548,7 @@
             {
               "title": "The UX of information sharing",
               "sub": [
-                "The UX of sending vs receiving",
+                "Sending vs receiving",
                 "Information architecture and organizational boundaries",
                 "Accessibility vs discoverability",
                 "Designing for different levels of attention",
@@ -567,7 +567,6 @@
             "learnings/distributed decision-making.md",
             "learnings/logging decisions.md",
             "learnings/helping others grow.md",
-            "learnings/feeling safe and trusted.md",
             "learnings/cross team connectors.md",
             "learnings/rigid teams vs teaming.md",
             "learnings/developer user experience.md"

@@ -2,26 +2,22 @@
 
 **How much more capable would an organization be if it could make better use of what its people already know?**
 
-What's a discovery for one team may be common knowledge to another.
+What's a discovery for one team may be common knowledge to another. How we organize our work, how we communicate and how we design our information systems all influence whether people benefit from what others have learned.
 
-How we organize our work, how we communicate and how we design our information systems all influence whether people benefit from what others have learned.
-
-If we knew in advance who needed to know what, we could design our communication channels accordingly.
-
-How well that works depends on how predictable our environment is.
+If we knew in advance who needed to know what, we could design our communication channels accordingly. How well that works depends on how predictable our environment is.
 # Complicated vs complex systems
 
 A system can be extraordinarily _complicated_ and still be predictable, provided we understand how its parts fit together.
 
 In [_complex_ systems](https://en.wikipedia.org/wiki/Complex_adaptive_system), even small changes can have far-reaching consequences that are difficult to anticipate.
 
-> Complex systems and environments—like weather systems, ecosystems and global financial systems—are _fundamentally unpredictable._ Technology has only increased the speed of change to the point where a minor event could create ripples worldwide in just minutes or hours. (Readingraphics.com, [team of teams summary](https://readingraphics.com/book-summary-team-of-teams/))
+> Complex systems and environments—like weather systems, ecosystems and global financial systems—are fundamentally unpredictable. Technology has only increased the speed of change to the point where a minor event could create ripples worldwide in just minutes or hours. (Readingraphics.com, [team of teams summary](https://readingraphics.com/book-summary-team-of-teams/))
 
-**The less predictable our environment becomes, the more important our ability to adapt.**
+The less predictable our environment becomes, the more important our ability to adapt.
 
 An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know and act on what it learns.
 
-The more unpredictable our work becomes, the less we can rely on predefined communication channels alone.
+**The more unpredictable our work becomes, the less we can rely on predefined communication channels alone.**
 # efficiency vs adaptability
 When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
 
@@ -29,9 +25,7 @@ Amy Edmondson makes a similar distinction between [[a learning mindset#creating 
 
 How much more productive have you been today because you spent an hour understanding what another team is working on?
 
-Quite possibly, you haven't.
-
-The value of that conversation may only become apparent months later, when someone encounters an unexpected problem.
+Quite possibly, you haven't. The value of that conversation may only become apparent months later, when someone encounters an unexpected problem.
 
 **Some of the activities that make an organization more adaptable can appear remarkably inefficient when evaluated in isolation.**
 
@@ -40,15 +34,11 @@ Wouldn't it be more efficient to have one person keep track of what other teams 
 > Complex environments are, by definition, too complicated for any one person to grasp fully. (stanley mcchrystal, team of teams)
 
 
-As an organization grows, so does the amount of information available to the people responsible for coordinating its activities.
+As an organization grows, so does the amount of information available to the people responsible for coordinating its activities. Unfortunately, appointing someone to a more senior position doesn't appear to come with a corresponding increase in their brain capacity.
 
-Unfortunately, appointing someone to a more senior position doesn't appear to come with a corresponding increase in their brain capacity.
+We can give people better reporting tools and more detailed dashboards. There's still a limit to how much context one person can retain and how many decisions they can make.
 
-We can give people better reporting tools and more detailed dashboards.
-
-There's still a limit to how much context one person can retain and how many decisions they can make.
-
-**When an organization's ability to coordinate depends on the attention of a small number of people, their individual cognitive limitations become organizational limitations.**
+When an organization's ability to coordinate depends on the attention of a small number of people, **their individual cognitive limitations become organizational limitations.**
 
 One way of addressing this is to distribute the work of making sense of information, connecting ideas and making decisions throughout the organization.
 
@@ -90,9 +80,7 @@ We can produce and share information much faster than we can absorb it.
 
 > A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
 
-A reporting process might save one person's time while requiring twenty others to spend time compiling information.
-
-You can have a good reason for requesting each report and still ask for more than anyone has time to read.
+A reporting process might save one person's time while requiring twenty others to spend time compiling information. You can have a good reason for requesting each report and still ask for more than anyone has time to read.
 
 **Making information accessible doesn't mean demanding everyone's attention.**
 
@@ -146,7 +134,7 @@ But there are considerably different reasons why information might go unshared.
 
 </div>
 
-Making it easier to share information, making it safer to share information and making it worth someone's time to share information are three quite different design problems.
+Making it **easier** to share information, making it **safer** to share information and making it **worth someone's time** to share information are three quite different design problems.
 
 A better documentation tool won't help someone who's afraid of sharing bad news.
 # how information gets lost
@@ -161,7 +149,7 @@ Each step in the communication chain can introduce delays, additional work and l
 > A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
 > — Ed Catmull, Creativity, Inc.
 
-How much of your working week do you spend passing messages between people who could talk to each other?
+*How much of your working week do you spend passing messages between people who could talk to each other?*
 ## let people explain their own work
 
 An artist spends several weeks investigating why it takes so long to get new environments into the game. Their lead presents a proposed change to the export tool at a department meeting.
@@ -172,7 +160,7 @@ The artist tried it on three of the oldest levels last week. Their lead doesn't 
 
 There's also a cost in the other direction. Suppose someone in that meeting knows of a fourth level that uses a completely different export process.
 
-**What does the artist miss out on learning when we have that conversation on their behalf?**
+*What does the artist miss out on learning when we have that conversation on their behalf?*
 
 Sometimes [[helping others grow]] is as simple as making room for them in a conversation we'd usually have without them.
 
@@ -199,16 +187,9 @@ The article below explains how AI can amplify this effect, and practical ways to
 
 ## we don't always know what's relevant to someone else
 
-When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
+When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant. Summaries reduce attentional demands, but someone with a different perspective might find something useful in the very details we chose to leave out.
 
-
-Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
-
-There's also a difference between what people consider relevant and what they consider safe to pass on.
-
-If you're worried about how your manager will react to bad news, you might soften the message.
-
-Your manager may do the same when passing it on.
+There's also a difference between what people consider relevant and what they consider safe to pass on. If you're worried about how your manager will react to bad news, you might soften the message. Your manager may do the same when passing it on.
 
 Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
 
@@ -217,11 +198,9 @@ Providing concise summaries with access to the underlying context allows people 
 
 ## Sending vs receiving
 
-You spend two minutes writing an email to 200 people.
+You spend two minutes writing an email to 200 people. If each recipient spends 30 seconds figuring out whether it concerns them, you've spent 100 minutes of their time.
 
-If each recipient spends 30 seconds figuring out whether it concerns them, you've spent 100 minutes of their time.
-
-**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.**
+**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.****
 
 Consider how much of a message someone needs to read before they can determine:
 
@@ -236,9 +215,7 @@ I appreciate an email I can dismiss after reading the subject line.
 
 _How much do you need to know about the structure of an organization to find information within it?_
 
-Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures.
-
-Even when you know what you're looking for, you may have no idea which team owns it or what they call it.
+Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures. Even when you know what you're looking for, you may have no idea which team owns it or what they call it.
 
 This relates to Conway's Law.
 
@@ -248,7 +225,7 @@ This relates to Conway's Law.
 
 ## Accessibility vs discoverability
 
-Search is useful when we know what we're looking for. But how do we discover information we wouldn't have thought to search for?
+Search is useful when we know what we're looking for. *But how do we discover information we wouldn't have thought to search for?*
 
 What appears on a homepage, which conversations are visible outside a team, how documents are linked together and what shows up in recommendations all influence what we're exposed to.
 
@@ -256,13 +233,9 @@ Even something as simple as the title of a document can determine whether someon
 
 ## Designing for different levels of attention
 
-We don't necessarily need everyone to read everything we share.
+We don't necessarily need everyone to read everything we share. Sometimes it's enough for someone to know that an investigation has taken place, that a particular approach has been tried or that someone has experience with a problem they might encounter in the future.
 
-Sometimes it's enough for someone to know that an investigation has taken place, that a particular approach has been tried or that someone has experience with a problem they might encounter in the future.
-
-A descriptive title allows someone to recognize that information exists. A short summary helps them determine its relevance. Access to the underlying material allows them to investigate further.
-
-In UX design, this is known as _progressive disclosure_.
+A descriptive title allows someone to recognize that information exists. A short summary helps them determine its relevance. Access to the underlying material allows them to investigate further. In UX design, this is known as _progressive disclosure_.
 
 ## Automating the receiving end
 
@@ -272,13 +245,11 @@ We can ask AI to summarize discussions and flag decisions that might affect our 
 
 (Of course if I'm using AI to turn a handful of bullet points into a lengthy email, and you're using AI to turn it back into a handful of bullet points, it might be worth asking *what we're doing?*)
 
-I can ask AI to find information relevant to my current responsibilities.
-
-I'm less confident it'll show me something that makes me reconsider what those responsibilities should be.
+I can ask AI to find information relevant to my current responsibilities. I'm less confident it'll show me something that makes me reconsider **what those responsibilities should be**.
 
 There's also a risk that increasingly personalized information feeds recreate some of the very silos we're trying to break down.
 
-If we each filter out everything that seems irrelevant to our own work, what happens to our shared understanding of what's going on?
+_If we each filter out everything that seems irrelevant to our own work, what happens to our shared understanding of what's going on?_*
 
 
 
@@ -288,11 +259,9 @@ If we each filter out everything that seems irrelevant to our own work, what hap
 
 > One way of defining culture is simply what everyone pays attention to and what they pay attention to together. (Chris Hayes, The Sirens' Call)
 
-Much like two people scrolling through their own social media feeds, two people working for the same company can have remarkably different ideas about what's going on.
+Much like two people scrolling through their own social media feeds, two people working for the same company can have remarkably different ideas about what's going on. The more we specialize, the easier it becomes to lose sight of how our work fits together.
 
-The more we specialize, the easier it becomes to lose sight of how our work fits together.
-
-Part of what makes us feel we belong somewhere is knowing what the people around us are struggling with and what they're excited about.
+Part of what makes us feel we **belong somewhere** is knowing what the people around us are struggling with and what they're excited about.
 
 What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
 
@@ -302,7 +271,7 @@ What leaders and colleagues ask about, celebrate or consistently overlook also s
 
 Think of a recent decision that would have benefited from something someone in the organization already knew.
 
-Who knew it? Who needed to know it? What would have needed to happen for the information to reach them in time?
+*Who knew it? Who needed to know it? What would have needed to happen for the information to reach them in time?*
 
 <div class="description-list">
 

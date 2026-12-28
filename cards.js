@@ -1,4 +1,13 @@
 const {renderCards, formatArticleOpening, addCategoryIcon} = (() => {
+const sectionIcons={
+'Favorites':'M12 2.5l3 6.1 6.7 1-4.85 4.7L18 21l-6-3.15L6 21l1.15-6.7L2.3 9.6l6.7-1z',
+'Understanding each other':'M2 8a6 6 0 1 1 3.2 5.3L2 14l.8-3A6 6 0 0 1 2 8ZM10.4 16.3a6 6 0 0 0 8.4 4.0L22 21l-.8-3a6 6 0 0 0-4.7-9',
+'Things to try':'M9 3h6M10 3v6l-6 10a1.5 1.5 0 0 0 1.3 2.2h13.4A1.5 1.5 0 0 0 20 19L14 9V3M7 14h10',
+'Making it easier to contribute':'M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9l-6 4v-4a2 2 0 0 1-1-2zM12 6.5v7M8.5 10h7',
+'Getting better at figuring things out':'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM15 15l6 6',
+'Working better across boundaries':'M9 14a5 5 0 0 0 7 .1l4-4a4.5 4.5 0 0 0-6.4-6.4l-2 2M15 10a5 5 0 0 0-7-.1l-4 4a4.5 4.5 0 0 0 6.4 6.4l2-2',
+'Further reading & resources':'M3 4v16M7 4v16M11 4v16M15 5l5 15'
+};
 const topics={
  'learning & creativity':['Learning & creativity','#e7ba86','#845000','M9 18h6m-5 3h4M8 15c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7Z'],
  'psychological safety':['Psychological safety','#a2c6af','#246046','M12 2 3 6v5q0 7 9 11 9-4 9-11V6Z M8 12l3 3 5-6'],
@@ -7,6 +16,7 @@ const topics={
  'breaking down silos':['Breaking down silos','#96c8cf','#006276','M15 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0M22 12a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0'],
  'leadership & decision-making':['Leadership & decision-making','#dcb0a9','#963556','M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0M16 8l-3 6-5 2 3-6Z'],
  'understanding behavior':['Understanding behaviour','#cabf94','#705828','M12 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8M4 21a8 7 0 0 1 16 0'],
+ 'conversations & facilitation':['Conversations & facilitation','#9cc7dd','#35637d','M3 4h18v12H9l-6 5zM7 8h10M7 12h6'],
  'resources':['Resources','#b4bfc8','#415979','M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14']
 };
 function setTone(element,{color,lightColor}){
@@ -42,13 +52,12 @@ function formatArticleOpening(root, page, title, descriptions) {
 }
 
 function renderCards(welcome, descriptions) {
-  let filter=history.state?.homeFilter ?? 'All';
   if(!welcome.isConnected)return;
   const d=document;
   const quote=welcome.querySelector('.accent-quote');
   welcome.id='library';
-  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><span class="progress-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8.4 14.5a2 2 0 0 1-1.7 3H3.6a2 2 0 0 1-1.7-3Z M12 9v5m0 3v.2"/></svg>work in progress — all feedback is much appreciated</span></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.</p><div class="browse"><div id="filters" role="group" aria-label="Filter by topic"></div><div class="layouts" role="group" aria-label="Page layout"><button data-layout="cards"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M1 1h5v5H1zM10 1h5v5h-5zM1 10h5v5H1zM10 10h5v5h-5z"/></svg>Cards</button><button data-layout="list"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M1 3h1m3 0h10M1 8h1m3 0h10M1 13h1m3 0h10"/></svg>List</button></div></div><div id="grid"></div>';
-  const grid=welcome.querySelector('#grid'),filters=welcome.querySelector('#filters');
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><span class="progress-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8.4 14.5a2 2 0 0 1-1.7 3H3.6a2 2 0 0 1-1.7-3Z M12 9v5m0 3v.2"/></svg>work in progress — all feedback is much appreciated</span></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.</p><div class="view-controls"><div class="layouts" role="group" aria-label="Page layout"><button data-layout="cards"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M1 1h5v5H1zM10 1h5v5h-5zM1 10h5v5H1zM10 10h5v5h-5z"/></svg>Cards</button><button data-layout="list"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M1 3h1m3 0h10M1 8h1m3 0h10M1 13h1m3 0h10"/></svg>List by topic</button></div><label class="wip-toggle"><input type="checkbox" autocomplete="off"><span class="wip-switch" aria-hidden="true"></span>Show WIP pages</label></div><div id="grid"></div>';
+  const grid=welcome.querySelector('#grid');
   if(quote){
     quote.classList.add('sea-quote');
     quote.insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 220 92" aria-hidden="true">
@@ -93,23 +102,26 @@ function renderCards(welcome, descriptions) {
     }
   }
   intro.addEventListener('toggle',loadIntro);
-  const pages=[...d.querySelectorAll('#nav a[data-path]:not(.draft)')].filter(a=>a.hash!=='#why-this-exists');
+  const includeWip=welcome.querySelector('.wip-toggle input');
+  includeWip.onchange=()=>setShowWip(includeWip.checked);
+  const pages=[...d.querySelectorAll('#nav a[data-path]')].filter(a=>a.hash!=='#why-this-exists');
   const order=new Map([...descriptions.keys()].map((name,i)=>[name,i]));
   const rank=card=>order.get(card.name.toLowerCase()) ?? order.size;
-  const counts=new Map();
-  // Count in sidebar order before applying the order in cards.md in the card grid.
+  const topicsPresent=new Set();
   const cards=pages.map(page=>{
-   const name=page.textContent.trim(),category=page.closest('.folder').querySelector('.folder-title')?.textContent.trim().toLowerCase();
+   const draft=draftFor(page.dataset.path);
+   const name=draft?.name ?? page.textContent.trim();
+   const category=page.closest('.folder').querySelector('.folder-title')?.textContent.trim().toLowerCase();
    const [label,color,lightColor,path]=topics[category]||[category||'Other',...topics.resources.slice(1)];
-   counts.set(label,(counts.get(label)||0)+1);
-   return {page,name,label,color,lightColor,path};
+   topicsPresent.add(label);
+   return {page,name,label,category,color,lightColor,path,draft};
   });
-  function tile(item,featured){
+  function tile(item){
    const {page,name,label,path}=item;
    const card=d.createElement('a');
    card.href=page.hash;card.className='tile';card.dataset.topic=label;
    setTone(card,item);
-   if(featured){
+   if(layout==='cards'){
      card.innerHTML='<span class="category"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg></span>';
      card.firstChild.append(label);
    }
@@ -120,8 +132,14 @@ function renderCards(welcome, descriptions) {
      card.append(span);
    }
    line('title',name==='links & resource'?'Links & resources':name[0].toUpperCase()+name.slice(1));
+   if(item.draft){
+     const badge=d.createElement('span');
+     badge.className='draft-badge'+(item.draft.earlyDraft?' early':'');
+     badge.textContent=item.draft.earlyDraft?'Early draft':'Work in progress';
+     card.lastElementChild.append(badge);
+   }
    line('question',descriptions.get(name.toLowerCase())||'');
-   if(featured)line('read','Read more');
+   if(layout==='cards')line('read','Read more');
    card.onclick=e=>{
      if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
      // Back restores this visit. The site title creates a fresh home entry.
@@ -131,27 +149,64 @@ function renderCards(welcome, descriptions) {
    };
    return card;
   }
-  function addSection(label,items,featured=false){
+  // The sidebar supplies subjects. The unfiltered card view groups pages by purpose.
+  const purposes=[
+    ['Understanding each other',[
+      'people are doing the best they can with what they have','motivation','clear is kind',
+      'universal human needs','conflict avoidance','how to listen'
+    ]],
+    ['Things to try',[
+      'distributed decision-making','helping others grow','feedback checklists',
+      'logging decisions','understanding the problem','how to fail'
+    ]],
+    ['Making it easier to contribute',[
+      'building psychological safety','lowering the bar for participation','courage is contagious'
+    ]],
+    ['Getting better at figuring things out',[
+      'a learning mindset','challenging our thinking','emergent facilitation',
+      'what makes a good question','start with the users','what are we accidentally automating away?'
+    ]],
+    ['Working better across boundaries',[
+      'rigid teams vs teaming','helping others solve problems','the hidden cost of complexity'
+    ]],
+    ['Further reading & resources',['links & resource']]
+  ];
+  function addSection(label,items){
+    if(!items.length)return;
     const section=d.createElement('section');
-    section.dataset.topic=label;
     const heading=d.createElement('h2');
-    if(!featured){
-      setTone(heading,items[0]);
-      heading.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+items[0].path+'"/></svg>';
+    if(layout==='list'){
+      heading.className='category';
+      addCategoryIcon(heading,items[0].category);
+    }else if(sectionIcons[label]){
+      heading.innerHTML='<svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+sectionIcons[label]+'"/></svg>';
     }
     heading.append(label);
     const group=d.createElement('div');
     group.className='tiles';
-    for(const item of items)group.append(tile(item,featured));
+    for(const item of items)group.append(tile(item));
     section.append(heading,group);
     grid.append(section);
-    return section;
   }
   cards.sort((a,b)=>rank(a)-rank(b));
-  const featured=addSection('Favorites',cards.slice(0,6),true);
-  featured.className='featured';
-  for(const label of counts.keys()){
-    addSection(label,cards.filter(item=>item.label===label));
+  const published=cards.filter(item=>!item.draft);
+  function showPurposes(visible){
+    const favorites=published.slice(0,6);
+    addSection('Favorites',favorites);
+    const remaining=new Map(visible.map(item=>[item.name.toLowerCase(),item]));
+    for(const item of favorites)remaining.delete(item.name.toLowerCase());
+    for(const [label,names] of purposes){
+      const items=[];
+      for(const name of names){
+        const item=remaining.get(name);
+        if(!item || (label==='Things to try' && item.draft))continue;
+        items.push(item);
+        remaining.delete(name);
+      }
+      addSection(label,items);
+    }
+    // Keep newly indexed pages discoverable until assigned to a section.
+    addSection('More to explore',[...remaining.values()]);
   }
   let layout=history.state?.homeLayout==='list'?'list':'cards';
   const switches=welcome.querySelectorAll('[data-layout]');
@@ -162,30 +217,22 @@ function renderCards(welcome, descriptions) {
       history.replaceState({...history.state,homeLayout:layout},'');
     };
   }
-  if(!counts.has(filter))filter='All';
+  welcome.addEventListener('wipchange',apply);
   function apply(){
-   for(const button of filters.children)button.setAttribute('aria-pressed',button.dataset.label===filter);
+   includeWip.checked=showWip;
+   const visible=showWip?cards:published;
    grid.dataset.layout=layout;
    for(const button of switches)button.setAttribute('aria-pressed',button.dataset.layout===layout);
-   for(const section of grid.children)section.hidden=filter!=='All'&&section.dataset.topic!==filter;
-   featured.hidden=filter!=='All'||layout==='list';
-  }
-  for(const [label,total] of [['All',pages.length],...counts]){
-   const button=d.createElement('button');button.dataset.label=label;button.textContent=label;
-   const n=d.createElement('span');n.textContent=total;button.append(n);
-   button.onclick=()=>selectFilter(label);filters.append(button);
-  }
-  function selectFilter(label){
-    filter=label;
-    apply();
-    history.replaceState({...history.state,homeFilter:filter,homeScroll:window.scrollY},'');
+   grid.replaceChildren();
+if(layout==='cards')showPurposes(visible);
+   else for(const label of topicsPresent)addSection(label,visible.filter(item=>item.label===label));
   }
   // An empty hash may already be active, so the home link won't always rerender.
   welcome.querySelector('.brand').onclick=e=>{
     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
     e.preventDefault();
     window.scrollTo(0,0);
-    selectFilter('All');
+    history.replaceState({...history.state,homeScroll:0},'');
   };
   apply();window.scrollTo(0,history.state?.homeScroll ?? 0);
  }

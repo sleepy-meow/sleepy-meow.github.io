@@ -20,10 +20,10 @@
 
 # designing ways of working
 [[developer user experience]] !!
-[[what are we accidentally automating away|what are we accidentally automating away?]] ?
+[[what are we accidentally automating away|what are we accidentally automating away?]] ??
 [[understanding the problem]] !!
 [[emergent facilitation]] !!
-[[start with the users]] !!
+[[start with the users]] ?
 # breaking down silos
 [[designing for information flow]] !!
 [[rigid teams vs teaming]] !!
@@ -42,11 +42,11 @@
 # understanding behavior
 [[people are doing the best they can with what they have]] !!
 [[motivation]] !!
-[[conflict avoidance]] !!
+[[conflict avoidance]] ??
 [[how to listen]] !! ?
 # conversations & facilitation
 [[what makes a good question]] !! ?
-[[universal human needs]] !! ?
+[[universal human needs]] !! ??
 
 
 

@@ -440,7 +440,8 @@
             "learnings/helping others grow.md",
             "learnings/designing for information flow.md"
           ],
-          "draft": true
+          "draft": true,
+          "earlyDraft": true
         },
         {
           "name": "understanding the problem",
@@ -512,7 +513,7 @@
               "title": "sometimes the best tool is no tool"
             }
           ],
-          "done": true
+          "draft": true
         }
       ]
     },
@@ -954,7 +955,8 @@
             "learnings/clear is kind.md",
             "learnings/feeling safe and trusted.md"
           ],
-          "done": true
+          "draft": true,
+          "earlyDraft": true
         },
         {
           "name": "how to listen",
@@ -1004,6 +1006,7 @@
             }
           ],
           "draft": true,
+          "earlyDraft": true,
           "done": true
         }
       ]

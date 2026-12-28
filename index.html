@@ -269,7 +269,7 @@
   #list-tabs span { font-size: 20px; line-height: 1; }
   body:not([data-layout],[data-demo]) #list-tabs:not([hidden]):hover { color: var(--heading); }
   .chapter-count:not(:empty) { margin-left: 6px; }
-  .chapter-count:not(:empty), #filters button span {
+  .chapter-count:not(:empty) {
     display: inline-block; padding: 0 5px; min-width: 19px; text-align: center;
     background: color-mix(in srgb,var(--text) 10%,transparent); color: var(--muted);
     border-radius: 7px; font: 600 11px/19px Inter,sans-serif;
@@ -651,17 +651,21 @@
   :root:not(.mono) .md .callout:is(
     [data-callout="danger"], [data-callout="error"], [data-callout="bug"],
     [data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) { --tone: var(--danger); }
-  /* The banner on draft pages: blue, like the WIP toggle and draft links,
-     and more saturated than other callouts so it isn't missed. */
-  :root:not(.mono) .md .callout.wip-banner { --tone: var(--wip-on); }
+  :root:not(.mono) .md .callout.wip-banner { --tone: #eda523; }
+  :root:not(.mono) .md .callout.wip-banner[data-callout="danger"] { --tone: #fd5656; }
   :root[data-theme] .md .callout-title {
     color: color-mix(in srgb, var(--tone) 75%, var(--heading));
   }
   :root[data-theme] .md .callout.wip-banner {
+    padding: 20px;
     background: color-mix(in srgb, var(--tone) 18%, var(--bg));
     border-color: color-mix(in srgb, var(--tone) 60%, var(--bg));
   }
-  :root[data-theme] .md .callout.wip-banner .callout-title { color: var(--tone); }
+  :root[data-theme] .md .callout.wip-banner .callout-title {
+    color: color-mix(in srgb, var(--tone) 50%, var(--heading));
+    font-weight: 700;
+  }
+  :root[data-theme] .md .wip-banner .callout-icon { color: var(--tone); }
   :root[data-theme] .md .callout-title .dim-paren { color: var(--muted); }
   /* Keep the starter list neutral so its links carry the seafoam accent. */
   :root[data-theme] .welcome .callout[data-callout="tip"] {
@@ -741,7 +745,7 @@
   ::highlight(git-additions) { background-color: rgb(255 214 48 / 28%); }
   :root[data-theme="light"] ::highlight(git-additions) { background-color: rgb(255 221 52 / 48%); }
   body.show-wip #nav a.has-changes { box-shadow: inset 3px 0 #e7bd30; }
-  body:not(.show-wip) .md .wip-todo { display: none; }
+  body:not(.show-review) .md .wip-todo { display: none; }
   :root[data-theme] .md .callout.wip-todo {
     background: color-mix(in srgb, var(--wip-on) 12%, var(--bg));
     border-color: color-mix(in srgb, var(--wip-on) 32%, var(--bg));
@@ -2140,8 +2144,8 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
-<link rel="stylesheet" href="cards.css?v=36">
-<script src="cards.js?v=28"></script>
+<link rel="stylesheet" href="cards.css?v=47">
+<script src="cards.js?v=42"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -2195,10 +2199,10 @@
     <div id="sidebar-foot">
       <input id="search" type="search" placeholder="Search notes…" autocomplete="off" hidden />
       <button id="compare-open" type="button" aria-haspopup="dialog" hidden>Compare versions</button>
-      <label class="wip-toggle" hidden>
+      <label class="wip-toggle">
         <input id="wip-check" type="checkbox" autocomplete="off" />
         <span class="wip-switch" aria-hidden="true"></span>
-        <span>Show WIP notes</span>
+        <span>Show WIP pages</span>
       </label>
     </div>
   </aside>
@@ -2235,18 +2239,10 @@ const body     = document.body;
 let manifest   = { folders: [] };
 // WIP ("?") pages start hidden; the sidebar switch reveals them, and the
 // choice is remembered across reloads (storage can be unavailable - ignore).
-// While the switch itself is hidden, a remembered "on" is ignored too, so no
-// one is left seeing drafts with no way to turn them off.
-const WIP_KEY  = 'sleepy-meow:show-wip';
-const wipToggle = wipCheck.closest('.wip-toggle');
-// Make the author switch available in local previews only.
-if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
-  wipToggle.hidden = false;
-}
-let showWip    = false;
-if (!wipToggle.hidden) {
-  try { showWip = localStorage.getItem(WIP_KEY) === '1'; } catch {}
-}
+const WIP_KEY = 'sleepy-meow:show-wip';
+const localReview = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
+let showWip = false;
+try { showWip = localStorage.getItem(WIP_KEY) === '1'; } catch {}
 
 // Deterministic hue (0–359) per tag name, so each tag gets its own colour.
 function tagHue(t) {
@@ -2870,7 +2866,7 @@ function changedText(passages, other) {
 }
 
 async function refreshReview() {
-  if (wipToggle.hidden) return;
+  if (!localReview) return;
   if (showWip) {
     try {
       const res = await fetch('.wip-review.json', { cache: 'no-store' });
@@ -3265,12 +3261,11 @@ async function loadFile(path, anchor, savedY) {
     document.title = title + ' · ' + (manifest.title || 'Notes');
     const heading = '<h1 class="page-title">' +
       title.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</h1>';
-    // A draft ("?" in the page index) opens with a warning that it's unfinished.
-    const draft = isDraft(path);
-    const md = (draft ? '> [!WARNING] ' + WIP_BANNER + '\n\n' : '') + stripComments(raw);
+    const banner = draftBanner(draftFor(path));
+    const md = banner + stripComments(raw);
     const html = heading + DOMPurify.sanitize(marked.parse(md));
     content.innerHTML = html;
-    if (draft) content.querySelector('.page-title + .callout')?.classList.add('wip-banner');
+    if (banner) content.querySelector('.page-title + .callout')?.classList.add('wip-banner');
     formatResources(content);
     formatDescriptionLists(content);
     formatComparisons(content);
@@ -3528,10 +3523,18 @@ function loadNetworkLibs() {
 
 // Drafts are only linked while the WIP switch is on - otherwise their idea
 // still shows, just without a page behind it.
-const WIP_BANNER = 'this page is still very work in progress';
+function draftFor(path) {
+  for (const folder of manifest.folders) {
+    const draft = folder.files.find(file => file.path === path && file.draft);
+    if (draft) return draft;
+  }
+}
 
-function isDraft(path) {
-  return manifest.folders.some(f => f.files.some(x => x.path === path && x.draft));
+function draftBanner(draft) {
+  if (!draft) return '';
+  return draft.earlyDraft
+    ? "> [!DANGER] Early draft\n> Still collecting thoughts and figuring out what I'm trying to say here.\n\n"
+    : "> [!WARNING] Work in progress\n> The main ideas are here, but I'm still working on how to communicate them.\n\n";
 }
 
 function parseNetworkNote(raw) {
@@ -3573,7 +3576,7 @@ function parseNetworkNote(raw) {
   const byPath = new Map(nodes.filter(n => n.path).map(n => [n.path, n]));
   manifest.folders.forEach(f => f.files.forEach(file =>
     (file.links || []).forEach(p => connect(byPath.get(file.path), byPath.get(p)))));
-  nodes.forEach(n => { if (n.path && !showWip && isDraft(n.path)) delete n.path; });
+  nodes.forEach(n => { if (n.path && !showWip && draftFor(n.path)) delete n.path; });
   return { nodes, edges: [...edges.values()], groups };
 }
 
@@ -3848,6 +3851,7 @@ function buildTags(folders) {
 
 function applyFilter() {
   body.classList.toggle('show-wip', showWip);
+  body.classList.toggle('show-review', localReview && showWip);
   const q = search.value.trim().toLowerCase();
   nav.querySelectorAll('a[data-path]').forEach(a => {
     const matchQ = !q || a.dataset.search.includes(q);
@@ -3882,13 +3886,16 @@ function selectTag(t) {
 }
 
 search.addEventListener('input', applyFilter);
-wipCheck.addEventListener('change', () => {
-  showWip = wipCheck.checked;
+wipCheck.addEventListener('change', () => setShowWip(wipCheck.checked));
+function setShowWip(enabled) {
+  showWip = enabled;
+  wipCheck.checked = enabled;
+  document.getElementById('library')?.dispatchEvent(new Event('wipchange'));
   try { localStorage.setItem(WIP_KEY, showWip ? '1' : '0'); } catch {}
   applyFilter();
   refreshReview();
   if (body.classList.contains('is-network')) showNetwork();
-});
+}
 
 function route() {
   const savedY = beginVisit();

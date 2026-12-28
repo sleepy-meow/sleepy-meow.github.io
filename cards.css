@@ -91,6 +91,18 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 :root[data-theme="light"]:not(.mono) #library .sea-quote svg{
  color:#335d99;
 }
+@media(max-width:620px){
+ :root[data-theme="dark"]:not(.mono) #library .sea-quote{
+  background:color-mix(in srgb,var(--quote) 4%,var(--bg));
+  border-color:color-mix(in srgb,var(--quote) 16%,transparent);
+  color:color-mix(in srgb,var(--quote) 75%,var(--muted));
+ }
+ :root[data-theme="light"]:not(.mono) #library .sea-quote{
+  background:color-mix(in srgb,#edf2fc 70%,var(--bg));
+  border-color:color-mix(in srgb,#ced9ed 74%,var(--bg));
+  color:color-mix(in srgb,#425f87 75%,var(--muted));
+ }
+}
 
 /* Article openings share the homepage's topic colours and typography. */
 #content:has(> .article-opening){min-width:0}

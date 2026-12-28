@@ -9,7 +9,8 @@
           "path": "learnings/why this exists.md",
           "tags": [],
           "headings": [],
-          "done": true
+          "done": true,
+          "readingMinutes": 2
         }
       ]
     },
@@ -55,7 +56,8 @@
             "learnings/how to fail.md",
             "learnings/a learning mindset.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 6
         },
         {
           "name": "a learning mindset",
@@ -92,7 +94,8 @@
             "learnings/the hidden cost of complexity.md",
             "learnings/how to fail.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 7
         },
         {
           "name": "how to fail",
@@ -128,7 +131,8 @@
             "learnings/feeling safe and trusted.md",
             "learnings/a learning mindset.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 6
         },
         {
           "name": "challenging our thinking",
@@ -160,7 +164,8 @@
           "links": [
             "learnings/logging decisions.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 8
         }
       ]
     },
@@ -215,7 +220,8 @@
             "learnings/courage is contagious.md",
             "learnings/building psychological safety.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 8
         },
         {
           "name": "building psychological safety",
@@ -250,7 +256,8 @@
           "links": [
             "learnings/conflict avoidance.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 9
         },
         {
           "name": "lowering the bar for participation",
@@ -264,7 +271,8 @@
           "links": [
             "learnings/what makes a good question.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 2
         },
         {
           "name": "courage is contagious",
@@ -303,7 +311,8 @@
               "title": "making courage easier for others"
             }
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 8
         }
       ]
     },
@@ -338,7 +347,8 @@
             "learnings/feeling safe and trusted.md",
             "learnings/people are doing the best they can with what they have.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 7
         },
         {
           "name": "feedback checklists",
@@ -368,7 +378,8 @@
             "learnings/clear is kind.md",
             "learnings/building psychological safety.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 4
         }
       ]
     },
@@ -416,7 +427,8 @@
             "learnings/understanding the problem.md",
             "learnings/start with the users.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 8
         },
         {
           "name": "what are we accidentally automating away?",
@@ -444,7 +456,8 @@
             "learnings/designing for information flow.md"
           ],
           "draft": true,
-          "earlyDraft": true
+          "earlyDraft": true,
+          "readingMinutes": 3
         },
         {
           "name": "understanding the problem",
@@ -470,7 +483,8 @@
           "links": [
             "learnings/how to fail.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 3
         },
         {
           "name": "emergent facilitation",
@@ -490,7 +504,8 @@
               "title": "practical facilitation methods"
             }
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 3
         },
         {
           "name": "start with the users",
@@ -516,7 +531,8 @@
               "title": "sometimes the best tool is no tool"
             }
           ],
-          "draft": true
+          "draft": true,
+          "readingMinutes": 7
         }
       ]
     },
@@ -581,7 +597,8 @@
             "learnings/rigid teams vs teaming.md",
             "learnings/developer user experience.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 13
         },
         {
           "name": "rigid teams vs teaming",
@@ -610,7 +627,8 @@
               "title": "giving people something to think together with"
             }
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 4
         },
         {
           "name": "cross team connectors",
@@ -633,7 +651,8 @@
               "title": "connecting without becoming a bottleneck"
             }
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 5
         },
         {
           "name": "the hidden cost of complexity",
@@ -677,7 +696,8 @@
           "links": [
             "learnings/people are doing the best they can with what they have.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 7
         }
       ]
     },
@@ -715,7 +735,8 @@
             "learnings/helping others grow.md",
             "learnings/distributed decision-making.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 9
         },
         {
           "name": "helping others grow",
@@ -752,7 +773,8 @@
             "learnings/emergent facilitation.md",
             "learnings/challenging our thinking.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 7
         },
         {
           "name": "helping others solve problems",
@@ -794,7 +816,8 @@
             "learnings/understanding the problem.md",
             "learnings/building psychological safety.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 5
         },
         {
           "name": "distributed decision-making",
@@ -827,7 +850,8 @@
             "learnings/helping others solve problems.md",
             "learnings/logging decisions.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 5
         },
         {
           "name": "logging decisions",
@@ -860,7 +884,8 @@
             "learnings/the hidden cost of complexity.md",
             "learnings/challenging our thinking.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 6
         }
       ]
     },
@@ -897,7 +922,8 @@
               "title": "current performance isn't the same as potential"
             }
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 4
         },
         {
           "name": "motivation",
@@ -934,7 +960,8 @@
             "learnings/designing for information flow.md",
             "learnings/helping people grow.md"
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 6
         },
         {
           "name": "conflict avoidance",
@@ -959,7 +986,8 @@
             "learnings/feeling safe and trusted.md"
           ],
           "draft": true,
-          "earlyDraft": true
+          "earlyDraft": true,
+          "readingMinutes": 4
         },
         {
           "name": "how to listen",
@@ -974,7 +1002,8 @@
             }
           ],
           "draft": true,
-          "done": true
+          "done": true,
+          "readingMinutes": 1
         }
       ]
     },
@@ -994,7 +1023,8 @@
             }
           ],
           "draft": true,
-          "done": true
+          "done": true,
+          "readingMinutes": 3
         },
         {
           "name": "universal human needs",
@@ -1010,7 +1040,8 @@
           ],
           "draft": true,
           "earlyDraft": true,
-          "done": true
+          "done": true,
+          "readingMinutes": 1
         }
       ]
     },
@@ -1029,7 +1060,8 @@
               "title": "books"
             }
           ],
-          "done": true
+          "done": true,
+          "readingMinutes": 1
         }
       ]
     }

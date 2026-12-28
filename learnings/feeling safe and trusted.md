@@ -1,3 +1,5 @@
+#deep-dive
+
 
 
 > We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results of feeling safe and trusted. (simon sinek, leaders eat last)

@@ -1,3 +1,5 @@
+#food-for-thought
+
 > It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
 It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.

@@ -1,3 +1,5 @@
+#practical-advice
+
 We can agree on the problem we're trying to solve and still have quite different ideas about what we've agreed to do for each other.
 
 **When we offer to help, what does the other person think we've just offered to do?**

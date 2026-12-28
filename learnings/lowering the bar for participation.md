@@ -1,3 +1,5 @@
+#practical-advice
+
 People often set the bar too high for how polished, certain, senior, or important a contribution needs to be before it's worth saying out loud.
 
 _Lowering the bar for participation is not lowering the bar for standards._ The bar we want to keep high is the standard of the work. The bar we want to keep low is what it costs someone to contribute.

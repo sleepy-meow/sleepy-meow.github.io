@@ -1,3 +1,5 @@
+#food-for-thought
+
 > ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
 
 In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.

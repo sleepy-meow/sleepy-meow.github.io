@@ -1,3 +1,5 @@
+#practical-advice
+
 > [!WARNING] todo: incorporate the commented out stuff into this page 
 
 Psychological safety isn't something we can declare into existence.

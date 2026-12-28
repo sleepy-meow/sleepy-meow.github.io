@@ -1,3 +1,5 @@
+#food-for-thought
+
 > ?People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job. (simon sinek, start with why)
 
 

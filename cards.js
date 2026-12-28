@@ -1,12 +1,7 @@
-const {renderCards, formatArticleOpening, addCategoryIcon} = (() => {
+const {renderCards, formatArticleOpening, addCategoryIcon, articleMetadata} = (() => {
 const sectionIcons={
 'Favorites':'M12 2.5l3 6.1 6.7 1-4.85 4.7L18 21l-6-3.15L6 21l1.15-6.7L2.3 9.6l6.7-1z',
-'Understanding each other':'M2 8a6 6 0 1 1 3.2 5.3L2 14l.8-3A6 6 0 0 1 2 8ZM10.4 16.3a6 6 0 0 0 8.4 4.0L22 21l-.8-3a6 6 0 0 0-4.7-9',
-'Things to try':'M9 3h6M10 3v6l-6 10a1.5 1.5 0 0 0 1.3 2.2h13.4A1.5 1.5 0 0 0 20 19L14 9V3M7 14h10',
-'Making it easier to contribute':'M3 5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9l-6 4v-4a2 2 0 0 1-1-2zM12 6.5v7M8.5 10h7',
-'Getting better at figuring things out':'M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0ZM15 15l6 6',
-'Working better across boundaries':'M9 14a5 5 0 0 0 7 .1l4-4a4.5 4.5 0 0 0-6.4-6.4l-2 2M15 10a5 5 0 0 0-7-.1l-4 4a4.5 4.5 0 0 0 6.4 6.4l2-2',
-'Further reading & resources':'M3 4v16M7 4v16M11 4v16M15 5l5 15'
+'All pages':'M3 5.5h1.5M3 12h1.5M3 18.5h1.5M9 5.5h12M9 12h12M9 18.5h12'
 };
 const topics={
  'learning & creativity':['Learning & creativity','#e7ba86','#845000','M9 18h6m-5 3h4M8 15c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7Z'],
@@ -28,7 +23,15 @@ function addCategoryIcon(heading, category) {
   setTone(heading,{color,lightColor});
   heading.insertAdjacentHTML('afterbegin','<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg>');
 }
-function formatArticleOpening(root, page, title, descriptions) {
+// Only consume a standalone opening line. Keep headings and inline tags intact.
+function articleMetadata(body) {
+  const match=body.match(/^\s*#[\p{L}\p{N}_/-]+(?:[ \t]+#[\p{L}\p{N}_/-]+)*[ \t]*(?:\r?\n|$)/u);
+  if(!match)return {body,labels:[]};
+  const tags=new Set(match[0].trim().split(/\s+/));
+  return {body:body.slice(match[0].length),labels:[...tags].map(t=>t.slice(1).replaceAll('-',' '))};
+}
+
+function formatArticleOpening(root, page, title, descriptions, labels=[]) {
   const heading=root.querySelector('.page-title');
   const category=page?.closest('.folder')?.querySelector('.folder-title')?.textContent.trim().toLowerCase();
   const topic=topics[category];
@@ -49,6 +52,28 @@ function formatArticleOpening(root, page, title, descriptions) {
     subtitle.textContent=description;
     header.append(subtitle);
   }
+  const minutes=page?.dataset?.readingMinutes;
+  if(!minutes && !labels.length)return;
+  const meta=document.createElement('div');
+  meta.className='reading-meta';
+  if(minutes){
+    const time=document.createElement('span');
+    time.className='reading-time';
+    time.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+    time.append(minutes+' min read');
+    meta.append(time);
+  }
+  if(labels.length){
+    const tags=document.createElement('div');
+    tags.className='reading-labels';
+    for(const label of labels){
+      const tag=document.createElement('span');
+      tag.textContent=label;
+      tags.append(tag);
+    }
+    meta.append(tags);
+  }
+  header.append(meta);
 }
 
 function renderCards(welcome, descriptions) {
@@ -56,7 +81,7 @@ function renderCards(welcome, descriptions) {
   const d=document;
   const quote=welcome.querySelector('.accent-quote');
   welcome.id='library';
-  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><span class="progress-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8.4 14.5a2 2 0 0 1-1.7 3H3.6a2 2 0 0 1-1.7-3Z M12 9v5m0 3v.2"/></svg>work in progress — all feedback is much appreciated</span></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.</p><div class="view-controls"><div class="layouts" role="group" aria-label="Page layout"><button data-layout="cards"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M1 1h5v5H1zM10 1h5v5h-5zM1 10h5v5H1zM10 10h5v5h-5z"/></svg>Cards</button><button data-layout="list"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M1 3h1m3 0h10M1 8h1m3 0h10M1 13h1m3 0h10"/></svg>List by topic</button></div><label class="wip-toggle"><input type="checkbox" autocomplete="off"><span class="wip-switch" aria-hidden="true"></span>Show WIP pages</label></div><div id="grid"></div>';
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><span class="progress-note"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10.3 4a2 2 0 0 1 3.4 0l8.4 14.5a2 2 0 0 1-1.7 3H3.6a2 2 0 0 1-1.7-3Z M12 9v5m0 3v.2"/></svg>work in progress — all feedback is much appreciated</span></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.</p><div id="grid"></div>';
   const grid=welcome.querySelector('#grid');
   if(quote){
     quote.classList.add('sea-quote');
@@ -102,130 +127,88 @@ function renderCards(welcome, descriptions) {
     }
   }
   intro.addEventListener('toggle',loadIntro);
-  const includeWip=welcome.querySelector('.wip-toggle input');
-  includeWip.onchange=()=>setShowWip(includeWip.checked);
-  const pages=[...d.querySelectorAll('#nav a[data-path]')].filter(a=>a.hash!=='#why-this-exists');
-  const order=new Map([...descriptions.keys()].map((name,i)=>[name,i]));
-  const rank=card=>order.get(card.name.toLowerCase()) ?? order.size;
-  const topicsPresent=new Set();
-  const cards=pages.map(page=>{
-   const draft=draftFor(page.dataset.path);
-   const name=draft?.name ?? page.textContent.trim();
-   const category=page.closest('.folder').querySelector('.folder-title')?.textContent.trim().toLowerCase();
-   const [label,color,lightColor,path]=topics[category]||[category||'Other',...topics.resources.slice(1)];
-   topicsPresent.add(label);
-   return {page,name,label,category,color,lightColor,path,draft};
-  });
-  function tile(item){
-   const {page,name,label,path}=item;
-   const card=d.createElement('a');
-   card.href=page.hash;card.className='tile';card.dataset.topic=label;
-   setTone(card,item);
-   if(layout==='cards'){
-     card.innerHTML='<span class="category"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+path+'"/></svg></span>';
-     card.firstChild.append(label);
-   }
-   function line(cls,text){
-     const span=d.createElement('span');
-     span.className=cls;
-     span.textContent=text;
-     card.append(span);
-   }
-   line('title',name==='links & resource'?'Links & resources':name[0].toUpperCase()+name.slice(1));
-   if(item.draft){
-     const badge=d.createElement('span');
-     badge.className='draft-badge'+(item.draft.earlyDraft?' early':'');
-     badge.textContent=item.draft.earlyDraft?'Early draft':'Work in progress';
-     card.lastElementChild.append(badge);
-   }
-   line('question',descriptions.get(name.toLowerCase())||'');
-   if(layout==='cards')line('read','Read more');
-   card.onclick=e=>{
-     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
-     // Back restores this visit. The site title creates a fresh home entry.
-     history.replaceState({...history.state,homeScroll:window.scrollY},'');
-     // Open the outline without overwriting the reader's saved sidebar choice.
-     preferChapters=true;
-   };
-   return card;
+  // The index follows sidebar order. Only Favorites uses the order in cards.md.
+  const published=[];
+  const groups=new Map();
+  for(const page of d.querySelectorAll('#nav a[data-path]:not(.draft)')){
+    if(page.hash==='#why-this-exists')continue;
+    const name=page.textContent.trim();
+    const category=page.closest('.folder').querySelector('.folder-title')?.textContent.trim().toLowerCase();
+    const label=topics[category]?.[0] || category || 'Other';
+    const item={page,name,category:category || '',label};
+    published.push(item);
+    if(!groups.has(label))groups.set(label,[]);
+    groups.get(label).push(item);
   }
-  // The sidebar supplies subjects. The unfiltered card view groups pages by purpose.
-  const purposes=[
-    ['Understanding each other',[
-      'people are doing the best they can with what they have','motivation','clear is kind',
-      'universal human needs','conflict avoidance','how to listen'
-    ]],
-    ['Things to try',[
-      'distributed decision-making','helping others grow','helping others solve problems',
-      'logging decisions','understanding the problem','how to fail'
-    ]],
-    ['Making it easier to contribute',[
-      'building psychological safety','lowering the bar for participation','courage is contagious'
-    ]],
-    ['Getting better at figuring things out',[
-      'a learning mindset','challenging our thinking','emergent facilitation',
-      'what makes a good question','start with the users','what are we accidentally automating away?'
-    ]],
-    ['Working better across boundaries',[
-      'rigid teams vs teaming','cross team connectors','the hidden cost of complexity'
-    ]],
-    ['Further reading & resources',['links & resource']]
-  ];
-  function addSection(label,items){
-    if(!items.length)return;
-    const section=d.createElement('section');
-    const heading=d.createElement('h2');
-    if(layout==='list'){
-      heading.className='category';
-      addCategoryIcon(heading,items[0].category);
-    }else if(sectionIcons[label]){
-      heading.innerHTML='<svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+sectionIcons[label]+'"/></svg>';
+
+  function pageLink({page,name,category,label},featured=false){
+    const link=d.createElement('a');
+    link.href=page.hash;
+    link.className=featured?'tile':'row';
+    function line(text,cls){
+      const span=d.createElement('span');
+      if(cls)span.className=cls;
+      span.textContent=text;
+      link.append(span);
+      return span;
     }
-    heading.append(label);
-    const group=d.createElement('div');
-    group.className='tiles';
-    for(const item of items)group.append(tile(item));
-    section.append(heading,group);
-    grid.append(section);
-  }
-  cards.sort((a,b)=>rank(a)-rank(b));
-  const published=cards.filter(item=>!item.draft);
-  function showPurposes(visible){
-    const favorites=published.slice(0,6);
-    addSection('Favorites',favorites);
-    const remaining=new Map(visible.map(item=>[item.name.toLowerCase(),item]));
-    for(const item of favorites)remaining.delete(item.name.toLowerCase());
-    for(const [label,names] of purposes){
-      const items=[];
-      for(const name of names){
-        const item=remaining.get(name);
-        if(!item || (label==='Things to try' && item.draft))continue;
-        items.push(item);
-        remaining.delete(name);
-      }
-      addSection(label,items);
+    if(featured){
+      const badge=line(label,'category');
+      addCategoryIcon(badge,category);
+      const [,color,lightColor]=topics[category] || topics.resources;
+      setTone(link,{color,lightColor});
     }
-    // Keep newly indexed pages discoverable until assigned to a section.
-    addSection('More to explore',[...remaining.values()]);
-  }
-  let layout=history.state?.homeLayout==='list'?'list':'cards';
-  const switches=welcome.querySelectorAll('[data-layout]');
-  for(const button of switches){
-    button.onclick=()=>{
-      layout=button.dataset.layout;
-      apply();
-      history.replaceState({...history.state,homeLayout:layout},'');
+    const title=name==='links & resource'?'Links & resources':name[0].toUpperCase()+name.slice(1);
+    line(title,featured?'title':'');
+    const subtitle=descriptions.get(name.toLowerCase());
+    if(subtitle)line(subtitle,featured?'question':'');
+    link.onclick=e=>{
+      if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+      history.replaceState({...history.state,homeScroll:window.scrollY},'');
+      preferChapters=true;
     };
+    return link;
   }
-  welcome.addEventListener('wipchange',apply);
-  function apply(){
-   includeWip.checked=showWip;
-   const visible=showWip?cards:published;
-   grid.dataset.layout=layout;
-   for(const button of switches)button.setAttribute('aria-pressed',button.dataset.layout===layout);
-   grid.replaceChildren();
-if(layout==='cards')showPurposes(visible);
-   else for(const label of topicsPresent)addSection(label,visible.filter(item=>item.label===label));
+
+  function section(label){
+    const block=d.createElement('section');
+    const heading=d.createElement('h2');
+    heading.innerHTML='<svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+sectionIcons[label]+'"/></svg>';
+    heading.append(label);
+    block.append(heading);
+    grid.append(block);
+    return block;
+  }
+
+  const order=new Map([...descriptions.keys()].map((name,i)=>[name,i]));
+  const rank=item=>order.get(item.name.toLowerCase()) ?? order.size;
+  const tiles=d.createElement('div');
+  tiles.className='tiles';
+  for(const item of published.sort((a,b)=>rank(a)-rank(b)).slice(0,6)){
+    tiles.append(pageLink(item,true));
+  }
+  const favorites=section('Favorites');
+  favorites.append(tiles);
+  const index=section('All pages');
+  index.id='all';
+  const jump=d.createElement('button');
+  jump.type='button';
+  jump.className='jump-to-pages';
+  jump.innerHTML='Go to page list <span aria-hidden="true">↓</span>';
+  jump.onclick=()=>{
+    const heading=index.querySelector('h2');
+    heading.tabIndex=-1;
+    heading.focus({preventScroll:true});
+    index.scrollIntoView({block:'start'});
+  };
+  favorites.prepend(jump);
+  for(const [label,items] of groups){
+    const heading=d.createElement('h3');
+    heading.className='category topic';
+    heading.textContent=label;
+    addCategoryIcon(heading,items[0].category);
+    index.append(heading);
+    for(const item of items)index.append(pageLink(item));
   }
   // An empty hash may already be active, so the home link won't always rerender.
   welcome.querySelector('.brand').onclick=e=>{
@@ -234,7 +217,7 @@ if(layout==='cards')showPurposes(visible);
     window.scrollTo(0,0);
     history.replaceState({...history.state,homeScroll:0},'');
   };
-  apply();window.scrollTo(0,history.state?.homeScroll ?? 0);
+  window.scrollTo(0,history.state?.homeScroll ?? 0);
  }
-return {renderCards, formatArticleOpening, addCategoryIcon};
+return {renderCards, formatArticleOpening, addCategoryIcon, articleMetadata};
 })();

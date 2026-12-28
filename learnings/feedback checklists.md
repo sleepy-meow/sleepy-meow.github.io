@@ -1,3 +1,5 @@
+#checklist
+
 _What would I like the other person to be able to do differently after this conversation?_
 
 I've adapted ideas from Brené Brown's *The Engaged Feedback Checklist*, John Amaechi's *The Promises of Giants* and Oren Jay Sofer's *Say What You Mean*.

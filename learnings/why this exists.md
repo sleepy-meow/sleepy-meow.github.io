@@ -1,16 +1,15 @@
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people actually know how and feel safe doing so.
 
-The behaviours behind these statements are concrete, teachable skills.
+Giving honest feedback without damaging a relationship is a skill. So is receiving it.
 
-Yet it's not always obvious where to learn these skills. The idea behind this collection is to make useful knowledge and practical tools easier to find, and to lower the effort it takes to pick them up.
+Where are we supposed to learn how to do that?
+
 
 > There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
 
 Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of it is hidden behind book covers that don't always do their contents justice.
 
-Of course, reading about a difficult conversation is very different from having one. But having some tools and language to draw on can give us a starting point for learning through experience. And there can be a big difference between having a starting point and having none at all.
-
-I don't think there's a universally right answer to any of this. But the better we understand **how different approaches work, why they work and under what conditions**, the better equipped we are to adapt them to our own circumstances.
+Reading about difficult conversations won't make the next one easy. But it might give you a better idea of how to start it and, after you've inevitably messed it up and gone to sit in the car and eat a whole bag of candy beans, what to try differently next time.
 
 > story
 >

@@ -113,7 +113,7 @@ _How much reassurance would you need before trying again?_
 > Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/))
 
 
-## The other side of speaking up
+## The other side of silence
 
 _If you were doing something that was causing problems for your colleagues, how confident would you be that someone would tell you?_
 

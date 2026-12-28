@@ -152,9 +152,9 @@ Differences in employment security, professional reputation and personal circums
 
 **It's easy to underestimate the cost of speaking up when you don't have to pay it yourself.**
 
-Leaders have much the same need to feel safe and trusted as anyone else. But the more influence we have over someone's working life, the greater our responsibility for making it safe for them to be honest with us.
+Leaders have much the same need to feel safe and trusted as anyone else. But the more influence we have over someone's working life, the greater our responsibility for making it safe for them to tell us things we might not want to hear.
 
-Even the most supportive manager may struggle to make it safe to speak up if the organization rewards people for keeping quiet.
+How well a manager can do this depends partly on how safe they feel themselves. Even the most supportive manager may struggle to make it safe to speak up if the organization rewards people for keeping quiet.
 
 ---
 

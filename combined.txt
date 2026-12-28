@@ -15,7 +15,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - [how to come up with big ideas](#how-to-come-up-with-big-ideas) - What conditions help great ideas emerge?
 - [designing for information flow](#designing-for-information-flow) - How information flow enables adaptability.
 - [developer user experience](#developer-user-experience) - Our ways of working have a user experience, too.
-- [feeling safe and trusted](#feeling-safe-and-trusted) - What might a quiet room be costing your team?
+- [feeling safe and trusted](#feeling-safe-and-trusted) - The hidden cost of a quiet room.
 - [cross team connectors](#cross-team-connectors) - The invisible glue between teams.
 - [leadership without authority](#leadership-without-authority) - When are we already exercising leadership without realising it?
 
@@ -225,7 +225,13 @@ Related: [developer user experience](#developer-user-experience)
 
 #### Ideas need room to be unfinished
 
+> No vulnerability, no creativity. No tolerance for failure, no innovation. It is that simple. (Brené Brown, The Call to Courage)
+
 In _Originals_, Adam Grant points out that some of the most original people also come up with an extraordinary number of bad ideas. The sheer number of ideas they explore gives them more chances to stumble across an exceptional one.
+
+It's one thing to have a dozen bad ideas in the privacy of your own head. It's quite another to share them with the people who'll be deciding whether you're any good at your job.
+
+**Sharing an unfinished idea is an act of vulnerability.** The point at which someone else's perspective would be most useful may well be the point at which we're least comfortable asking for it.
 
 If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense.
 
@@ -529,6 +535,8 @@ Related: [feeling safe and trusted](#feeling-safe-and-trusted)
 
 #### learning from failures
 
+> The primary result of responding to failures in a negative way is that you don't hear about them. (amy edmondson, the fearless organization)
+
 A useful approach to learn from failures is to reconstruct the situation from the perspectives of the people involved, based on what they knew at the time.
 
 Some useful questions:
@@ -802,61 +810,49 @@ Ray Dalio, Masters of Scale
 
 ### feeling safe and trusted
 
-> ?We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results—the results of feeling safe and trusted among the people with whom we work. (simon sinek, leaders eat last)
+> We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 
+We hire people for their knowledge, judgement and creativity. We encourage them to share unfinished ideas, challenge our thinking and tell us when something's going wrong.
+
+_How much of what we hired them for do we lose when they have to worry about what speaking up might cost them?_
 #### It's hard to do your best work when you're afraid
 
 Fear limits both what people are capable of contributing and what they're willing to contribute.
 
-> _Fear inhibits learning_, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. (Amy Edmondson, The Fearless Organization)
+> Fear inhibits learning, drawing resources away from working memory and the ability to process new information. This makes analytical thinking, creative insight, and problem-solving more difficult. (Amy Edmondson, The Fearless Organization)
 
-In other words, low psychological safety _(i.e. the fear of being thrown under the bus for speaking your mind)_ can get in the way of nearly every aspect of getting work done.
+**Psychological safety describes how safe we feel taking interpersonal risks**, such as admitting a mistake, asking for help or disagreeing with someone.
+
+Even when we have something valuable to contribute, we may hesitate to share it. **Much of this lost potential remains invisible.** We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
+
+---
+
 
 <img src="pasted%20images/brain-capacity-charcoal.png" alt="brain-capacity-charcoal.png" width="426">
 
-Even when we have something valuable to contribute, we may hesitate to share it. Or as Brené Brown puts it, _“No vulnerability, no creativity. No tolerance for failure, no innovation. It's that simple.”_
-
-**Much of this lost potential remains invisible.**
-
-We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
 
 
-#### what low psychological safety feels like
+#### What psychological safety feels like
 
-> The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common. (amy edmondson, the fearless organization)
+> The psychological experience of having something to say yet feeling literally unable to do so is painfully real for many employees and very common. (Amy Edmondson, The Fearless Organization)
 
-From the outside, it's easy to mistake silence for agreement, a lack of ideas, or a lack of interest. When actually someone may spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the risk.
+**When psychological safety is low**, you might spend an entire meeting weighing whether to say something, trying to find a safe way to phrase it, or wondering whether it's worth the risk. By the time you've settled on a reasonably diplomatic version, everyone may have moved on to the next topic.
 
-In a psychologically safe environment, much less energy goes into making these calculations. Questions, disagreements, half-formed ideas, and admissions of mistakes become ordinary parts of working together.
+**When psychological safety is high**, much less energy goes into making these calculations. You can ask a question without worrying about appearing incompetent or share an idea before you've figured out whether it's any good.
 
-We rarely notice the moment someone decides it's safer to keep something to themselves.
+_How much of your attention goes into figuring out what to say, and how much goes into figuring out whether you can say it?_
 
+#### What psychological safety looks like from the outside
 
-#### what causes the fear
-Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
+We rarely notice the moment someone decides it's safer to keep something to themselves. It's easy to mistake their silence for agreement, a lack of ideas or a lack of interest.
 
-> Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety. (amy edmondson, the fearless organization)
+A team where people are afraid to disagree can appear remarkably harmonious. There's a curious absence of disagreement, particularly around the subjects you'd expect people to have strong opinions about.
 
-The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become. This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
+**A psychologically safe team, meanwhile, can look surprisingly argumentative.**
 
-Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
-#### Ambiguity and predictability
-Psychological safety depends partly on accumulated evidence about how interpersonal risks are received. 
+People question each other's assumptions, point out shortcomings in each other's work and disagree about how to proceed. Someone might interrupt a discussion to admit they haven't understood something everyone else seems to have taken for granted.
 
-**The usual gap: feeling less safe than you actually are**
-The default bias, most people systematically underweight how safe it really is. A leader can't just be safe: they have to actively, repeatedly demonstrate it, because people walk in assuming risk.
-
-**The dangerous gap: feeling safer than you actually are**
-You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two bad experiences to teach a whole group the real lesson.
-
-It's difficult to feel safe when we can't predict how honesty will be received.
-
-> Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, psychsafety.org)
-
-> [!LINK] Article · Psychological Safety: [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/)
-
-> [!TODO] link to the other side of speaking up
-
+*Where do disagreements happen? In the meeting, in the hallway afterwards, or nowhere at all?*
 
 
 #### Why it's bad for business
@@ -866,8 +862,8 @@ It's difficult to feel safe when we can't predict how honesty will be received.
 
 Every organization faces two sets of dangers:
 
-- **Outside:** competitors, changes in the market, a technology that makes your product obsolete.
-- **Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead.
+**Outside:** competitors, changes in the market, a technology that makes your product obsolete.
+**Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead.
 
 While we have limited control over many external threats, we have considerable influence over the ones we create ourselves.
 
@@ -878,18 +874,18 @@ While we have limited control over many external threats, we have considerable i
 > Your greatest fear as a CEO is that people aren't telling you the truth.
 > — Mark Costa
 
-The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it. Problems go unreported, assumptions go unchallenged, and opportunities for improvement go unnoticed.
+The less psychologically safe an organization is, the less accurate a picture its leaders may have of what's actually happening within it.
 
-When people feel comfortable sharing uncertainties, mistakes and concerns, we have a better chance of noticing problems while they're still relatively easy to solve.
+**We can get remarkably good at reducing the number of mistakes we hear about without reducing the number of mistakes we make.**
 
-> The primary result of responding to failures in a negative way is that you don't hear about them.
-
-A useful indicator of a healthy learning culture isn't how rarely we hear about problems, but how often we hear about them before shit hits the fan. Identifying shortcomings early gives us more opportunities to prevent larger failures or reduce their impact.
+One thing I'd be curious about is how often people hear about problems _before_ shit hits the fan, while there's still something we can do about them.
 
 #### the illusion of alignment
-> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved.
+> Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
 
-When expressing doubt about a plan is interpreted as expressing doubt about the person leading it, it becomes increasingly difficult to distinguish genuine confidence from the appearance of alignment. 
+When questioning someone's plan is interpreted as questioning their loyalty, people have a fairly good reason to keep their reservations to themselves.
+
+_If nobody disagrees, how confident are we that everyone agrees?_
 
 | What we observe           | What might be happening                               |
 | ------------------------- | ----------------------------------------------------- |
@@ -899,57 +895,89 @@ When expressing doubt about a plan is interpreted as expressing doubt about the 
 | Few requests for help     | People are afraid of appearing incompetent.           |
 | Smooth meetings           | Difficult conversations happen elsewhere.             |
 
-When most people remain silent, those who do raise concerns may appear to be outliers rather than messengers of a more widely shared experience.
+**The one person who's willing to tell you there's a problem can easily come across as the only person who has a problem.**
 
-This becomes self-reinforcing: the less safe people feel speaking up, the less evidence leaders receive that something needs to change.
+→ [How silence reinforces itself](#challenging-our-thinking)
 
-##### when things get better, they might initially look worse
+##### When more bad news is good news
 
-As psychological safety improves, we may initially become aware of more problems rather than fewer. More mistakes are acknowledged, disagreements become visible, and previously avoided issues are discussed.
+*If you've been working on improving psychological safety and the number of reported problems has doubled, how do you know whether things have gotten worse or your efforts are paying off?*
 
-What looks like a deterioration in culture may instead be a sign that previously hidden problems are becoming visible.
+How you respond may influence how many problems you hear about in the future.
 
-If we mistake increased visibility for an increase in problems, we risk undermining the very progress we've made. How we respond will help determine whether people continue bringing problems to our attention.
-#### Laziness vs. anxiety
-> Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance.
+
+#### The hidden cost of ambiguity
+
+You don't need to have been punished for speaking up to feel hesitant about doing so. **Sometimes it's enough to have no idea how someone will react**. We learn what's safe to say from how people respond to us, what happens to others and what our organization rewards.
+
+How safe we feel taking an interpersonal risk and how safe it actually is are two different things.
+
+**The usual gap: feeling less safe than you actually are**
+We tend to err on the side of caution when deciding whether to speak up. A leader can't just be safe: they have to actively, repeatedly demonstrate it, because people walk in assuming risk.
+
+**The dangerous gap: feeling safer than you actually are**
+You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two bad experiences to teach a whole group the real lesson.
+
+_How much reassurance would you need before trying again?_
+
+
+> Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/))
+
+
+##### The other side of speaking up
+
+_If you were doing something that was causing problems for your colleagues, how confident would you be that someone would tell you?_
+
+Discovering that concerns have been accumulating for months without your knowledge can make it considerably harder to judge how your everyday interactions are being received.
+
+→ [Giving people a chance to succeed](#clear-is-kind)
+
+
+
+
+#### What if people aren't lazy?
+If someone appears reluctant to take initiative, how confident are we that we know why? How would we distinguish someone who's afraid of making a mistake from someone who simply can't be bothered?
 
 Edmondson talks about four different zones:
 
 |                           | low standards | high standards                   |
 | ------------------------- | ------------- | -------------------------------- |
-| high psychological safety | *Comfort Zone*  | *Learning & High Performance Zone* |
-| low psychological safety  | *Apathy Zone*   | *Anxiety Zone*                     |
+| high psychological safety | Comfort Zone  | Learning & High Performance Zone |
+| low psychological safety  | Apathy Zone   | Anxiety Zone                     |
 
-If we mistake anxiety for complacency, we may respond by increasing pressure, inadvertently reinforcing the very conditions that are getting in the way of performance.
+Getting this wrong can be quite expensive. Increasing the pressure on someone who's already anxious about their performance may make it even harder for them to do their job.
 
-Before asking how we can get better performance out of someone, it's worth asking what is getting in the way.
+> Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance. (amy edmondson, the fearless organization)
+
 
 
 #### the stakes for speaking up are not equal
 
->  Leaders want to feel safe too. every single person wants to feel like they are valued by the others in the group. So when our boss comes down hard on us and we don't know the reason, it is equally our responsibility to express concern for their wellbeing. (simon sinek, leaders eat last)
+You might be quite comfortable disagreeing with a colleague over lunch and considerably less comfortable making the same argument to the person evaluating your performance.
 
-But sharing the same needs doesn't mean sharing the same risks.
+> Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety. (Amy Edmondson, The Fearless Organization)
 
-What feels like a casual disagreement to one person may feel like risking their livelihood to another.
+Even two people working for the same manager can have very different ideas about how safe it is to disagree. One might have worked with them for ten years. The other might be three weeks into their probationary period.
 
-Even within the same team, differences in power, status, employment security and personal circumstances can make the cost of speaking up vastly different. It's easy to underestimate the cost when you don't have to pay it yourself.
+Differences in employment security, professional reputation and personal circumstances can make what feels like a casual disagreement to one person feel like risking their livelihood to another.
 
-Although there's nothing inherently wrong with [encouraging people to be braver](#courage-is-contagious), the goal should be to make speaking up require less courage in the first place.
+**It's easy to underestimate the cost of speaking up when you don't have to pay it yourself.**
+
+Leaders have much the same need to feel safe and trusted as anyone else. But the more influence we have over someone's working life, the greater our responsibility for making it safe for them to be honest with us.
+
+Even the most supportive manager may struggle to make it safe to speak up if the organization rewards people for keeping quiet.
+
+---
+
+<img src="pasted%20images/courage-charcoal.png" alt="courage-charcoal.png" width="446">
+#### Making it easier to speak up
+
+While there's nothing inherently wrong with [encouraging people to be braver](#courage-is-contagious), ***what could we change to make speaking up require less courage in the first place?***
+
+If someone on your team raises a concern about a decision made by your own manager, how comfortable would you feel bringing it up with them?
 
 > We can't ask the people we're protecting to be braver than we're willing to be. (mike monteiro, ruined by design)
 
-> [!LINK] Article · Psychological Safety: [Psychological bravery](https://psychsafety.com/psychological-bravery/)
-
-<img src="pasted%20images/courage-charcoal.png" alt="courage-charcoal.png" width="498">
-
-#### Making it easier to speak up
-
-We rarely get to find out what someone would have contributed under different circumstances.
-
-There's nothing inherently wrong about encouraging people to be braver, but we can also take a closer look at why contributing requires so much courage in the first place.
-
-**What could we change about the way we work together that would make speaking up a little less risky?**
 
 → [building psychological safety](#building-psychological-safety)
 
@@ -961,6 +989,8 @@ There's nothing inherently wrong about encouraging people to be braver, but we c
 
 > [!LINK] Interactive map · Psychological Safety: [Explore psychological safety](https://explore.psychsafety.com/)
 > A cool network diagram to demonstrate the actual complexity of the topic
+
+> [!LINK] Article · Psychological Safety: [Psychological bravery](https://psychsafety.com/psychological-bravery/)
 
 > [!LINK] Article · Simon Sinek: [The circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
 
@@ -1533,13 +1563,9 @@ We don't need all the details or a ready-made solution before starting a convers
 > Most of us avoid clarity because we tell ourselves that we're being kind, when what we're actually doing is being unkind and unfair. Feeding people half-truths or bullshit to make them feel better - which is almost always about making ourselves feel more comfortable - is unkind. 
 > 
 > Not getting clear with a colleague about your expectations because it feels too hard, yet holding them accountable or blaming them for not delivering is unkind.
-> (brene brown, dare to lead)
+> brene brown, dare to lead)
 
-Part of feeling safe is being able to speak up ourselves. Another part is trusting that others will tell us when something is wrong, while we still have an opportunity to do something about it.
-
-This goes both ways, but greater influence over someone's work, reputation or livelihood comes with a greater responsibility to communicate concerns in a timely manner.
-
-Discovering that concerns have been accumulating without our knowledge can undermine that trust, even when withholding feedback was motivated by discomfort or conflict avoidance.
+Part of [feeling safe](#feeling-safe-and-trusted) is trusting that others will tell us when something's wrong, even when having that conversation might be uncomfortable.
 
 > [!INFO] BS Disclaimers, Invisible Armies, and the Importance of the Words We Choose (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/11pvNbFqM2T5woIbFtFn7h?si=P3z90f1xQ8m272KRr5Kbpg&utm_source=copy-link)
 #### communicating confidence in someone's ability to grow
@@ -1641,6 +1667,8 @@ Suppose you've been running a weekly meeting for six months. At your performance
 Your lead may have seen this happen twenty times. You're hearing about it for the first time.
 
 **How many opportunities have you had to act on that feedback?**
+
+If someone's livelihood depends on meeting our expectations, the least we can do is let them know when they're falling short while they still have an opportunity to do something about it.
 
 When a concern is likely to influence a decision about someone's career, it's worth asking ourselves a few questions.
 
@@ -2328,60 +2356,51 @@ The goal isn't to build better tools for their own sake, but to make the work ea
 
 > The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
-**There's a considerable difference between what an organization collectively knows and what it's capable of making use of.**
+**How much more capable would an organization be if it could make better use of what its people already know?**
 
-The information that could change a decision, help solve a problem or inspire a new idea may already exist somewhere in the organization.
+What's a discovery for one team may be common knowledge to another. How we organize our work, how we communicate and how we design our information systems all influence whether people benefit from what others have learned.
 
-How we organize our work, how we communicate and how we design our information systems all influence the likelihood of that information reaching someone who can make use of it.
-
+If we knew in advance who needed to know what, we could design our communication channels accordingly. How well that works depends on how predictable our environment is.
 #### Complicated vs complex systems
-
-In _Team of Teams_, Stanley McChrystal makes a useful distinction between complicated and complex systems.
 
 A system can be extraordinarily _complicated_ and still be predictable, provided we understand how its parts fit together.
 
 In [_complex_ systems](https://en.wikipedia.org/wiki/Complex_adaptive_system), even small changes can have far-reaching consequences that are difficult to anticipate.
 
-> Complex systems and environments—like weather systems, ecosystems and global financial systems—are _fundamentally unpredictable._ Technology has only increased the speed of change to the point where a minor event could create ripples worldwide in just minutes or hours. (Readingraphics.com, [team of teams summary](https://readingraphics.com/book-summary-team-of-teams/))
+> Complex systems and environments—like weather systems, ecosystems and global financial systems—are fundamentally unpredictable. Technology has only increased the speed of change to the point where a minor event could create ripples worldwide in just minutes or hours. (Readingraphics.com, [team of teams summary](https://readingraphics.com/book-summary-team-of-teams/))
 
-**The less predictable our environment becomes, the more important our ability to adapt.**
+The less predictable our environment becomes, the more important our ability to adapt.
 
 An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know and act on what it learns.
 
-Yet we rarely know in advance what information or expertise will turn out to be useful, or to whom.
+**The more unpredictable our work becomes, the less we can rely on predefined communication channels alone.**
 #### efficiency vs adaptability
 When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
 
-> In the past employees in factories where given tasks which they learned to perform rote but they didn’t have to understand why. Management would do the thinking. Today organizations are too complex for management to do all the thinking. (stanley mcchrystal, team of teams)
+Amy Edmondson makes a similar distinction between [organizing to execute and organizing to learn](#a-learning-mindset)
 
+How much more productive have you been today because you spent an hour understanding what another team is working on?
 
-Amy Edmondson makes a similar distinction between _organizing to execute_ and _organizing to learn_. The latter becomes increasingly important when the path forward is uncertain. (see [a learning mindset](#a-learning-mindset))
-
-_Reducing unnecessary friction can create more room for learning and experimentation._ However, when we evaluate activities solely by their contribution to immediate output, we risk undervaluing the work that builds our capacity to respond to the unexpected.
-
-Spending time understanding another team's work, sharing an unfinished experiment or documenting the reasoning behind a decision may contribute very little to our immediate output.
-
-The value of these activities may only become apparent months later, when someone encounters an unexpected problem.
+Quite possibly, you haven't. The value of that conversation may only become apparent months later, when someone encounters an unexpected problem.
 
 **Some of the activities that make an organization more adaptable can appear remarkably inefficient when evaluated in isolation.**
 
+And if spending an hour learning about another team's work seems inefficient, having ten people do it might seem downright wasteful.
+
+Wouldn't it make more sense to have one person do it on everyone's behalf?
 #### The limits of centralized decision-making
 > Complex environments are, by definition, too complicated for any one person to grasp fully. (stanley mcchrystal, team of teams)
 
 
-As an organization grows, so does the amount of information available to the people responsible for coordinating its activities.
+As an organization grows, so does the amount of information available to the people responsible for coordinating its activities. Unfortunately, appointing someone to a more senior position doesn't appear to come with a corresponding increase in their brain capacity.
 
-Unfortunately, appointing someone to a more senior position doesn't appear to come with a corresponding increase in their brain capacity.
+We can give people better reporting tools and more detailed dashboards. There's still a limit to how much context one person can retain and how many decisions they can make.
 
-We can give people better reporting tools, more comprehensive dashboards and increasingly sophisticated ways of summarizing information.
-
-But there's still a limit to how many things a person can meaningfully pay attention to, how much context they can retain and how many decisions they can make.
-
-**When an organization's ability to coordinate depends on the attention of a small number of people, their individual cognitive limitations become organizational limitations.**
+When an organization's ability to coordinate depends on the attention of a small number of people, **their individual cognitive limitations become organizational limitations.**
 
 One way of addressing this is to distribute the work of making sense of information, connecting ideas and making decisions throughout the organization.
 
-An organization's ability to adapt depends not only on its individual teams, but also on the connections between them.
+An organization can have highly adaptable teams and still struggle to adapt as a whole.
 
 <img src="pasted%20images/team-of-teams.svg" alt="team-of-teams.svg" width="535">
 
@@ -2405,7 +2424,6 @@ Making the reasoning behind decisions visible helps others learn to make similar
 
 > …it allowed all members of the organization to see problems being solved in real time and to understand the perspective of the senior leadership team. This gave them the skills and confidence to solve their own similar problem without the need for further guidance or clarification. (stanley mcchrystal, team of teams)
 
-Transparency, in this sense, is an investment in the organization's future decision-making capacity.
 
 Not everyone needs to know everyone or everything, but there need to be enough connections for information to travel where it's needed.
 
@@ -2415,22 +2433,12 @@ See also: [distributed decision-making](#distributed-decision-making) & [logging
 
 **Distributing decision-making doesn't make the limitations of human attention disappear. It changes whose attention we need to consider.**
 
-If making informed decisions requires a broader understanding of what's happening elsewhere in the organization, there's a fairly compelling argument for making information as widely available as possible.
-
-Our capacity to produce and share information has, however, grown considerably faster than our capacity to pay attention to it.
-
-_How do we make the collective knowledge of an organization more readily available without overwhelming the people within it?_
+We can produce and share information much faster than we can absorb it.
 #### attention is a limited resource
 
 > A wealth of information creates a poverty of attention. (Herbert A. Simon, 1971)
 
-When evaluating a communication process or information system, it's worth considering its collective attentional cost.
-
-A reporting process might save one person's time while requiring twenty others to spend time compiling information.
-
-It takes considerably less effort to send a message to 200 people than it takes 200 people to determine whether that message is relevant to them.
-
-Individually, each request may be perfectly reasonable. Collectively, they compete for the same limited supply of attention.
+A reporting process might save one person's time while requiring twenty others to spend time compiling information. You can have a good reason for requesting each report and still ask for more than anyone has time to read.
 
 **Making information accessible doesn't mean demanding everyone's attention.**
 
@@ -2446,7 +2454,9 @@ How we communicate these different kinds of information determines how much atte
 
 #### barriers to information flow
 
-When useful information isn't reaching the people who need it, a fairly common response is to encourage people to communicate more.
+You can spend half your working day catching up on messages and still miss something that would have changed a decision you made that morning.
+
+When useful information isn't reaching the people who need it, a common response is to encourage people to communicate more.
 
 But there are considerably different reasons why information might go unshared.
 
@@ -2482,11 +2492,13 @@ But there are considerably different reasons why information might go unshared.
 
 </div>
 
-**Making it easier to share information, making it safer to share information and making it worth someone's time to share information are three quite different design problems.**
+Making it **easier** to share information, making it **safer** to share information and making it **worth someone's time** to share information are three quite different design problems.
+
+A better documentation tool won't help someone who's afraid of sharing bad news.
 #### how information gets lost
 
 ##### the telephone game
-Much like in the children's game of telephone, information can gradually change as it passes from one person to another.
+Each time you pass a message on, you choose which details to include.
 
 The person who first notices a problem may not be the person who understands its implications, knows how to solve it, or has the authority to act on it.
 
@@ -2495,7 +2507,7 @@ Each step in the communication chain can introduce delays, additional work and l
 > A company's communication structure should not mirror its organizational structure. Everybody should be able to talk to anybody.  
 > — Ed Catmull, Creativity, Inc.
 
-It's worth looking at how much of people's work consists of relaying information between people who could otherwise communicate directly.
+*How much of your working week do you spend passing messages between people who could talk to each other?*
 ##### let people explain their own work
 
 An artist spends several weeks investigating why it takes so long to get new environments into the game. Their lead presents a proposed change to the export tool at a department meeting.
@@ -2504,37 +2516,23 @@ An artist spends several weeks investigating why it takes so long to get new env
 
 The artist tried it on three of the oldest levels last week. Their lead doesn't know that. Everyone agrees it's too risky to go ahead until someone's looked into it.
 
-Had the artist been in the room, they could have answered the question in a few seconds. They might even have had the test results handy.
-
 There's also a cost in the other direction. Suppose someone in that meeting knows of a fourth level that uses a completely different export process.
 
-**What does the artist miss out on learning when we have that conversation on their behalf?**
+*What does the artist miss out on learning when we have that conversation on their behalf?*
 
 Sometimes [helping others grow](#helping-others-grow) is as simple as making room for them in a conversation we'd usually have without them.
 
-##### we don't always know what's relevant to someone else
-
-When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant.
-
-
-Summaries reduce attentional demands, but someone with a different context, expertise or perspective might find something useful in the very details we chose to leave out.
-
-There's also a difference between what people consider relevant and what they consider safe to pass on.
-
-In environments with [low psychological safety](#feeling-safe-and-trusted), uncomfortable information can gradually become less uncomfortable as it travels upwards through the organization.
-
-Unfortunately, it can also become considerably less useful.
-
-Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
 
 ##### shared information bias
-**A group of people can collectively possess all the information needed to make a good decision and still make a poor one.**
+Even getting everyone in the same room doesn't guarantee that what they know will enter the conversation.
 
-Research on group decision-making shows that groups tend to over-discuss information they already share more than information known only to individual members.
+Research on group decision-making shows that groups tend to spend more time discussing information they already share than information known only to individual members.
 
-_The information that is most valuable to share may be the least likely to enter the conversation._
+Which is rather unfortunate, considering that the information most valuable to share may be the least likely to enter the conversation.
 
-How discussions are facilitated, and how safe people feel contributing unfamiliar or contradictory information, influence how effectively the group makes use of its collective knowledge.
+As a facilitator, you might ask the group:
+
+_“Is there anything you know about this that you suspect the rest of us might not?”_
 
 &source: [Twenty-five years of hidden profiles in group decision making: A meta-analysis](https://pubmed.ncbi.nlm.nih.gov/21896790/)
 
@@ -2545,17 +2543,22 @@ The article below explains how AI can amplify this effect, and practical ways to
 > [!LINK] Article · Medium: [AI, Teams, and the Common Information Effect](https://medium.com/@damjangataric/ai-teams-and-the-common-information-effect-5dad5c78304f)
 
 
+##### we don't always know what's relevant to someone else
+
+When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant. Summaries reduce attentional demands, but someone with a different perspective might find something useful in the very details we chose to leave out.
+
+There's also a difference between what people consider relevant and what they consider safe to pass on. If you're worried about how your manager will react to bad news, you might soften the message. Your manager may do the same when passing it on.
+
+Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
+
+
 #### The UX of information sharing
 
-The way we structure, present and distribute information influences both the likelihood of someone encountering it and the amount of attention it takes to determine whether it's relevant to them.
+##### Sending vs receiving
 
-##### The UX of sending vs receiving
+You spend two minutes writing an email to 200 people. If each recipient spends 30 seconds figuring out whether it concerns them, you've spent 100 minutes of their time.
 
-Many of our communication tools have become exceptionally good at reducing the effort required to initiate communication.
-
-Considerably less thought sometimes goes into reducing the effort required to receive and interpret it.
-
-**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.**
+**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.****
 
 Consider how much of a message someone needs to read before they can determine:
 
@@ -2564,15 +2567,13 @@ Consider how much of a message someone needs to read before they can determine:
 - Am I expected to do something about it?
 - Can I safely ignore it?
 
-The ability to quickly determine that something _doesn't_ require our attention is a particularly useful feature of an information system.
+I appreciate an email I can dismiss after reading the subject line.
 
 ##### Information architecture and organizational boundaries
 
 _How much do you need to know about the structure of an organization to find information within it?_
 
-Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures.
-
-Knowing what you're looking for may be insufficient if you also need to know which team owns it, what they call it and where they happen to keep it.
+Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures. Even when you know what you're looking for, you may have no idea which team owns it or what they call it.
 
 This relates to Conway's Law.
 
@@ -2582,9 +2583,7 @@ This relates to Conway's Law.
 
 ##### Accessibility vs discoverability
 
-There's a considerable difference between being able to access information and being likely to encounter it.
-
-Search is useful when we know what we're looking for. But how do we discover information we wouldn't have thought to search for?
+Search is useful when we know what we're looking for. *But how do we discover information we wouldn't have thought to search for?*
 
 What appears on a homepage, which conversations are visible outside a team, how documents are linked together and what shows up in recommendations all influence what we're exposed to.
 
@@ -2592,37 +2591,23 @@ Even something as simple as the title of a document can determine whether someon
 
 ##### Designing for different levels of attention
 
-We don't necessarily need everyone to read everything we share.
+We don't necessarily need everyone to read everything we share. Sometimes it's enough for someone to know that an investigation has taken place, that a particular approach has been tried or that someone has experience with a problem they might encounter in the future.
 
-Sometimes it's enough for someone to know that an investigation has taken place, that a particular approach has been tried or that someone has experience with a problem they might encounter in the future.
-
-Information can be structured to accommodate different levels of interest.
-
-A descriptive title allows someone to recognize that information exists. A short summary helps them determine its relevance. Access to the underlying material allows them to investigate further.
-
-This is an application of a UX principle known as _progressive disclosure_.
-
-**We can make more information available without requiring everyone to consume more of it.**
+A descriptive title allows someone to recognize that information exists. A short summary helps them determine its relevance. Access to the underlying material allows them to investigate further. In UX design, this is known as _progressive disclosure_.
 
 ##### Automating the receiving end
 
-We've become quite good at automating the production and distribution of information. Increasingly, we can also automate parts of receiving it.
+In some organizations, keeping up with what everyone else is doing could be a full-time job.
 
-We can ask AI to summarize discussions, identify changes relevant to our work, surface connections between projects and flag decisions that might affect us.
+We can ask AI to summarize discussions and flag decisions that might affect our work.
 
-This can be particularly useful in organizations where keeping up with everything happening around us would constitute a full-time job in itself.
+(Of course if I'm using AI to turn a handful of bullet points into a lengthy email, and you're using AI to turn it back into a handful of bullet points, it might be worth asking *what we're doing?*)
 
-(Of course if I'm using AI to turn a handful of bullet points into a lengthy email, and you're using AI to turn it back into a handful of bullet points, it's perhaps worth asking *what we're doing?*)
-
-**How do we determine what's relevant to someone when part of the value of information lies in discovering connections nobody has anticipated?**
-
-A system that understands my current responsibilities might be quite good at identifying information relevant to the work I'm already doing.
-
-It might be considerably less successful at identifying information that would change my understanding of what I should be doing in the first place.
+I can ask AI to find information relevant to my current responsibilities. I'm less confident it'll show me something that makes me reconsider **what those responsibilities should be**.
 
 There's also a risk that increasingly personalized information feeds recreate some of the very silos we're trying to break down.
 
-**If everyone individually optimizes for receiving only information that's immediately relevant to them, what happens to the organization's collective awareness?**
+_If we each filter out everything that seems irrelevant to our own work, what happens to our shared understanding of what's going on?_*
 
 
 
@@ -2632,11 +2617,9 @@ There's also a risk that increasingly personalized information feeds recreate so
 
 > One way of defining culture is simply what everyone pays attention to and what they pay attention to together. (Chris Hayes, The Sirens' Call)
 
-Just as personalized social media feeds expose people to different realities, organizational silos can create increasingly separate informational worlds.
+Much like two people scrolling through their own social media feeds, two people working for the same company can have remarkably different ideas about what's going on. The more we specialize, the easier it becomes to lose sight of how our work fits together.
 
-While the division of labour enables specialization, it can also disconnect us from each other's work, the bigger picture and the impact of our contributions.
-
-Understanding what others are working on, struggling with and excited about helps create a sense of being part of something larger, even when it isn't immediately relevant to our own work.
+Part of what makes us feel we **belong somewhere** is knowing what the people around us are struggling with and what they're excited about.
 
 What leaders and colleagues ask about, celebrate or consistently overlook also sends signals about what matters.
 
@@ -2644,13 +2627,9 @@ What leaders and colleagues ask about, celebrate or consistently overlook also s
 
 #### Designing for adaptability
 
-One way to understand how information flows within an organization is to trace the journey of a particular piece of information.
-
 Think of a recent decision that would have benefited from something someone in the organization already knew.
 
-Who knew it? Who needed to know it? What would have needed to happen for the information to reach them in time?
-
-Some other questions worth exploring:
+*Who knew it? Who needed to know it? What would have needed to happen for the information to reach them in time?*
 
 <div class="description-list">
 
@@ -2694,9 +2673,9 @@ Some other questions worth exploring:
 
 ---
 
-Sometimes the most effective way to improve information flow is to reduce the need for communication in the first place.
+If you're wondering where to start, ask someone who joined the organization recently what they've had trouble finding.
 
-**Rather than expecting people to adapt their behaviour to our information systems, we can design information systems that help the organization adapt.**
+Preferably before they've been around long enough to forget.
 
 
 

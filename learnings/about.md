@@ -1,4 +1,4 @@
-> A lot of my work as a technical artist (a conveniently vague job title) has been about understanding what's getting in the way of people doing their best work.
+> A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
 > 
 > Often, what initially looks like a problem with a tool turns out to have its roots somewhere else: in how information flows, how decisions are made, or how different disciplines work together.
 > 

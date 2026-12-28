@@ -32,7 +32,7 @@ Even when we have something valuable to contribute, we may hesitate to share it.
 
 _How much of your attention goes into figuring out what to say, and how much goes into figuring out whether you can say it?_
 
-# What psychological safety looks like from the outside
+# What a safe team looks like from the outside
 
 We rarely notice the moment someone decides it's safer to keep something to themselves. It's easy to mistake their silence for agreement, a lack of ideas or a lack of interest.
 
@@ -45,7 +45,7 @@ People question each other's assumptions, point out shortcomings in each other's
 *Where do disagreements happen? In the meeting, in the hallway afterwards, or nowhere at all?*
 
 
-# Why it's bad for business
+# The cost of office politics
 > When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside. (simon sinek, leaders eat last)
 
 ![[Pasted image 20260908202757.png|356]]

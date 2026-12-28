@@ -346,7 +346,10 @@
           "tags": [],
           "headings": [
             {
-              "title": "before the conversation"
+              "title": "am I ready to give feedback?"
+            },
+            {
+              "title": "is my feedback useful?"
             },
             {
               "title": "during the conversation"

@@ -8,6 +8,8 @@
 > 
 > So having read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd), I figured I'd try and make some of the useful bits easier to find.
 > 
+> If you’ve tried any of these ideas, I’d love to hear how it went.
+>
 > — Laura
 >
 > [Read the longer version →](#why-this-exists)

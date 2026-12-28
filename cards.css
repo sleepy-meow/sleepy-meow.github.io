@@ -4,12 +4,8 @@ body.is-welcome main{margin:0;padding:0 clamp(20px,5vw,84px) 60px}
 body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library{color:var(--text);font:400 16px/1.5 Inter,sans-serif}
 #library header{display:flex;align-items:center;height:70px;gap:24px;border-bottom:1px solid var(--border);padding-right:44px}
-#library .progress-note{display:flex;align-items:center;gap:7px;color:#adadad;font:13px/1.4 Inter,sans-serif}
-[data-theme="light"] #library .progress-note{color:#6c6c6c}
-#library .progress-note svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.9}
 @media(max-width:860px){
- #library header{flex-direction:column;align-items:flex-start;height:auto;gap:6px;padding:12px 0}
- #library .progress-note{font-size:12px;text-wrap:pretty}
+ #library header{height:auto;padding:12px 44px 12px 0}
 }
 #library header a{color:var(--text);text-decoration:none;font-size:14px}
 #library header a:hover{color:var(--accent)}
@@ -39,7 +35,8 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #all .topic+.row::before{top:8px}
 #all .row:not(:has(+.row))::before{bottom:14px}
 #all .row span:first-child{font:600 19px/1.25 var(--font-heading)}
-#all .row span+span{font:italic 400 16px/1.45 Inter,sans-serif;color:var(--muted)}
+#all .row span+span{font:italic 400 16px/1.45 Inter,sans-serif;color:color-mix(in srgb,var(--muted) 78%,var(--bg))}
+[data-theme="light"] #all .row span+span{color:color-mix(in srgb,var(--muted) 89%,var(--bg))}
 #all .row:is(:hover,:focus-visible){background:var(--panel);color:var(--accent)}
 @media(max-width:680px){#all .row{padding-right:6px}}
 @media(max-width:840px){#grid .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -60,7 +57,7 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 }
 
 #library .sea-quote{
- display:flex;align-items:center;justify-content:space-between;overflow:hidden;gap:10px;padding:18px 0 18px 26px;margin:72px 0 0;
+ display:flex;align-items:center;justify-content:space-between;overflow:hidden;gap:10px;padding:18px 0 18px 26px;margin:48px 0 0;
  background:color-mix(in srgb,var(--quote) 6%,var(--bg));
  border:1px solid color-mix(in srgb,var(--quote) 22%,transparent);border-radius:8px;
  color:var(--quote);font:italic clamp(16px,1.5vw,16.8px)/1.5 Inter,sans-serif;text-wrap:pretty
@@ -70,8 +67,8 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library .sea-quote svg{stroke:currentColor;opacity:.70;margin-inline:12px;order:1;width:clamp(160px,17vw,190.4px);height:auto;margin-block:-16px;stroke-width:1.2}
 [data-theme="dark"] #library .sea-quote svg{opacity:.80}
 @media(max-width:620px){
- #library .sea-quote{margin-top:50px;flex-direction:column;gap:8px;padding:16px 18px 0;text-align:center}
- #library .sea-quote svg{width:180px;margin:0 0 -7px}
+ #library .sea-quote{margin-top:32px;padding:16px 18px;text-align:center}
+ #library .sea-quote svg{display:none}
 }
 
 /* Keep the topic colours legible against pale surfaces. */

@@ -95,7 +95,7 @@ _If nobody disagrees, how confident are we that everyone agrees?_
 How you respond may influence how many problems you hear about in the future.
 
 
-# The hidden cost of ambiguity
+# When safety is uncertain
 
 You don't need to have been punished for speaking up to feel hesitant about doing so. **Sometimes it's enough to have no idea how someone will react**. We learn what's safe to say from how people respond to us, what happens to others and what our organization rewards.
 

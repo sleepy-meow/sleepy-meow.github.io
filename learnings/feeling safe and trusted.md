@@ -134,7 +134,7 @@ Edmondson talks about four different zones:
 | high psychological safety | Comfort Zone  | Learning & High Performance Zone |
 | low psychological safety  | Apathy Zone   | Anxiety Zone                     |
 
-Getting this wrong can be quite expensive. Increasing the pressure on someone who's already anxious about their performance may make it even harder for them to do their job.
+Getting this wrong can be quite expensive. Increasing the pressure on someone who's already anxious about their performance is like trying to smooth rough waters with a flat iron.
 
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance. (amy edmondson, the fearless organization)
 

@@ -70,7 +70,13 @@ Related: [[developer user experience]]
 
 # Ideas need room to be unfinished
 
+> No vulnerability, no creativity. No tolerance for failure, no innovation. It is that simple. (Brené Brown, The Call to Courage)
+
 In _Originals_, Adam Grant points out that some of the most original people also come up with an extraordinary number of bad ideas. The sheer number of ideas they explore gives them more chances to stumble across an exceptional one.
+
+It's one thing to have a dozen bad ideas in the privacy of your own head. It's quite another to share them with the people who'll be deciding whether you're any good at your job.
+
+**Sharing an unfinished idea is an act of vulnerability.** The point at which someone else's perspective would be most useful may well be the point at which we're least comfortable asking for it.
 
 If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense.
 

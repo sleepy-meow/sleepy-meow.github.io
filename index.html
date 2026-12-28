@@ -295,7 +295,10 @@
     content: ""; position: absolute; inset: 0 auto 0 13px;
     width: 1px; background: var(--border);
   }
-  #page-outline a[aria-current] { color: color-mix(in srgb, var(--chapter-accent) 25%, var(--heading)); }
+  #page-outline a[aria-current] {
+    color: color-mix(in srgb, var(--chapter-title, var(--chapter-accent)) 85%, var(--text));
+  }
+  [data-theme="dark"] #page-outline { --chapter-title: #96d2c4; }
   #page-outline a::after {
     content: ""; position: absolute; inset: 0 auto 0 12px;
     width: 3px; border-radius: 3px; background: var(--chapter-accent);

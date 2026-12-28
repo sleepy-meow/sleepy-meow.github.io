@@ -52,10 +52,9 @@ People question each other's assumptions, point out shortcomings in each other's
 
 Every organization faces two sets of dangers:
 
-**Outside:** competitors, changes in the market, a technology that makes your product obsolete.
-**Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead.
+**Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 
-While we have limited control over many external threats, we have considerable influence over the ones we create ourselves.
+**Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but _variable, and well within our control._
 
 **The time and energy people spend protecting themselves from each other is time and energy unavailable for solving problems together.**
 

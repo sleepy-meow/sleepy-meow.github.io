@@ -28,12 +28,32 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library .home-intro summary:hover{text-decoration:underline;text-underline-offset:4px}
 #library .home-intro > div{font-size:16px;line-height:1.65;padding:1px 0 6px}
 @media(prefers-reduced-motion:reduce){#library .home-intro summary::before{transition:none}}
-#grid{margin-top:42px}
-#grid .jump-to-pages{display:none}
+#choices{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:24px}
+#choices button{display:inline-flex;align-items:center;text-align:left;gap:7px;position:relative;cursor:pointer;background:none;color:var(--muted);border:0;padding:8px 0;font:500 14px/1.45 Inter,system-ui}
+#choices button:hover,#choices button[aria-pressed=true]{color:var(--heading)}
+#choices button::after{content:"";position:absolute;inset:auto 0 0;height:2px;border-radius:4px}
+#choices button:hover::after{background:var(--border)}
+#choices button[aria-pressed=true]::after{background:var(--accent)}
+#library #choices svg{width:16px;height:16px;stroke:currentColor}
+#library #choices [aria-pressed=true] svg{color:var(--accent)}
+#grid{margin-top:24px}
+#library .tiles.filtered .tile{gap:10px}
+#library :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#shortcut{display:none;border:0;background:none;cursor:pointer}
+#shortcut:hover{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:820px){
- #grid .jump-to-pages{display:block;float:right;margin:-10px 0 0;padding:10px 0 10px 6px;border:0;background:none;color:var(--accent);font:550 14px/24px Inter,sans-serif;cursor:pointer}
- #grid .jump-to-pages:hover{text-decoration:underline;text-underline-offset:4px}
- #grid .tiles{clear:both}
+ #shortcut{display:block;color:var(--accent);text-decoration:none;font:500 14px/1.5 Inter,system-ui;padding:10px 0}
+ .intro-line{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:6px}
+ .intro-line:has(details[open]){display:block}
+ #library .home-intro{margin:0}
+ #choices{margin-top:14px;gap:4px 18px}
+ #choices button{font-size:13px;min-height:38px}
+}
+@media(max-width:560px){
+ #choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 12px}
+ #choices button{width:fit-content;max-width:100%;text-wrap:balance;padding:7px 0}
+ #choices button:first-child{grid-column:1/-1}
+ #grid{margin-top:20px}
 }
 #grid h2{display:flex;gap:8px;align-items:center;font:600 20px/1.2 var(--font-heading);letter-spacing:0;margin:0 0 16px;color:var(--text)}
 #library #grid h2 svg.section-icon{width:20px;height:20px;stroke:var(--muted);stroke-width:1.6}

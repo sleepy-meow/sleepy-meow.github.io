@@ -104,7 +104,10 @@ function renderCards(welcome, descriptions) {
   const intro=d.createElement('details');
   intro.className='home-intro';
   intro.innerHTML='<summary>Why this exists</summary><div aria-live="polite"></div>';
-  welcome.querySelector('.lead').after(intro);
+  const introLine=d.createElement('div');
+  introLine.className='intro-line';
+  introLine.append(intro);
+  welcome.querySelector('.lead').after(introLine);
   const copy=intro.querySelector('div');
   async function loadIntro(){
     if(!intro.open)return;
@@ -141,10 +144,11 @@ function renderCards(welcome, descriptions) {
     groups.get(label).push(item);
   }
 
-  function pageLink({page,name,category,label},featured=false){
+  function pageLink({page,name,category,label},view='row'){
+    const card=view!=='row';
     const link=d.createElement('a');
     link.href=page.hash;
-    link.className=featured?'tile':'row';
+    link.className=card?'tile':'row';
     function line(text,cls){
       const span=d.createElement('span');
       if(cls)span.className=cls;
@@ -152,16 +156,18 @@ function renderCards(welcome, descriptions) {
       link.append(span);
       return span;
     }
-    if(featured){
+    if(view==='favorites'){
       const badge=line(label,'category');
       addCategoryIcon(badge,category);
+    }
+    if(card){
       const [,color,lightColor]=topics[category] || topics.resources;
       setTone(link,{color,lightColor});
     }
     const title=name==='links & resource'?'Links & resources':name[0].toUpperCase()+name.slice(1);
-    line(title,featured?'title':'');
+    line(title,card?'title':'');
     const subtitle=descriptions.get(name.toLowerCase());
-    if(subtitle)line(subtitle,featured?'question':'');
+    if(subtitle)line(subtitle,card?'question':'');
     link.onclick=e=>{
       if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
       history.replaceState({...history.state,homeScroll:window.scrollY},'');
@@ -170,38 +176,58 @@ function renderCards(welcome, descriptions) {
     return link;
   }
 
-  function section(label){
-    const block=d.createElement('section');
-    const heading=d.createElement('h2');
-    heading.innerHTML='<svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+sectionIcons[label]+'"/></svg>';
-    heading.append(label);
-    block.append(heading);
-    grid.append(block);
-    return block;
-  }
-
   const order=new Map([...descriptions.keys()].map((name,i)=>[name,i]));
   const rank=item=>order.get(item.name.toLowerCase()) ?? order.size;
+  const favorites=published.sort((a,b)=>rank(a)-rank(b)).slice(0,6);
+  const choices=d.createElement('div');
+  choices.id='choices';
+  choices.setAttribute('role','group');
+  choices.setAttribute('aria-label','Filter cards by topic');
+  grid.before(choices);
   const tiles=d.createElement('div');
   tiles.className='tiles';
-  for(const item of published.sort((a,b)=>rank(a)-rank(b)).slice(0,6)){
-    tiles.append(pageLink(item,true));
+  tiles.setAttribute('aria-live','polite');
+  grid.append(tiles);
+
+  function selectTopic(label){
+    const filtered=groups.has(label);
+    const items=filtered?groups.get(label):favorites;
+    for(const button of choices.children){
+      button.setAttribute('aria-pressed',String(button.value===(filtered?label:'')));
+    }
+    tiles.classList.toggle('filtered',filtered);
+    tiles.replaceChildren(...items.map(item=>pageLink(item,filtered?'topic':'favorites')));
   }
-  const favorites=section('Favorites');
-  favorites.append(tiles);
-  const index=section('All pages');
+  for(const label of ['',...groups.keys()]){
+    const button=d.createElement('button');
+    button.type='button';
+    button.value=label;
+    if(!label)button.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+sectionIcons.Favorites+'"/></svg>';
+    button.append(label || 'Favorites');
+    button.onclick=()=>{
+      selectTopic(label);
+      history.replaceState({...history.state,homeTopic:label,homeScroll:window.scrollY},'');
+    };
+    choices.append(button);
+  }
+  selectTopic(history.state?.homeTopic);
+
+  const index=d.createElement('section');
   index.id='all';
+  const indexTitle=d.createElement('h2');
+  indexTitle.innerHTML='<svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+sectionIcons['All pages']+'"/></svg>All pages';
+  index.append(indexTitle);
+  grid.append(index);
   const jump=d.createElement('button');
   jump.type='button';
-  jump.className='jump-to-pages';
+  jump.id='shortcut';
   jump.innerHTML='Go to page list <span aria-hidden="true">↓</span>';
   jump.onclick=()=>{
-    const heading=index.querySelector('h2');
-    heading.tabIndex=-1;
-    heading.focus({preventScroll:true});
+    indexTitle.tabIndex=-1;
+    indexTitle.focus({preventScroll:true});
     index.scrollIntoView({block:'start'});
   };
-  favorites.prepend(jump);
+  introLine.append(jump);
   for(const [label,items] of groups){
     const heading=d.createElement('h3');
     heading.className='category topic';
@@ -214,8 +240,9 @@ function renderCards(welcome, descriptions) {
   welcome.querySelector('.brand').onclick=e=>{
     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
     e.preventDefault();
+    selectTopic('');
     window.scrollTo(0,0);
-    history.replaceState({...history.state,homeScroll:0},'');
+    history.replaceState({...history.state,homeTopic:'',homeScroll:0},'');
   };
   window.scrollTo(0,history.state?.homeScroll ?? 0);
  }

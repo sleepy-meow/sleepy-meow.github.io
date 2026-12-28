@@ -156,7 +156,7 @@ function renderCards(welcome, descriptions) {
       'universal human needs','conflict avoidance','how to listen'
     ]],
     ['Things to try',[
-      'distributed decision-making','helping others grow','feedback checklists',
+      'distributed decision-making','helping others grow','helping others solve problems',
       'logging decisions','understanding the problem','how to fail'
     ]],
     ['Making it easier to contribute',[
@@ -167,7 +167,7 @@ function renderCards(welcome, descriptions) {
       'what makes a good question','start with the users','what are we accidentally automating away?'
     ]],
     ['Working better across boundaries',[
-      'rigid teams vs teaming','helping others solve problems','the hidden cost of complexity'
+      'rigid teams vs teaming','cross team connectors','the hidden cost of complexity'
     ]],
     ['Further reading & resources',['links & resource']]
   ];

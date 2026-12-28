@@ -18,9 +18,9 @@ Our ways of working have a user experience, too.
 
 The hidden cost of a quiet room.
 
-## cross team connectors
+## feedback checklists
 
-The invisible glue between teams.
+Practical things to consider before, during and after a feedback conversation.
 
 ## leadership without authority
 
@@ -78,9 +78,9 @@ How can a well-meant attempt to soften feedback leave someone guessing?
 
 What can you do with feedback when you can’t ask the person who gave it?
 
-## feedback checklists
+## cross team connectors
 
-Practical things to consider before, during and after a feedback conversation.
+The invisible glue between teams.
 
 ## emergent facilitation
 

@@ -17,10 +17,9 @@ We spend quite a bit of time thinking about what people need to learn to do thei
 
 
 > story
->
 > Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.
 >
-> The thing about ADHD hyperfocus (in my experience) is that given the right conditions, something you might otherwise find unbearably tedious can become relaxing evening reading.
+> The thing about ADHD hyperfocus (in my experience) is that **given the right conditions**, something you might otherwise find unbearably tedious can become relaxing evening reading.
 > 
 > One day you're minding your own business and your brain decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've inadvertently read so many books and research papers about how people work together that the world looks rather different when you finally look up.
 > 

@@ -22,12 +22,14 @@ We spend quite a bit of time thinking about what people need to learn to do thei
 >
 > The thing about ADHD hyperfocus (in my experience) is that given the right conditions, something you might otherwise find unbearably tedious can become relaxing evening reading.
 > 
-> One day you're minding your own business and your brain decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've read more books and research papers about how people work together than you care to admit.
->
+> One day you're minding your own business and your brain decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've inadvertently read so many books and research papers about how people work together that the world looks rather different when you finally look up.
+> 
 > The trouble is finding people to nerd out about it with (compared to, say, trains). It turns out that people with similar reading lists tend to be rather busy people.
 > 
 > Which leaves me wondering what the hell to do with all that information in my head.
-> 
+>
 > You can unlearn habits, but it's harder to unread books.
-> 
+>
 > So I built a website.
+
+

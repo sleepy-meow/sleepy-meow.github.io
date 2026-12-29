@@ -51,8 +51,11 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 @media(max-width:620px){#grid .tiles{grid-template-columns:1fr}}
 #library .tile{display:flex;flex-direction:column;gap:18px;padding:22px;min-height:0;color:var(--text);background:color-mix(in srgb,var(--panel) 52%,var(--bg));border:1px solid color-mix(in srgb,var(--border) 55%,transparent);border-radius:8px;text-decoration:none;transition:background .15s,border-color .15s}
 #library .tile:is(:hover,:focus-visible){border-color:var(--tone);background:color-mix(in srgb,var(--tone) 6%,var(--panel))}
-:is(#library .category, .article-topic, nav .folder-title){display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.085em;font:650 11px/1.4 Inter,sans-serif;color:var(--muted);padding-bottom:13px;border-bottom:1px solid var(--border)}
+:is(#library .category, .article-topic, nav .folder-title){display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.085em;font:650 11px/1.4 Inter,sans-serif;color:var(--muted);padding-bottom:13px}
+:is(#library .category, .article-topic){border-bottom:1px solid var(--border)}
 :is(#library, .article-topic, nav .folder-title) svg{width:22px;height:22px;stroke:var(--category-tone,var(--tone));stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+#nav .folder-title{gap:6px}
+#nav .folder-title svg{width:16px;height:16px;stroke:currentColor;filter:grayscale(1);opacity:.85}
 [data-theme="light"] #library .title{color:color-mix(in srgb,var(--heading) 80%,var(--panel))}
 #library .title{font:600 22px/1.08 var(--font-heading);color:var(--heading);text-wrap:balance;letter-spacing:-.01em}
 @media(max-width:620px){
@@ -133,10 +136,10 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 
 /* Article reading time and optional first-line tags. */
 .reading-meta,.reading-time,.reading-labels{display:flex;align-items:center}
-.reading-meta{flex-wrap:wrap;gap:6px 14px;min-height:25px;margin-top:16px;color:#99958f;font:400 12.5px/1.5 Inter,Arial,sans-serif}
-[data-theme=light] .reading-meta{color:#606f76}
+.reading-meta{flex-wrap:wrap;gap:6px 14px;min-height:25px;margin-top:16px;color:color-mix(in srgb,var(--muted) 90%,var(--bg));font:500 14px/1.5 Inter,Arial,sans-serif}
+[data-theme=light] .reading-meta{color:#58686f}
 .reading-time{gap:7px;white-space:nowrap}
-.reading-time svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.reading-time svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
 .reading-labels{gap:5px 22px;flex-wrap:wrap;min-width:0;overflow:hidden}
 .reading-labels span{position:relative;overflow-wrap:anywhere}
 /* Clip the dot at the start of a wrapped line. */

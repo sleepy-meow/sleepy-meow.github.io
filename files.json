@@ -10,7 +10,7 @@
           "tags": [],
           "headings": [],
           "done": true,
-          "readingMinutes": 1
+          "readingMinutes": 2
         }
       ]
     },
@@ -187,7 +187,10 @@
               "title": "What a safe team looks like from the outside"
             },
             {
-              "title": "The cost of office politics"
+              "title": "what causes the fear?"
+            },
+            {
+              "title": "Why it's bad for business"
             },
             {
               "title": "How fear filters information"
@@ -208,20 +211,20 @@
               "title": "What if people aren't lazy?"
             },
             {
-              "title": "the stakes for speaking up are not equal"
+              "title": "The stakes for speaking up are not equal"
             },
             {
               "title": "Making it easier to speak up"
             }
           ],
           "links": [
+            "learnings/building psychological safety.md",
             "learnings/challenging our thinking.md",
             "learnings/clear is kind.md",
-            "learnings/courage is contagious.md",
-            "learnings/building psychological safety.md"
+            "learnings/courage is contagious.md"
           ],
           "done": true,
-          "readingMinutes": 8
+          "readingMinutes": 9
         },
         {
           "name": "building psychological safety",
@@ -676,6 +679,9 @@
             },
             {
               "title": "looking at different time horizons"
+            },
+            {
+              "title": "the peter principle"
             },
             {
               "title": "leaving agreements implicit"

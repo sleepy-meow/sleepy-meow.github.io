@@ -83,6 +83,10 @@ We can meet every individual deadline while gradually making it harder to meet t
 
 _Over what period of time does this decision make sense?_
 
+# the peter principle
+
+==todo: explain why it happens and how to avoid it==
+
 # leaving agreements implicit
 As an organization grows, agreements that once existed implicitly between a handful of people become increasingly difficult to rely on. What used to be common knowledge may never have been communicated to anyone who joined later.
 

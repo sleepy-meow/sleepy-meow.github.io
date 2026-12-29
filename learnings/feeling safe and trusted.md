@@ -46,8 +46,10 @@ People question each other's assumptions, point out shortcomings in each other's
 
 *Where do disagreements happen? In the meeting, in the hallway afterwards, or nowhere at all?*
 
+# what causes the fear?
 
-# The cost of office politics
+==todo: say something about it being a comlpex topic and this page being more about why it matters and what happens, and the other page  [[building psychological safety]] being more about why it happens and what to do about it==
+# Why it's bad for business
 > When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside. (simon sinek, leaders eat last)
 
 ![[Pasted image 20260908202757.png|356]]
@@ -69,8 +71,7 @@ The less psychologically safe an organization is, the less accurate a picture it
 
 **We can get remarkably good at reducing the number of mistakes we hear about without reducing the number of mistakes we make.**
 
-One thing I'd be curious about is how often people hear about problems _before_ shit hits the fan, while there's still something we can do about them.
-
+One thing I'd be curious about is how often people hear about problems _before_ shit hits the fan, when both the amount of shit and the speed of the fan are still relatively manageable.
 # the illusion of alignment
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
 
@@ -142,13 +143,15 @@ No one wins from mixing these up. Increasing the pressure on someone who's alrea
 
 
 
-# the stakes for speaking up are not equal
+# The stakes for speaking up are not equal
 
 You might be quite comfortable disagreeing with a colleague over lunch and considerably less comfortable making the same argument to the person evaluating your performance.
 
 > Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety. (Amy Edmondson, The Fearless Organization)
 
-Even two people working for the same manager can have very different ideas about how safe it is to disagree. One might have worked with them for ten years. The other might be three weeks into their probationary period.
+How willing we are to take a risk depends both on how likely we think something is to go wrong and how much we have to lose if it does.
+
+Two people can have exactly the same understanding of how their manager is likely to react and reach entirely different conclusions about whether it's worth speaking up. And both could be right.
 
 Differences in employment security, professional reputation and personal circumstances can make what feels like a casual disagreement to one person feel like risking their livelihood to another.
 
@@ -160,7 +163,9 @@ How well a manager can do this depends partly on how safe they feel themselves. 
 
 ---
 
+
 ![[courage-charcoal.png|446]]
+€Where each of us ends up on this graph depends on what we're raising, who we're raising it with and how much we have to lose. A CEO challenging their board might well find themselves dangling off that cliff too.
 # Making it easier to speak up
 
 While there's nothing inherently wrong with [[courage is contagious|encouraging people to be braver]], ***what could we change to make speaking up require less courage in the first place?***

@@ -1,15 +1,20 @@
-_“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people actually know how and feel safe doing so.
+_“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people **actually know how** and **feel safe doing so**.
 
-Giving honest feedback without damaging a relationship is a skill. So is receiving it.
+Giving feedback well takes practice. So does receiving feedback you'd rather not hear.
 
-Where are we supposed to learn how to do that?
+So how do we learn to do it well?
 
 
 > There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
 
-Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of it is hidden behind book covers that don't always do their contents justice.
 
 Reading about difficult conversations won't make the next one easy. But it might give you a better idea of how to start it and, after you've inevitably messed it up and gone to sit in the car and eat a whole bag of candy beans, what to try differently next time.
+
+While you're sitting in the car, it might also be worth considering how much of what just happened you could reasonably have influenced by choosing your words more carefully.
+
+We spend quite a bit of time thinking about what people need to learn to do their jobs well. *How much time do we spend figuring out what's getting in the way of them doing things they already know how to do?*
+
+
 
 > story
 >

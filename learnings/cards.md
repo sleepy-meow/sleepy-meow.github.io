@@ -115,9 +115,9 @@ What happens to disagreements that never make it into the room?
 
 Can you stay with someone’s discomfort without trying to fix it?
 
-## helping others solve problems
+## when someone asks for your help
 
-When is a good question more useful than an answer?
+What have you actually agreed to do for each other?
 
 ## links & resource
 

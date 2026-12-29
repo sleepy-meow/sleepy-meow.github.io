@@ -14,7 +14,9 @@ While you're sitting in the car, it might also be worth considering how much of 
 
 We spend quite a bit of time thinking about what people need to learn to do their jobs well. *How much time do we spend figuring out what's getting in the way of them doing things they already know how to do?*
 
+I keep coming across ideas I wish I'd come across earlier. It seems a shame to have to read 29 books to find out that the 30th was the one you were looking for.
 
+I hope this helps you skip a few.
 
 > story
 > Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.

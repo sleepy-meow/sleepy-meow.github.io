@@ -44,9 +44,9 @@ Applying the same UX principles to our ways of working as we do to the products 
 
 What do we learn from the work we’d happily hand over to AI?
 
-**helping others solve problems**
+**when someone asks for your help**
 
-When someone asks for our help, how do we find out what we're each expecting the other person to do?
+What have you actually agreed to do for each other?
 
 **helping others grow**
 

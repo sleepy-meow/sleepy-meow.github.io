@@ -51,7 +51,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - [distributed decision-making](#distributed-decision-making) - Who has the knowledge and context to make this decision?
 - [helping others grow](#helping-others-grow) - What does growth look like when a promotion isn’t the next step?
 - [logging decisions](#logging-decisions) - Will we remember why this choice made sense six months from now?
-- [helping others solve problems](#helping-others-solve-problems) - When is a good question more useful than an answer?
+- [when someone asks for your help](#when-someone-asks-for-your-help) - What have you actually agreed to do for each other?
 
 **Understanding behaviour**
 
@@ -94,7 +94,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - **leadership & decision-making**
   - [leadership without authority](#leadership-without-authority)
   - [helping others grow](#helping-others-grow)
-  - [helping others solve problems](#helping-others-solve-problems)
+  - [when someone asks for your help](#when-someone-asks-for-your-help)
   - [distributed decision-making](#distributed-decision-making)
   - [logging decisions](#logging-decisions)
 - **understanding behavior**
@@ -3289,9 +3289,9 @@ _Perhaps one of the most useful measures of our leadership is how much better eq
 
 ---
 
-<!-- learnings/helping others solve problems.md -->
+<!-- learnings/when someone asks for your help.md -->
 
-### helping others solve problems
+### when someone asks for your help
 
 #practical-advice
 
@@ -3464,7 +3464,7 @@ When we ask someone to take responsibility for solving a problem, how much of th
 
 Have we decided what the problem is? What a good solution would look like? How they should go about finding one? Which trade-offs they're allowed to make?
 
-In [Helping others solve problems](#helping-others-solve-problems), we look at how two people can agree on what needs doing and still have quite different ideas about who's responsible for each part of the work.
+In [When someone asks for your help](#when-someone-asks-for-your-help), we look at how two people can agree on what needs doing and still have quite different ideas about who's responsible for each part of the work.
 
 Someone might have complete freedom to choose how to investigate a problem, share responsibility for interpreting the findings and have very little influence over what gets changed as a result.
 

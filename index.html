@@ -557,10 +557,12 @@
   }
   .md p, .md li { color: var(--text); }
   .md strong { color: var(--emph); font-weight: 600; }
+  .md { --italic-color: var(--emph); }
+  [data-theme="dark"] .md { --italic-color: color-mix(in srgb, var(--emph) 35%, var(--quote)); }
   .md em { color: var(--emph); }
   .md em > strong { color: inherit; }
   :where([data-theme="dark"]) .md :where(p, li) em:not(:where(.callout *, table *, blockquote *, a *)) {
-    color: color-mix(in srgb, var(--emph) 35%, var(--quote));
+    color: var(--italic-color);
   }
   .md a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
   .md a:hover { color: var(--accent-hover); }
@@ -573,7 +575,7 @@
     display: inline-block; vertical-align: 4px; padding-left: 2px;
   }
   :root[data-theme="dark"] .md a.optional-reading em {
-    color: color-mix(in srgb, var(--emph) 35%, var(--quote));
+    color: var(--italic-color);
   }
   .md a.optional-reading:is(:hover, :focus-visible) {
     color: var(--accent); text-decoration: underline;
@@ -930,7 +932,8 @@
   .md .callout:is([data-callout="quote"], [data-callout="cite"]) > .callout-body {
     font-style: italic;
   }
-  /* Only "> ?" keeps the theme's quote accent. */
+  /* Marked quotes share the colour of inline italics. */
+  .md blockquote.accent-quote:not(.sea-quote) { --quote: var(--italic-color); }
   .md blockquote:not(.accent-quote, .story) {
     --quote: color-mix(in srgb, var(--text) 70%, var(--muted));
   }
@@ -2198,8 +2201,8 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
-<link rel="stylesheet" href="cards.css?v=71">
-<script src="cards.js?v=56"></script>
+<link rel="stylesheet" href="cards.css?v=73">
+<script src="cards.js?v=58"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -2335,7 +2338,9 @@ function slugify(text) {
 // The reverse: find the note a hash route points at. Slugifying the route too
 // means the old links ("#learnings/some note.md") still resolve.
 function pathForSlug(slug) {
-  const key = slugFor(slug);
+  // Preserve bookmarks and chapter links from before the article was renamed.
+  const requested = slugFor(slug);
+  const key = requested === 'helping-others-solve-problems' ? 'when-someone-asks-for-your-help' : requested;
   for (const folder of manifest.folders)
     for (const f of folder.files)
       if (slugFor(f.path) === key) return f.path;

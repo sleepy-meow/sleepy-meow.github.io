@@ -103,7 +103,7 @@ function renderCards(welcome, descriptions) {
   }
   const intro=d.createElement('details');
   intro.className='home-intro';
-  intro.innerHTML='<summary>What got me curious about this</summary><div aria-live="polite"></div>';
+  intro.innerHTML='<summary>Why I feel this is worth sharing</summary><div aria-live="polite"></div>';
   welcome.querySelector('.lead').after(intro);
   const copy=intro.querySelector('div');
   async function loadIntro(){

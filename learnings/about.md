@@ -10,4 +10,4 @@
 >
 > (this page is still evolving, so I'd love to hear what you think, what you've tried, what you've learned or what you disagree with)
 >
-> [Read the longer version →](#why-this-exists)
+> [What I hope you'll find here →](#why-this-exists)

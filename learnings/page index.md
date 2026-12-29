@@ -1,6 +1,6 @@
 #index
 
-[[why this exists|Why I put this together]] !!
+[[why this exists|What I hope you'll find here]] !!
 # learning & creativity
 [[how to come up with big ideas]] !!
 [[a learning mindset]] !!
@@ -33,7 +33,7 @@
 # leadership & decision-making
 [[leadership without authority]] !!
 [[helping others grow]] !!
-[[helping others solve problems]] !!
+[[when someone asks for your help|When someone asks for your help]] !!
 [[distributed decision-making]] !!
 [[logging decisions]] !!
 

@@ -5,7 +5,7 @@
       "name": "",
       "files": [
         {
-          "name": "Why I put this together",
+          "name": "What I hope you'll find here",
           "path": "learnings/why this exists.md",
           "tags": [],
           "headings": [],
@@ -783,8 +783,8 @@
           "readingMinutes": 7
         },
         {
-          "name": "helping others solve problems",
-          "path": "learnings/helping others solve problems.md",
+          "name": "When someone asks for your help",
+          "path": "learnings/when someone asks for your help.md",
           "tags": [],
           "headings": [
             {
@@ -853,7 +853,7 @@
             }
           ],
           "links": [
-            "learnings/helping others solve problems.md",
+            "learnings/when someone asks for your help.md",
             "learnings/logging decisions.md"
           ],
           "done": true,

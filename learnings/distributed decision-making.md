@@ -41,7 +41,7 @@ When we ask someone to take responsibility for solving a problem, how much of th
 
 Have we decided what the problem is? What a good solution would look like? How they should go about finding one? Which trade-offs they're allowed to make?
 
-In [[helping others solve problems|Helping others solve problems]], we look at how two people can agree on what needs doing and still have quite different ideas about who's responsible for each part of the work.
+In [[when someone asks for your help|When someone asks for your help]], we look at how two people can agree on what needs doing and still have quite different ideas about who's responsible for each part of the work.
 
 Someone might have complete freedom to choose how to investigate a problem, share responsibility for interpreting the findings and have very little influence over what gets changed as a result.
 

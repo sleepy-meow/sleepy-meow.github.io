@@ -48,7 +48,9 @@ People question each other's assumptions, point out shortcomings in each other's
 
 # what causes the fear?
 
-==todo: say something about it being a comlpex topic and this page being more about why it matters and what happens, and the other page  [[building psychological safety]] being more about why it happens and what to do about it==
+==todo: put some emphasis on it being a comlpex topic and this page being more about why it matters and what happens, and the other page  [[building psychological safety]] being more about why it happens and what to do about it==
+
+==Emphasize the importance of getting curious about *why* people feel unsafe before deciding what needs to change.==
 # Why it's bad for business
 > When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside. (simon sinek, leaders eat last)
 

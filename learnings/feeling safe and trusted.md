@@ -97,9 +97,11 @@ _If nobody disagrees, how confident are we that everyone agrees?_
 
 *If you've been working on improving psychological safety and the number of reported problems has doubled, how do you know whether things have gotten worse or your efforts are paying off?*
 
-How you respond may influence how many problems you hear about in the future.
+If one person raises a concern and five others suddenly start voicing similar concerns, it's worth getting curious about what exactly has spread.
 
+Was it the dissatisfaction or the willingness to talk about it?
 
+→ [[courage is contagious]]
 # When safety is uncertain
 
 You don't need to have been punished for speaking up to feel hesitant about doing so. **Sometimes it's enough to have no idea how someone will react**. We learn what's safe to say from how people respond to us, what happens to others and what our organization rewards.

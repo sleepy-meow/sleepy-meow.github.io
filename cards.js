@@ -1,6 +1,6 @@
 const {renderCards, formatArticleOpening, addCategoryIcon, articleMetadata} = (() => {
 const sectionIcons={
-'Favorites':'M12 2.5l3 6.1 6.7 1-4.85 4.7L18 21l-6-3.15L6 21l1.15-6.7L2.3 9.6l6.7-1z',
+'A few of my favorites':'M12 2.5l3 6.1 6.7 1-4.85 4.7L18 21l-6-3.15L6 21l1.15-6.7L2.3 9.6l6.7-1z',
 'All pages':'M3 5.5h1.5M3 12h1.5M3 18.5h1.5M9 5.5h12M9 12h12M9 18.5h12'
 };
 const topics={
@@ -103,7 +103,7 @@ function renderCards(welcome, descriptions) {
   }
   const intro=d.createElement('details');
   intro.className='home-intro';
-  intro.innerHTML='<summary>Why this exists</summary><div aria-live="polite"></div>';
+  intro.innerHTML='<summary>What got me curious about this</summary><div aria-live="polite"></div>';
   welcome.querySelector('.lead').after(intro);
   const copy=intro.querySelector('div');
   async function loadIntro(){
@@ -155,9 +155,9 @@ function renderCards(welcome, descriptions) {
     if(featured){
       const badge=line(label,'category');
       addCategoryIcon(badge,category);
-      const [,color,lightColor]=topics[category] || topics.resources;
-      setTone(link,{color,lightColor});
     }
+    const [,color,lightColor]=topics[category] || topics.resources;
+    setTone(link,{color,lightColor});
     const title=name==='links & resource'?'Links & resources':name[0].toUpperCase()+name.slice(1);
     line(title,featured?'title':'');
     const subtitle=descriptions.get(name.toLowerCase());
@@ -165,7 +165,6 @@ function renderCards(welcome, descriptions) {
     link.onclick=e=>{
       if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
       history.replaceState({...history.state,homeScroll:window.scrollY},'');
-      preferChapters=true;
     };
     return link;
   }
@@ -187,7 +186,7 @@ function renderCards(welcome, descriptions) {
   for(const item of published.sort((a,b)=>rank(a)-rank(b)).slice(0,6)){
     tiles.append(pageLink(item,true));
   }
-  const favorites=section('Favorites');
+  const favorites=section('A few of my favorites');
   favorites.append(tiles);
   const index=section('All pages');
   index.id='all';

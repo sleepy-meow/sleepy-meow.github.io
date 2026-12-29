@@ -1,6 +1,6 @@
 #index
 
-[[why this exists]] !!
+[[why this exists|Why I put this together]] !!
 # learning & creativity
 [[how to come up with big ideas]] !!
 [[a learning mindset]] !!

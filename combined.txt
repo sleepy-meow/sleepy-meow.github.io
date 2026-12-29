@@ -4,11 +4,9 @@
 
 ## What helps creative teams thrive?
 
-A collection of ideas and practical tools about culture, collaboration, and learning. Pick a topic that resonates with you.
+A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.
 
-*work in progress — all feedback is much appreciated*
-
-> *If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.*
+> *“If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.”*
 
 ### favorites
 
@@ -16,7 +14,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - [designing for information flow](#designing-for-information-flow) - How information flow enables adaptability.
 - [developer user experience](#developer-user-experience) - Our ways of working have a user experience, too.
 - [feeling safe and trusted](#feeling-safe-and-trusted) - The hidden cost of a quiet room.
-- [cross team connectors](#cross-team-connectors) - The invisible glue between teams.
+- [feedback checklists](#feedback-checklists) - Practical things to consider before, during and after a feedback conversation.
 - [leadership without authority](#leadership-without-authority) - When are we already exercising leadership without realising it?
 
 ### other pages
@@ -36,17 +34,16 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 **Feedback**
 
 - [clear is kind](#clear-is-kind) - How can a well-meant attempt to soften feedback leave someone guessing?
-- [feedback checklists](#feedback-checklists) - Practical things to consider before, during and after a feedback conversation.
 
 **Designing ways of working**
 
 - [understanding the problem](#understanding-the-problem) - We can get remarkably good at solving the wrong problem.
 - [emergent facilitation](#emergent-facilitation) - How do we help a group discover its own answers without steering it towards ours?
-- [start with the users](#start-with-the-users) - What can you learn from watching someone work that you’d miss by asking?
 
 **Breaking down silos**
 
 - [the hidden cost of complexity](#the-hidden-cost-of-complexity) - Why does a small change sometimes take so much coordination?
+- [cross team connectors](#cross-team-connectors) - The invisible glue between teams.
 - [rigid teams vs teaming](#rigid-teams-vs-teaming) - What happens when the problem needs a different mix of people?
 
 **Leadership & decision-making**
@@ -60,7 +57,6 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have) - We see what people do, but rarely what they're up against.
 - [motivation](#motivation) - What makes it easier to get absorbed in the work?
-- [conflict avoidance](#conflict-avoidance) - What happens to disagreements that never make it into the room?
 
 **Resources**
 
@@ -90,7 +86,6 @@ A collection of ideas and practical tools about culture, collaboration, and lear
   - [developer user experience](#developer-user-experience)
   - [understanding the problem](#understanding-the-problem)
   - [emergent facilitation](#emergent-facilitation)
-  - [start with the users](#start-with-the-users)
 - **breaking down silos**
   - [designing for information flow](#designing-for-information-flow)
   - [rigid teams vs teaming](#rigid-teams-vs-teaming)
@@ -105,7 +100,6 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - **understanding behavior**
   - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
   - [motivation](#motivation)
-  - [conflict avoidance](#conflict-avoidance)
 - **resources**
   - [links & resource](#links-resource)
 
@@ -115,34 +109,37 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 ## why this exists
 
-_“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people actually know how and feel safe doing so.
+_“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people **actually know how** and **feel safe doing so**.
 
-The behaviours behind these statements are concrete, teachable skills.
+Giving feedback well takes practice. So does receiving feedback you'd rather not hear.
 
-Yet it's not always obvious where to learn these skills. The idea behind this collection is to make useful knowledge and practical tools easier to find, and to lower the effort it takes to pick them up.
+So how do we learn to do it well?
+
 
 > There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
 
-Much of what's useful here isn't exclusive to any particular job title, or even limited to the workplace. A surprising amount of it is hidden behind book covers that don't always do their contents justice.
 
-Of course, reading about a difficult conversation is very different from having one. But having some tools and language to draw on can give us a starting point for learning through experience. And there can be a big difference between having a starting point and having none at all.
+Reading about difficult conversations won't make the next one easy. But it might give you a better idea of how to start it and, after you've inevitably messed it up and gone to sit in the car and eat a whole bag of candy beans, what to try differently next time.
 
-I don't think there's a universally right answer to any of this. But the better we understand **how different approaches work, why they work and under what conditions**, the better equipped we are to adapt them to our own circumstances.
+While you're sitting in the car, it might also be worth considering how much of what just happened you could reasonably have influenced by choosing your words more carefully.
+
+We spend quite a bit of time thinking about what people need to learn to do their jobs well. *How much time do we spend figuring out what's getting in the way of them doing things they already know how to do?*
+
+
 
 > story
->
 > Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.
 >
-> The thing about ADHD hyperfocus (in my experience) is that given the right conditions, something you might otherwise find unbearably tedious can become relaxing evening reading.
+> The thing about ADHD hyperfocus (in my experience) is that **given the right conditions**, something you might otherwise find unbearably tedious can become relaxing evening reading.
 > 
-> One day you're minding your own business and your brain decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've read more books and research papers about how people work together than you care to admit.
->
+> One day you're minding your own business and your brain decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've inadvertently read so many books and research papers about how people work together that the world looks rather different when you finally look up.
+> 
 > The trouble is finding people to nerd out about it with (compared to, say, trains). It turns out that people with similar reading lists tend to be rather busy people.
 > 
 > Which leaves me wondering what the hell to do with all that information in my head.
-> 
+>
 > You can unlearn habits, but it's harder to unread books.
-> 
+>
 > So I built a website.
 
 ---
@@ -152,6 +149,8 @@ I don't think there's a universally right answer to any of this. But the better 
 <!-- learnings/how to come up with big ideas.md -->
 
 ### how to come up with big ideas
+
+#food-for-thought
 
 > It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
@@ -302,6 +301,8 @@ Creating the conditions for creativity is itself part of creative work. And unli
 <!-- learnings/a learning mindset.md -->
 
 ### a learning mindset
+
+#food-for-thought
 
 A learning mindset reframes _“Did you do it right?”_ to _“What did we learn?”_
 
@@ -455,6 +456,8 @@ Do we recognize the value of discovering that something is worth reconsidering a
 
 ### how to fail
 
+#practical-advice
+
 > ?Failure isn't a necessary evil. In fact, it isn't evil at all. It is a necessary consequence of doing something new. (Ed Catmull, Creativity Inc)
 
 Finding a good idea often means trying things that don’t work. Sometimes those attempts help us refine an idea; sometimes they reveal something we weren’t looking for.
@@ -598,6 +601,8 @@ A retrospective that produces a list of action items isn't necessarily a success
 <!-- learnings/challenging our thinking.md -->
 
 ### challenging our thinking
+
+#deep-dive
 
 An explanation can make perfect sense to us and still be missing something important.
 
@@ -810,6 +815,10 @@ Ray Dalio, Masters of Scale
 
 ### feeling safe and trusted
 
+#deep-dive
+
+
+
 > We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 
 We hire people for their knowledge, judgement and creativity. We encourage them to share unfinished ideas, challenge our thinking and tell us when something's going wrong.
@@ -842,7 +851,7 @@ Even when we have something valuable to contribute, we may hesitate to share it.
 
 _How much of your attention goes into figuring out what to say, and how much goes into figuring out whether you can say it?_
 
-#### What psychological safety looks like from the outside
+#### What a safe team looks like from the outside
 
 We rarely notice the moment someone decides it's safer to keep something to themselves. It's easy to mistake their silence for agreement, a lack of ideas or a lack of interest.
 
@@ -854,7 +863,11 @@ People question each other's assumptions, point out shortcomings in each other's
 
 *Where do disagreements happen? In the meeting, in the hallway afterwards, or nowhere at all?*
 
+#### what causes the fear?
 
+==todo: put some emphasis on it being a comlpex topic and this page being more about why it matters and what happens, and the other page  [building psychological safety](#building-psychological-safety) being more about why it happens and what to do about it==
+
+==Emphasize the importance of getting curious about *why* people feel unsafe before deciding what needs to change.==
 #### Why it's bad for business
 > When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside. (simon sinek, leaders eat last)
 
@@ -862,10 +875,9 @@ People question each other's assumptions, point out shortcomings in each other's
 
 Every organization faces two sets of dangers:
 
-**Outside:** competitors, changes in the market, a technology that makes your product obsolete.
-**Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead.
+**Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 
-While we have limited control over many external threats, we have considerable influence over the ones we create ourselves.
+**Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but _variable, and well within our control._
 
 **The time and energy people spend protecting themselves from each other is time and energy unavailable for solving problems together.**
 
@@ -878,8 +890,7 @@ The less psychologically safe an organization is, the less accurate a picture it
 
 **We can get remarkably good at reducing the number of mistakes we hear about without reducing the number of mistakes we make.**
 
-One thing I'd be curious about is how often people hear about problems _before_ shit hits the fan, while there's still something we can do about them.
-
+One thing I'd be curious about is how often people hear about problems _before_ shit hits the fan, when both the amount of shit and the speed of the fan are still relatively manageable.
 #### the illusion of alignment
 > Many organizational leaders genuinely believe that "no news" means that things are going well. What many people do not realize is that motivation by fear is indeed highly effective - effective at creating the illusion that goals are being achieved. (amy edmondson, the fearless organization)
 
@@ -903,10 +914,12 @@ _If nobody disagrees, how confident are we that everyone agrees?_
 
 *If you've been working on improving psychological safety and the number of reported problems has doubled, how do you know whether things have gotten worse or your efforts are paying off?*
 
-How you respond may influence how many problems you hear about in the future.
+If one person raises a concern and five others suddenly start voicing similar concerns, it's worth getting curious about what exactly has spread.
 
+Was it the dissatisfaction or the willingness to talk about it?
 
-#### The hidden cost of ambiguity
+→ [courage is contagious](#courage-is-contagious)
+#### When safety is uncertain
 
 You don't need to have been punished for speaking up to feel hesitant about doing so. **Sometimes it's enough to have no idea how someone will react**. We learn what's safe to say from how people respond to us, what happens to others and what our organization rewards.
 
@@ -924,7 +937,7 @@ _How much reassurance would you need before trying again?_
 > Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/))
 
 
-##### The other side of speaking up
+##### The other side of silence
 
 _If you were doing something that was causing problems for your colleagues, how confident would you be that someone would tell you?_
 
@@ -945,31 +958,35 @@ Edmondson talks about four different zones:
 | high psychological safety | Comfort Zone  | Learning & High Performance Zone |
 | low psychological safety  | Apathy Zone   | Anxiety Zone                     |
 
-Getting this wrong can be quite expensive. Increasing the pressure on someone who's already anxious about their performance may make it even harder for them to do their job.
+No one wins from mixing these up. Increasing the pressure on someone who's already anxious about their performance is like trying to smooth rough waters with a flat iron.
 
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance. (amy edmondson, the fearless organization)
 
 
 
-#### the stakes for speaking up are not equal
+#### The stakes for speaking up are not equal
 
 You might be quite comfortable disagreeing with a colleague over lunch and considerably less comfortable making the same argument to the person evaluating your performance.
 
 > Hierarchy - or, more specifically, the fear it can create when not handled well - reduces psychological safety. (Amy Edmondson, The Fearless Organization)
 
-Even two people working for the same manager can have very different ideas about how safe it is to disagree. One might have worked with them for ten years. The other might be three weeks into their probationary period.
+How willing we are to take a risk depends both on how likely we think something is to go wrong and how much we have to lose if it does.
+
+Two people can have exactly the same understanding of how their manager is likely to react and reach entirely different conclusions about whether it's worth speaking up. And both could be right.
 
 Differences in employment security, professional reputation and personal circumstances can make what feels like a casual disagreement to one person feel like risking their livelihood to another.
 
 **It's easy to underestimate the cost of speaking up when you don't have to pay it yourself.**
 
-Leaders have much the same need to feel safe and trusted as anyone else. But the more influence we have over someone's working life, the greater our responsibility for making it safe for them to be honest with us.
+Leaders have much the same need to feel safe and trusted as anyone else. But the more influence we have over someone's working life, the greater our responsibility for making it safe for them to tell us things we might not want to hear.
 
-Even the most supportive manager may struggle to make it safe to speak up if the organization rewards people for keeping quiet.
+How well a manager can do this depends partly on how safe they feel themselves. Even the most supportive manager may struggle to make it safe to speak up if the organization rewards people for keeping quiet.
 
 ---
 
+
 <img src="pasted%20images/courage-charcoal.png" alt="courage-charcoal.png" width="446">
+€Where each of us ends up on this graph depends on what we're raising, who we're raising it with and how much we have to lose. A CEO challenging their board might well find themselves dangling off that cliff too.
 #### Making it easier to speak up
 
 While there's nothing inherently wrong with [encouraging people to be braver](#courage-is-contagious), ***what could we change to make speaking up require less courage in the first place?***
@@ -1003,11 +1020,15 @@ If someone on your team raises a concern about a decision made by your own manag
 
 ### building psychological safety
 
+#practical-advice
+
 > [!WARNING] todo: incorporate the commented out stuff into this page 
 
 Psychological safety isn't something we can declare into existence.
 
-> ?Speaking up is only the first step. The true test is how leaders respond when people actually do speak up. (amy edmondson, the fearless organization)
+> Speaking up is only the first step. The true test is how leaders respond when people actually do speak up. (amy edmondson, the fearless organization)
+
+(todo: maybe add something about to know how to build it we first need to get curious about what causes the fear in the first place)
 #### the unwritten rules of speaking up
 
 People often carry assumptions about when it is and isn't safe to speak up at work:
@@ -1097,7 +1118,7 @@ Sometimes the most compassionate thing we can do is pay attention. To feel it. T
 
 - **Making disagreement ordinary**
 
-  Demonstrating that people can disagree about ideas without it affecting their relationships or requiring special courage or preparation. (see [conflict avoidance](#conflict-avoidance))
+  Demonstrating that people can disagree about ideas without it affecting their relationships or requiring special courage or preparation. (see conflict avoidance)
 
 </div>
 
@@ -1264,6 +1285,8 @@ amy edmondson - the fearless organization
 
 ### lowering the bar for participation
 
+#practical-advice
+
 People often set the bar too high for how polished, certain, senior, or important a contribution needs to be before it's worth saying out loud.
 
 _Lowering the bar for participation is not lowering the bar for standards._ The bar we want to keep high is the standard of the work. The bar we want to keep low is what it costs someone to contribute.
@@ -1334,6 +1357,8 @@ _Inviting input and repeatedly ignoring it teaches people that participation is 
 <!-- learnings/courage is contagious.md -->
 
 ### courage is contagious
+
+#food-for-thought
 
 > The level of collective courage in an organization is the absolute best predictor of that organization's ability to be successful in terms of its culture, to develop leaders, and to meet its mission. (brene brown, dare to lead)
 
@@ -1548,6 +1573,8 @@ The goal isn't to create a culture where everyone constantly needs to be brave. 
 
 ### clear is kind
 
+#practical-advice
+
 _Good feedback is specific, actionable, contextual, and open to dialogue._
 
 Giving someone difficult feedback can involve considerable uncertainty. We may be unsure whether we've interpreted a situation correctly, whether our expectations were reasonable, or how to communicate a concern without unnecessarily hurting someone we care about.
@@ -1704,68 +1731,80 @@ The risks associated with giving and receiving feedback also aren't necessarily 
 
 ### feedback checklists
 
+#checklist
+
 _What would I like the other person to be able to do differently after this conversation?_
 
-These questions can help you prepare for a feedback conversation, examine your own assumptions and consider what the other person might need from you.
+I've adapted ideas from Brené Brown's *The Engaged Feedback Checklist*, John Amaechi's *The Promises of Giants* and Oren Jay Sofer's *Say What You Mean*.
 
-#### before the conversation
+#### am I ready to give feedback?
 
 | Focus | Ask yourself |
 |---|---|
-| **Intent** | What am I hoping this conversation will accomplish? Who will benefit from it? |
-| **Timing** | Am I raising this while the other person still has an opportunity to do something about it? |
-| **Expectations** | Have we previously agreed on what good looks like? |
-| **Evidence** | What have I personally observed? What have I heard from others? |
-| **Interpretation** | What assumptions am I making about their intentions, abilities or motivation? |
-| **Context** | What might I be unaware of that would change my understanding of the situation? |
+| **Intent** | How will this help them? How much of this is me wanting to vent? |
+| **Appreciation** | Do they know what I appreciated about their work and what difference it made? |
 | **Ownership** | What might I have contributed to the situation? |
-| **Power** | How might my position influence their willingness to disagree with me? |
-| **Readiness** | Am I genuinely prepared to discover that I'm wrong? |
+| **Openness** | Am I willing to be as open about my own mistakes as I'm asking them to be about theirs? |
+| **Timing** | Does either of us need time to cool down? |
+
+Are they ready too?
+
+> “I'd like to talk about how yesterday's handover went. Do you have a few minutes now, or would later today work better?”
+
+#### is my feedback useful?
+
+| Focus | Ask yourself |
+|---|---|
+| **Evidence** | What have I observed myself? What have others told me? What am I assuming about their intentions, abilities or motivation? |
+| **Curiosity** | Is there anything they could tell me that would change my mind? |
+| **Standards** | Have I ever told them what I expect? Am I presenting a personal preference as an objective requirement? |
+| **Expectations** | Do they know what's required and what's open to discussion? |
+| **Choice** | How would I respond if they said no? |
+| **Timing** | What can they still change? |
+| **Wording** | Would any of this hurt them without helping them understand what needs to change? |
 
 #### during the conversation
 
 | Focus | Ask yourself |
 |---|---|
-| **Clarity** | Have I explained what happened and why it matters? |
-| **Curiosity** | Am I giving them a genuine opportunity to influence my understanding? |
-| **Specificity** | Am I describing something they can change? |
-| **Standards** | Am I presenting a personal preference as an objective requirement? |
-| **Impact** | Have I explained the consequences without assuming intent? |
-| **Understanding** | Have we established what each of us understood from the conversation? |
-| **Support** | What can I do to make improvement possible? |
+| **Clarity** | Have I explained what I noticed and why it matters? |
+| **Listening** | Could I explain their perspective in a way they'd recognise as their own? |
+| **Power** | How might my position influence their willingness to disagree with me? |
+| **Underlying need** | What do I need from them? Could they meet that need another way? |
+| **Support** | Is there something they need from me? Am I getting in their way? |
 
 #### how could I phrase it?
 
-Sometimes it's easier to recognise what makes feedback useful by comparing different ways of expressing the same concern.
+Try saying it out loud. If you heard this, would you know what prompted it? Would you feel able to offer a different explanation?
+
+And if you're asking a question, are you interested in hearing the answer?
 
 | Instead of | Consider |
 |---|---|
-| “You need to communicate better.” | “After Tuesday's meeting, we had three different understandings of the deadline. Can we explore what happened?” |
-| “You're not proactive enough.” | “I was hoping you'd flag dependencies before they became blockers. Have we talked about that expectation before?” |
-| “People are finding you difficult to work with.” | “There's something I noticed in our last planning meeting that I'd like to understand better.” |
-| “You're overcomplicating things.” | “Which problems are we trying to solve with this additional complexity?” |
+| “You need to communicate better.” | “After Tuesday's meeting, three of us came away with different deadlines. Which one did you have in mind?” |
+| “You're not proactive enough.” | “I'd have liked to know sooner that you were waiting for the figures. Had we agreed when you'd let me know?” |
+| “People are finding you difficult to work with.” | “I noticed you interrupted Alex a few times during our planning meeting. How did that discussion feel to you?” |
+| “You're overcomplicating things.” | “I'm concerned about how much time this will take to maintain. Is there a simpler way we could achieve the same thing?” |
 | “You need to take more ownership.” | “Are there decisions you're waiting for me to make that you'd prefer to make yourself?” |
 | “You should have asked for help.” | “Was there anything that made it difficult to ask for help earlier?” |
-| “You need to be more open to feedback.” | “What parts of my feedback don't make sense from your perspective?” |
-| “We've already discussed this.” | “What have we learned since we last discussed this?” |
+| “That's not what I meant.” | “Can I check that I've understood what you heard me say?” |
+| “Great job on the presentation!” | “The way you explained the trade-offs helped me understand why we'd chosen the more expensive option.” |
 | “You're being defensive.” | “Is there something you feel I haven't understood about the situation?” |
 
 #### after the conversation
 
 | Focus | Ask yourself |
 |---|---|
-| **Shared understanding** | Do we agree on what needs to change, even if we disagree about what happened? |
-| **Action** | Does each of us know what we're going to do next? |
+| **Next steps** | Even if we disagree about what happened, do we agree on what needs to change and who'll do what? |
 | **Commitments** | Have I followed through on the support I offered? |
 | **Progress** | How will we recognise improvement? |
-| **Feedback loop** | Have I given them an opportunity to tell me how the conversation went for them? |
 | **Repair** | Is there anything I need to clarify, correct or apologise for? |
 
 _Would the way I handled this conversation make it easier or harder for this person to raise a concern with me in the future?_
 
 ##### further reading
 
-These checklists draw on ideas explored throughout this collection, particularly [clear is kind](#clear-is-kind), and [building psychological safety](#building-psychological-safety).
+See also [clear is kind](#clear-is-kind) and [building psychological safety](#building-psychological-safety).
 
 > [!LINK] Article · Psychological Safety: [Giving feedback with psychological safety](https://psychsafety.com/giving-feedback-with-psychological-safety/)
 
@@ -1773,6 +1812,9 @@ These checklists draw on ideas explored throughout this collection, particularly
 
 > [!BOOK] John Amaechi - [The Promises of Giants](https://www.hachette.co.uk/titles/john-amaechi/the-promises-of-giants/9781529345902/)
 > Chapter 9.
+
+> [!BOOK] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book)
+> Chapters 10 and 11.
 
 > [!LINK] Post · Amy Gibson: [12 Feedback Phrases Great Leaders Use](https://www.linkedin.com/feed/update/urn:li:activity:7540400639160246272/)
 
@@ -1785,6 +1827,8 @@ These checklists draw on ideas explored throughout this collection, particularly
 <!-- learnings/developer user experience.md -->
 
 ### developer user experience
+
+#deep-dive
 
 > Your company should be your best product, since it’s the product that produces all the others. (Jason Fried, Signal v. Noise)
 
@@ -1828,7 +1872,7 @@ This relates to the concept of [UX maturity](https://www.nngroup.com/articles/ux
 
 Applying this in practice starts with understanding how work actually gets done, involving the people doing it, and evaluating improvements against their intended outcomes.
 
-Related: [understanding the problem](#understanding-the-problem), [start with the users](#start-with-the-users)
+Related: [understanding the problem](#understanding-the-problem), start with the users
 
 #### designing for flow state
 
@@ -1979,6 +2023,8 @@ the venture mindset
 
 ### understanding the problem
 
+#practical-advice
+
 > ?It is easy to make things hard. It is hard to make things easy. (Alphonse Chapanis, a pioneer of human factors and ergonomics)
 
 In complex work, different people may experience different parts of the same problem, and have quite different ideas about what needs solving.
@@ -2061,6 +2107,8 @@ See also [framing the work as learning experiments](#how-to-fail).
 <!-- learnings/emergent facilitation.md -->
 
 ### emergent facilitation
+
+#practical-advice
 
 > ?Change begins in a shift in narrative. (peter block, community: the structure of belonging)
 
@@ -2154,205 +2202,13 @@ peter block - community
 
 ---
 
-<!-- learnings/start with the users.md -->
-
-### start with the users
-
-> ?You’ve got to start with the customer experience and work back toward the technology - not the other way around. (Steve Jobs, some keynote)
-
-_Bite-sized learnings from designing tools and workflows for game developers._
-
-#### understanding the users
-
-> [!SUCCESS] Defining user experience
-> User experience refers to how a user interacts with and operates a product, system, or service, including perceptions of utility, ease of use, and efficiency.
-> <img src="pasted%20images/ux-pyramid.svg" alt="ux-pyramid.svg" width="354">
-
-> [!SUCCESS] the importance of watching users work
-> _**what people say they do vs what they actually do is often quite different**_
-> 
-> metrics and focus groups don’t replace actually sitting down with the users watching them work.
-> 
-> it’s totally normal that during development of a tool we become blind to our own design in some way.
-> 
-> <img src="pasted%20images/Pasted%20image%2020260827141517.png" alt="Pasted image 20260827141517.png" width="464">
-> this is also totally normal, the reason to sit next to the user when they are testing the tool is to have the chance to ask them to explain why.
->
-> Suppose we notice that almost every artist opens the export settings, spends a few seconds looking through them and closes the window without changing anything.
->
-> It seems like an easy step to eliminate. Then one of the artists explains what they're looking for.
->
-> “That's the only place I can see which folder my files are going to end up in.”
-
-> [!SUCCESS] Dogfooding
-> There's value in getting personally annoyed by annoying workflows.
-> 
-> Skipping this step leaves room for missing big fundamental problems in the design. There’s also often lots of stuff that people won’t mention / don’t realize could be easily fixed or automated entirely.
-> 
-> When replacing existing tools, using older tools provides a baseline for comparison.
-
-> [!SUCCESS] digging for the root cause
-> Initial feedback may represent symptoms rather than underlying causes.
-> - 5 whys
-
-#### choosing what to invest in
-
-> [!SUCCESS] Finding the right balance
-> maintaining balance between user, developer, and stakeholder requirements.
-> <img src="pasted%20images/ux-balance.svg" alt="ux-balance.svg" width="624">
-
-> [!SUCCESS]  estimating return on investment
-> A rough estimate of the value of an improvement can help decide what's worth investing in.
-> 
-> **Potential benefits**
-> Time saved per occurrence × number of users × frequency of use × expected useful lifespan
-> 
-> **vs. the total cost**
-> Development time + future maintenance & support + time it takes to adopt & learn + opportunity cost of not working on something else.
-> 
-> **Example**
-> 5 minutes saved × 4 times a day × 35 users
-> 
-> = 11.7 hours per day, or roughly *350 days per year*
-> 
-> Other benefits, such as reducing cognitive load, avoiding context switching, reducing errors and enabling faster creative iteration, are harder to quantify but can be equally or even more valuable.
-> 
-> These calculations often end up looking like this:
-> 
->  <img src="pasted%20images/Pasted%20image%2020260827141326.png" alt="Pasted image 20260827141326.png" width="296">
-> **Caveat:** the purpose of these estimates is to support better decisions, not to create an illusion of precision. **Creative work and human cognition can't be reduced to a single number**, and optimizing for what's easily measurable can come at the expense of things that are harder to measure but ultimately more valuable.
-
-> [!SUCCESS] prioritization
-> sometimes need to choose to let some fires burn - it’s easy to get caught up with lots of small things and miss the one thing that really matters.
-
-> [!SUCCESS] Features vs goals
-> More features do not always make a better tool, adding more features can introduce disproportionate complexity
-> 
-> <img src="pasted%20images/feature-complexity.svg" alt="feature-complexity.svg" width="360">
-> every additional feature needs to be developed & maintained, and istime away from other things
-
-> [!SUCCESS] do one thing really well
-> a simple tool is easier to maintain
-
-#### designing for human cognition
-
-> [!SUCCESS] designing for cognitive load
-> A good rule of thumb is to ask: does this change reduce the cognitive load for the group as a whole, in the long run?
-> 
-> When designing interfaces, a useful heuristic is to consider the different kinds of effort involved:
-> - Cognitive: thinking, remembering, making decisions.
-> - Visual: scanning, finding, interpreting information.
-> - Physical: clicking, typing, navigating.
-> 
-> More interactions are not inherently negative if they reduce the mental effort required to accomplish something.
-
-> [!SUCCESS] reducing distractions
-> context switching - a considerable time can be lost each time you switch your attention from one topic to another before regaining full focus.
-> 
-> it’s often possible to still “feel” like you’re doing something useful, but in the end get nothing done.
-> 
-> severity depends on the type of distraction (and [contexts you’re switching between](https://ics.uci.edu/~gmark/chi08-mark.pdf)), for example making art → figuring out why a tool doesn’t work is quite high.
-
-> [!SUCCESS] common reasons why users didn’t read the manual
-> - not knowing know it exists
-> - it doesn’t exist
-> - it’s difficult to find / navigate to
-> - it’s hard to understand
-> - it contains a lot of irrelevant information to the user
-> 
-> > “if the user can’t find it, it doesn’t exist”
-
-#### designing through learning
-
-> [!SUCCESS] iterative design
-> Frequent, small iterations reduce the need for significant course corrections.
-> 
-> analyze the situation → design 1+ focused improvements → evaluate impact on user experience
-> 
-> the goal of one iteration is to learn something out of it.
->
-> <img src="pasted%20images/iteration-size.svg" alt="iteration-size.svg" width="528">
-> 
-> The typical steps of iterative design in user interfaces:
- >    1. Create an initial interface design
- >    2. Present the design to several test users
- >    3. Note any problems had by the test user
- >    4. Refine interface to account for/fix the problems
->     1. Repeat steps 2-4 until user interface problems are resolved
-
-> [!SUCCESS] prototypes
-> validating early without writing complex code or setting a new workflow into stone.
-> 
-> vibe coding can be great for building scrappy prototypes simply to answer the question "would this idea be useful?"
-
-> [!SUCCESS] user testing
-> Testing early and frequently reduces the likelihood of developing unused or irrelevant features.
->
-> Suppose we give artists a button to export everything in one go. A week later, they're still exporting files one at a time.
->
-> Before we make the button any bigger, it might be worth asking someone to walk us through their last export.
->
-> “Yesterday one of the trees failed to export. The tool told me it had exported 47 out of 48 trees. Any idea which one I need to fix?”
->
-> **What did the old way of doing things make possible that the new one makes difficult?**
-
-> [!SUCCESS] “we’re evaluating the tool, not the user”
-> ^ important to say out loud before user testing  
-> users often blame themselves for not understanding how to use a tool.
-
-> [!SUCCESS] user testing & analogy to code reviews
-> Without review, user interfaces and documentation can become difficult to understand.
-> 
-> Reviewing ensures clarity for others.
-
-> [!SUCCESS]  learning from mistakes
-> postmortems, decision logs, etc. help identify repeating patterns over time.
-
-#### enabling ownership and autonomy
-
-> [!SUCCESS] building ownership through participation
-> We end up adopting inefficient workflows or forget to update them when they stop serving their purpose. In the land of tech art the technology side of things is often easy, it's getting everyone onboard to change the way they're used to working that's the real challenge.
->
-> One approach would be to spend months behind the scenes developing a tool or planning a change, and then presenting it to the team as "here you have it, we're going to use this whether you want it or not".
-> 
-> The other approach, which has worked quite well for tech art improvements, is to present ideas as deliberately scrappy looking prototypes. Most of them will be discarded, but when you find something valuable to improve, people will tell you about it. 
-
-> [!SUCCESS]  lowering the barrier to contribute
-> the lower the barrier is to extend a tool, the more people can help improve & customize it
-
-> [!SUCCESS] Enabling people to make informed decisions
-> a guide that enables people to make informed decisions will often outlive any tool or complex process. a good guide can also complement and reduce the overall complexity needed.
-> 
-> a guide can also be about a generic topic that isn’t explained well enough elsewhere (like this page i guess)
-
-#### sometimes the best tool is no tool
-
-A problem that initially looks like it needs a technical solution may turn out to be a problem with how information is shared, how responsibilities are divided, or how the work is organized.
-
-Sometimes a conversation, a useful guide, or a small change to a workflow accomplishes more than a new piece of technology.
-
-Every tool we introduce also becomes something that people need to learn, maintain, and work around when it doesn't quite fit their needs.
-
-The goal isn't to build better tools for their own sake, but to make the work easier.
-
-
-###### Resources
-> [!BOOK] Reid Hoffman - Masters of Scale
-
-> [!BOOK] David Lightbown - Designing the User Experience of Game Development Tools
-> A practical approach to observing how people work, understanding their goals, and testing improvements to their tools.
-
-> [!LINK] Article · Nielsen Norman Group: [10 usability heuristics for user interface design](https://www.nngroup.com/articles/ten-usability-heuristics/)
-
-> [!LINK] Guide · Growth.Design: [The psychology of design](https://growth.design/psychology)
-
----
-
 ## breaking down silos
 
 <!-- learnings/designing for information flow.md -->
 
 ### designing for information flow
+
+#deep-dive
 
 > The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
@@ -2707,6 +2563,8 @@ Related pages: [cross team connectors](#cross-team-connectors), [rigid teams vs 
 
 ### rigid teams vs teaming
 
+#food-for-thought
+
 An organization can give every team considerable autonomy while making it surprisingly difficult for people to work together across teams.
 
 We often organize work by assembling a team with the skills we expect to need, then assigning it a problem. But in complex work, understanding the problem is part of the work itself. What we learn may change whose knowledge we need.
@@ -2810,6 +2668,8 @@ amy edmondson, teaming
 
 ### cross team connectors
 
+#food-for-thought
+
 > ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
 
 In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
@@ -2907,6 +2767,8 @@ Sometimes the most valuable thing a connector can do is create a connection that
 
 ### the hidden cost of complexity
 
+#deep-dive
+
 Many organizational problems emerge through a series of perfectly reasonable decisions.
 
 **We tend to evaluate decisions individually, but experience their consequences collectively.**
@@ -2989,6 +2851,10 @@ We can meet every individual deadline while gradually making it harder to meet t
 > As human beings we are naturally inclined to seek out immediate solutions to uncomfortable problems and prioritize quick wins to advance our ambitions. (simon sinek, the infinite game)
 
 _Over what period of time does this decision make sense?_
+
+#### the peter principle
+
+==todo: explain why it happens and how to avoid it==
 
 #### leaving agreements implicit
 As an organization grows, agreements that once existed implicitly between a handful of people become increasingly difficult to rely on. What used to be common knowledge may never have been communicated to anyone who joined later.
@@ -3084,6 +2950,8 @@ kim nordström - up down up
 <!-- learnings/leadership without authority.md -->
 
 ### leadership without authority
+
+#food-for-thought
 
 > I define a leader as anyone who takes responsibility for finding the potential in people and processes, and who has the courage to develop that potential. (Brené Brown, Dare to Lead)
 
@@ -3284,6 +3152,8 @@ It's something worth learning for all of us, even when some of us have considera
 
 ### helping others grow
 
+#practical-advice
+
 > ?I start with the premise that the function of leadership is to produce more leaders, not more followers. (Ralph Nader, 1976)
 
 When someone asks us for help, it's surprisingly easy to take over the very part of the work they'd like to get better at. Particularly when we know how to do it and everyone's in a hurry.
@@ -3423,6 +3293,8 @@ _Perhaps one of the most useful measures of our leadership is how much better eq
 
 ### helping others solve problems
 
+#practical-advice
+
 We can agree on the problem we're trying to solve and still have quite different ideas about what we've agreed to do for each other.
 
 **When we offer to help, what does the other person think we've just offered to do?**
@@ -3548,6 +3420,8 @@ Before we leave, it's worth checking what each of us thinks we've agreed to do n
 <!-- learnings/distributed decision-making.md -->
 
 ### distributed decision-making
+
+#practical-advice
 
 _How do we give people the autonomy to make decisions while benefiting from the collective knowledge of the organization?_
 
@@ -3675,6 +3549,8 @@ We can disagree with someone's choice and still take responsibility for the prio
 <!-- learnings/logging decisions.md -->
 
 ### logging decisions
+
+#practical-advice
 
 > ?Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
 #### why to keep a log
@@ -3819,6 +3695,8 @@ simon sinek
 
 ### people are doing the best they can with what they have
 
+#food-for-thought
+
 > ?Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
 
 We see what someone produced, but rarely everything they had to navigate to produce it. Differences in performance don't necessarily reflect differences in ability or motivation.
@@ -3929,6 +3807,8 @@ kim nordström, up down up
 <!-- learnings/motivation.md -->
 
 ### motivation
+
+#food-for-thought
 
 > ?People are either motivated or they are not. Unless you give motivated people something to believe in, they will motivate themselves to find a new job. (simon sinek, start with why)
 
@@ -4071,96 +3951,6 @@ quote sources:
 simon sinek, start with why
 simon sinek, leaders eat last
 Mihaly Csikszentmihaly - Flow: The Psychology of Optimal Experience
-
----
-
-<!-- learnings/conflict avoidance.md -->
-
-### conflict avoidance
-
-> ?There was, on the whole, an astounding absence of serious antagonisms, considering the conditions under which they were attempting to exist. Possibly it was because they were in a state of almost perpetual minor friction. (alfred lansing, endurance)
-
-Avoiding conflict can feel comfortable in the moment. Sometimes we call this being kind. Sometimes we're afraid of damaging the relationship, looking difficult, or making things worse.
-
-The concern doesn't go away, though; it just changes form. Other people may read our silence as agreement, while frustration builds around something they haven't had a chance to understand or address. 
-
-Avoiding an uncomfortable conversation may feel kind in the moment, but it can leave someone dealing with consequences they were never given a chance to prevent. (see [clear is kind](#clear-is-kind))
-
-This also depends on how people respond. Making conflict easier requires both practice and repeated evidence that honesty will be treated with care. 
-#### practising disagreement before the stakes are high
-
-Low-stakes disagreements gives an easier way to practise: making a case, hearing objections, changing our minds, and continuing to get along afterwards.
-
-They can also give us evidence that it's safe to disagree. _I challenged an idea, someone listened, and our relationship was still okay afterwards._ Repeated experiences like this can make disagreement feel less threatening. People watching the exchange get information too: they see what happens when someone offers a different view.
-
-This connects to [predictability and psychological safety](#feeling-safe-and-trusted). Each disagreement is an opportunity to demonstrate that honesty is welcome. How people respond shapes what others will feel able to say next.
-
-The evidence in low stakes situations has its limits, but over time, constructive responses can support a useful cycle: feeling safer makes it easier to disagree, and handling disagreement well gives people more reason to feel safe.
-
-> [!INFO] Can conflict actually make our relationships stronger? (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/0iBQFU9NuiYOYa5s3ByZXR?si=6e54f47b478f4cc6)
-#### different ways of expressing disagreement
-
-People can have different ideas about what respectful disagreement looks like. For one person, openly challenging an idea signals interest and engagement. For another, the same exchange can feel embarrassing or damaging to the relationship. 
-
-A few differences are worth paying attention to:
-
-**How directly disagreement is expressed**
-“I'm not sure that will be easy” may carry a much stronger objection than the listener realises. Equally, “I disagree” may be intended as an ordinary contribution to the discussion.
-    
-**Where and with whom disagreement happens**
-Someone may be comfortable challenging a peer privately but reluctant to question a senior person in front of the team.
-    
-**How emotion is expressed**
-An animated exchange can feel energising to one person and confrontational to another. Volume and expressiveness are imperfect guides to someone's intentions. 
-
-It helps to make the team's expectations explicit: how we raise objections, how we invite quieter perspectives, and how we respond when someone challenges a decision. Give people several ways to contribute, including time to think, written input, and smaller conversations.
-
-The level of directness also depends on individual preferences, and on the existing relationship. 
-
-#### cultural differences
-
-> [!BOOK] Erin Meyer - The Culture Map
-> Practical advice for global teamwork, with real-life stories from around the world
-
-> story
-> for some reason these types of books often use dutch people as a bad example for being too direct...  ...they might have a point, but it goes both ways
-
-Being too direct can unintentionally hurt someone, but being too indirect can leave someone unaware that there's a problem in the first place, or sensing that something is left unsaid but not knowing what to ask about.
-
-What's particularly tricky is that both people may interpret the other's behaviour through their own cultural expectations, without realising they're working from different assumptions about what considerate communication looks like.
-
-One piece of advice in the book for multicultural environments is to err on the side of clarity (since the cost of making a fool of yourself can be less than risking a horrible misunderstanding), while being mindful of how the message might be received.
-
-It's also somewhat inevitable that we're all going to screw these things up sometimes.
-
-#### screwing up and trying again
-Sometimes a conversation just ends up being a train wreck. Even when we know what a good conversation looks like, we get defensive, interrupt, make assumptions, or say something sharper than we intended. This is totally normal. Getting it wrong doesn't necessarily damage the relationship beyond repair. How we respond afterwards can make a considerable difference.
-
-> I agree to practice empathy, screw it up, circle back, clean it up, and try again. 
-
-Circling back is a specific move rather than a vague intention: name what you did, resist explaining why it was justified, and ask for another attempt. *“You raised something hard and I got defensive instead of listening. Could we try that again?”* Treating an apology as a skill to practise, backed by different behaviour next time, is more useful than treating it as something you concede once you've run out of arguments.
-
-Be specific about what you did, make room for how it affected the other person, and follow through. You can apologise for how you handled a disagreement while still having a different view on the issue itself.
-
-Owning a mistake and repairing it can give people evidence that a difficult moment doesn't have to end the conversation. That evidence becomes stronger when your behaviour changes. 
-###### links and resources
-
-
-
-> [!BOOK] Priya Parker - The Art of Fighting: The Transformative Power of Conflict
-
-
-> [!BOOK] Patterson, Grenny, McMillan & Switzler - [Crucial Conversations: Tools for Talking When Stakes Are High](https://cruciallearning.com/books/crucial-conversations-book/)
-
-> [!BOOK] Oren Jay Sofer - [Say What You Mean](https://www.orenjaysofer.com/book)
-> Mindful nonviolent communication, active listening, and common humanity
-
-> [!BOOK] Brené Brown - [Dare to Lead](https://brenebrown.com/book/dare-to-lead/)
-> Many useful things about tough conversations at work
-
-> [!LINK] Wiki · Reinventing Organizations Wiki: [Conflict resolution](https://reinventingorganizationswiki.com/en/theory/conflict-resolution/)
-quote sources:
-brene brown, dare to lead
 
 ---
 

@@ -15,6 +15,15 @@ In Flawless Consulting, Peter Block describes three roles we might find ourselve
 
 If you've spent weeks deciding how to tackle a problem, you might be less than delighted when the person you asked to help carry out your decision wants to start by reconsidering it.
 
+On the other hand, as a technical artist, I've found that what looks like a problem with a tool can have surprisingly little to do with technology.
+
+An artist might ask me to automate something. If I'm curious enough to ask some follow up questions and dig into why they're doing it in the first place, we might discover that they no longer need to be doing it at all.
+
+I might know exactly how to automate something without either of us knowing whether it's worth automating.
+
+It's surprisingly easy to mistake one [[how to fail#The nature of the work matters|kind of work]] for another and [[a learning mindset#creating the conditions for learning|organize our work around what we already know rather than what we still need to learn]].
+
+_How often do we know what we'd like someone to do for us without knowing whether that's the kind of help we actually need?_
 # who's doing the thinking?
 
 Try writing down separately who you think is responsible for each part of the work, then compare notes. 

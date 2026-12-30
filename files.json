@@ -834,6 +834,8 @@
             }
           ],
           "links": [
+            "learnings/how to fail.md",
+            "learnings/a learning mindset.md",
             "learnings/understanding the problem.md",
             "learnings/building psychological safety.md"
           ],

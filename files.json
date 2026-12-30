@@ -488,6 +488,7 @@
           "links": [
             "learnings/how to fail.md"
           ],
+          "draft": true,
           "done": true,
           "readingMinutes": 3
         },

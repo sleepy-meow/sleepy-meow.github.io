@@ -115,7 +115,7 @@ One of the ways we learn the answer is by observing what happens to other people
 
 Whether someone continues to be invited into conversations, trusted with responsibility and included in future plans after challenging an important decision communicates something to everyone else as well.
 
-Related: [[courage is contagious]], [[conflict avoidance]]
+Related: [[courage is contagious]], [[how to disagree well]]
 
 # what do we lose when everyone fits in?
 

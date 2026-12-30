@@ -11,7 +11,8 @@ Anonymous feedback comes with structural limitations: you can't have a direct co
 Anonymous information can be useful as a signal, but shouldn't automatically become conclusions.
 
 When feedback is left to someone else to deliver, you can’t assume it reached the recipient or that it conveyed what you intended.
-# the invisible army: speaking on behalf of others
+# the invisible army
+(speaking on behalf of others)
 > "We don't want to change course," or "We don't like the direction you're taking the project." Voicing and owning our concern is brave. Pretending that we represent a lot of folks when we don't is cheap-seat behavior. (brene brown, dare to lead)
 
 *Feedback needs to support a conversation.* The person responsible for the assessment must be available to explain and discuss it.

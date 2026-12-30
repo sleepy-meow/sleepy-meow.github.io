@@ -1,5 +1,10 @@
 > ?There was, on the whole, an astounding absence of serious antagonisms, considering the conditions under which they were attempting to exist. Possibly it was because they were in a state of almost perpetual minor friction. (alfred lansing, endurance)
 
+
+(todo: add practical conflict resolution things)
+
+
+
 Avoiding conflict can feel comfortable in the moment. Sometimes we call this being kind. Sometimes we're afraid of damaging the relationship, looking difficult, or making things worse.
 
 The concern doesn't go away, though; it just changes form. Other people may read our silence as agreement, while frustration builds around something they haven't had a chance to understand or address. 
@@ -42,21 +47,21 @@ The level of directness also depends on individual preferences, and on the exist
 > [!BOOK] Erin Meyer - The Culture Map
 > Practical advice for global teamwork, with real-life stories from around the world
 
-> story
-> for some reason these types of books often use dutch people as a bad example for being too direct...  ...they might have a point, but it goes both ways
-
 Being too direct can unintentionally hurt someone, but being too indirect can leave someone unaware that there's a problem in the first place, or sensing that something is left unsaid but not knowing what to ask about.
 
 What's particularly tricky is that both people may interpret the other's behaviour through their own cultural expectations, without realising they're working from different assumptions about what considerate communication looks like.
 
 One piece of advice in the book for multicultural environments is to err on the side of clarity (since the cost of making a fool of yourself can be less than risking a horrible misunderstanding), while being mindful of how the message might be received.
 
-It's also somewhat inevitable that we're all going to screw these things up sometimes.
+It's also somewhat inevitable that we all screw these things up sometimes.
+
+> Communication usually fails, except by accident.
+> ([wiios laws](https://en.wikipedia.org/wiki/Wiio's_laws), .)
 
 # screwing up and trying again
 Sometimes a conversation just ends up being a train wreck. Even when we know what a good conversation looks like, we get defensive, interrupt, make assumptions, or say something sharper than we intended. This is totally normal. Getting it wrong doesn't necessarily damage the relationship beyond repair. How we respond afterwards can make a considerable difference.
 
-> I agree to practice empathy, screw it up, circle back, clean it up, and try again. 
+> I agree to practice empathy, screw it up, circle back, clean it up, and try again. (brene brown, dare to lead)
 
 Circling back is a specific move rather than a vague intention: name what you did, resist explaining why it was justified, and ask for another attempt. *“You raised something hard and I got defensive instead of listening. Could we try that again?”* Treating an apology as a skill to practise, backed by different behaviour next time, is more useful than treating it as something you concede once you've run out of arguments.
 
@@ -79,7 +84,4 @@ Owning a mistake and repairing it can give people evidence that a difficult mome
 > Many useful things about tough conversations at work
 
 > [!LINK] Wiki · Reinventing Organizations Wiki: [Conflict resolution](https://reinventingorganizationswiki.com/en/theory/conflict-resolution/)
-# footer
-quote sources:
-brene brown, dare to lead
 

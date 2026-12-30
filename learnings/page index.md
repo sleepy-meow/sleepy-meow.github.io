@@ -10,13 +10,13 @@
 # psychological safety
 [[feeling safe and trusted]] !!
 
-[[building psychological safety]] !! ?
+[[building psychological safety]] !!
 [[lowering the bar for participation]] !! ?
 [[courage is contagious]] !! ?
 
 # feedback
 [[clear is kind]] !!
-
+[[feedback without ownership]] !! ?
 [[feedback checklists]] !!
 
 # designing ways of working
@@ -44,8 +44,7 @@
 [[people are doing the best they can with what they have]] !!
 [[motivation]] !! ?
 [[hope is not an emotion]] !! ?
-[[conflict avoidance]] ??
-[[conflict resolution]] !! ?
+[[how to disagree well]] !! ?
 [[how to listen]] !! ??
 # conversations & facilitation
 [[what makes a good question]] !! ??

@@ -24,6 +24,7 @@ Courage isn't about being comfortable with the risk. It's about deciding that so
 
 > Human beings have thrived for fifty thousand years not because we are driven to serve ourselves, but because we are inspired to serve others. (simon sinek, leaders eat last)
 
+
 Courage often comes from caring about someone, or something that affects someone, enough to risk the discomfort.
 
 That doesn't need to be a grand vision. It might be the quality of our work, the people we work with, the experiences we're creating for others, or something we believe could be better. Caring about something can also mean being willing to say where it's falling short.
@@ -196,7 +197,10 @@ Sometimes this means being the one to speak up. Sometimes it means listening whe
 
 The goal isn't to create a culture where everyone constantly needs to be brave. It's to create one where, through each other's small acts of courage, more and more of these things become ordinary.
 
-> The cave you fear to enter holds the treasure you seek. Own the fear, find the cave, and write a new ending for yourself, for the people you're meant to serve and support, and for your culture. Choose courage over comfort. Choose whole hearts over armor. And choose the great adventure of being brave and afraid at the exact same time.
+> There are others who may hold no formal rank or authority, but they have taken the risk to care for their people. They are able to create a space in which we can be ourselves and feel safe sharing what’s on our mind. (Simon Sinek, The Infinite Game)
+
+
+
 
 ### links & resources
 

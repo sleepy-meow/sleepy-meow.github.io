@@ -69,7 +69,7 @@ Which mistakes should we prevent, and which are worth making?
 
 ## building psychological safety
 
-What do people learn from how you respond to bad news?
+What are we learning from each other about what's safe to say?
 
 ## lowering the bar for participation
 
@@ -111,9 +111,9 @@ What makes it easier to get absorbed in the work?
 
 ..it's a thought process that can be learned.
 
-## conflict avoidance
+## how to disagree well
 
-What happens to disagreements that never make it into the room?
+It's hard to get better at something we spend so much time avoiding.
 
 ## how to listen
 

@@ -80,7 +80,7 @@ Every time someone gives us feedback, they learn something about whether it's sa
 - Follow up on what we learned or decided, including when we chose not to act.
 - Circle back when we realise we handled the conversation badly.
 
-(see [[why to thank the messenger]] and [[conflict avoidance]])
+(see [[why to thank the messenger]] and [[how to disagree well]])
 
 # feedback on giving feedback
 

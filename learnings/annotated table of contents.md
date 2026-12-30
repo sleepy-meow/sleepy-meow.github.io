@@ -84,7 +84,7 @@ How to help a group of people figure something out together when nobody has the 
 
 An interesting way of looking at human behaviour, specifically when what someone is doing doesn't make much sense to us.
 
-**conflict avoidance**
+**how to disagree well**
 
 The problems we create for ourselves by trying to avoid problems, and some ways to get better at disagreeing.
 

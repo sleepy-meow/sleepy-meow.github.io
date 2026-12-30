@@ -3,7 +3,7 @@
 # psychological safety
 
 [[feeling safe and trusted|Psychological safety]]: Speaking up, Fear & creativity, Trust & predictability, Power & hierarchy, [[building psychological safety|Building psychological safety]], [[a learning mindset|Learning mindset]], [[how to come up with big ideas|Big ideas]], [[designing for  information flow old|Information flow]]
-[[building psychological safety|Building psychological safety]]: Unwritten rules of speaking up, [[why to thank the messenger|Thanking the messenger]], [[lowering the bar for participation|Lowering the bar]], Trust & predictability, Power & hierarchy, [[conflict avoidance|Disagreeing well]]
+[[building psychological safety|Building psychological safety]]: Unwritten rules of speaking up, [[why to thank the messenger|Thanking the messenger]], [[lowering the bar for participation|Lowering the bar]], Trust & predictability, Power & hierarchy, [[how to disagree well|How to disagree well]]
 Speaking up: Unwritten rules of speaking up, [[why to thank the messenger|Thanking the messenger]], [[lowering the bar for participation|Lowering the bar]], Power & hierarchy, [[what makes a good question|Good questions]]
 [[lowering the bar for participation|Lowering the bar]]: [[what makes a good question|Good questions]], [[emergent facilitation|Emergent facilitation]], Diversity of thought
 [[why to thank the messenger|Thanking the messenger]]: Power & hierarchy, [[feedback without ownership|Feedback ownership]]
@@ -50,9 +50,9 @@ Commitment vs compliance: Ownership, [[emergent facilitation|Emergent facilitati
 # feedback & conversations
 [[helping people grow|Helping people grow]]: [[clear is kind|Clear is kind]], [[motivation|Motivation]], Vague feedback
 
-[[clear is kind|Clear is kind]]: Observation vs interpretation, Vague feedback, [[feedback checklists|Feedback checklists]], [[conflict avoidance|Disagreeing well]]
+[[clear is kind|Clear is kind]]: Observation vs interpretation, Vague feedback, [[feedback checklists|Feedback checklists]], [[how to disagree well|How to disagree well]]
 [[feedback without ownership|Feedback ownership]]: Anonymous feedback, [[feedback checklists|Feedback checklists]], Trust & predictability
-[[conflict avoidance|Disagreeing well]]: Psychological safety, Speaking up, Diversity of thought
+[[how to disagree well|How to disagree well]]: Psychological safety, Speaking up, Diversity of thought
 [[what makes a good question|Good questions]]: Curiosity, [[emergent facilitation|Emergent facilitation]], [[empathy misses|Empathy]]
 [[emergent facilitation|Emergent facilitation]]: Ownership, Speaking up
 [[empathy misses|Empathy]]: Vague feedback, Local rationality

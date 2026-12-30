@@ -255,19 +255,16 @@
           "tags": [],
           "headings": [
             {
+              "title": "what any of us can do"
+            },
+            {
               "title": "the unwritten rules of speaking up"
             },
             {
               "title": "the importance of the words we choose"
             },
             {
-              "title": "simple everyday behaviours"
-            },
-            {
-              "title": "judging vs enabling performance"
-            },
-            {
-              "title": "conditions leaders can help create",
+              "title": "Why aren't people speaking up?",
               "sub": [
                 "what makes it safe to speak up",
                 "what makes it easy to participate",
@@ -276,13 +273,15 @@
               ]
             },
             {
-              "title": "psychological safety across the hierarchy"
+              "title": "Psychological safety across the hierarchy"
             }
           ],
           "links": [
-            "learnings/conflict avoidance.md"
+            "learnings/how to disagree well.md",
+            "learnings/how to fail.md",
+            "learnings/lowering the bar for participation.md",
+            "learnings/feedback without ownership.md"
           ],
-          "draft": true,
           "done": true,
           "readingMinutes": 9
         },
@@ -367,9 +366,6 @@
             },
             {
               "title": "giving people a chance to succeed"
-            },
-            {
-              "title": "what about anonymous feedback?"
             }
           ],
           "links": [
@@ -377,7 +373,38 @@
             "learnings/people are doing the best they can with what they have.md"
           ],
           "done": true,
-          "readingMinutes": 7
+          "readingMinutes": 6
+        },
+        {
+          "name": "feedback without ownership",
+          "path": "learnings/feedback without ownership.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "the limitations of anonymous feedback"
+            },
+            {
+              "title": "the invisible army"
+            },
+            {
+              "title": "how anonymity can make repair harder"
+            },
+            {
+              "title": "the direction of feedback matters"
+            },
+            {
+              "title": "passing on feedback is not a neutral act"
+            },
+            {
+              "title": "how responsibility disappears as feedback travels"
+            },
+            {
+              "title": "anonymity as a symptom"
+            }
+          ],
+          "draft": true,
+          "done": true,
+          "readingMinutes": 3
         },
         {
           "name": "feedback checklists",
@@ -986,8 +1013,8 @@
           "readingMinutes": 1
         },
         {
-          "name": "conflict avoidance",
-          "path": "learnings/conflict avoidance.md",
+          "name": "how to disagree well",
+          "path": "learnings/how to disagree well.md",
           "tags": [],
           "headings": [
             {
@@ -1008,17 +1035,8 @@
             "learnings/feeling safe and trusted.md"
           ],
           "draft": true,
-          "earlyDraft": true,
-          "readingMinutes": 4
-        },
-        {
-          "name": "conflict resolution",
-          "path": "learnings/conflict resolution.md",
-          "tags": [],
-          "headings": [],
-          "draft": true,
           "done": true,
-          "readingMinutes": 1
+          "readingMinutes": 4
         },
         {
           "name": "how to listen",

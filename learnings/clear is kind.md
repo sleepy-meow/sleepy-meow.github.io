@@ -135,18 +135,4 @@ Once we've formed an impression of someone, we may find it easier to notice evid
 
 If we're asking someone to change their behaviour, it's worth considering how we'll recognise that change when it happens.
 
-# what about anonymous feedback?
-Anonymous feedback can bring important concerns to our attention that we might otherwise never hear about.
-
-It also comes with structural limitations. It's difficult to clarify misunderstandings, resolve conflicts or make amends when we don't know who to have that conversation with.
-
-When feedback is left to someone else to deliver, we can't assume it reached the recipient or that it conveyed what we intended.
-
-**How do we distinguish between a concern worth investigating and a conclusion we're confident enough to act on?**
-
-The risks associated with giving and receiving feedback also aren't necessarily distributed equally. Protecting the identity of the person giving feedback doesn't remove our responsibility for how we use that information.
-
-
-> [!LINK] Article · Tom Geraghty: [Anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
-> A stronger argument against anonymous feedback, exploring how anonymity can obscure bias and discourage everyday conversations.
 

@@ -190,6 +190,10 @@ function renderCards(welcome, descriptions) {
   favorites.append(tiles);
   const index=section('All pages');
   index.id='all';
+  const note=d.createElement('p');
+  note.className='lead';
+  note.innerHTML="<strong>A heads-up:</strong> Some of these ideas I've spent a lot of time exploring. Others are things I simply thought were worth sharing. I keep coming back to these pages as I learn more.";
+  index.append(note);
   for(const [label,items] of groups){
     const heading=d.createElement('h3');
     heading.className='category topic';

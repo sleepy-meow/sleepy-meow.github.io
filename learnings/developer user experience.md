@@ -105,6 +105,8 @@ Thinking is a fairly substantial part of what many of us get paid to do. It's al
 
 # designing for different kinds of minds
 
+> No single way of working, from where or when we work to how we communicate, is optimal for all of us.
+
 One person might find it much easier to think through a problem by talking about it with someone. Another might need half an hour to think about it before they have anything useful to contribute.
 
 *If we introduce a problem for the first time in a meeting and expect to have made a decision by the end of it, whose way of thinking have we designed for?*

@@ -1093,6 +1093,7 @@
   .md .comparison.numbered :is(th, td):first-child { text-align: center; }
   .md .comparison.questions:not(.checklist) thead th:first-child { width: 31%; }
   .md .comparison.leadership-examples thead th:first-child { width: 42%; }
+  .md .comparison.ux-principles thead th:first-child { width: 34%; }
   .md .comparison.observations thead th:first-child { width: 38%; }
   .md .comparison.phrasing col:first-child { width: 36%; }
   .md .comparison.roles thead th:first-child { width: 28%; }
@@ -1109,6 +1110,7 @@
   }
   @media (max-width: 600px) {
     .md .comparison.phrasing col:first-child { width: 40%; }
+    .md .comparison.ux-principles thead th:first-child { width: 40%; }
     .md .comparison.checklist colgroup { display: none; }
     .md table.comparison.questions,
     .md .comparison.questions :is(tbody, tr, td) { display: block; }
@@ -3224,6 +3226,9 @@ function formatComparisons(root) {
       }
       if (first === 'Situation' && second === 'What leadership might sound like') {
         table.classList.add('leadership-examples');
+      }
+      if (first === 'UX principle' && second === 'What this might sound like at work') {
+        table.classList.add('ux-principles');
       }
       if (first === 'What we observe' && second === 'What might be happening') {
         table.classList.add('observations');

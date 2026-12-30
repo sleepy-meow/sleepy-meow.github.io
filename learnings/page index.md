@@ -3,6 +3,7 @@
 [[why this exists|What I hope you'll find here]] !!
 # learning & creativity
 [[how to come up with big ideas]] !!
+[[group flow]] !! ??
 [[a learning mindset]] !!
 [[how to fail]] !!
 [[challenging our thinking]] !!

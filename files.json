@@ -60,6 +60,23 @@
           "readingMinutes": 6
         },
         {
+          "name": "group flow",
+          "path": "learnings/group flow.md",
+          "tags": [],
+          "headings": [
+            {
+              "title": "Examples:"
+            },
+            {
+              "title": "conditions of group flow"
+            }
+          ],
+          "draft": true,
+          "earlyDraft": true,
+          "done": true,
+          "readingMinutes": 1
+        },
+        {
           "name": "a learning mindset",
           "path": "learnings/a learning mindset.md",
           "tags": [],
@@ -356,7 +373,9 @@
         {
           "name": "feedback checklists",
           "path": "learnings/feedback checklists.md",
-          "tags": [],
+          "tags": [
+            "checklist"
+          ],
           "headings": [
             {
               "title": "am I ready to give feedback?"
@@ -404,22 +423,16 @@
               "title": "UX as an organizational capability"
             },
             {
-              "title": "designing for flow state",
-              "sub": [
-                "group flow"
-              ]
+              "title": "designing for flow state"
             },
             {
-              "title": "the invisible work behind visible results"
+              "title": "the cost of interrupted work"
             },
             {
               "title": "the firefighting trap"
             },
             {
               "title": "a culture of busyness"
-            },
-            {
-              "title": "the cost of interrupted work"
             },
             {
               "title": "designing for different kinds of minds"
@@ -431,7 +444,7 @@
             "learnings/start with the users.md"
           ],
           "done": true,
-          "readingMinutes": 8
+          "readingMinutes": 6
         },
         {
           "name": "what are we accidentally automating away?",
@@ -722,7 +735,7 @@
               "title": "the benefits of having no authority"
             },
             {
-              "title": "What makes people hesitate to take initiative?"
+              "title": "Am I overstepping?"
             },
             {
               "title": "Removing the role doesn't remove the work"
@@ -742,7 +755,7 @@
             "learnings/distributed decision-making.md"
           ],
           "done": true,
-          "readingMinutes": 9
+          "readingMinutes": 7
         },
         {
           "name": "helping others grow",
@@ -800,7 +813,7 @@
               "title": "what do we need from each other?"
             },
             {
-              "title": "when expectations contradict each other"
+              "title": "What counts as good judgement?"
             },
             {
               "title": "the problem behind the problem"
@@ -813,9 +826,6 @@
             },
             {
               "title": "why good recommendations go nowhere"
-            },
-            {
-              "title": "what happens the next time?"
             }
           ],
           "links": [

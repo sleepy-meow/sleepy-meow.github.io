@@ -7,25 +7,25 @@
 
 What conditions help great ideas emerge?
 
-## designing for information flow
-
-How information flow enables adaptability.
-
-## developer user experience
-
-Our ways of working have a user experience, too.
-
 ## feeling safe and trusted
 
 The hidden cost of a quiet room.
 
-## feedback checklists
-
-Practical things to consider before, during and after a feedback conversation.
-
 ## leadership without authority
 
 When are we already exercising leadership without realising it?
+
+## designing for information flow
+
+How information flow enables adaptability.
+
+## when someone asks for your help
+
+What have you actually agreed to do for each other?
+
+## developer user experience
+
+Our ways of working have a user experience, too.
 
 ## what are we accidentally automating away?
 
@@ -115,9 +115,9 @@ What happens to disagreements that never make it into the room?
 
 Can you stay with someone’s discomfort without trying to fix it?
 
-## when someone asks for your help
+## feedback checklists
 
-What have you actually agreed to do for each other?
+Practical things to consider before, during and after a feedback conversation.
 
 ## links & resource
 

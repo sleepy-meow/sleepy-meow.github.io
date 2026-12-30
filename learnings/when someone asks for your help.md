@@ -1,12 +1,11 @@
 #practical-advice
 
-We can agree on the problem we're trying to solve and still have quite different ideas about what we've agreed to do for each other.
+I might leave a meeting thinking I've agreed to help you figure out how to solve a problem. You might leave the same meeting rather relieved that someone else is going to solve it.
 
 **When we offer to help, what does the other person think we've just offered to do?**
-
 # what kind of help are we asking for?
 
-In *Flawless Consulting*, Peter Block describes three roles we might find ourselves in when someone asks for our help. You might recognise all three from working with your own colleagues.
+In Flawless Consulting, Peter Block describes three roles we might find ourselves in when someone asks for our help.
 
 | Role | What the team might have in mind |
 | --- | --- |
@@ -14,11 +13,11 @@ In *Flawless Consulting*, Peter Block describes three roles we might find oursel
 | An expert | The team wants us to investigate the problem and recommend what to do. |
 | A collaborative partner | We work with the team to understand the problem and decide together how to tackle it. |
 
-We might be comfortable in all three roles. It's worth checking which one the other person is counting on us to take.
+If you've spent weeks deciding how to tackle a problem, you might be less than delighted when the person you asked to help carry out your decision wants to start by reconsidering it.
 
 # who's doing the thinking?
 
-Try writing down separately who you think is responsible for each part of the work, then compare notes. Here's how two people's answers might look side by side.
+Try writing down separately who you think is responsible for each part of the work, then compare notes. 
 
 | Responsibility | Alex’s view | Sam’s view |
 | --- | --- | --- |
@@ -30,23 +29,21 @@ Try writing down separately who you think is responsible for each part of the wo
 | Making the changes | Sam | Alex |
 | Checking whether the changes helped | Unclear | Unclear |
 
-**Is there anything we're both expecting the other person to do?**
+*Is there anything we're both expecting the other person to do?*
 
 Adapted from Peter Block's [Assessing the Balance of Responsibility](https://designedlearning.com/wp-content/uploads/2022/12/Checklist-1_23.pdf).
 
 # who are we actually working for?
 
-The person asking for our help, the person whose problem we're trying to solve and the person evaluating our performance may be three different people.
+**The person asking for our help, the person whose problem we're trying to solve and the person evaluating our performance may be three different people.**
 
-In *Flawless Consulting*, Peter Block points out that by the time two colleagues sit down to discuss how they'll work together, their respective managers may already have made commitments on their behalf.
-
-It helps to find out what we've already promised each other, what we're free to renegotiate and who can help us if we can't meet all those expectations in the time we have.
+As Peter Block points out, by the time we sit down to discuss how we'll work together, our managers may already have made commitments on our behalf. How much room do we have to renegotiate them?
 
 # what do we need from each other?
 
 Most of us are quite comfortable asking someone what they need from us. How comfortable are we telling them what we'll need from them?
 
-Block calls the process of reaching an agreement about how we'll work together *contracting*. Sometimes a few minutes of conversation is enough.
+Block calls the process of reaching an agreement about how we'll work together "contracting". Sometimes a few minutes of conversation is enough.
 
 - What would you like to be able to do once we're done?
 - What have you already decided, and what's still open to discussion?
@@ -55,15 +52,15 @@ Block calls the process of reaching an agreement about how we'll work together *
 
 It helps to distinguish between what would make our work easier and what we need to have a reasonable chance of succeeding.
 
-**What am I already counting on the other person to do that I haven't asked them about?**
+I'd prefer to have access to the people who'll be using what we're designing. Would I still be willing to take responsibility for the outcome if I couldn't speak to any of them?
 
-# when expectations contradict each other
+_What am I already counting on the other person to do that I haven't asked them about?_
 
-Even when our expectations come from the same person, it can be difficult to meet them all at once.
+# What counts as good judgement?
 
-Much of professional judgement involves knowing how to balance competing priorities. We can agree on what matters and still have quite different ideas about where to draw the line.
+Imagine asking someone to use their judgement about which decisions they can make independently and which ones they should run past you.
 
-We can be quite confident in our ability to decide how to go about the work and still need to ask what someone is counting on us to accomplish.
+You might be wondering why they keep involving you in decisions they're perfectly capable of making themselves. They might be trying to avoid a repeat of the last time you were surprised to find out they'd made a decision without you.
 
 **How often do we interpret a difference in expectations as a shortcoming in someone's judgement?**
 
@@ -79,19 +76,18 @@ It's worth asking how people have learned to work around the problem in the mean
 
 # paying attention to how we're working together
 
-Sometimes we get to experience first-hand what's making a problem difficult to solve.
+Suppose a team asks us to help them understand why decisions take so long.
 
-When we run into a difficulty, it can be useful to describe what we've noticed and ask whether the people we're working with run into it too.
+Three weeks later, we're still waiting for someone to decide who needs to be involved in the discussion.
 
-It's worth paying attention to who we leave out, too. Who will be hearing our conclusions for the first time when we present them? Whose perspective might have changed those conclusions if we'd involved them earlier?
-
+We might want to ask the team how familiar this feels.
 # when the person asking for help is our boss
 
 How comfortable would we feel telling our boss that one of their own decisions contributed to the problem they've asked us to investigate?
 
-The person who could do the most with that information may also be the person deciding what opportunities we'll have next.
+The person who could do the most with that information **may also be the person deciding what opportunities we'll have next.**
 
-In *The Fearless Organization*, Amy Edmondson describes how a leader can set a direction while inviting people to question it. If we're the ones asking for help, we can make it a little easier by putting our own decisions up for discussion.
+In The Fearless Organization, Amy Edmondson describes how a leader can set a direction while inviting people to question it. If we're the ones asking for help, we can make it a little easier by putting our own decisions up for discussion.
 
 What we do when we hear the answer will tell people a great deal about [[building psychological safety|how safe it is to bring us the next one]].
 
@@ -99,15 +95,14 @@ What we do when we hear the answer will tell people a great deal about [[buildin
 
 We can spend a great deal of time explaining the benefits of a change without finding out what the people making it would have to give up.
 
-**“What would make this change difficult for you?”**
+Who will be hearing our conclusions for the first time when we present them? Whose perspective might have changed those conclusions if we'd involved them earlier?
 
-It helps to leave enough time to talk through the answer. We might discover that the person who can renegotiate an existing commitment is missing from the conversation.
+*"What would make this change difficult for you?"*
+
+We might discover that the person who can renegotiate an existing commitment is missing from the conversation.
 
 Before we leave, it's worth checking what each of us thinks we've agreed to do next.
 
-# what happens the next time?
-
-**What have we made easier for people to do together the next time a problem comes up?**
 
 ### links and resources
 

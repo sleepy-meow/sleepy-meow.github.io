@@ -117,6 +117,7 @@ Sometimes a more useful question than _“How do we get everyone on board?”_ i
 > [!LINK] Video · [Simon Sinek - How to Create Change](https://www.youtube.com/watch?v=fDILpuiLuAI)
 
 # Creating the conditions
+> The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
 
 When a team struggles to produce original ideas, it's worth understanding where in the process those ideas are getting lost.
 

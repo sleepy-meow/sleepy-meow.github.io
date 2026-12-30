@@ -1012,6 +1012,15 @@
           "readingMinutes": 4
         },
         {
+          "name": "conflict resolution",
+          "path": "learnings/conflict resolution.md",
+          "tags": [],
+          "headings": [],
+          "draft": true,
+          "done": true,
+          "readingMinutes": 1
+        },
+        {
           "name": "how to listen",
           "path": "learnings/how to listen.md",
           "tags": [],

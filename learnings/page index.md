@@ -45,6 +45,7 @@
 [[motivation]] !! ?
 [[hope is not an emotion]] !! ?
 [[conflict avoidance]] ??
+[[conflict resolution]] !! ?
 [[how to listen]] !! ??
 # conversations & facilitation
 [[what makes a good question]] !! ??

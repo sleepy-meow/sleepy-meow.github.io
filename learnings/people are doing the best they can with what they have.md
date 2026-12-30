@@ -24,11 +24,7 @@ Rather than asking _"why would anyone do that?"_, we can ask _"what made this a 
 
 > [!LINK] Article · Psychological Safety: [The local rationality principle](https://psychsafety.com/local-rationality/)
 
-# When there are no good options
 
-Sometimes people know perfectly well what the consequences of their decisions will be. They may even agree with us about how terrible those consequences are.
-
-(todo: develop this thought a bit further later)
 # we work in the ways we know
 
 > Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.

@@ -1,6 +1,6 @@
 #index
 
-[[why this exists|What I hope you'll find here]] !!
+[[why this exists|Why this exists]] !!
 # learning & creativity
 [[how to come up with big ideas]] !!
 [[group flow]] !! ??

@@ -81,7 +81,7 @@ function renderCards(welcome, descriptions) {
   const d=document;
   const quote=welcome.querySelector('.accent-quote');
   welcome.id='library';
-  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.</p><div id="grid"></div>';
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><a href="#why-this-exists">Why this exists</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.</p><div id="grid"></div>';
   const grid=welcome.querySelector('#grid');
   if(quote){
     quote.classList.add('sea-quote');
@@ -101,32 +101,6 @@ function renderCards(welcome, descriptions) {
 </svg>`);
     welcome.querySelector('.lead').after(quote);
   }
-  const intro=d.createElement('details');
-  intro.className='home-intro';
-  intro.innerHTML='<summary>Why I feel this is worth sharing</summary><div aria-live="polite"></div>';
-  welcome.querySelector('.lead').after(intro);
-  const copy=intro.querySelector('div');
-  async function loadIntro(){
-    if(!intro.open)return;
-    intro.removeEventListener('toggle',loadIntro);
-    copy.textContent='Loading…';
-    try{
-      const response=await fetch('learnings/about.md',{cache:'no-cache'});
-      if(!response.ok)throw Error(response.status);
-      const markdown=stripComments(await response.text()).trim();
-      if(!markdown)throw Error('Empty introduction');
-      copy.innerHTML=DOMPurify.sanitize(marked.parse(markdown));
-      copy.querySelector(':scope > blockquote')?.classList.add('story');
-      for(const link of copy.querySelectorAll('a[href^="http"]')){
-        link.target='_blank';
-        link.rel='noopener noreferrer';
-      }
-    }catch{
-      copy.innerHTML='<a href="#why-this-exists">Read the full article ↗</a>';
-      intro.addEventListener('toggle',loadIntro);
-    }
-  }
-  intro.addEventListener('toggle',loadIntro);
   // The index follows sidebar order. Only Favorites uses the order in cards.md.
   const published=[];
   const groups=new Map();

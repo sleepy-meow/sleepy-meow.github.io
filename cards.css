@@ -17,14 +17,6 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library #all .lead{max-width:none;text-wrap:wrap}
 [data-theme="light"] /* Cap fluid type at the 1120px viewport where the content stops widening. */
 #library h1{color:color-mix(in srgb,var(--heading) 77%,var(--bg))}
-#library .home-intro{max-width:700px;margin:6px 0 0}
-#library .home-intro summary{display:flex;align-items:center;gap:10px;cursor:pointer;width:fit-content;list-style:none;padding:10px 4px 10px 2px;color:color-mix(in srgb,var(--accent) 60%,var(--muted));font:italic 400 15px/1.5 Inter,sans-serif}
-#library .home-intro summary::-webkit-details-marker{display:none}
-#library .home-intro summary::before{content:"";width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(-45deg);transition:transform .18s}
-#library .home-intro[open] summary::before{transform:rotate(45deg) translateY(-2px)}
-#library .home-intro summary:is(:hover,:focus-visible){color:var(--accent);text-decoration:underline;text-underline-offset:4px}
-#library .home-intro > div{font-size:16px;line-height:1.65;padding:1px 0 6px}
-@media(prefers-reduced-motion:reduce){#library .home-intro summary::before{transition:none}}
 #grid{margin-top:42px}
 #grid h2{display:flex;gap:8px;align-items:center;font:600 20px/1.2 var(--font-heading);letter-spacing:0;margin:0 0 16px;color:var(--text)}
 #library #grid h2 svg.section-icon{width:20px;height:20px;stroke:var(--muted);stroke-width:1.6}
@@ -61,10 +53,14 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library .title{font:600 22px/1.08 var(--font-heading);color:var(--heading);text-wrap:balance;letter-spacing:-.01em}
 @media(max-width:620px){
  #library .brand span{font-size:16px}
- #library header a{font-size:12px}
+ #library header{gap:10px}
+ #library header a{font-size:12px;white-space:nowrap}
  /* Cap fluid type at the 1120px viewport where the content stops widening. */
 #library h1{margin:56px 0 8px}
  #library .tile{gap:14px}
+}
+@media(max-width:360px){
+ #library .brand img{display:none}
 }
 
 #library .sea-quote{

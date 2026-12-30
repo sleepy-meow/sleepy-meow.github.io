@@ -5,10 +5,14 @@
       "name": "",
       "files": [
         {
-          "name": "What I hope you'll find here",
+          "name": "Why this exists",
           "path": "learnings/why this exists.md",
           "tags": [],
-          "headings": [],
+          "headings": [
+            {
+              "title": "What I hope you'll find here"
+            }
+          ],
           "done": true,
           "readingMinutes": 2
         }

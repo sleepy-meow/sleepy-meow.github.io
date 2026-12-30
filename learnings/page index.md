@@ -1,6 +1,6 @@
 #index
 
-[[why this exists|Why this exists]] !!
+[[why this exists|Why I made this website]] !!
 # learning & creativity
 [[how to come up with big ideas]] !!
 [[group flow]] !! ??
@@ -28,7 +28,7 @@
 # breaking down silos
 [[designing for information flow]] !!
 [[rigid teams vs teaming]] !!
-[[cross team connectors]] !!
+[[cross team connectors]] !! <3
 [[the hidden cost of complexity]] !!
 
 # leadership & decision-making
@@ -43,6 +43,7 @@
 # understanding behavior
 [[people are doing the best they can with what they have]] !!
 [[motivation]] !!
+[[hope is not an emotion]] !!
 [[conflict avoidance]] ??
 [[how to listen]] !! ?
 # conversations & facilitation

@@ -1,6 +1,7 @@
 const {renderCards, formatArticleOpening, addCategoryIcon, articleMetadata} = (() => {
 const sectionIcons={
 'A few of my favorites':'M12 2.5l3 6.1 6.7 1-4.85 4.7L18 21l-6-3.15L6 21l1.15-6.7L2.3 9.6l6.7-1z',
+'Also worth exploring':'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M16 8l-3 6-5 2 3-6z',
 'All pages':'M3 5.5h1.5M3 12h1.5M3 18.5h1.5M9 5.5h12M9 12h12M9 18.5h12'
 };
 const topics={
@@ -81,7 +82,7 @@ function renderCards(welcome, descriptions) {
   const d=document;
   const quote=welcome.querySelector('.accent-quote');
   welcome.id='library';
-  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><a href="#why-this-exists">Why this exists</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.</p><div id="grid"></div>';
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><a href="#why-this-exists">Why I made this website</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.</p><div id="grid"></div>';
   const grid=welcome.querySelector('#grid');
   if(quote){
     quote.classList.add('sea-quote');
@@ -101,7 +102,7 @@ function renderCards(welcome, descriptions) {
 </svg>`);
     welcome.querySelector('.lead').after(quote);
   }
-  // The index follows sidebar order. Only Favorites uses the order in cards.md.
+  // The index follows sidebar order. Both card sections use the order in cards.md.
   const published=[];
   const groups=new Map();
   for(const page of d.querySelectorAll('#nav a[data-path]:not(.draft)')){
@@ -115,7 +116,8 @@ function renderCards(welcome, descriptions) {
     groups.get(label).push(item);
   }
 
-  function pageLink({page,name,category,label},featured=false){
+  function pageLink({page,name,category,label},layout='row'){
+    const featured=layout!=='row';
     const link=d.createElement('a');
     link.href=page.hash;
     link.className=featured?'tile':'row';
@@ -126,7 +128,7 @@ function renderCards(welcome, descriptions) {
       link.append(span);
       return span;
     }
-    if(featured){
+    if(layout==='favorite'){
       const badge=line(label,'category');
       addCategoryIcon(badge,category);
     }
@@ -155,13 +157,18 @@ function renderCards(welcome, descriptions) {
 
   const order=new Map([...descriptions.keys()].map((name,i)=>[name,i]));
   const rank=item=>order.get(item.name.toLowerCase()) ?? order.size;
-  const tiles=d.createElement('div');
-  tiles.className='tiles';
-  for(const item of published.sort((a,b)=>rank(a)-rank(b)).slice(0,6)){
-    tiles.append(pageLink(item,true));
+  published.sort((a,b)=>rank(a)-rank(b));
+  function cardSection(label,items,layout){
+    if(!items.length)return;
+    const block=section(label);
+    if(layout==='compact')block.id='picks';
+    const tiles=d.createElement('div');
+    tiles.className='tiles';
+    for(const item of items)tiles.append(pageLink(item,layout));
+    block.append(tiles);
   }
-  const favorites=section('A few of my favorites');
-  favorites.append(tiles);
+  cardSection('A few of my favorites',published.slice(0,6),'favorite');
+  // cardSection('Also worth exploring',published.slice(6,9),'compact');
   const index=section('All pages');
   index.id='all';
   const note=d.createElement('p');

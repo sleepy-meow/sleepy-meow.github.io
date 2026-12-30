@@ -4,7 +4,7 @@
 
 ## What helps creative teams thrive?
 
-A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.
+A collection of ideas and practical tools about culture, collaboration, and learning.
 
 > *“If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.”*\
 > — Antoine de Saint-Exupéry, *Citadelle*
@@ -44,8 +44,8 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 **Breaking down silos**
 
-- [the hidden cost of complexity](#the-hidden-cost-of-complexity) - Why does a small change sometimes take so much coordination?
 - [cross team connectors](#cross-team-connectors) - The invisible glue between teams.
+- [the hidden cost of complexity](#the-hidden-cost-of-complexity) - Why does a small change sometimes take so much coordination?
 - [rigid teams vs teaming](#rigid-teams-vs-teaming) - What happens when the problem needs a different mix of people?
 
 **Leadership & decision-making**
@@ -58,6 +58,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have) - We see what people do, but rarely what they're up against.
 - [motivation](#motivation) - What makes it easier to get absorbed in the work?
+- [hope is not an emotion](#hope-is-not-an-emotion) - ..it's a thought process that can be learned.
 
 **Resources**
 
@@ -101,6 +102,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - **understanding behavior**
   - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
   - [motivation](#motivation)
+  - [hope is not an emotion](#hope-is-not-an-emotion)
 - **resources**
   - [links & resource](#links-resource)
 
@@ -114,14 +116,18 @@ A lot of my work as a technical artist (it's a very vague job title) has been ab
 
 Often, what looks like a problem with a tool has more to do with how information flows, how decisions are made or how different disciplines work together.
 
-A surprising amount of what I've found useful comes from [books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) that, judging by their covers, seem to be aimed at people running organizations. But I'm willing to bet that quite a few of those people would appreciate it if the rest of us had read them too.
+A surprising amount of what I've found useful comes from books that, judging by their covers, seem to be aimed at people running organizations. But I'm willing to bet that quite a few of those people would appreciate it if the rest of us had read them too.
+
+So, having read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd), I figured I'd try and make some of the useful bits easier to find.
 
 — Laura
 
 > [!EXAMPLE|heart] I'd love to hear from you
-> Did you learn something new here, find a different way of looking at something familiar, or notice something I might be missing? Is there something you disagree with? I'd love to hear about it!
+> Did you learn something new here, or notice something I might be missing? (I'm sure there's plenty. I just don't know what I don't know.)
 >
-> Book recommendations are always welcome too.
+> Seriously, please challenge my thinking. If there's something you disagree with, I'd love to hear why!
+>
+> (Book recommendations are always welcome too.)
 
 ### What I hope you'll find here
 
@@ -3572,7 +3578,7 @@ simon sinek
 
 #food-for-thought
 
-> ?Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
+> Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
 
 We see what someone produced, but rarely everything they had to navigate to produce it. Differences in performance don't necessarily reflect differences in ability or motivation.
 
@@ -3596,6 +3602,11 @@ Rather than asking _"why would anyone do that?"_, we can ask _"what made this a 
 
 > [!LINK] Article · Psychological Safety: [The local rationality principle](https://psychsafety.com/local-rationality/)
 
+#### When there are no good options
+
+Sometimes people know perfectly well what the consequences of their decisions will be. They may even agree with us about how terrible those consequences are.
+
+(todo: develop this thought a bit further later)
 #### we work in the ways we know
 
 > Most of us carry elements of an outmodeled mindset toward work, without thinking much about it.
@@ -3826,6 +3837,37 @@ quote sources:
 simon sinek, start with why
 simon sinek, leaders eat last
 Mihaly Csikszentmihaly - Flow: The Psychology of Optimal Experience
+
+---
+
+<!-- learnings/hope is not an emotion.md -->
+
+### hope is not an emotion
+
+> [!WARNING] This page is a stub
+> to be developed further.
+
+> We need hope like we need air, but it's not a warm, fuzzy emotion that fills us with a sense of possibility. Hope is a way of thinking, a cognitive process, a "trilogy of goals, pathways, and agency" (C. R. Snyder)
+
+Hope happens when..
+..we can set realistic goals *"I know where I want to go"*
+..we're able to achieve those goals, stay flexible and develop alternative routes *"I know how to get there, persistent, can tolerate disappointment and try again"*
+..we believe in ourselves *"I can do this"*
+&&source: Brene Brown - Dare to Lead ("Modeling Clarity, Kindness, and Hope")
+
+
+Hope is a function of struggle - we develop hope not during the easy or comfortable times, but through adversity and discomfort.
+
+###### some nice reading on the topic
+
+> [!TIP] Rutger Bregman - Humankind: A Hopeful History
+> a "radical idea" that most people deep down are pretty decent
+
+> [!TIP] Lars Svendsen - A Philosophy of Hope
+> on the topic of hope from different perspectives
+
+> [!TIP] Alfred Lansig - Endurance
+> about surviving seemingly impossible situations
 
 ---
 

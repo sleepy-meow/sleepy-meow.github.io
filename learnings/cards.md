@@ -27,6 +27,18 @@ What have you actually agreed to do for each other?
 
 Our ways of working have a user experience, too.
 
+## cross team connectors
+
+The invisible glue between teams.
+
+## clear is kind
+
+How can a well-meant attempt to soften feedback leave someone guessing?
+
+## people are doing the best they can with what they have
+
+We see what people do, but rarely what they're up against.
+
 ## what are we accidentally automating away?
 
 What do we learn from the work we’d happily hand over to AI?
@@ -55,10 +67,6 @@ How do you spot the assumptions you’ve stopped questioning?
 
 Which mistakes should we prevent, and which are worth making?
 
-## people are doing the best they can with what they have
-
-We see what people do, but rarely what they're up against.
-
 ## building psychological safety
 
 What do people learn from how you respond to bad news?
@@ -71,17 +79,9 @@ How polished does an idea have to be before someone will share it?
 
 What changes when a second person speaks up?
 
-## clear is kind
-
-How can a well-meant attempt to soften feedback leave someone guessing?
-
 ## feedback without ownership
 
 What can you do with feedback when you can’t ask the person who gave it?
-
-## cross team connectors
-
-The invisible glue between teams.
 
 ## emergent facilitation
 
@@ -106,6 +106,10 @@ Will we remember why this choice made sense six months from now?
 ## motivation
 
 What makes it easier to get absorbed in the work?
+
+## hope is not an emotion
+
+..it's a thought process that can be learned.
 
 ## conflict avoidance
 

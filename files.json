@@ -5,7 +5,7 @@
       "name": "",
       "files": [
         {
-          "name": "Why this exists",
+          "name": "Why I made this website",
           "path": "learnings/why this exists.md",
           "tags": [],
           "headings": [
@@ -671,6 +671,7 @@
               "title": "connecting without becoming a bottleneck"
             }
           ],
+          "heart": true,
           "done": true,
           "readingMinutes": 5
         },
@@ -924,6 +925,9 @@
               "title": "local rationality"
             },
             {
+              "title": "When there are no good options"
+            },
+            {
               "title": "we work in the ways we know"
             },
             {
@@ -943,7 +947,7 @@
             }
           ],
           "done": true,
-          "readingMinutes": 4
+          "readingMinutes": 5
         },
         {
           "name": "motivation",
@@ -982,6 +986,14 @@
           ],
           "done": true,
           "readingMinutes": 6
+        },
+        {
+          "name": "hope is not an emotion",
+          "path": "learnings/hope is not an emotion.md",
+          "tags": [],
+          "headings": [],
+          "done": true,
+          "readingMinutes": 1
         },
         {
           "name": "conflict avoidance",

@@ -59,6 +59,11 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library h1{margin:56px 0 8px}
  #library .tile{gap:14px}
 }
+#picks{margin-top:32px}
+#picks .tile{gap:5px;padding:13px 17px}
+#picks .title{font:600 19px/1.25 var(--font-heading)}
+#picks .question{font-size:15px}
+@media(max-width:840px){#picks .tiles{grid-template-columns:1fr;gap:10px}}
 @media(max-width:360px){
  #library .brand img{display:none}
 }

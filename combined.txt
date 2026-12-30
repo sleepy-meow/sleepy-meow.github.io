@@ -6,16 +6,17 @@
 
 A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.
 
-> *“If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.”*
+> *“If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.”*\
+> — Antoine de Saint-Exupéry, *Citadelle*
 
 ### favorites
 
 - [how to come up with big ideas](#how-to-come-up-with-big-ideas) - What conditions help great ideas emerge?
-- [designing for information flow](#designing-for-information-flow) - How information flow enables adaptability.
-- [developer user experience](#developer-user-experience) - Our ways of working have a user experience, too.
 - [feeling safe and trusted](#feeling-safe-and-trusted) - The hidden cost of a quiet room.
-- [feedback checklists](#feedback-checklists) - Practical things to consider before, during and after a feedback conversation.
 - [leadership without authority](#leadership-without-authority) - When are we already exercising leadership without realising it?
+- [designing for information flow](#designing-for-information-flow) - How information flow enables adaptability.
+- [when someone asks for your help](#when-someone-asks-for-your-help) - What have you actually agreed to do for each other?
+- [developer user experience](#developer-user-experience) - Our ways of working have a user experience, too.
 
 ### other pages
 
@@ -34,6 +35,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 **Feedback**
 
 - [clear is kind](#clear-is-kind) - How can a well-meant attempt to soften feedback leave someone guessing?
+- [feedback checklists](#feedback-checklists) - Practical things to consider before, during and after a feedback conversation.
 
 **Designing ways of working**
 
@@ -51,7 +53,6 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - [distributed decision-making](#distributed-decision-making) - Who has the knowledge and context to make this decision?
 - [helping others grow](#helping-others-grow) - What does growth look like when a promotion isn’t the next step?
 - [logging decisions](#logging-decisions) - Will we remember why this choice made sense six months from now?
-- [when someone asks for your help](#when-someone-asks-for-your-help) - What have you actually agreed to do for each other?
 
 **Understanding behaviour**
 
@@ -109,12 +110,26 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 ## why this exists
 
+A lot of my work as a technical artist (it's a very vague job title) has been about understanding what's getting in the way of people doing their best work.
+
+Often, what looks like a problem with a tool has more to do with how information flows, how decisions are made or how different disciplines work together.
+
+A surprising amount of what I've found useful comes from [books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) that, judging by their covers, seem to be aimed at people running organizations. But I'm willing to bet that quite a few of those people would appreciate it if the rest of us had read them too.
+
+— Laura
+
+> [!EXAMPLE|heart] I'd love to hear from you
+> Did you learn something new here, find a different way of looking at something familiar, or notice something I might be missing? Is there something you disagree with? I'd love to hear about it!
+>
+> Book recommendations are always welcome too.
+
+### What I hope you'll find here
+
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people **actually know how** and **feel safe doing so**.
 
 Giving feedback well takes practice. So does receiving feedback you'd rather not hear.
 
 So how do we learn to do it well?
-
 
 > There's an entire section in the bookstore called self-help, but there's no section called help others. (simon sinek, find your why)
 
@@ -125,18 +140,17 @@ While you're sitting in the car, it might also be worth considering how much of 
 
 We spend quite a bit of time thinking about what people need to learn to do their jobs well. *How much time do we spend figuring out what's getting in the way of them doing things they already know how to do?*
 
+I keep coming across ideas I wish I'd come across earlier. It seems a shame to have to read 29 books to find out that the 30th was the one you were looking for.
+
+I hope this helps you skip a few.
 
 
 > story
-> Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.
+>Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.
 >
 > The thing about ADHD hyperfocus (in my experience) is that **given the right conditions**, something you might otherwise find unbearably tedious can become relaxing evening reading.
-> 
-> One day you're minding your own business and your brain decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've inadvertently read so many books and research papers about how people work together that the world looks rather different when you finally look up.
-> 
-> The trouble is finding people to nerd out about it with (compared to, say, trains). It turns out that people with similar reading lists tend to be rather busy people.
-> 
-> Which leaves me wondering what the hell to do with all that information in my head.
+>
+>One day you're minding your own business and your brain decides that culture is the most fascinating thing since sliced bread. The next thing you know, you've inadvertently read so many books and research papers about how people work together that the world looks rather different when you finally look up.
 >
 > You can unlearn habits, but it's harder to unread books.
 >
@@ -154,11 +168,12 @@ We spend quite a bit of time thinking about what people need to learn to do thei
 
 > It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
-It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people. _But how would we know?_ Maybe all the ingredients are already there, just distributed between different people.
+It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people.
 
-Having different kinds of expertise is not the same as being able to use them together.
+_But how would we know?_
 
-It happens through connecting ideas, experiences, or concepts that don’t seem related at first glance. It’s the essence of creativity, making it possible to see patterns, develop unique solutions, and bring fresh ideas into any field.
+Maybe all the ingredients are already there, just distributed between different people. Or perhaps someone suggested exactly the kind of idea we're looking for six months ago, and we had perfectly good reasons for turning it down at the time.
+
 
 > [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 
@@ -170,7 +185,7 @@ Creativity involves making connections between seemingly unrelated things, so it
 
 The books we read, places we visit, people we meet, hobbies we pick up and experiences we have outside our immediate field of expertise all contribute to the possibilities available to us.
 
-And we rarely know in advance which of those experiences will turn out to be useful.
+It's quite difficult to justify spending time learning something on the grounds that it might turn out to be useful for solving a problem we haven't encountered yet. Particularly if we're expected to explain in advance how it relates to our current responsibilities.
 
 
 
@@ -180,9 +195,7 @@ And we rarely know in advance which of those experiences will turn out to be use
 
 > Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
 
-Creativity generally involves crossing the boundaries of domains. Something we’ve been struggling with for months may be a familiar problem to someone working in an entirely different field. Neither of us has much reason to suspect we should be talking to each other.
-
-That’s one of the difficulties with bringing the right people together. We often only discover whose experiences are relevant once we’ve started talking about it.
+Something we've been struggling with for months may be a familiar problem to someone working in an entirely different field. The difficulty is that neither of us has much reason to suspect we should be talking to each other.
 
 Even the architecture of an office influences whose ideas we're exposed to. Where we sit, where we get our coffee and who we happen to bump into on our way there all affect which conversations are likely to take place.
 
@@ -190,21 +203,25 @@ Even the architecture of an office influences whose ideas we're exposed to. Wher
 
 The same applies to how we organize ourselves. Team boundaries, shared spaces and communication channels all influence who regularly encounters whose work.
 
+*How often do you come across work in progress from another team without having gone looking for it?*
+
 &&Related: [designing for information flow](#designing-for-information-flow), [cross team connectors](#cross-team-connectors)
 
 #### Constraints can fuel creativity
 
 > Limits force us to rethink how we are working and push us to new heights of creativity. (Ed Catmull, Creativity, Inc.)
 
-It's tempting to assume that the more freedom we have, the more creative we'll be.
+It's tempting to assume that the more freedom we have, the more creative we'll be. But as long as our familiar ways of solving a problem remain available to us, we may have little reason to look for alternatives. Sometimes introducing a constraint is enough to get us thinking in an entirely different direction.
 
-But as long as our familiar ways of solving a problem remain available to us, we may have little reason to look for alternatives.
+_How would we solve this if we couldn't hire more people?
+What if we couldn't add another meeting?
+What if we had to make it work without instructions?_
 
-Sometimes introducing a constraint is enough to get us thinking in an entirely different direction.
+How we impose constraints matters. There's a difference between limiting the resources available to solve a problem and limiting the ways in which people are allowed to solve it. 
 
-_How would we solve this if we couldn't hire more people? What if we couldn't add another meeting? What if we had to make it work without instructions?_
-
-Of course, how we impose constraints matters. There's a difference between limiting the resources available to solve a problem and limiting the ways in which people are allowed to solve it.
+_“How could we make it possible for someone to get started in under ten minutes?”_
+_“How could we fit the onboarding instructions onto a single page?”_
+In the second case, we've already decided that the solution involves a document.
 
 > [!LINK] Article · 52 Weeks of UX: [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity?utm_source=chatgpt.com)
 
@@ -212,13 +229,14 @@ Of course, how we impose constraints matters. There's a difference between limit
 
 > In a world that rewards sameness, sometimes the boldest move is simply to look in a different direction. (rutger bregman, moral ambition)
 
-Interviewers tend to prefer candidates who remind them of themselves (similarity bias). Yet much of the value of collaboration comes from bringing together people who see things differently.
+We might go to considerable lengths to recruit people who think differently and then invite them all to contribute ideas in a meeting where the people who think out loud have a distinct advantage.
 
-When we’ve had similar experiences, we’re likely to share some of the same blind spots. Different perspectives help us notice things we wouldn't have noticed on our own.
+Someone who'd have a particularly useful contribution to make might come up with it on their way home. By then, we may have already decided what to do.
 
-This also matters when designing products for diverse audiences. The more diverse the audience we're designing for, the more limiting a narrow range of perspectives becomes.
+There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way. This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters.
 
-This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters. There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way.
+_How much of the diversity we've hired for do we actually get to benefit from?_
+
 
 Related: [developer user experience](#developer-user-experience)
 
@@ -230,29 +248,21 @@ In _Originals_, Adam Grant points out that some of the most original people also
 
 It's one thing to have a dozen bad ideas in the privacy of your own head. It's quite another to share them with the people who'll be deciding whether you're any good at your job.
 
-**Sharing an unfinished idea is an act of vulnerability.** The point at which someone else's perspective would be most useful may well be the point at which we're least comfortable asking for it.
+Sharing an unfinished idea is an act of vulnerability. **The point at which someone else's perspective would be most useful may well be the point at which we're least comfortable asking for it.**
 
 If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense.
-
-We can also lose much of the benefit of bringing together people who think differently if we expect everyone to contribute in the same way.
 
 Related: [lowering the bar for participation](#lowering-the-bar-for-participation), [building psychological safety](#building-psychological-safety)
 
 #### Recognizing good ideas is a different skill
 
-A team can be exceptionally good at coming up with original ideas and still struggle to recognize which ones are worth pursuing.
-
-There’s something useful about being close enough to the work to imagine what an unfinished idea could become, while having enough distance to see where it might fall apart.
+A team can be exceptionally good at coming up with original ideas and still struggle to recognize which ones are worth pursuing. There’s something useful about being close enough to the work to imagine what an unfinished idea could become, while having enough distance to see where it might fall apart.
 
 _Who gets to weigh in on a colleague’s idea before someone decides its fate?_
-
-It’s also worth considering what happens to whoever makes that decision when they get it wrong.
 
 Approve an idea that fails and we can usually account for the time, money and effort that went into it. Turn down a promising idea and we may never discover what it could have become.
 
 If you’re expected to explain the first kind of mistake and nobody ever finds out about the second, you have a fairly good reason to be cautious, however much you’d like to see people try something new.
-
-One way to give an unfamiliar idea a fair hearing is to ask a smaller question.
 
 _What would we need to learn to decide whether this is worth pursuing?_
 
@@ -264,37 +274,28 @@ Related: [making it safer to experiment](#how-to-fail), [a learning mindset](#a-
 
 One of the difficulties with introducing a new idea is that we often try to convince the people who are least likely to be convinced by it.
 
-In _Diffusion of Innovations_, Everett Rogers describes how people differ in their willingness to adopt something new.
+In _Diffusion of Innovations_, Everett Rogers describes how people differ in their willingness to adopt something new. Some are excited by the possibility of what an idea could become. Others would quite reasonably like to see it working somewhere else first.
 
-Some are excited by the possibility of what an idea could become. Others would quite reasonably like to see it working somewhere else first.
-
-**The evidence some people need before they're willing to try something new can only be produced by people willing to try it without that evidence.**
-
-This has interesting implications for how we introduce new ideas within organizations.
-
-If we require widespread agreement before allowing anyone to experiment, we may inadvertently make it considerably harder for unfamiliar ideas to get anywhere.
+*If everyone has to agree before anyone can experiment, how do we convince the people who'd like to see it working first?*
 
 Sometimes a more useful question than _“How do we get everyone on board?”_ is _“Who would be interested in trying this with us?”_
 
 > [!LINK] Video · [Simon Sinek - How to Create Change](https://www.youtube.com/watch?v=fDILpuiLuAI)
 
 #### Creating the conditions
+> The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
 
 When a team struggles to produce original ideas, it's worth understanding where in the process those ideas are getting lost.
 
 Are we struggling to come up with them? Are people keeping them to themselves? Are we overlooking their potential when they're shared?
 
-**The conditions that help people generate original ideas and the conditions that help organizations recognize them are two separate design problems.**
 
-We might give people considerable freedom to explore, bring together people with different perspectives and create an environment where everyone feels comfortable sharing unfinished ideas.
-
-And still have a decision-making process that consistently favours the familiar.
+We might give people considerable freedom to explore, bring together people with different perspectives and create an environment where everyone feels comfortable sharing unfinished ideas, and still have a decision-making process that consistently favours the familiar.
 
 
+One way to explore this is to work backwards from a recent decision. What possibilities did people consider along the way? Which ones made it into the discussion? Which were dismissed, by whom, and on what grounds?
 
-Creating the conditions for creativity is itself part of creative work. And unlike the ideas that emerge from it, it’s something that can be deliberately designed.
-
-> The gardener cannot actually ‘grow’ tomatoes, squash, or beans — she can only foster an environment in which the plants do so.” (stanley mcchrystal, team of teams)
+_How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
 
 ---
 
@@ -1585,12 +1586,12 @@ We don't need all the details or a ready-made solution before starting a convers
 
 **What isn't fair is requiring someone to improve while leaving them to guess what improvement means.**
 
-> ?Clear is kind. Unclear is unkind. 
+> Clear is kind. Unclear is unkind. 
 > 
 > Most of us avoid clarity because we tell ourselves that we're being kind, when what we're actually doing is being unkind and unfair. Feeding people half-truths or bullshit to make them feel better - which is almost always about making ourselves feel more comfortable - is unkind. 
 > 
 > Not getting clear with a colleague about your expectations because it feels too hard, yet holding them accountable or blaming them for not delivering is unkind.
-> brene brown, dare to lead)
+> (brene brown, dare to lead)
 
 Part of [feeling safe](#feeling-safe-and-trusted) is trusting that others will tell us when something's wrong, even when having that conversation might be uncomfortable.
 
@@ -1832,53 +1833,56 @@ See also [clear is kind](#clear-is-kind) and [building psychological safety](#bu
 
 > Your company should be your best product, since it’s the product that produces all the others. (Jason Fried, Signal v. Noise)
 
-Most of us understand the value of UX in the products we build. An often overlooked opportunity is to apply that same knowledge to the systems through which we build them: our tools, processes, and ways of working.
+If someone using our product had to ask a colleague how to do something, we'd probably be interested in finding out what confused them.
+
+If a new colleague has to ask us how to do something, we might just send them a link to the documentation.
+
+I wonder how much of what we know about designing good user experiences we could apply to our own ways of working.
 #### the accumulating cost of friction
 
-When a project evolves, things get more complex, more people join, and iteration time slowly creeps up. It's easy to miss when you're just focused on making stuff, and to think _"we ain't got no time to look at all the time we're wasting"_.
+As a project grows and more people get involved, things that used to take a few minutes can gradually start taking longer. It's easy to miss when you're busy making stuff.
 
-But even seemingly minor inefficiencies add up, a lot. One person wasting 10 minutes each day doesn't sound like much. Across 50 people, however, that adds up to roughly the equivalent of one person's entire annual working time.
+And by the time we notice, _“we ain't got no time to look at all the time we're wasting.”_
 
-And that's without accounting for the additional costs of interrupted focus, cognitive load, or frustration.
+One person wasting 10 minutes each day doesn't sound like much. Across 50 people, however, that adds up to roughly the equivalent of **one person's entire annual working time**. And that's without accounting for the additional costs of interrupted focus, cognitive load, or frustration.
 
-A common response to slow progress is to hire more people, which can introduce [additional coordination costs](#the-hidden-cost-of-complexity), potentially amplifying the very friction that's slowing development down.
+We might decide to hire more people to speed things up. Depending on what's slowing us down, we may have just given ourselves [more people to coordinate with](#the-hidden-cost-of-complexity).
 
-_Optimizing how work gets done allows us to increase development capacity without necessarily increasing the size or complexity of the organization._
+*If I save myself half an hour each week by asking twenty people to fill in a five-minute status report, have I made us more efficient?*
 #### ways of working have a user experience
 
-A tool, a meeting, a handoff, or a process can either make that work easier, or require people to remember unwritten rules, search for information, repeat themselves, and work around obstacles.
+We can ask many of the same questions about a meeting, a handoff or an approval process as we would about a user interface. [Usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) are a useful place to start.
 
-The same questions we ask about a user interface apply here: Is it clear what to do next? Can people find what they need? Do they know what happened after taking action? Can they recover from a mistake?
+| UX principle                   | What this might sound like at work                                       |
+| ------------------------------ | ------------------------------------------------------------------------ |
+| Visibility of system status    | “Did anyone see my request?”                                             |
+| Recognition rather than recall | “Didn't we agree on something about this six months ago?”                |
+| Error recovery                 | “Can we undo this if it turns out to be a bad idea?”                     |
+| User control                   | “Do I need permission to change how I do my own work?”                   |
+| Consistency                    | “Why does every team have a different way of asking for the same thing?” |
 
-[Usability heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/) give useful prompts for noticing this friction. A request that disappears without acknowledgment is a visibility problem. A workflow that depends on remembering instructions from a meeting places a burden on memory. A temporary process with no way to revisit it leaves people stuck.
+Sometimes we deliberately introduce friction. I'd quite like my computer to ask me if I'm sure before permanently deleting a folder. I'd be considerably less enthusiastic if it asked me every time I renamed one.
 
-| UX principle                   | Organizational equivalent                     |
-| ------------------------------ | --------------------------------------------- |
-| Visibility of system status    | Knowing what happened to a request            |
-| Recognition rather than recall | Accessible decisions and instructions         |
-| Error recovery                 | Being able to reverse a decision              |
-| User control                   | Having discretion over how to solve a problem |
-| Consistency                    | Predictable expectations across teams         |
-
+*How often do we make that distinction when designing approval processes?*
 #### UX as an organizational capability
 
 > The environment must be built by the people who live in it. (christopher alexander, the timeless way of building)
 
-Organizations may already possess considerable expertise in how people process information, learn, make decisions, and interact with systems, without necessarily making use of it when designing their own working environments.
+Some of us work in organizations that employ people whose entire job is to find out what makes things unnecessarily difficult for other people. How often do we ask them to take a look at how we work?
 
-The opportunity is not just to improve individual tools or workflows, but to make UX knowledge part of how the organization identifies problems, evaluates trade-offs, and makes decisions about its own development.
+We might spend weeks researching how our customers use a new feature, then introduce a new process that several hundred colleagues are expected to follow **without ever watching anyone try to use it**.
 
-This relates to the concept of [UX maturity](https://www.nngroup.com/articles/ux-maturity-model/): it's not just about the expertise an organization has, but its ability to consistently put that expertise to use.
-
-Applying this in practice starts with understanding how work actually gets done, involving the people doing it, and evaluating improvements against their intended outcomes.
+[UX maturity](https://www.nngroup.com/articles/ux-maturity-model/) describes how willing and able an organization is to put user-centered design into practice. *I wonder how differently we'd score depending on whether we were looking at the products we build or the way we build them.*
 
 Related: [understanding the problem](#understanding-the-problem), start with the users
 
 #### designing for flow state
 
-The goal isn't just to make work more efficient, but to create conditions in which people can become immersed in meaningful work.
+There's a difference between spending an afternoon trying to solve a difficult problem and spending an afternoon trying to find out who's allowed to give you access to the information you need to solve it.
 
-> _“The flow state is an optimal state of intrinsic motivation, where the person is fully immersed in what they are doing.”_
+We might quite enjoy the former.
+
+> The flow state is an optimal state of intrinsic motivation, where the person is fully immersed in what they are doing.
 
 **Conditions that support flow:**
 - Clear goals and direction
@@ -1888,69 +1892,40 @@ The goal isn't just to make work more efficient, but to create conditions in whi
 - Room for experimentation and failure
 - Freedom from unnecessary distractions
 
-Someone may enjoy solving difficult problems but spend much of their day waiting for approvals, navigating tools, switching contexts, or trying to establish what they're supposed to be solving.
+You might also recognize the feeling of getting so absorbed in solving a problem together that you lose track of time. Someone suggests something that gives you an idea, which in turn gives someone else an idea, and you end up somewhere none of you would have arrived at on your own. This is sometimes referred to as _group flow_.
 
-From this perspective, motivation and creative performance are also developer user experience considerations.
+#### the cost of interrupted work
+When allocating people's time across projects, it's easy to account for the hours without accounting for the cognitive cost of switching between them.
 
-##### group flow
-
-Flow can also emerge through collaboration, where ideas build on each other almost effortlessly, or a collaborative problem-solving session where people lose track of time and get somewhere none of them could have arrived individually.
-
-Group flow isn't simply several people experiencing individual flow at the same time, but emerges through their interactions. Some of the conditions:
-
-**Shared horizon**
-a clear, team-level common goal, which is internalized by all members of the team
-
-**Ownership**
-ability to take meaningful responsibility for a piece of the whole 
-
-**Autonomy**
-the absence of coercion (move, adapt, improvise without needing permission)
-
-**Constant communication**
-when everyone is fully engaged and deep listening, when focused on the natural progress emerging from members’ work, not on meeting a deadline set by management.
-
-**Equal participation**
-when all participants play an equal role in the collective creation of the final performance.
-
-Many of these conditions are also conditions for psychological safety and effective collaboration.
-
-> [!LINK] Article · Troy Erstling: [The Neuroscience of Group Flow](https://troyerstling.com/group-flow/)
+Switching between two illustrations is one thing. Switching from drawing to figuring out why your software keeps crashing is quite another.
 
 
-#### the invisible work behind visible results
+<img src="pasted%20images/context-switching.svg" alt="context-switching.svg" width="528">
 
-Documentation, onboarding, planning, knowledge sharing and research rarely produce immediately visible results. Instead, they improve our ability to produce results in the future.
 
-When we consistently prioritize visible output over these activities, we accumulate organizational debt. People spend increasing amounts of time rediscovering information, navigating complexity, and fixing problems that could have been prevented.
+*If you manage to finish the same amount of work by working faster and feeling more stressed, how would anyone looking at your output know there was a problem?*
+&&source: [the cost of interrupted work: more speed and stress ](https://www.researchgate.net/publication/221518077_The_cost_of_interrupted_work_More_speed_and_stress)
 
-If this work is something we only do when we have spare time, a sufficiently busy organization will never do it.
-
-As friction accumulates, it consumes the very time and attention needed to address it, gradually reducing the organization's capacity to improve and adapt.
 
 #### the firefighting trap
 
-When everyone's time is fully allocated, even small unexpected problems can create delays elsewhere in the organization.
+It's quite easy to notice who stayed late on Friday to fix a problem. How would we know who saved us from having to stay late on the previous twenty Fridays?
 
-As more time is spent firefighting, less time remains to address the underlying causes. Preventative work starts to look like a luxury, and successful prevention is often invisible: nobody notices problems that didn't happen.
+Even when everyone is fully booked, we can usually find the time to deal with an urgent problem. Whatever we were planning to do can wait.
 
-Spare capacity allows people not only to respond to emerging problems, but to prevent them from happening again and improve how work is done.
+Finding the time to make sure it doesn't happen again tends to be harder. The same goes for improving our tools, documenting how things work and making it easier for new colleagues to get started.
 
-*An organization can become less effective precisely because it's trying to use everyone's time as efficiently as possible.*
+If this is work we only do when we have spare time, **a sufficiently busy organization will never do it.**
 
 #### a culture of busyness
 
 > We are very good at being busy, on task, going to meetings, following process and protocol… but less good at asking: Should we be doing this at all?
+>
+> — Megan Reitz and John Higgins' research report, [Permission to Pause](https://www.meganreitz.com/spaciousness)
 
-Attention is a finite organizational resource. What we ask people to attend to determines what they have the capacity to notice, understand, and improve.
+Thinking is a fairly substantial part of what many of us get paid to do. It's also one of the more difficult things to justify setting aside time for.
 
-Creativity requires space to think. While being busy all the time can feel productive, it's hard to be truly present when the day is filled with back-to-back meetings.
 
-When designing tools and ways of working, it's worth asking whether we're reducing the demands on the organization's collective attention or simply moving them from one person to another.
-
-> [!LINK] Article · Megan Reitz: [Spaciousness](https://www.meganreitz.com/spaciousness)
-
-An organization that allocates all of its capacity to executing its current plans leaves very little capacity for discovering how those plans could be improved.
 
 > story
 > Shower thoughts are a thing for a reason.
@@ -1958,34 +1933,14 @@ An organization that allocates all of its capacity to executing its current plan
 > In hindsight, simply taking more breaks, going for a walk, looking out of the window for a while (or my personal favorite, taking a sauna where there is very little more to do than to let your thoughts wander), has almost always been a better use of time than staying glued to the computer screen for hours on end.
 > 
 > Yet it's surprisingly difficult to shake the deeply ingrained feeling that unless you're sitting at your computer typing away, you're not actually working.
-#### the cost of interrupted work
-_Spending 50% on one project and 50% on another does not add up to 100%._
-
-When allocating people's time across projects, it's easy to account for the hours without accounting for the cognitive cost of switching between them.
-
-The distance between contexts matters as well. An artist interrupted by a technical problem needs to switch not only between tasks, but between different modes of thinking.
-
-The way we allocate people's time affects how effectively they can use it.
-
-<img src="pasted%20images/context-switching.svg" alt="context-switching.svg" width="528">
-
-> [!LINK] Article · Taskade: [Context switching - how to reduce it and achieve flow state](https://www.taskade.com/blog/reduce-context-switching)
-
-Multitasking is mentally and physically stressful for everyone to the point that multitasking is used in laboratory experiments to study stressful environments. 
-
-In addition, people may compensate for inefficient working conditions by increasing their effort, making the cost of those conditions invisible in conventional productivity measurements.
-&&source: [the cost of interrupted work: more speed and stress ](https://www.researchgate.net/publication/221518077_The_cost_of_interrupted_work_More_speed_and_stress)
-
 
 #### designing for different kinds of minds
 
-Just as there is no single user, there is no single developer.
+> No single way of working, from where or when we work to how we communicate, is optimal for all of us.
 
-Designing for neurodiversity is generally also just good UX. Providing different ways to access information, participate in discussions, and organize work can reduce unnecessary friction for everyone.
+One person might find it much easier to think through a problem by talking about it with someone. Another might need half an hour to think about it before they have anything useful to contribute.
 
-The goal is not necessarily to standardize how people work, but to make it easier for different people to do their best work.
-
-> No single way of working, from where or when we work to how we communicate, is optimal for all of us. Implementing flexibility at the core of policies and practices can be a game changer for your teams’ efficiency.
+*If we introduce a problem for the first time in a meeting and expect to have made a decision by the end of it, whose way of thinking have we designed for?*
 
 > [!LINK] Article · Ubisoft: [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 
@@ -1993,29 +1948,14 @@ The goal is not necessarily to standardize how people work, but to make it easie
 
 
 
-
-
-
-
-
 ###### links and resources
 
 > [!BOOK] David Lightbown - [Designing the User Experience of Game Development Tools](https://uxofgametools.com/)
-> The best book ever on this topic, very condensed and practical advice
-
-> [!BOOK] Reid Hoffman - Masters of Scale
-> The book, not the podcast
+> The best book I've read on this topic. Short, practical and considerably more applicable outside game development than the title might suggest.
 
 > [!LINK] Article · 52 Weeks of UX: [The process police](https://52weeksofux.com/post/531355908/the-process-police)
 
-> [!LINK] Article · Nielsen Norman Group: [UX Crossfunctional Collaboration: Challenges and Strategies for Success](https://www.nngroup.com/articles/ux-collaboration-challenges/)
-
 > [!LINK] Article · Nielsen Norman Group: [Communication Practices for Increasing UX Maturity](https://www.nngroup.com/articles/communication-practices/)
-
-
-quote sources:
-chris hayes - the sirens call
-the venture mindset
 
 ---
 
@@ -2955,37 +2895,29 @@ kim nordström - up down up
 
 > I define a leader as anyone who takes responsibility for finding the potential in people and processes, and who has the courage to develop that potential. (Brené Brown, Dare to Lead)
 
-Most of us have probably worked with someone who made a considerable difference to how well a team worked together, despite having no formal authority over anyone.
+Most of us have probably worked with someone who made it easier for everyone else to do their jobs, despite having no formal authority over anyone.
 
 Someone who:
 
-- Notices when people are struggling and offers help.
 - Brings the right people together to solve a problem.
 - Raises a concern others are hesitant to express.
-- Helps a group work through a disagreement.
 - Takes responsibility for something that would otherwise fall between the cracks.
 - [Helps others discover what they're capable of](#helping-others-grow).
 - Makes it easier for someone else to take the lead.
 
-We might exercise leadership in one situation and benefit from someone else's leadership in the next. Who is best positioned to lead something can change considerably depending on the problem we're trying to solve.
-
+Depending on the problem we're trying to solve, the person best positioned to lead might be someone different each time.
 #### the leadership we don't notice
 
-In _The Culture Code_, Daniel Coyle describes an experiment in which an actor was introduced into different groups to deliberately undermine their performance through disruptive behaviour.
+In The Culture Code, Daniel Coyle describes an experiment in which researchers asked an actor to disrupt the work of several groups.
 
-One group proved surprisingly resistant to his influence.
+One group proved surprisingly resistant to his influence. Reviewing the recordings, the researchers noticed how one participant, whom Coyle calls Jonathan, responded to the actor's behaviour.
 
-When the researchers examined the recordings, they discovered something interesting about one of the participants, whom Coyle calls Jonathan.
-
-Whenever the actor behaved dismissively or aggressively, Jonathan would respond with warmth, defuse the tension and invite others to contribute to the conversation.
+Whenever the actor became dismissive or aggressive, Jonathan would defuse the tension and invite others into the conversation.
 
 > He doesn’t take charge or tell anyone what to do. He doesn’t strategize, motivate, or lay out a vision. He doesn’t perform so much as create conditions for others to perform. (Daniel Coyle, The Culture Code)
 
-Some of the most valuable contributions to a team's ability to work together can be remarkably difficult to see.
 
-It's considerably easier to notice a conflict than a misunderstanding someone cleared up before it became one. Or to appreciate a good idea than to recognise the contribution of the person who made it easier to share.
-
-Sometimes all it takes to make a difference is a few words.
+It's easier to notice a conflict than a misunderstanding someone cleared up before it became one. And we might remember who came up with a good idea without remembering who encouraged them to share it.
 
 |Situation|What leadership might sound like|
 |---|---|
@@ -3002,7 +2934,7 @@ _How much of what we think of as simply being a good colleague might also be lea
 
 We tend to think of authority in terms of what it enables us to do. It's also worth considering what it might make more difficult.
 
-In _Creativity, Inc._, Ed Catmull describes one of the deliberate design choices behind Pixar's Braintrust, a group of experienced filmmakers who regularly come together to help directors improve their films.
+In Creativity, Inc., Ed Catmull describes one of the deliberate design choices behind Pixar's Braintrust, a group of experienced filmmakers who regularly come together to help directors improve their films.
 
 > The second difference is that the Braintrust has no authority. This is crucial: The director does not have to follow any of the specific suggestions given.
 
@@ -3010,43 +2942,27 @@ Consider how differently we might interpret the same suggestion depending on whe
 
 _“Have you considered trying this?”_
 
-In one case, we might happily explain why we think it's a terrible idea. In the other, we might find ourselves wondering how strongly the person feels about it and whether we're expected to act on it.
+In one case, we might happily explain why we think it's a terrible idea. In the other, we might find ourselves wondering how strongly the person feels about it and whether we're expected to act on it, even if they had exactly the same intentions.
 
-Even when the person making the suggestion has exactly the same intentions.
+When we have no authority over someone, they may feel more comfortable:
 
-Having no formal authority over someone can give us certain advantages.
-- People may feel more comfortable disagreeing with us.
-- They may be more willing to share unfinished ideas, doubts and mistakes.
-- We may hear about problems that never reach the people responsible for addressing them.
-- We can help someone explore a decision without them having to establish whether we've already made it for them.
+- Disagreeing with us.
+- Sharing unfinished ideas, doubts and mistakes.
+- Telling us about problems that never reach the people responsible for addressing them.
 
-**Sometimes the absence of authority is precisely what makes our involvement valuable.**
+**We can help someone explore a decision without them having to establish whether we've already made it for them.**
+#### Am I overstepping?
 
+You notice a problem that falls outside your responsibilities. Perhaps it involves someone more experienced than you or concerns a decision somebody else has made.
 
-#### What makes people hesitate to take initiative?
+You can be curious about what makes someone else's job difficult without knowing much about it. And you might know more about the consequences of a decision than the person responsible for making it.
 
-It's quite possible to notice something that would benefit from someone's attention and simultaneously wonder whether you're the right person to do anything about it.
+Inviting someone from another team to help investigate a problem is one thing. Promising a week of their time on their behalf is another. Yet when teams have different expectations about who can approach whom, even the invitation can cause friction.
 
-Particularly when the problem falls outside your immediate responsibilities, involves people considerably more experienced than you or concerns a decision somebody else has made.
-
-You don't need to have a particularly good understanding of someone else's job to be curious about what makes it difficult.
-
-You don't need to have a solution to bring attention to a problem.
-
-And you don't need to be responsible for making a decision to have useful information about its consequences.
-
-**There's a considerable difference between taking initiative and making decisions on someone else's behalf.**
-
-Inviting someone from another team to help investigate a problem is one thing. Promising a week of their time on their behalf is another.
-
-Yet when teams have different expectations about who can approach whom, even the invitation can cause friction.
-
-Was it the commitment we objected to, or did we expect them to ask permission before starting the conversation?
-
-One of the difficulties with encouraging people to exercise leadership is that we can inadvertently discourage the very behaviours we're hoping to see.
+*Was it the commitment we objected to, or did we expect them to ask permission before starting the conversation?*
 
 - We might encourage people to take initiative while expecting them to ask for permission before doing anything outside their immediate responsibilities.
-- We might encourage people to think beyond their own team's interests while evaluating their performance exclusively on their contributions to their own team.
+- We might encourage people to think beyond their own team's interests while giving them little credit for helping other teams.
 - We might encourage people to challenge established practices while interpreting disagreement as a lack of alignment.
 
 Under those circumstances, hesitating to take initiative can be a perfectly reasonable response.
@@ -3054,92 +2970,56 @@ Under those circumstances, hesitating to take initiative can be a perfectly reas
 _Would we interpret someone's behaviour differently if they had a different job title?_
 
 #### Removing the role doesn't remove the work
-Someone still needs to notice when people are struggling, bring up difficult topics, coordinate dependencies and make sure decisions are made.
+Someone still needs to notice when people are struggling, bring up difficult topics, coordinate dependencies and make sure decisions are made. In a self-managing team, these responsibilities can be shared according to people's capabilities, interests and circumstances.
 
-In a self-managing team, these responsibilities can be shared according to people's capabilities, interests and circumstances.
-
-When a responsibility belongs to everyone, it's quite possible that nobody will take it on. It's equally possible that the same person will take it on every time.
+When a responsibility belongs to everyone, there's a chance nobody will take it on. There's also a chance the same person will take it on every time.
 
 We may gradually recreate a leadership role without agreeing on its responsibilities, making time for the work or recognizing the contribution.
 
-Imagine two teams whose plans change frequently. One colleague makes a habit of checking in with both teams and letting people know when a change affects their work.
+Imagine two teams whose plans change frequently. One colleague makes a habit of checking in with both teams and letting people know when a change affects their work. The arrangement works so well that neither team realizes how much they depend on that person.
 
-The arrangement works so well that neither team realizes how much they depend on that person.
-
-_What happens when they go on holiday?_
+What happens when they go on holiday?
 
 **The people who make an organization more effective can also make it harder to see where it's struggling.**
 
 #### Providing cover from above
 
-Everyone can contribute to creating a better working environment, but people have considerably different abilities to change the conditions they're working under.
-
-It's worth clarifying which decisions people can make independently, where they need input from others and who can help resolve conflicting priorities. Otherwise it's quite possible for one person to be waiting for approval while the other is wondering why they're showing so little initiative.
+One person might be waiting for approval while the other is wondering why they're showing so little initiative. Have we agreed on which decisions people can make on their own, where they need input from others and who can help resolve conflicting priorities?
 
 An organization can [distribute decision-making authority](#distributed-decision-making) much faster than people can develop the judgement needed to use it well. Equally, people can spend years developing expertise they rarely get to use because the decisions are still made elsewhere.
 
-**Having limited authority over a decision doesn't necessarily mean we have limited insight into its consequences.**
-
-Someone may be particularly well positioned to recognize a problem, bring the right people together and help them find a solution, while having very little influence over the priorities preventing them from addressing it.
-
-This is where having someone in a position of authority willing to support their initiative can make a considerable difference.
+You might have found two people from different teams who are willing to spend a week solving a problem together. Neither of them gets to decide which of their existing commitments can wait.
 
 > The responsibility of a leader is to provide cover from above for their people who are working below. (Simon Sinek, Leaders Eat Last)
 
-Sometimes that involves making time available for the work. Sometimes it involves challenging a decision further up in the organization. Sometimes it simply means making it clear that someone has our support when their initiative encounters resistance.
+That might mean agreeing on which commitments can wait, challenging a decision further up in the organization or making it clear to others that the people taking initiative have our support.
 
-**One of the things we can do with formal authority is make it easier for people to exercise leadership without it.**
-
+**We can use our authority to make it easier for others to exercise leadership without it.**
 #### designing our working environment
 
-Jared Spool makes an interesting observation about who participates in the design of a product.
+> Anyone who influences what the design becomes is the designer. This includes developers, PMs, even corporate legal. All are the designers. (Jared Spool, -)
 
-> Anyone who influences what the design becomes is the designer. This includes developers, PMs, even corporate legal. All are the designers. (Jared Spool, .)
+Deciding who gets invited to a discussion about a product is also a decision about whose knowledge we'll have available when designing it.
 
-Commenting on Spool's observation, Mike Monteiro writes:
+We might spend a great deal of time thinking about how someone will use what we're designing, and very little thinking about how easy we've made it for the people designing it to work together.
 
-> Everyone who influences the final thing, be it a product or a service, is designing. (mike monteiro, design is a job)
-
-One of the things that has a considerable influence on what the final product becomes is the environment in which it's created.
-
-Which ideas get heard? Which assumptions get challenged? How quickly do we discover we're wrong? How much time and energy do we have left for creative problem-solving after dealing with the friction of getting things done?
-
-We make decisions every day that influence the answers to these questions.
+Which ideas get heard? Which assumptions get challenged? How quickly do we discover we're wrong?
 
 **We're both the users and the designers of our working environment.**
-
-Interestingly, Amy Edmondson describes much the same activity when she talks about leadership.
 
 > What I hope is clear at this point is that you don't have to be the boss to be a leader. The leader's job is to create and nurture the culture we all need to do our best work. And so anytime you play a role in doing that, you are exercising leadership. (Amy Edmondson, The Fearless Organization)
 
 #### taking care of what we have
 
-We often associate leadership with bringing about change.
+Think about something you particularly appreciated about a place you've worked. Perhaps people were generous with their time, shared unfinished work or made an effort to make newcomers feel welcome.
 
-There's also considerable leadership involved in preserving something worth keeping.
+It's easy to remember these things as characteristics of a company and forget how many people had to keep doing them.
 
-Think about some of the things you've particularly appreciated about places you've worked.
+There's a fairly common belief that some degree of enshittification is inevitable as companies grow. I'd argue it's a predictable consequence of taking the good parts of a culture for granted.
 
-Perhaps people were generous with their time, shared unfinished work, openly discussed mistakes, challenged each other's thinking or made a particular effort to make newcomers feel welcome.
+*If you appreciated how generous people were with their time when you joined, how much time do you have to spend with someone joining today?*
 
-It's remarkably easy to think of these things as characteristics of a company, and forget that they depend on people repeatedly choosing to do them.
-
-> “This experiment in democracy is not self-executing. It doesn’t happen just automatically.” […] Democracy is durable, yes, but it is not immune to corruption and collapse. It requires care and maintenance – from all of us.
->
-> — Commentary on Barack Obama's CNN interview, 2021
-
-Much the same applies, just on a smaller scale, to a company culture.
-
-There's a fairly common belief that as companies grow, some degree of enshittification cannot be avoided.
-
-I'd argue that while it's a fairly predictable consequence of leaving certain things unattended, it's far from inevitable. 
-
-**Preserving what's good about a culture takes deliberate effort.**
-And perhaps the most overlooked part of that is knowing how (and, arguably more importantly, why it's worth doing).
-
-
-
-It's something worth learning for all of us, even when some of us have considerably more influence over the outcome than others.
+*And if the answer is less than you'd like, what changed?*
 
 > Let us all be the leaders we wish we had. (Simon Sinek, Leaders Eat Last)
 
@@ -3295,13 +3175,12 @@ _Perhaps one of the most useful measures of our leadership is how much better eq
 
 #practical-advice
 
-We can agree on the problem we're trying to solve and still have quite different ideas about what we've agreed to do for each other.
+I might leave a meeting thinking I've agreed to help you figure out how to solve a problem. You might leave the same meeting rather relieved that someone else is going to solve it.
 
 **When we offer to help, what does the other person think we've just offered to do?**
-
 #### what kind of help are we asking for?
 
-In *Flawless Consulting*, Peter Block describes three roles we might find ourselves in when someone asks for our help. You might recognise all three from working with your own colleagues.
+In Flawless Consulting, Peter Block describes three roles we might find ourselves in when someone asks for our help.
 
 | Role | What the team might have in mind |
 | --- | --- |
@@ -3309,11 +3188,11 @@ In *Flawless Consulting*, Peter Block describes three roles we might find oursel
 | An expert | The team wants us to investigate the problem and recommend what to do. |
 | A collaborative partner | We work with the team to understand the problem and decide together how to tackle it. |
 
-We might be comfortable in all three roles. It's worth checking which one the other person is counting on us to take.
+If you've spent weeks deciding how to tackle a problem, you might be less than delighted when the person you asked to help carry out your decision wants to start by reconsidering it.
 
 #### who's doing the thinking?
 
-Try writing down separately who you think is responsible for each part of the work, then compare notes. Here's how two people's answers might look side by side.
+Try writing down separately who you think is responsible for each part of the work, then compare notes. 
 
 | Responsibility | Alex’s view | Sam’s view |
 | --- | --- | --- |
@@ -3325,23 +3204,21 @@ Try writing down separately who you think is responsible for each part of the wo
 | Making the changes | Sam | Alex |
 | Checking whether the changes helped | Unclear | Unclear |
 
-**Is there anything we're both expecting the other person to do?**
+*Is there anything we're both expecting the other person to do?*
 
 Adapted from Peter Block's [Assessing the Balance of Responsibility](https://designedlearning.com/wp-content/uploads/2022/12/Checklist-1_23.pdf).
 
 #### who are we actually working for?
 
-The person asking for our help, the person whose problem we're trying to solve and the person evaluating our performance may be three different people.
+**The person asking for our help, the person whose problem we're trying to solve and the person evaluating our performance may be three different people.**
 
-In *Flawless Consulting*, Peter Block points out that by the time two colleagues sit down to discuss how they'll work together, their respective managers may already have made commitments on their behalf.
-
-It helps to find out what we've already promised each other, what we're free to renegotiate and who can help us if we can't meet all those expectations in the time we have.
+As Peter Block points out, by the time we sit down to discuss how we'll work together, our managers may already have made commitments on our behalf. How much room do we have to renegotiate them?
 
 #### what do we need from each other?
 
 Most of us are quite comfortable asking someone what they need from us. How comfortable are we telling them what we'll need from them?
 
-Block calls the process of reaching an agreement about how we'll work together *contracting*. Sometimes a few minutes of conversation is enough.
+Block calls the process of reaching an agreement about how we'll work together "contracting". Sometimes a few minutes of conversation is enough.
 
 - What would you like to be able to do once we're done?
 - What have you already decided, and what's still open to discussion?
@@ -3350,15 +3227,15 @@ Block calls the process of reaching an agreement about how we'll work together *
 
 It helps to distinguish between what would make our work easier and what we need to have a reasonable chance of succeeding.
 
-**What am I already counting on the other person to do that I haven't asked them about?**
+I'd prefer to have access to the people who'll be using what we're designing. Would I still be willing to take responsibility for the outcome if I couldn't speak to any of them?
 
-#### when expectations contradict each other
+_What am I already counting on the other person to do that I haven't asked them about?_
 
-Even when our expectations come from the same person, it can be difficult to meet them all at once.
+#### What counts as good judgement?
 
-Much of professional judgement involves knowing how to balance competing priorities. We can agree on what matters and still have quite different ideas about where to draw the line.
+Imagine asking someone to use their judgement about which decisions they can make independently and which ones they should run past you.
 
-We can be quite confident in our ability to decide how to go about the work and still need to ask what someone is counting on us to accomplish.
+You might be wondering why they keep involving you in decisions they're perfectly capable of making themselves. They might be trying to avoid a repeat of the last time you were surprised to find out they'd made a decision without you.
 
 **How often do we interpret a difference in expectations as a shortcoming in someone's judgement?**
 
@@ -3374,19 +3251,18 @@ It's worth asking how people have learned to work around the problem in the mean
 
 #### paying attention to how we're working together
 
-Sometimes we get to experience first-hand what's making a problem difficult to solve.
+Suppose a team asks us to help them understand why decisions take so long.
 
-When we run into a difficulty, it can be useful to describe what we've noticed and ask whether the people we're working with run into it too.
+Three weeks later, we're still waiting for someone to decide who needs to be involved in the discussion.
 
-It's worth paying attention to who we leave out, too. Who will be hearing our conclusions for the first time when we present them? Whose perspective might have changed those conclusions if we'd involved them earlier?
-
+We might want to ask the team how familiar this feels.
 #### when the person asking for help is our boss
 
 How comfortable would we feel telling our boss that one of their own decisions contributed to the problem they've asked us to investigate?
 
-The person who could do the most with that information may also be the person deciding what opportunities we'll have next.
+The person who could do the most with that information **may also be the person deciding what opportunities we'll have next.**
 
-In *The Fearless Organization*, Amy Edmondson describes how a leader can set a direction while inviting people to question it. If we're the ones asking for help, we can make it a little easier by putting our own decisions up for discussion.
+In The Fearless Organization, Amy Edmondson describes how a leader can set a direction while inviting people to question it. If we're the ones asking for help, we can make it a little easier by putting our own decisions up for discussion.
 
 What we do when we hear the answer will tell people a great deal about [how safe it is to bring us the next one](#building-psychological-safety).
 
@@ -3394,15 +3270,14 @@ What we do when we hear the answer will tell people a great deal about [how safe
 
 We can spend a great deal of time explaining the benefits of a change without finding out what the people making it would have to give up.
 
-**“What would make this change difficult for you?”**
+Who will be hearing our conclusions for the first time when we present them? Whose perspective might have changed those conclusions if we'd involved them earlier?
 
-It helps to leave enough time to talk through the answer. We might discover that the person who can renegotiate an existing commitment is missing from the conversation.
+*"What would make this change difficult for you?"*
+
+We might discover that the person who can renegotiate an existing commitment is missing from the conversation.
 
 Before we leave, it's worth checking what each of us thinks we've agreed to do next.
 
-#### what happens the next time?
-
-**What have we made easier for people to do together the next time a problem comes up?**
 
 ###### links and resources
 

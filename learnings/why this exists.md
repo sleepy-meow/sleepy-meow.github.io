@@ -4,6 +4,13 @@ Often, what looks like a problem with a tool has more to do with how information
 
 A surprising amount of what I've found useful comes from [books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd) that, judging by their covers, seem to be aimed at people running organizations. But I'm willing to bet that quite a few of those people would appreciate it if the rest of us had read them too.
 
+— Laura
+
+> [!EXAMPLE|heart] I'd love to hear from you
+> Did you learn something new here, find a different way of looking at something familiar, or notice something I might be missing? Is there something you disagree with? I'd love to hear about it!
+>
+> Book recommendations are always welcome too.
+
 # What I hope you'll find here
 
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people **actually know how** and **feel safe doing so**.
@@ -25,9 +32,6 @@ I keep coming across ideas I wish I'd come across earlier. It seems a shame to h
 
 I hope this helps you skip a few.
 
-— Laura
-
-I'd love to hear what you think, what you've tried, what you've learned or what you disagree with.
 
 > story
 >Some friends have actually asked me “Why the hell are you even reading this organization-something book?” only to regret asking about thirty seconds into my explanation.

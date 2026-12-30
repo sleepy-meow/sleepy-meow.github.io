@@ -914,7 +914,7 @@
     text-transform: uppercase;
     color: var(--tone);
   }
-  .md div.callout[data-callout="example"] > .callout-title .callout-icon { display: none; }
+  .md div.callout[data-callout="example"]:not(.custom-icon) > .callout-title .callout-icon { display: none; }
   .md div.callout[data-callout="example"] > .callout-body { margin-top: .45em; }
 
   .md blockquote {
@@ -2401,6 +2401,7 @@ const CALLOUT_ICONS = {
   phones: '<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>',
   link:   '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
   // Per-callout icons (Tabler outline), picked with "[!type|icon]".
+  'heart': '<path d="M12 21 3.8 12.8a5.6 5.6 0 0 1 7.9-7.9l.3.3.3-.3a5.6 5.6 0 0 1 7.9 7.9Z"/>',
   'anchor': '<path d="M12 9v12m-8 -8a8 8 0 0 0 16 0m1 0h-2m-14 0h-2"/><path d="M12 6m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"/>',
   'arrow-forward-up': '<path d="M15 14l4 -4l-4 -4"/><path d="M19 10h-11a4 4 0 1 0 0 8h1"/>',
   'bed': '<path d="M7 9m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M22 17v-3h-20"/><path d="M2 8v9"/><path d="M12 14h10v-2a3 3 0 0 0 -3 -3h-7v5z"/>',
@@ -2560,7 +2561,7 @@ marked.use({ extensions: [
         (body ? '<div class="callout-body">' + body + '</div>' : '') +
         '</details>';
     }
-    return '<div class="' + classes + '" data-callout="' + kind + '" style="--cl:' + meta.hue + '">' +
+    return '<div class="' + classes + (token.icon ? ' custom-icon' : '') + '" data-callout="' + kind + '" style="--cl:' + meta.hue + '">' +
       '<div class="callout-title">' + calloutIconSvg(token.icon || meta.icon) +
       '<span>' + titleText + '</span></div>' +
       (body ? '<div class="callout-body">' + body + '</div>' : '') +

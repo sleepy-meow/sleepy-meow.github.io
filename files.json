@@ -30,6 +30,9 @@
               "title": "Creativity needs input"
             },
             {
+              "title": "Ideas born out of annoyance"
+            },
+            {
               "title": "Ideas emerge through connections"
             },
             {
@@ -52,9 +55,9 @@
             }
           ],
           "links": [
+            "learnings/developer user experience.md",
             "learnings/designing for information flow.md",
             "learnings/cross team connectors.md",
-            "learnings/developer user experience.md",
             "learnings/lowering the bar for participation.md",
             "learnings/building psychological safety.md",
             "learnings/how to fail.md",

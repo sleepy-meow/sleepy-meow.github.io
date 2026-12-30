@@ -41,6 +41,10 @@ Some of us work in organizations that employ people whose entire job is to find 
 
 We might spend weeks researching how our customers use a new feature, then introduce a new process that several hundred colleagues are expected to follow **without ever watching anyone try to use it**.
 
+**For a brief period, a new colleague knows enough about our work to find some of the things we do peculiar, but hasn't yet got used to them.**
+
+_What did you find unnecessarily difficult when you first started working here that you've since stopped thinking about?_
+
 [UX maturity](https://www.nngroup.com/articles/ux-maturity-model/) describes how willing and able an organization is to put user-centered design into practice. *I wonder how differently we'd score depending on whether we were looking at the products we build or the way we build them.*
 
 Related: [[understanding the problem]], [[start with the users]]

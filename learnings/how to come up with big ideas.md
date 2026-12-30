@@ -17,44 +17,61 @@ Maybe all the ingredients are already there, just distributed between different 
 
 Creativity involves making connections between seemingly unrelated things, so it helps to have a bigger variety of things to connect.
 
-The books we read, places we visit, people we meet, hobbies we pick up and experiences we have outside our immediate field of expertise all contribute to the possibilities available to us.
+A conversation you had five years ago might turn out to be remarkably useful for solving a problem you encountered this morning.
 
-It's quite difficult to justify spending time learning something on the grounds that it might turn out to be useful for solving a problem we haven't encountered yet. Particularly if we're expected to explain in advance how it relates to our current responsibilities.
-
-
+**It's quite difficult to justify spending time learning something on the grounds that it might turn out to be useful for solving a problem we haven't encountered yet.** Particularly if we're expected to explain in advance how it relates to our current responsibilities.
 
 
+# Ideas born out of annoyance
 
+> But the most scalable ideas don’t have to tackle dramatic problems—they have to tackle neglected problems. (Reid Hoffman, Masters of Scale)
+
+Some fairly ambitious ideas have come from someone getting fed up with a minor inconvenience. Unfortunately, we're also quite good at getting used to things that annoy us.
+
+I suspect part of the reason I became a technical artist was that I couldn't stand watching another artist repeatedly click the same buttons.
+
+I'm not entirely sure which of us found it more annoying.
+
+One of the nice things about working on tools is that once you start to realize how these minor inconveniences scale, it's easy to get even more annoyed. Which generally leads to more ideas.
+
+
+_How often do you get to watch someone else do their work?_
+
+Related: [[developer user experience]]
 # Ideas emerge through connections
 
-> Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
+> Chance favors the connected mind.
+> (Steven Johnson, Where Good Ideas Come From)
 
 Something we've been struggling with for months may be a familiar problem to someone working in an entirely different field. The difficulty is that neither of us has much reason to suspect we should be talking to each other.
 
-Even the architecture of an office influences whose ideas we're exposed to. Where we sit, where we get our coffee and who we happen to bump into on our way there all affect which conversations are likely to take place.
+Even the architecture of an office influences whose ideas we're exposed to. Two teams sharing a coffee machine might have considerably more opportunities to learn about each other's work than two teams with separate kitchens.
 
 **We can’t predict which chance encounters will lead to something useful, but we can influence how likely they are to happen.**
 
-The same applies to how we organize ourselves. Team boundaries, shared spaces and communication channels all influence who regularly encounters whose work.
+We might sit two metres away from someone for years and have very little idea what they're working on because we belong to different teams.
 
 *How often do you come across work in progress from another team without having gone looking for it?*
 
+> [!LINK] Video · TED: [Steven Johnson - Where good ideas come from](https://www.ted.com/talks/steven_johnson_where_good_ideas_come_from)
+
 &&Related: [[designing for information flow]], [[cross team connectors]]
+
 
 # Constraints can fuel creativity
 
 > Limits force us to rethink how we are working and push us to new heights of creativity. (Ed Catmull, Creativity, Inc.)
 
-It's tempting to assume that the more freedom we have, the more creative we'll be. But as long as our familiar ways of solving a problem remain available to us, we may have little reason to look for alternatives. Sometimes introducing a constraint is enough to get us thinking in an entirely different direction.
+As long as our familiar ways of solving a problem remain available to us, we may have little reason to look for alternatives.
 
-_How would we solve this if we couldn't hire more people?
-What if we couldn't add another meeting?
-What if we had to make it work without instructions?_
+_How would we solve this if we couldn't hire more people?_  
+_What if we couldn't add another meeting?_  
+_What if we had to make it work without instructions?_
 
-How we impose constraints matters. There's a difference between limiting the resources available to solve a problem and limiting the ways in which people are allowed to solve it. 
+**There's a difference between limiting the resources available to solve a problem and limiting the ways in which people are allowed to solve it.** 
 
-_“How could we make it possible for someone to get started in under ten minutes?”_
-_“How could we fit the onboarding instructions onto a single page?”_
+"How could we make it possible for someone to get started in under ten minutes?"
+"How could we fit the onboarding instructions onto a single page?"
 In the second case, we've already decided that the solution involves a document.
 
 > [!LINK] Article · 52 Weeks of UX: [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity?utm_source=chatgpt.com)
@@ -67,10 +84,11 @@ We might go to considerable lengths to recruit people who think differently and 
 
 Someone who'd have a particularly useful contribution to make might come up with it on their way home. By then, we may have already decided what to do.
 
-There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way. This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters.
+Sharing the question a day before the meeting would give them a chance to think about it on their way home the previous day.
 
 _How much of the diversity we've hired for do we actually get to benefit from?_
 
+> [!LINK] Article · Ubisoft: [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 
 Related: [[developer user experience]]
 
@@ -82,37 +100,35 @@ In _Originals_, Adam Grant points out that some of the most original people also
 
 It's one thing to have a dozen bad ideas in the privacy of your own head. It's quite another to share them with the people who'll be deciding whether you're any good at your job.
 
-Sharing an unfinished idea is an act of vulnerability. **The point at which someone else's perspective would be most useful may well be the point at which we're least comfortable asking for it.**
-
-If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense.
+**The point at which someone else's perspective would be most useful may well be the point at which we're least comfortable asking for it.**
 
 Related: [[lowering the bar for participation]], [[building psychological safety]]
 
 # Recognizing good ideas is a different skill
 
-A team can be exceptionally good at coming up with original ideas and still struggle to recognize which ones are worth pursuing. There’s something useful about being close enough to the work to imagine what an unfinished idea could become, while having enough distance to see where it might fall apart.
+A team can be exceptionally good at coming up with original ideas and still struggle to recognize which ones are worth pursuing. A colleague who's working on a similar problem might have a much better idea of what you're onto than someone whose first introduction to the subject is your fifteen-minute presentation.
 
-_Who gets to weigh in on a colleague’s idea before someone decides its fate?_
+Who gets to weigh in on a colleague’s idea before someone decides its fate?
 
-Approve an idea that fails and we can usually account for the time, money and effort that went into it. Turn down a promising idea and we may never discover what it could have become.
+Approve an idea that fails and we can usually account for the time, money and effort that went into it. **Turn down a promising idea and we may never discover what it could have become.**
 
 If you’re expected to explain the first kind of mistake and nobody ever finds out about the second, you have a fairly good reason to be cautious, however much you’d like to see people try something new.
 
 _What would we need to learn to decide whether this is worth pursuing?_
 
-We can say yes to an experiment while we’re still unsure about the idea.
+**We can say yes to an experiment while we’re still unsure about the idea.**
 
 Related: [[how to fail#making it safer to experiment|making it safer to experiment]], [[a learning mindset]]
 
 # How ideas spread
 
-One of the difficulties with introducing a new idea is that we often try to convince the people who are least likely to be convinced by it.
+We can spend a considerable amount of time trying to convince the people who are least interested in our idea.
 
 In _Diffusion of Innovations_, Everett Rogers describes how people differ in their willingness to adopt something new. Some are excited by the possibility of what an idea could become. Others would quite reasonably like to see it working somewhere else first.
 
-*If everyone has to agree before anyone can experiment, how do we convince the people who'd like to see it working first?*
+If everyone has to agree before anyone can experiment, how do we convince the people who'd like to see it working first?
 
-Sometimes a more useful question than _“How do we get everyone on board?”_ is _“Who would be interested in trying this with us?”_
+Sometimes a more useful question than “How do we get everyone on board?” is _“Who would be interested in trying this with us?”_
 
 > [!LINK] Video · [Simon Sinek - How to Create Change](https://www.youtube.com/watch?v=fDILpuiLuAI)
 
@@ -121,18 +137,13 @@ Sometimes a more useful question than _“How do we get everyone on board?”_ i
 
 When a team struggles to produce original ideas, it's worth understanding where in the process those ideas are getting lost.
 
-Are we struggling to come up with them? Are people keeping them to themselves? Are we overlooking their potential when they're shared?
+
+We might give people considerable freedom to explore, bring together people with different perspectives and create an environment where everyone feels comfortable sharing unfinished ideas, **and still have a decision-making process that consistently favours the familiar.**
 
 
-We might give people considerable freedom to explore, bring together people with different perspectives and create an environment where everyone feels comfortable sharing unfinished ideas, and still have a decision-making process that consistently favours the familiar.
-
-
-One way to explore this is to work backwards from a recent decision. What possibilities did people consider along the way? Which ones made it into the discussion? Which were dismissed, by whom, and on what grounds?
+One way to explore this is to work backwards from a recent decision. Which ideas did we consider? Can we still remember why we dismissed the others?
 
 _How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
-
-
-
 
 
 

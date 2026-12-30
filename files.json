@@ -115,6 +115,7 @@
             "learnings/the hidden cost of complexity.md",
             "learnings/how to fail.md"
           ],
+          "draft": true,
           "done": true,
           "readingMinutes": 7
         },
@@ -185,6 +186,7 @@
           "links": [
             "learnings/logging decisions.md"
           ],
+          "draft": true,
           "done": true,
           "readingMinutes": 8
         }
@@ -280,6 +282,7 @@
           "links": [
             "learnings/conflict avoidance.md"
           ],
+          "draft": true,
           "done": true,
           "readingMinutes": 9
         },
@@ -295,6 +298,7 @@
           "links": [
             "learnings/what makes a good question.md"
           ],
+          "draft": true,
           "done": true,
           "readingMinutes": 2
         },
@@ -335,6 +339,7 @@
               "title": "making courage easier for others"
             }
           ],
+          "draft": true,
           "done": true,
           "readingMinutes": 8
         }
@@ -454,30 +459,10 @@
           "name": "what are we accidentally automating away?",
           "path": "learnings/what are we accidentally automating away.md",
           "tags": [],
-          "headings": [
-            {
-              "title": "who else was learning?"
-            },
-            {
-              "title": "getting to know who knows what"
-            },
-            {
-              "title": "where did you learn to do that?"
-            },
-            {
-              "title": "what would we like to keep?"
-            }
-          ],
-          "links": [
-            "learnings/start with the users.md",
-            "learnings/cross team connectors.md",
-            "learnings/challenging our thinking.md",
-            "learnings/helping others grow.md",
-            "learnings/designing for information flow.md"
-          ],
+          "headings": [],
           "draft": true,
           "earlyDraft": true,
-          "readingMinutes": 3
+          "readingMinutes": 1
         },
         {
           "name": "understanding the problem",
@@ -524,6 +509,7 @@
               "title": "practical facilitation methods"
             }
           ],
+          "draft": true,
           "done": true,
           "readingMinutes": 3
         },
@@ -552,6 +538,7 @@
             }
           ],
           "draft": true,
+          "earlyDraft": true,
           "readingMinutes": 7
         }
       ]
@@ -720,6 +707,7 @@
           "links": [
             "learnings/people are doing the best they can with what they have.md"
           ],
+          "draft": true,
           "done": true,
           "readingMinutes": 7
         }
@@ -983,6 +971,7 @@
             "learnings/designing for information flow.md",
             "learnings/helping people grow.md"
           ],
+          "draft": true,
           "done": true,
           "readingMinutes": 6
         },
@@ -991,6 +980,7 @@
           "path": "learnings/hope is not an emotion.md",
           "tags": [],
           "headings": [],
+          "draft": true,
           "done": true,
           "readingMinutes": 1
         },
@@ -1033,6 +1023,7 @@
             }
           ],
           "draft": true,
+          "earlyDraft": true,
           "done": true,
           "readingMinutes": 1
         }
@@ -1054,6 +1045,7 @@
             }
           ],
           "draft": true,
+          "earlyDraft": true,
           "done": true,
           "readingMinutes": 3
         },

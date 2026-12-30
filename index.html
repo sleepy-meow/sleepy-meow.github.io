@@ -238,7 +238,7 @@
   :root[data-theme] #search:hover:not(:focus) { border-color: var(--muted); }
   #search:focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--ring); }
 
-  /* "Show WIP pages" switch - hides the "?" drafts from the nav by default. */
+  /* "Show hidden drafts" switch - hides the "??" drafts from the nav by default. */
   .wip-toggle {
     display: flex; align-items: center; gap: 8px;
     padding: 2px 10px 0; cursor: pointer; user-select: none;
@@ -362,6 +362,7 @@
   #content :is(h1,h2,h3,h4,h5,h6)[id] { scroll-margin-top: 24px; }
   /* Pages marked "?" in the page index - grey, whatever else they're marked.
      Listed before .active so a selected draft still highlights normally. */
+  nav a.draft::after { content: " (" attr(data-status) ")"; }
   nav a.draft { color: var(--nav-draft); }
   #sidebar nav a.active:not(.draft) {
     color: var(--accent-hover);
@@ -703,8 +704,7 @@
   :root:not(.mono) .md .callout:is(
     [data-callout="danger"], [data-callout="error"], [data-callout="bug"],
     [data-callout="failure"], [data-callout="fail"], [data-callout="missing"]) { --tone: var(--danger); }
-  :root:not(.mono) .md .callout.wip-banner { --tone: #eda523; }
-  :root:not(.mono) .md .callout.wip-banner[data-callout="danger"] { --tone: #fd5656; }
+  :root:not(.mono) .md .callout.wip-banner { --tone: var(--status-color); }
   :root[data-theme] .md .callout-title {
     color: color-mix(in srgb, var(--tone) 75%, var(--heading));
   }
@@ -714,7 +714,7 @@
     border-color: color-mix(in srgb, var(--tone) 60%, var(--bg));
   }
   :root[data-theme] .md .callout.wip-banner .callout-title {
-    color: color-mix(in srgb, var(--tone) 50%, var(--heading));
+    color: var(--tone);
     font-weight: 700;
   }
   :root[data-theme] .md .wip-banner .callout-icon { color: var(--tone); }
@@ -2203,8 +2203,8 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
-<link rel="stylesheet" href="cards.css?v=76">
-<script src="cards.js?v=63"></script>
+<link rel="stylesheet" href="cards.css?v=79">
+<script src="cards.js?v=65"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -2267,7 +2267,7 @@
       <label class="wip-toggle">
         <input id="wip-check" type="checkbox" autocomplete="off" />
         <span class="wip-switch" aria-hidden="true"></span>
-        <span>Show WIP pages</span>
+        <span>Show hidden drafts</span>
       </label>
     </div>
   </aside>
@@ -2302,7 +2302,7 @@ const search   = document.getElementById('search');
 const wipCheck = document.getElementById('wip-check');
 const body     = document.body;
 let manifest   = { folders: [] };
-// WIP ("?") pages start hidden; the sidebar switch reveals them, and the
+// Drafts marked "??" or more start hidden; the sidebar switch reveals them, and the
 // choice is remembered across reloads (storage can be unavailable - ignore).
 const WIP_KEY = 'sleepy-meow:show-wip';
 const localReview = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname);
@@ -2811,10 +2811,10 @@ function buildNav(folders) {
       a.textContent = file.name;
       a.dataset.path = file.path;
       if (file.readingMinutes) a.dataset.readingMinutes = file.readingMinutes;
-      // Drafts are only listed while the WIP toggle is on; "(wip)" marks them.
       if (file.draft) {
         a.classList.add('draft');
-        a.textContent += ' (wip)';
+        a.dataset.status = 'draft';
+        if (file.earlyDraft) a.classList.add('hidden-draft');
       }
       a.dataset.tags = (file.tags || []).join(' ');
       a.dataset.search = (folder.name + ' ' + file.name + ' ' + a.dataset.tags).toLowerCase();
@@ -3386,12 +3386,17 @@ async function loadFile(path, anchor, savedY) {
     document.title = title + ' · ' + (manifest.title || 'Notes');
     const heading = '<h1 class="page-title">' +
       title.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</h1>';
-    const banner = draftBanner(draftFor(path));
+    const draft = draftFor(path);
+    const banner = draftBanner(draft);
     const {body: prose} = articleMetadata(stripComments(raw));
     const md = banner + prose;
     const html = heading + DOMPurify.sanitize(marked.parse(md));
     content.innerHTML = html;
-    if (banner) content.querySelector('.page-title + .callout')?.classList.add('wip-banner');
+    const callout = banner && content.querySelector('.page-title + .callout');
+    if (callout) {
+      callout.classList.add('wip-banner');
+      callout.dataset.status = 'draft';
+    }
     formatResources(content);
     formatDescriptionLists(content);
     formatComparisons(content);
@@ -3587,7 +3592,7 @@ async function showWelcome() {
         const wel = content.querySelector('.welcome');
         markStories(wel);
         formatQuoteCredits(wel);
-        renderCards(wel, descriptions);
+        renderCards(wel, descriptions, showWip);
         renderAnnotated();
         return;
       }
@@ -3647,7 +3652,7 @@ function loadNetworkLibs() {
   return networkLibs;
 }
 
-// Drafts are only linked while the WIP switch is on - otherwise their idea
+// Drafts marked "??" or more are only linked while the WIP switch is on - otherwise their idea
 // still shows, just without a page behind it.
 function draftFor(path) {
   for (const folder of manifest.folders) {
@@ -3659,8 +3664,8 @@ function draftFor(path) {
 function draftBanner(draft) {
   if (!draft) return '';
   return draft.earlyDraft
-    ? "> [!DANGER] Early draft\n> Still collecting thoughts and figuring out what I'm trying to say here.\n\n"
-    : "> [!WARNING] Work in progress\n> The main ideas are here, but I'm still working on how to communicate them.\n\n";
+    ? "> [!WARNING] Draft\n> Still collecting thoughts and figuring out what I'm trying to say here.\n\n"
+    : "> [!WARNING] Draft\n> The main ideas are here, but I'm still working on how to communicate them.\n\n";
 }
 
 function parseNetworkNote(raw) {
@@ -3702,7 +3707,7 @@ function parseNetworkNote(raw) {
   const byPath = new Map(nodes.filter(n => n.path).map(n => [n.path, n]));
   manifest.folders.forEach(f => f.files.forEach(file =>
     (file.links || []).forEach(p => connect(byPath.get(file.path), byPath.get(p)))));
-  nodes.forEach(n => { if (n.path && !showWip && draftFor(n.path)) delete n.path; });
+  nodes.forEach(n => { if (n.path && !showWip && draftFor(n.path)?.earlyDraft) delete n.path; });
   return { nodes, edges: [...edges.values()], groups };
 }
 
@@ -3710,7 +3715,7 @@ function parseNetworkNote(raw) {
 function categoryNetwork() {
   const nodes = [], edges = [], byPath = new Map(), groups = [];
   manifest.folders.forEach(folder => {
-    const files = folder.files.filter(x => showWip || !x.draft);
+    const files = folder.files.filter(x => showWip || !x.earlyDraft);
     if (!files.length) return;
     const group = groups.push(folder.name) - 1;
     const cat = folder.name ? { label: folder.name, group } : null;
@@ -3982,9 +3987,9 @@ function applyFilter() {
   nav.querySelectorAll('a[data-path]').forEach(a => {
     const matchQ = !q || a.dataset.search.includes(q);
     const matchTag = !activeTag || a.dataset.tags.split(' ').includes(activeTag);
-    // WIP ("?") pages are hidden unless the toggle is on - but the note you're
+    // Drafts marked "??" or more are hidden unless the toggle is on. The note you're
     // currently reading always stays listed, however you arrived at it.
-    const matchWip = showWip || !a.classList.contains('draft') ||
+    const matchWip = showWip || !a.classList.contains('hidden-draft') ||
                      a.classList.contains('active');
     a.style.display = matchQ && matchTag && matchWip ? '' : 'none';
   });

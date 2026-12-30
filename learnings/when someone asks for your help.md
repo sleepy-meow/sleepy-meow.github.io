@@ -54,7 +54,7 @@ As Peter Block points out, by the time we sit down to discuss how we'll work tog
 
 Most of us are quite comfortable asking someone what they need from us. How comfortable are we telling them what we'll need from them?
 
-Block calls the process of reaching an agreement about how we'll work together "contracting". Sometimes a few minutes of conversation is enough.
+Block calls the process of reaching an agreement about how we'll work together *contracting*. Sometimes a few minutes of conversation is enough.
 
 - What would you like to be able to do once we're done?
 - What have you already decided, and what's still open to discussion?

@@ -4,15 +4,15 @@
 # learning & creativity
 [[how to come up with big ideas]] !!
 [[group flow]] !! ??
-[[a learning mindset]] !!
+[[a learning mindset]] !! ?
 [[how to fail]] !!
-[[challenging our thinking]] !!
+[[challenging our thinking]] !! ?
 # psychological safety
 [[feeling safe and trusted]] !!
 
-[[building psychological safety]] !!
-[[lowering the bar for participation]] !!
-[[courage is contagious]] !!
+[[building psychological safety]] !! ?
+[[lowering the bar for participation]] !! ?
+[[courage is contagious]] !! ?
 
 # feedback
 [[clear is kind]] !!
@@ -23,13 +23,13 @@
 [[developer user experience]] !!
 [[what are we accidentally automating away|what are we accidentally automating away?]] ??
 [[understanding the problem]] !!
-[[emergent facilitation]] !!
-[[start with the users]] ?
+[[emergent facilitation]] !! ?
+[[start with the users]] ??
 # breaking down silos
 [[designing for information flow]] !!
 [[rigid teams vs teaming]] !!
 [[cross team connectors]] !! <3
-[[the hidden cost of complexity]] !!
+[[the hidden cost of complexity]] !! ?
 
 # leadership & decision-making
 [[leadership without authority]] !!
@@ -42,12 +42,12 @@
 
 # understanding behavior
 [[people are doing the best they can with what they have]] !!
-[[motivation]] !!
-[[hope is not an emotion]] !!
+[[motivation]] !! ?
+[[hope is not an emotion]] !! ?
 [[conflict avoidance]] ??
-[[how to listen]] !! ?
+[[how to listen]] !! ??
 # conversations & facilitation
-[[what makes a good question]] !! ?
+[[what makes a good question]] !! ??
 [[universal human needs]] !! ??
 
 

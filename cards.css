@@ -32,6 +32,17 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
   border-radius:8px;transition:background .15s,border-color .15s;
 }
 [data-theme="light"] #all .row{--highlight:var(--light-tone)}
+#all .row[data-status]{grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
+#all .row[data-status] span{grid-column:1;overflow-wrap:anywhere}
+#all .page-status{
+  grid-column:2;grid-row:1;place-self:center end;
+  font:500 13px/1.45 Inter,sans-serif;white-space:nowrap;
+  padding:1px 8px;border-radius:6px;color:var(--status-color);
+  background:color-mix(in srgb,var(--status-color) 11%,transparent);
+}
+#all span+span+.page-status{grid-row:1/3}
+[data-status="draft"]{--status-color:#a8c6df}
+[data-theme="light"] [data-status="draft"]{--status-color:#345f84}
 #all .topic+.row{margin-top:12px}
 #all .row span:first-child{font:600 19px/1.25 var(--font-heading)}
 :is(#all .row span+span, #library .tile .question){font:400 16px/1.45 Inter,sans-serif;color:color-mix(in srgb,var(--muted) 78%,var(--bg))}

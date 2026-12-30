@@ -77,7 +77,7 @@ function formatArticleOpening(root, page, title, descriptions, labels=[]) {
   header.append(meta);
 }
 
-function renderCards(welcome, descriptions) {
+function renderCards(welcome, descriptions, showHiddenDrafts = false) {
   if(!welcome.isConnected)return;
   const d=document;
   const quote=welcome.querySelector('.accent-quote');
@@ -105,13 +105,15 @@ function renderCards(welcome, descriptions) {
   // The index follows sidebar order. Both card sections use the order in cards.md.
   const published=[];
   const groups=new Map();
-  for(const page of d.querySelectorAll('#nav a[data-path]:not(.draft)')){
+  for(const page of d.querySelectorAll('#nav a[data-path]')){
     if(page.hash==='#why-this-exists')continue;
+    const status=page.dataset.status;
+    if(page.classList.contains('hidden-draft') && !showHiddenDrafts)continue;
     const name=page.textContent.trim();
     const category=page.closest('.folder').querySelector('.folder-title')?.textContent.trim().toLowerCase();
     const label=topics[category]?.[0] || category || 'Other';
     const item={page,name,category:category || '',label};
-    published.push(item);
+    if(!status)published.push(item);
     if(!groups.has(label))groups.set(label,[]);
     groups.get(label).push(item);
   }
@@ -138,6 +140,12 @@ function renderCards(welcome, descriptions) {
     line(title,featured?'title':'');
     const subtitle=descriptions.get(name.toLowerCase());
     if(subtitle)line(subtitle,featured?'question':'');
+    if(!featured && page.dataset.status){
+      const badge=d.createElement('small');
+      badge.className='page-status';
+      badge.textContent=link.dataset.status=page.dataset.status;
+      link.append(badge);
+    }
     link.onclick=e=>{
       if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
       history.replaceState({...history.state,homeScroll:window.scrollY},'');

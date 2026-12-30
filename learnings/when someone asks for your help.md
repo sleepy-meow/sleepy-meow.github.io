@@ -46,7 +46,9 @@ Adapted from Peter Block's [Assessing the Balance of Responsibility](https://des
 
 **The person asking for our help, the person whose problem we're trying to solve and the person evaluating our performance may be three different people.**
 
-As Peter Block points out, by the time we sit down to discuss how we'll work together, our managers may already have made commitments on our behalf. How much room do we have to renegotiate them?
+As Peter Block points out, by the time we sit down to discuss how we'll work together, our managers may already have made commitments on our behalf. 
+
+*How much room do we have to invite people to question a decision we've already committed to carrying out on someone else's behalf?*
 
 # what do we need from each other?
 

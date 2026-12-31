@@ -123,8 +123,6 @@ We tend to err on the side of caution when deciding whether to speak up. A leade
 **The dangerous gap: feeling safer than you actually are**
 You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two bad experiences to teach a whole group the real lesson.
 
-_How much reassurance would you need before trying again?_
-
 
 > Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/))
 
@@ -150,12 +148,9 @@ Edmondson talks about four different zones:
 | high psychological safety | Comfort Zone  | Learning & High Performance Zone |
 | low psychological safety  | Apathy Zone   | Anxiety Zone                     |
 
-No one wins from mixing these up. Increasing the pressure on someone who's already anxious about their performance is like trying to smooth rough waters with a flat iron.
+No one wins from mixing these up. Increasing the pressure on someone who's already anxious is like trying to smooth rough waters with a flat iron.
 
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance. (amy edmondson, the fearless organization)
-
-
-
 # The stakes for speaking up are not equal
 
 You might be quite comfortable disagreeing with a colleague over lunch and considerably less comfortable making the same argument to the person evaluating your performance.
@@ -178,7 +173,7 @@ How well a manager can do this depends partly on how safe they feel themselves. 
 
 
 ![[courage-charcoal.png|446]]
-€Where each of us ends up on this graph depends on what we're raising, who we're raising it with and how much we have to lose. A CEO challenging their board might well find themselves dangling off that cliff too.
+€Where each of us ends up on this graph depends on what we're raising, who we're raising it with and how much we have to lose. A CEO challenging their board might well find themselves dangling off that cliff too. (Although the quality of the parachutes does vary somewhat.)
 # Making it easier to speak up
 
 While there's nothing inherently wrong with [[courage is contagious|encouraging people to be braver]], ***what could we change to make speaking up require less courage in the first place?***

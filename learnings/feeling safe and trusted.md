@@ -57,7 +57,7 @@ Two people might be equally reluctant to speak up for entirely different reasons
 
 *It's worth getting curious about what people are afraid of before deciding what to do about it.*
 
-→ [[building psychological safety|Building psychological safety]]]]
+→ [[building psychological safety|Building psychological safety]]
 
 
 # Why it's bad for business

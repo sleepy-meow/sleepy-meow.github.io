@@ -44,7 +44,7 @@ Not everyone does their best thinking on the spot.
 
 There's a subtle difference between letting someone know they're allowed to point out problems and letting them know you're counting on them to spot something you've missed.
 
-See also [[what makes a good question]].
+See also [[asking good questions]].
 
 **lowering the bar on understanding**
 Using plain language, familiar words and concrete examples.

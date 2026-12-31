@@ -26,7 +26,7 @@ Some useful things to practise:
 - Separating observations from interpretations.
 - Getting curious about what they might be seeing that we're not.
 
-(see [[how to listen]] and [[what makes a good question]])
+(see [[how to listen]] and [[asking good questions]])
 
 # it's ok to ask for time
 

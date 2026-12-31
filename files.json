@@ -30,10 +30,10 @@
               "title": "Creativity needs input"
             },
             {
-              "title": "Ideas born out of annoyance"
+              "title": "Ideas emerge through connections"
             },
             {
-              "title": "Ideas emerge through connections"
+              "title": "Ideas born out of annoyance"
             },
             {
               "title": "Constraints can fuel creativity"
@@ -55,16 +55,16 @@
             }
           ],
           "links": [
-            "learnings/developer user experience.md",
             "learnings/designing for information flow.md",
             "learnings/cross team connectors.md",
+            "learnings/developer user experience.md",
             "learnings/lowering the bar for participation.md",
             "learnings/building psychological safety.md",
             "learnings/how to fail.md",
             "learnings/a learning mindset.md"
           ],
           "done": true,
-          "readingMinutes": 6
+          "readingMinutes": 7
         },
         {
           "name": "group flow",
@@ -298,7 +298,7 @@
             }
           ],
           "links": [
-            "learnings/what makes a good question.md"
+            "learnings/asking good questions.md"
           ],
           "draft": true,
           "done": true,
@@ -1064,8 +1064,8 @@
       "name": "conversations & facilitation",
       "files": [
         {
-          "name": "what makes a good question",
-          "path": "learnings/what makes a good question.md",
+          "name": "asking good questions",
+          "path": "learnings/asking good questions.md",
           "tags": [],
           "headings": [
             {

@@ -1,5 +1,3 @@
-#food-for-thought
-
 > It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
 It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people.
@@ -13,14 +11,40 @@ Maybe all the ingredients are already there, just distributed between different 
 
 # Creativity needs input
 
-> From an empty world, nothing can be built (Germán Reina Carmona, Art Discipline: [If You Are Boring, Your Art is Boring](https://artdiscipline.substack.com/p/art-discipline-30))
+> **From an empty world, nothing can be built.**
+> (Germán Reina Carmona, [If You Are Boring, Your Art is Boring](https://artdiscipline.substack.com/p/art-discipline-30))
 
-Creativity involves making connections between seemingly unrelated things, so it helps to have a bigger variety of things to connect.
+If creativity involves making connections between seemingly unrelated things, it helps to have a variety of seemingly unrelated things to connect.
 
-A conversation you had five years ago might turn out to be remarkably useful for solving a problem you encountered this morning.
+Something you learned while renovating your kitchen or teaching your dog to do tricks might turn out to be remarkably useful for solving a problem at work five years later. Good luck predicting which bit.
 
-**It's quite difficult to justify spending time learning something on the grounds that it might turn out to be useful for solving a problem we haven't encountered yet.** Particularly if we're expected to explain in advance how it relates to our current responsibilities.
+> We are not easily able to conceive of future inventions. If we were, they would have already been invented. (Nassim Nicholas Taleb, The Black Swan)
 
+If every conference we attend, book we expense or afternoon we spend experimenting has to have a demonstrable benefit to the project we're working on, we're making some fairly optimistic assumptions about our ability to predict where our next good idea will come from.
+
+**And yet we might be quite happy to spend considerable amounts of money hiring someone precisely because they bring experience from outside our industry.**
+
+_How much room do we give the people we've already hired to develop interests outside their immediate field of expertise?_
+
+
+# Ideas emerge through connections
+> We never throw an idea away because you never know when someone else will need it. (Art Fry, quoted in Simon Sinek, Leaders Eat Last)
+
+
+
+Something we've been struggling with for months may be a familiar problem to someone working in an entirely different field. The difficulty is that neither of us has much reason to suspect we should be talking to each other.
+
+In _Masters of Scale_, Margaret Heffernan tells the story of how someone from marketing came up with a solution to a technical problem that was threatening the survival of her company. One of the advantages of having a problem that serious was that everyone knew about it.
+
+For most of our less catastrophic problems, we tend to be considerably more selective about who we think needs to know. **And in deciding who needs to know, we're making assumptions about who might have something useful to contribute.**
+
+Even the architecture of an office influences whose problems we hear about. Two teams sharing a coffee machine might have considerably more opportunities to learn about each other's work than two teams with separate kitchens.
+
+**We can’t predict which chance encounters will lead to something useful, but we can influence how likely they are to happen.**
+
+_How often do you come across work in progress from another team without having gone looking for it?_
+
+Related: [[designing for information flow]], [[cross team connectors]]
 
 # Ideas born out of annoyance
 
@@ -34,28 +58,10 @@ I'm not entirely sure which of us found it more annoying.
 
 One of the nice things about working on tools is that once you start to realize how these minor inconveniences scale, it's easy to get even more annoyed. Which generally leads to more ideas.
 
-
-_How often do you get to watch someone else do their work?_
+_What would someone watching you work find unnecessarily tedious?_
 
 Related: [[developer user experience]]
-# Ideas emerge through connections
 
-> Chance favors the connected mind.
-> (Steven Johnson, Where Good Ideas Come From)
-
-Something we've been struggling with for months may be a familiar problem to someone working in an entirely different field. The difficulty is that neither of us has much reason to suspect we should be talking to each other.
-
-Even the architecture of an office influences whose ideas we're exposed to. Two teams sharing a coffee machine might have considerably more opportunities to learn about each other's work than two teams with separate kitchens.
-
-**We can’t predict which chance encounters will lead to something useful, but we can influence how likely they are to happen.**
-
-We might sit two metres away from someone for years and have very little idea what they're working on because we belong to different teams.
-
-*How often do you come across work in progress from another team without having gone looking for it?*
-
-> [!LINK] Video · TED: [Steven Johnson - Where good ideas come from](https://www.ted.com/talks/steven_johnson_where_good_ideas_come_from)
-
-&&Related: [[designing for information flow]], [[cross team connectors]]
 
 
 # Constraints can fuel creativity

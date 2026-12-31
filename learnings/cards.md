@@ -21,7 +21,7 @@ What have you actually agreed to do for each other?
 
 ## designing for information flow
 
-How information flow enables adaptability.
+How do we adapt to a future we can't predict?
 
 ## leadership without authority
 

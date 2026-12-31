@@ -53,7 +53,7 @@ Who has the knowledge and context to make this decision?
 
 ## a learning mindset
 
-How do you plan work when you’re still figuring out what works?
+What if learning is part of the work?
 
 ## understanding the problem
 

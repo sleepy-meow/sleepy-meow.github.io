@@ -93,36 +93,38 @@
           "tags": [],
           "headings": [
             {
-              "title": "The curiosity gap"
-            },
-            {
-              "title": "Choosing what to learn",
-              "sub": [
-                "the shelf life of knowledge",
-                "Choosing what others have to learn"
-              ]
-            },
-            {
-              "title": "learning through sharing"
-            },
-            {
               "title": "creating the conditions for learning"
             },
             {
               "title": "creating predictability can be highly unpredictable work"
             },
             {
+              "title": "The curiosity gap"
+            },
+            {
+              "title": "Choosing what to learn",
+              "sub": [
+                "the shelf life of knowledge"
+              ]
+            },
+            {
+              "title": "Choosing what others have to learn"
+            },
+            {
+              "title": "learning through sharing"
+            },
+            {
               "title": "What happens when we learn something?"
             }
           ],
           "links": [
+            "learnings/when someone asks for your help.md",
+            "learnings/how to fail.md",
             "learnings/designing for information flow.md",
             "learnings/cross team connectors.md",
             "learnings/developer user experience.md",
-            "learnings/the hidden cost of complexity.md",
-            "learnings/how to fail.md"
+            "learnings/the hidden cost of complexity.md"
           ],
-          "draft": true,
           "done": true,
           "readingMinutes": 7
         },

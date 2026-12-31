@@ -1,26 +1,68 @@
-#food-for-thought
 
-A learning mindset reframes _“Did you do it right?”_ to _“What did we learn?”_
 
-Many of the things we ask people to accomplish require knowledge they don't yet have. Sometimes that knowledge doesn't exist anywhere in the organization. Occasionally, it doesn't exist anywhere at all.
+Many of the things we ask people to accomplish require knowledge they don't yet have. Sometimes that knowledge doesn't exist anywhere in the organization. And sometimes it doesn't exist anywhere at all.
 
-> We are not easily able to conceive of future inventions. If we were, they would have already been invented. (Nassim Nicholas Taleb, The Black Swan)
+> We are not easily able to conceive of future inventions. If we were, they would have already been invented. (Nassim Nicholas Taleb, _The Black Swan_)
 
-In these circumstances, our ability to make progress depends in part on how quickly we can recognize mistaken assumptions, discover new possibilities and adapt our approach.
+Which makes it somewhat unfortunate that we tend to ask people how long something will take at the point when they know the least about it.
 
-**Learning is part of the work itself.**
+*How do you plan work when part of the work involves figuring out how to do it?*
+
+# creating the conditions for learning
+> Organizational learning should be an ongoing activity, but best practices imply it has reached an endpoint. (Adam Grant, Think Again)
+
+When we already know how to achieve a particular outcome, it makes sense to organize work around consistency, efficiency and the reduction of errors. When we're still figuring out how to achieve it, the same practices can get in the way of discovering better approaches.
+
+In _Teaming_, Amy Edmondson explores this distinction between _organizing to execute_ and _organizing to learn_.
+
+| Management approach   | Organizing to execute       | Organizing to learn                  |
+| --------------------- | --------------------------- | ------------------------------------ |
+| Hiring                | Conformers, rule followers. | Problem solvers, experimenters.      |
+| Training              | Learning before doing.      | Learning from doing.                 |
+| Measuring performance | Did *you* do it right?      | Did *we* learn?                      |
+| Structuring work      | Separate expertise.         | Integrate expertise.                 |
+| Process goal          | Drive out variance.         | Use variance to analyze and improve. |
+| Works when            | Path forward is clear.      | Path forward is not clear.           |
+
+Most organizations need both approaches, often within the same team or project. We don't necessarily agree on [[when someone asks for your help#what kind of help are we asking for?|which kind of work we're doing]].
+
+Imagine spending a week investigating whether a proposed solution is feasible and discovering that it isn't.
+
+Depending on what we thought the purpose of that week was, we might be quite pleased with the result or wondering why we're already a week behind schedule.
+
+_Did we agree on whether we were trying to find something out in the first place?_
+
+> The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity. (amy edmondson, teaming)
+
+&&Related: [[how to fail]]
+
+
+# creating predictability can be highly unpredictable work
+> story
+> One of the things I've noticed working in technical art is how much exploratory work can go into making something appear remarkably simple and predictable to everyone else.
+> 
+> Take automating a repetitive task.
+> You might discover that the five people doing it have five slightly different ways of doing it, each for perfectly good reasons. Two of those reasons have since ceased to exist, although nobody's quite sure when.
+>
+> Writing the code is often the easy part. **Assuming you've figured out what it should do.**
+>
+> And ideally, once you're done, nobody will ever have to think about any of this again.
+
+| What we're doing             | What we're trying to achieve                         |
+| ---------------------------- | ---------------------------------------------------- |
+| Understanding the problem    | Discover what we might be missing.                   |
+| Exploring possible solutions | Find out what works and under what circumstances.    |
+| Making the solution reliable | Identify and eliminate unwanted variation.           |
+| Maintaining it               | Notice when our original assumptions no longer hold. |
 # The curiosity gap
-Curiosity arises when we notice a gap between what we know and what we want to understand. A good question can make that gap visible.
 
-Interestingly, we need some knowledge of a subject before we can become curious about it. _We can't wonder about something we're entirely unaware of._
+How would I ever become curious about why five people do the same thing differently if I'd only ever seen one of them do it?
 
-This has implications for how we organize work.
+George Loewenstein describes curiosity as arising when we notice a gap between what we know and what we'd like to know. Which presents us with a small problem. **We can't be curious about something we're entirely unaware of.**
 
-When people's exposure is largely limited to their immediate responsibilities, they have fewer opportunities to discover what they might be missing. Seeing how another team works, hearing about an unexpected result or encountering a different approach to a familiar problem can spark questions we wouldn't otherwise have thought to ask.
+You might have all the freedom in the world to explore whatever interests you. But if you spend most of your time working with the same people on the same kinds of problems, what opportunities do you have to discover new interests?
 
-**How we distribute information also influences what people become curious about.**
-
-Which raises an interesting question: *How much of what people become interested in is influenced by what we give them opportunities to encounter?*
+*How much influence do we have over what other people become curious about, simply through the way we organize our work?*
 
 &&Related: [[designing for information flow]], [[cross team connectors]]
 
@@ -28,34 +70,28 @@ Which raises an interesting question: *How much of what people become interested
 
 # Choosing what to learn
 
-There's considerably more worth learning than any of us will ever have time for.
+As a technical artist, I could probably spend the rest of my career deepening my understanding of computer graphics without ever running out of things to learn.
+
+But if the biggest difficulties I encounter in my work have to do with understanding people's needs, getting different disciplines to agree on a problem or helping people adopt a new way of working, I might learn more from picking up a book on user research or facilitation instead.
 
 One way of deciding what to learn is to look at the things we repeatedly find ourselves struggling with.
 
-As a technical artist, for example, I could probably spend the rest of my career deepening my understanding of computer graphics without ever running out of things to learn.
-
-But if the biggest difficulties I encounter in my work have to do with understanding people's needs, getting different disciplines to agree on a problem or helping people adopt a new way of working, I might benefit considerably more from picking up a book on user research or facilitation instead.
-
-**The knowledge that would help us become better at our jobs isn't necessarily found within our own domain.**
-
-Of course, there's also considerable value in following our curiosity without having to justify its immediate usefulness. Some of the most interesting connections between ideas only become apparent once we've encountered both of them.
-
 ## the shelf life of knowledge
 
-Working in technology, it's totally normal for some of our learnings to become obsolete over time.
+I've spent a fair amount of time learning to use software I no longer use.
+
+I suspect I'd have a much harder time estimating how much of what I learned in the process I'm still using.
 
 Of course, something doesn't need to remain useful for the next twenty years to be worth learning. Sometimes knowing how to use a particular tool can save us weeks of work tomorrow.
 
-But it's worth occasionally asking ourselves: **How much of what I'm learning today will make it easier for me to learn whatever comes next?**
+*How much of what I'm learning today will make it easier for me to learn whatever comes next?*
 
-## Choosing what others have to learn
-We also make decisions about what other people have to learn, often without realizing it.
+# Choosing what others have to learn
+We also make decisions about what other people have to learn, often without realizing it. Every time we introduce a new tool, process or way of working, we make a claim on other people's limited time and attention.
 
-Every time we introduce a new tool, process or way of working, we make a claim on other people's limited time and attention.
+Asking everyone to spend half an hour familiarising themselves with a new process seems like a fairly modest request.
 
-A few extra days spent making a tool easier to understand could collectively save other people months of learning how to use it.
-
-These costs accumulate across every tool, process and practice we introduce into an organization.
+I wonder how many other people have made equally modest requests of them this month.
 
 **How much of our collective capacity for learning are we consuming simply by making it unnecessarily difficult to work here?**
 
@@ -63,17 +99,13 @@ These costs accumulate across every tool, process and practice we introduce into
 
 # learning through sharing
 
-> Give away everything you know, and more will come back to you. – If you give away everything, you are left with nothing. This forces you to look, to be aware, to replenish. (paul arden, .)
-
-Sometimes it's only when we try to explain something to someone else that we realise how little we understand it ourselves.
-
-Sharing what we've learned can itself be a great way of learning. *(which i guess is what i'm doing right now by putting this page together)*
 
 
+I suspect I'm learning at least as much from putting this website together as I did from reading some of the books I'm writing about.
 
-Sometimes this happens before we've shared anything at all. Writing down how we solved a problem can reveal how much of our reasoning we've taken for granted. We may know what worked, yet struggle to explain why it worked or when we'd recommend doing the same thing again.
+It's quite easy to read something, think _“Well, that makes sense”_ and move on. Trying to explain why it makes sense, under what circumstances it might be useful and whether I actually agree with it has turned out to be considerably more work.
 
-Two people reading the same book may walk away with entirely different insights. Bringing them together to discuss what they found interesting might reveal things that neither would have discovered independently.
+Have you ever discussed a book with someone and wondered whether the two of you had actually read the same book?
 
 > [!TIP]- A practical example: creating your own book index
 > In *The Gifts of Imperfection*, Brené Brown introduces a lovely practice of creating an alternative index for the books she reads, using categories that are personally meaningful to her.
@@ -94,54 +126,16 @@ Two people reading the same book may walk away with entirely different insights.
 > Part of the value of doing this is that it encourages you to pause and consider *why* something caught your attention, how it relates to your own experiences and where else it might be useful.
 >
 > [Brené Brown – The Integration Index](https://brenebrown.com/integration-index/)
-
-Whether people have time to explore unfamiliar ideas, question existing assumptions, experiment with alternatives and reflect on what they've learned depends considerably on how their work is organized.
-
-> The value of our knowledge multiplies when we share what we know with others.
-
-# creating the conditions for learning
-> Organizational learning should be an ongoing activity, but best practices imply it has reached an endpoint. (Adam Grant, Think Again)
-
-When we already know how to achieve a particular outcome, it makes sense to organize work around consistency, efficiency and the reduction of errors.
-
-When we're still figuring out how to achieve it, the same practices can get in the way of discovering better approaches.
-
-In _Teaming_, Amy Edmondson explores this distinction between _organizing to execute_ and _organizing to learn_.
-
-
-
-| Management approach   | Organizing to execute       | Organizing to learn                  |
-| --------------------- | --------------------------- | ------------------------------------ |
-| Hiring                | Conformers, rule followers. | Problem solvers, experimenters.      |
-| Training              | Learning before doing.      | Learning from doing.                 |
-| Measuring performance | Did YOU do it right?        | Did WE learn?                        |
-| Structuring work      | Separate expertise.         | Integrate expertise.                 |
-| Process goal          | Drive out variance.         | Use variance to analyze and improve. |
-| Works when            | Path forward is clear.      | *Path forward is not clear.*         |
-
-
-Most organizations need both approaches, often within the same team or project.
-
-> The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity. (amy edmondson, teaming)
-
-&&Related: [[how to fail]]
-
-# creating predictability can be highly unpredictable work
-> story
-> One of the things I've noticed working in technical art is how much exploratory work can go into making something appear remarkably simple and predictable to everyone else.
-
-Building and deploying a game, for example, is something we'd ideally like to make predictable, repeatable and automated.
-
-Figuring out how to do so reliably can itself involve considerable experimentation, problem-solving and collaboration across disciplines.
-
+> 
+> I'd be quite curious to see what someone else's index of a book I've read looks like.
 # What happens when we learn something?
 
-> They reward employees for important lessons learned, even if a project doesn’t meet its original goals. (Carol Dweck, [What Having a “Growth Mindset” Actually Means](https://hbr.org/2016/01/what-having-a-growth-mindset-actually-means))
+> \[Organizations that embody a growth mindset\] reward employees for important lessons learned, even if a project doesn’t meet its original goals. (Carol Dweck, [What Having a “Growth Mindset” Actually Means](https://hbr.org/2016/01/what-having-a-growth-mindset-actually-means))
 
-Sometimes we discover that we're solving the wrong problem, that an existing practice has outlived its usefulness, or that something we've invested considerable effort in developing isn't having the intended effect.
+Suppose we did agree that the purpose of that week was to find out whether the proposed solution was feasible. Unfortunately, in the meantime, we've promised a customer a delivery date and two other teams have started planning their work around ours.
 
-Acting on those discoveries can be difficult. Commitments have been made, other teams have planned around them, and considerable work may already be underway.
+How pleased are we with the result of our investigation now?
 
-Do we recognize the value of discovering that something is worth reconsidering as much as we recognize delivering what we originally planned?
+We might have been quite prepared to discover that our proposed solution wouldn't work. I'm less sure how prepared we were to [[when someone asks for your help#why good recommendations go nowhere|act on that discovery]].
 
-**Part of creating the conditions for learning is leaving room for what we learn to influence what we do next.**
+*How much room have we left in our plans for what we might learn?*

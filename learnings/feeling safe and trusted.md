@@ -173,7 +173,7 @@ How well a manager can do this depends partly on how safe they feel themselves. 
 
 
 ![[courage-charcoal.png|446]]
-€Where each of us ends up on this graph depends on what we're raising, who we're raising it with and how much we have to lose. A CEO challenging their board might well find themselves dangling off that cliff too. (Although the quality of the parachutes does vary somewhat.)
+€Where each of us ends up on this graph depends on what we're raising, who we're raising it with and how much we have to lose. A CEO challenging their board might well find themselves dangling off that cliff too. (Although we're not all equally well equipped to survive the fall.)
 # Making it easier to speak up
 
 While there's nothing inherently wrong with [[courage is contagious|encouraging people to be braver]], ***what could we change to make speaking up require less courage in the first place?***

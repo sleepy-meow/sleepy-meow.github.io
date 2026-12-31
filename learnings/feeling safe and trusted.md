@@ -15,7 +15,7 @@ Fear limits both what people are capable of contributing and what they're willin
 
 **Psychological safety describes how safe we feel taking interpersonal risks**, such as admitting a mistake, asking for help or disagreeing with someone.
 
-Even when we have something valuable to contribute, we may hesitate to share it. **Much of this lost potential remains invisible.** We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
+Even when we have something valuable to contribute, we may hesitate to share it. **Much of this lost potential remains invisible.** We can see an idea that failed. It's harder to see an idea that someone never felt comfortable sharing.
 
 ---
 
@@ -38,19 +38,28 @@ _How much of your attention goes into figuring out what to say, and how much goe
 
 We rarely notice the moment someone decides it's safer to keep something to themselves. It's easy to mistake their silence for agreement, a lack of ideas or a lack of interest.
 
-A team where people are afraid to disagree can appear remarkably harmonious. There's a curious absence of disagreement, particularly around the subjects you'd expect people to have strong opinions about.
+A team where people are afraid to disagree can appear remarkably harmonious. There's just a strange silence around the very subjects you'd expect people to have strong opinions about.
 
 **A psychologically safe team, meanwhile, can look surprisingly argumentative.**
 
 People question each other's assumptions, point out shortcomings in each other's work and disagree about how to proceed. Someone might interrupt a discussion to admit they haven't understood something everyone else seems to have taken for granted.
 
 *Where do disagreements happen? In the meeting, in the hallway afterwards, or nowhere at all?*
+# What causes the fear?
 
-# what causes the fear?
+Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
-==todo: put some emphasis on it being a comlpex topic and this page being more about why it matters and what happens, and the other page  [[building psychological safety]] being more about why it happens and what to do about it==
+**The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become.** This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
 
-==Emphasize the importance of getting curious about *why* people feel unsafe before deciding what needs to change.==
+Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
+
+Two people might be equally reluctant to speak up for entirely different reasons. One might have been punished for doing so in a previous job. The other might have watched what happened to a colleague last Tuesday.
+
+*It's worth getting curious about what people are afraid of before deciding what to do about it.*
+
+→ [[building psychological safety|Building psychological safety]]]]
+
+
 # Why it's bad for business
 > When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside. (simon sinek, leaders eat last)
 

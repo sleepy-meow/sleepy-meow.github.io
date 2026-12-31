@@ -199,4 +199,4 @@ If someone on your team raises a concern about a decision made by your own manag
 > [!LINK] Article · Simon Sinek: [The circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
 
 > [!BOOK] Amy Edmondson - The Fearless Organization
-> **Warning:** May leave you incredibly annoyed with how few people seem to have read it. Judging by how often it's cited elsewhere, some people may even have been annoyed enough to write a whole book about it.
+> **Warning:** May leave you incredibly annoyed with how few people seem to have actually read it. Judging by how often it's cited elsewhere, some people may even have been annoyed enough to write a whole book about it.

@@ -199,4 +199,4 @@ If someone on your team raises a concern about a decision made by your own manag
 > [!LINK] Article · Simon Sinek: [The circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
 
 > [!BOOK] Amy Edmondson - The Fearless Organization
-> One of those books that makes you wish everyone had read it. based on how often it comes up in other books, i'm probably not alone
+> **Warning:** Reading this book may leave you incredibly annoyed with how few people seem to have read it. Judging by how often it's cited elsewhere, some people may have been annoyed enough to write a whole book about it.

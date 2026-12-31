@@ -178,7 +178,7 @@ How well a manager can do this depends partly on how safe they feel themselves. 
 
 While I'm all for [[courage is contagious|encouraging people to be braver]], ***what could we change to make speaking up require less courage in the first place?***
 
-If someone on your team raises a concern about a decision made by your own manager, how comfortable would you feel bringing it up with them?
+If someone on your team raises a concern about a decision your boss made. How comfortable would you feel challenging that decision yourself?
 
 > We can't ask the people we're protecting to be braver than we're willing to be. (mike monteiro, ruined by design)
 

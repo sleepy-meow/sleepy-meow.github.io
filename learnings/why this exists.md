@@ -6,7 +6,6 @@ So, being perhaps a bit too curious for my own good, I ended up down [this kind 
 
 Somewhere along the way I noticed that many of the books I was reading came with this “leadership” tag. But I'm willing to bet that quite a few of the people those books were written for would appreciate it if the rest of us had read them too.
 
-— Laura
 # What I hope you'll find here
 
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people **actually know how** and **feel safe doing so**.

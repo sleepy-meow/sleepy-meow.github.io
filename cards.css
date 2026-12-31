@@ -95,7 +95,7 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library .sea-quote p{max-width:84ch;color:var(--italic-color)}
 #library :is(.sea-quote,.personal-note) .quote-credit{display:block;margin-top:8px;color:inherit;font:400 13px/1.45 Inter,sans-serif}
 #library .sea-quote .quote-credit{opacity:.7}
-#library .personal-note .quote-credit{font-size:14px;color:color-mix(in srgb,currentColor 85%,transparent)}
+#library .personal-note .quote-credit{font-size:15px;color:color-mix(in srgb,currentColor 85%,transparent)}
 #library .sea-quote .quote-credit em{font-style:italic}
 #library .sea-quote svg{stroke:currentColor;opacity:.70;margin-inline:12px;order:1;width:clamp(160px,17vw,190.4px);height:auto;margin-block:-16px;stroke-width:1.2}
 [data-theme="dark"] #library .sea-quote svg{opacity:.80}

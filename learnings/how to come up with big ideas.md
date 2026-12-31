@@ -53,8 +53,6 @@ I'm not entirely sure which of us found it more annoying.
 
 One of the nice things about working on tools is that once you start to realize how these minor inconveniences scale, it's easy to get even more annoyed. Which generally leads to more ideas.
 
-_What would someone watching you work find unnecessarily tedious?_
-
 Related: [[developer user experience]]
 
 
@@ -86,8 +84,6 @@ We might go to considerable lengths to recruit people who think differently and 
 Someone who'd have a particularly useful contribution to make might come up with it on their way home. By then, we may have already decided what to do.
 
 Sharing the question a day before the meeting would give them a chance to think about it on their way home the previous day.
-
-_How much of the diversity we've hired for do we actually get to benefit from?_
 
 > [!LINK] Article · Ubisoft: [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 

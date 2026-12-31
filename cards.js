@@ -144,7 +144,7 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
       const badge=d.createElement('small');
       badge.className='page-status';
       link.dataset.status=page.dataset.status;
-      badge.textContent=page.dataset.status==='draft'?'very draft':page.dataset.status;
+      badge.textContent=page.dataset.status;
       link.append(badge);
     }
     link.onclick=e=>{

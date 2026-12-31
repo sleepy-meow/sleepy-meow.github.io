@@ -143,7 +143,8 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
     if(!featured && page.dataset.status){
       const badge=d.createElement('small');
       badge.className='page-status';
-      badge.textContent=link.dataset.status=page.dataset.status;
+      link.dataset.status=page.dataset.status;
+      badge.textContent=page.dataset.status==='draft'?'very draft':page.dataset.status;
       link.append(badge);
     }
     link.onclick=e=>{
@@ -183,7 +184,7 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
     <p>A surprising amount of what you'll find here was inspired by books that, judging by their covers, seem to be aimed at people running organizations. Turns out much of what's in them could be useful even if nobody reports to you.</p>
     <p>So, having inadvertently read too many of them, I figured I'd try and make some of the useful bits easier to find.</p>
     <p class="quote-credit">— Laura · <a href="#why-this-exists">More on why I made this website</a></p>
-    <p class="postscript"><strong>A heads-up:</strong> Some of these ideas I've spent a lot of time exploring. Others are things I simply thought were worth sharing. I keep coming back to these pages as I learn more.</p>`;
+    <p class="postscript"><strong>A heads-up:</strong> Some of these ideas I've spent a lot of time exploring. Others are things I simply thought were worth sharing. I'll keep coming back to these pages as I learn more.</p>`;
   grid.append(note);
   const index=section('All pages');
   index.id='all';

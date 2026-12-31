@@ -43,8 +43,9 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #all .page-status{
   grid-column:2;grid-row:1;place-self:center end;
   font:500 13px/1.45 Inter,sans-serif;white-space:nowrap;
-  padding:1px 8px;border-radius:6px;color:var(--status-color);
-  background:color-mix(in srgb,var(--status-color) 11%,transparent);
+  padding:1px 8px;border-radius:6px;
+  color:color-mix(in srgb,var(--muted) 84%,var(--bg));
+  background:color-mix(in srgb,var(--muted) 6%,transparent);
 }
 #all span+span+.page-status{grid-row:1/3}
 [data-status="draft"]{--status-color:#a8c6df}

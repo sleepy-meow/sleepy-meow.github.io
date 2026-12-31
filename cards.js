@@ -177,12 +177,16 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
   }
   cardSection('A few of my favorites',published.slice(0,6),'favorite');
   // cardSection('Also worth exploring',published.slice(6,9),'compact');
+  const note=d.createElement('blockquote');
+  note.className='story personal-note';
+  note.innerHTML=`
+    <p>A surprising number of the ideas on this website come from books that, judging by their covers, seem to be aimed at people running organizations. I never realized how much of what's in them could be useful even if nobody reports to you.</p>
+    <p>So, having inadvertently read too many of them, I figured I'd try and make some of the useful bits easier to find.</p>
+    <p class="quote-credit">— Laura · <a href="#why-this-exists">More on why I made this website</a></p>
+    <p class="postscript"><strong>A heads-up:</strong> Some of these ideas I've spent a lot of time exploring. Others are things I simply thought were worth sharing. I keep coming back to these pages as I learn more.</p>`;
+  grid.append(note);
   const index=section('All pages');
   index.id='all';
-  const note=d.createElement('p');
-  note.className='lead';
-  note.innerHTML="<strong>A heads-up:</strong> Some of these ideas I've spent a lot of time exploring. Others are things I simply thought were worth sharing. I keep coming back to these pages as I learn more.";
-  index.append(note);
   for(const [label,items] of groups){
     const heading=d.createElement('h3');
     heading.className='category topic';

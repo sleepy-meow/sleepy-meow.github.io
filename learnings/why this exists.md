@@ -2,11 +2,9 @@ A lot of my work as a technical artist (it's a very vague job title) has been ab
 
 But what looks like a problem with a tool is rarely just about technology. It might have as much to do with how information flows, how decisions are made or how different disciplines work together.
 
-So I got curious about what I could learn about those things. Turns out there's quite a lot.
+So, being perhaps a bit too curious for my own good, I ended up down [this kind of rabbit hole](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd).
 
-A surprising amount of what I've found useful comes from books that, judging by their covers, seem to be aimed at people running organizations. But I'm willing to bet that quite a few of those people would appreciate it if the rest of us had read them too.
-
-So, having read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd), I figured I'd try and make some of the useful bits easier to find.
+Somewhere along the way I noticed that many of the books I was reading came with this “leadership” tag. But I'm willing to bet that quite a few of the people those books were written for would appreciate it if the rest of us had read them too.
 
 — Laura
 # What I hope you'll find here

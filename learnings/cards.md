@@ -11,21 +11,21 @@ What conditions help great ideas emerge?
 
 The hidden cost of a quiet room.
 
-## leadership without authority
+## developer user experience
 
-When are we already exercising leadership without realising it?
-
-## designing for information flow
-
-How information flow enables adaptability.
+Our ways of working have a user experience, too.
 
 ## when someone asks for your help
 
 What have you actually agreed to do for each other?
 
-## developer user experience
+## designing for information flow
 
-Our ways of working have a user experience, too.
+How information flow enables adaptability.
+
+## leadership without authority
+
+When are we already exercising leadership without realising it?
 
 ## cross team connectors
 

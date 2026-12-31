@@ -82,7 +82,7 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
   const d=document;
   const quote=welcome.querySelector('.accent-quote');
   welcome.id='library';
-  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><a href="#why-this-exists">Why I made this website</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.</p><div id="grid"></div>';
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><a href="#why-this-exists">Why I made this website</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone interested in making it easier for people to do their best work.</p><div id="grid"></div>';
   const grid=welcome.querySelector('#grid');
   if(quote){
     quote.classList.add('sea-quote');

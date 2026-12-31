@@ -180,7 +180,7 @@ While I'm all for [[courage is contagious|encouraging people to be braver]], ***
 
 If someone on your team raises a concern about a decision your boss made. How comfortable would you feel challenging that decision yourself?
 
-> We can't ask the people we're protecting to be braver than we're willing to be. (mike monteiro, ruined by design)
+> We can't ask the people we're protecting to be braver than we're willing to be. (Mike Monteiro, Ruined by Design)
 
 
 → [[building psychological safety]]

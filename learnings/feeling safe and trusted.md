@@ -69,7 +69,7 @@ Every organization faces two sets of dangers:
 
 **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 
-**Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but _variable, and well within our control._
+**Inside:** intimidation, humiliation, isolation, politics, the fear of being thrown under the bus. Also constant, but _variable, and well within our control._
 
 **The time and energy people spend protecting themselves from each other is time and energy unavailable for solving problems together.**
 

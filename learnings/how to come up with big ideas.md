@@ -10,7 +10,7 @@ Maybe all the ingredients are already there, just distributed between different 
 > **From an empty world, nothing can be built.**
 > (Germán Reina Carmona, [If You Are Boring, Your Art is Boring](https://artdiscipline.substack.com/p/art-discipline-30))
 
-If creativity involves making connections between seemingly unrelated things, it helps to have a variety of seemingly unrelated things to connect.
+One of the difficulties with deciding what's worth learning is that we don't necessarily know what we'll need to know yet.
 
 Something you learned while renovating your kitchen or teaching your dog to do tricks might turn out to be remarkably useful for solving a problem at work five years later. Good luck predicting which bit.
 

@@ -5,10 +5,6 @@ It’s easy to look at a team that isn’t producing new ideas and assume it nee
 _But how would we know?_
 
 Maybe all the ingredients are already there, just distributed between different people. Or perhaps someone suggested exactly the kind of idea we're looking for six months ago, and we had perfectly good reasons for turning it down at the time.
-
-
-> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
-
 # Creativity needs input
 
 > **From an empty world, nothing can be built.**
@@ -26,11 +22,10 @@ If every conference we attend, book we expense or afternoon we spend experimenti
 
 _How much room do we give the people we've already hired to develop interests outside their immediate field of expertise?_
 
-
+> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 # Ideas emerge through connections
-> We never throw an idea away because you never know when someone else will need it. (Art Fry, quoted in Simon Sinek, Leaders Eat Last)
 
-
+> Great ideas come from networks, not individuals. (Reid Hoffman, Masters of Scale)
 
 Something we've been struggling with for months may be a familiar problem to someone working in an entirely different field. The difficulty is that neither of us has much reason to suspect we should be talking to each other.
 
@@ -120,12 +115,27 @@ Approve an idea that fails and we can usually account for the time, money and ef
 
 If you’re expected to explain the first kind of mistake and nobody ever finds out about the second, you have a fairly good reason to be cautious, however much you’d like to see people try something new.
 
-_What would we need to learn to decide whether this is worth pursuing?_
+_How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
 
 **We can say yes to an experiment while we’re still unsure about the idea.**
 
 Related: [[how to fail#making it safer to experiment|making it safer to experiment]], [[a learning mindset]]
 
+# What happens to the ideas we turn down?
+
+> We never throw an idea away because you never know when someone else will need it. (Art Fry, co-inventor of Post-it Notes)
+
+We might have perfectly good reasons for deciding against an idea. Some of those reasons may even still apply six months later.
+
+Perhaps we couldn't afford it at the time. Perhaps we were missing some fairly essential expertise that someone we've since hired happens to have.
+
+Or perhaps it would have solved a problem another team has been struggling with for years.
+
+**How much effort do we put into coming up with new ideas compared to making it possible to rediscover old ones?**
+
+If someone joined your team tomorrow, where would they find the ideas you've considered and decided against? Would they be able to tell why?
+
+Related: [[logging decisions]], [[designing for information flow]]
 # How ideas spread
 
 We can spend a considerable amount of time trying to convince the people who are least interested in our idea.
@@ -147,9 +157,15 @@ When a team struggles to produce original ideas, it's worth understanding where 
 We might give people considerable freedom to explore, bring together people with different perspectives and create an environment where everyone feels comfortable sharing unfinished ideas, **and still have a decision-making process that consistently favours the familiar.**
 
 
-One way to explore this is to work backwards from a recent decision. Which ideas did we consider? Can we still remember why we dismissed the others?
+One way to find out where we might be losing good ideas is to take a closer look at one that made it through.
 
-_How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
+Who first suggested it? How much does it still resemble what they originally suggested? Who asked a question that changed how we understood the problem? Who knew about something someone else had already tried?
+
+At what point did it become difficult to say whose idea it was?
+
+_How much of what made that possible did we leave to chance?_
+
+
 
 
 

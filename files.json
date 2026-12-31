@@ -48,6 +48,9 @@
               "title": "Recognizing good ideas is a different skill"
             },
             {
+              "title": "What happens to the ideas we turn down?"
+            },
+            {
               "title": "How ideas spread"
             },
             {
@@ -61,10 +64,11 @@
             "learnings/lowering the bar for participation.md",
             "learnings/building psychological safety.md",
             "learnings/how to fail.md",
-            "learnings/a learning mindset.md"
+            "learnings/a learning mindset.md",
+            "learnings/logging decisions.md"
           ],
           "done": true,
-          "readingMinutes": 7
+          "readingMinutes": 8
         },
         {
           "name": "group flow",

@@ -25,7 +25,9 @@ _How much room do we give the people we've already hired to develop interests ou
 > [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 # Ideas emerge through connections
 
-> Great ideas come from networks, not individuals. (Reid Hoffman, Masters of Scale)
+> Creativity generally involves crossing the boundaries of domains. (Mihaly Csikszentmihalyi, Creativity)
+
+
 
 Something we've been struggling with for months may be a familiar problem to someone working in an entirely different field. The difficulty is that neither of us has much reason to suspect we should be talking to each other.
 
@@ -36,8 +38,6 @@ For most of our less catastrophic problems, we tend to be considerably more sele
 Even the architecture of an office influences whose problems we hear about. Two teams sharing a coffee machine might have considerably more opportunities to learn about each other's work than two teams with separate kitchens.
 
 **We can’t predict which chance encounters will lead to something useful, but we can influence how likely they are to happen.**
-
-_How often do you come across work in progress from another team without having gone looking for it?_
 
 Related: [[designing for information flow]], [[cross team connectors]]
 
@@ -67,11 +67,11 @@ _How would we solve this if we couldn't hire more people?_
 _What if we couldn't add another meeting?_  
 _What if we had to make it work without instructions?_
 
-**There's a difference between limiting the resources available to solve a problem and limiting the ways in which people are allowed to solve it.** 
+**Some constraints encourage us to explore alternatives. Others quietly make the decision for us.**
 
-"How could we make it possible for someone to get started in under ten minutes?"
-"How could we fit the onboarding instructions onto a single page?"
-In the second case, we've already decided that the solution involves a document.
+Consider the difference between asking _“How could we get this done in half the time?”_ and _“How could we automate half of this process?”_
+
+We might discover that half of it doesn't need doing in the first place.
 
 > [!LINK] Article · 52 Weeks of UX: [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity?utm_source=chatgpt.com)
 

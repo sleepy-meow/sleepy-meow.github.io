@@ -176,7 +176,7 @@ How well a manager can do this depends partly on how safe they feel themselves. 
 €Where each of us ends up on this graph depends on what we're raising, who we're raising it with and how much we have to lose. A CEO challenging their board might well find themselves dangling off that cliff too. (Although we're not all equally well equipped to survive the fall.)
 # Making it easier to speak up
 
-While there's nothing inherently wrong with [[courage is contagious|encouraging people to be braver]], ***what could we change to make speaking up require less courage in the first place?***
+While I'm all for [[courage is contagious|encouraging people to be braver]], ***what could we change to make speaking up require less courage in the first place?***
 
 If someone on your team raises a concern about a decision made by your own manager, how comfortable would you feel bringing it up with them?
 

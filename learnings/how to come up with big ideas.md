@@ -18,7 +18,7 @@ Something you learned while renovating your kitchen or teaching your dog to do t
 
 If every conference we attend, book we expense or afternoon we spend experimenting has to have a demonstrable benefit to the project we're working on, we're making some fairly optimistic assumptions about our ability to predict where our next good idea will come from.
 
-**And yet we might be quite happy to spend considerable amounts of money hiring someone precisely because they bring experience from outside our industry.**
+**We might even have hired someone for the very breadth of experience we're now making it difficult for them to develop further.**
 
 _How much room do we give the people we've already hired to develop interests outside their immediate field of expertise?_
 

@@ -22,11 +22,11 @@ What constitutes a failure, how preventable it was and what we can reasonably ex
 
 In _Teaming_, Amy Edmondson describes a spectrum of work based on how much is already known about how to achieve a desired outcome.
 
-| Type of work   | Characteristics                                                                                            | Examples                                                                                      |
-| -------------- | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| **Routine**    | Established procedures produce predictable results.                                                        | Working on an assembly line, preparing fast food, processing invoices.                        |
-| **Complex**    | Established practices provide a foundation for responding to unpredictable circumstances and interactions. | Coordinating emergency care, managing a global supply chain, operating a nuclear power plant. |
-| **Innovative** | Much of the knowledge needed to achieve the desired outcome has yet to be discovered.                      | Developing a new vehicle technology, discovering a new medical treatment, creating a movie.   |
+| Type of work   | Characteristics                                                                                                                                                               | Examples                                                                                      |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| **Routine**    | Established procedures produce predictable results.                                                                                                                           | Working on an assembly line, preparing fast food, processing invoices.                        |
+| **Complex**    | Established practices provide a foundation for responding to [[designing for information flow#Complicated vs complex systems\|unpredictable circumstances and interactions]]. | Coordinating emergency care, managing a global supply chain, operating a nuclear power plant. |
+| **Innovative** | Much of the knowledge needed to achieve the desired outcome has yet to be discovered.                                                                                         | Developing a new vehicle technology, discovering a new medical treatment, creating a movie.   |
 
 A single organization, team or individual may engage in all three kinds of work.
 

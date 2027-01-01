@@ -111,6 +111,33 @@ Who will be hearing our conclusions for the first time when we present them? Who
 We might discover that the person who can renegotiate an existing commitment is missing from the conversation.
 
 Before we leave, it's worth checking what each of us thinks we've agreed to do next.
+# How many different ways should we have to explain the same problem?
+
+You've spoken to the people affected, gathered some data and found a few examples to illustrate what you've been trying to explain.
+
+Perhaps a diagram would help.
+
+Before you start drawing, it might be worth asking the other person how they understand the problem.
+
+You might discover they've understood it for quite some time.
+
+**How much time do we spend trying to make a more convincing argument without finding out whether anyone still needs convincing?**
+
+| What might be getting in the way?           | What could we ask?                                                 |
+| ------------------------------------------- | ------------------------------------------------------------------ |
+| Different priorities                        | What would we have to put on hold to make time for this?           |
+| Different assessments of the consequences   | What do we each think it's costing us to leave things as they are? |
+| Limited authority                           | Whose agreement would we need to go ahead?                         |
+| Conflicting interests                       | Whose job might we be making more difficult by solving this?       |
+| Previous unsuccessful attempts              | What happened the last time someone tried?                         |
+| Different expectations about responsibility | Who are we each expecting to do something about it?                |
+| A decision we've yet to hear about          | Have we decided to leave things as they are?                       |
+
+Suppose someone asks you to gather a little more data before they can make a decision.
+
+_“How would different answers affect what we decide to do?”_
+
+It's perfectly reasonable to ask someone for more information before making a decision. It's also perfectly reasonable for the person about to spend two weeks gathering it to ask what difference it might make.
 
 
 ### links and resources

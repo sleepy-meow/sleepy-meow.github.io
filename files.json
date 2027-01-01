@@ -882,6 +882,9 @@
             },
             {
               "title": "why good recommendations go nowhere"
+            },
+            {
+              "title": "How many different ways should we have to explain the same problem?"
             }
           ],
           "links": [
@@ -891,7 +894,7 @@
             "learnings/building psychological safety.md"
           ],
           "done": true,
-          "readingMinutes": 6
+          "readingMinutes": 7
         },
         {
           "name": "distributed decision-making",

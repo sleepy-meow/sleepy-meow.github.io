@@ -87,6 +87,10 @@ What happens when they go on holiday?
 
 **The people who make an organization more effective can also make it harder to see where it's struggling.**
 
+Suppose you're that colleague. You've been meaning to spend less time coordinating between the two teams, but you also have a fairly good idea of how much work they'll have to redo if you stop.
+
+_At what point did you become responsible for making sure these two teams talk to each other?_
+
 # Providing cover from above
 
 One person might be waiting for approval while the other is wondering why they're showing so little initiative. Have we agreed on which decisions people can make on their own, where they need input from others and who can help resolve conflicting priorities?
@@ -100,6 +104,8 @@ You might have found two people from different teams who are willing to spend a 
 That might mean agreeing on which commitments can wait, challenging a decision further up in the organization or making it clear to others that the people taking initiative have our support.
 
 **We can use our authority to make it easier for others to exercise leadership without it.**
+
+
 # designing our working environment
 
 > Anyone who influences what the design becomes is the designer. This includes developers, PMs, even corporate legal. All are the designers. (Jared Spool, -)

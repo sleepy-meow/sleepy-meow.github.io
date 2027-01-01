@@ -14,7 +14,7 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 /* Cap fluid type at the 1120px viewport where the content stops widening. */
 #library h1{margin:88px 0 10px;font:650 clamp(32px,3.8vw,42.56px)/1.07 var(--font-heading);letter-spacing:-.025em;text-transform:none;text-wrap:balance}
 #library .lead{max-width:700px;font-size:16px;color:var(--muted);margin:0}
-#library .personal-note{margin:64px 0 0;padding:24px 28px}
+#library .personal-note{margin:48px 0 0;padding:24px 28px}
 #library .personal-note p{margin:0;text-wrap:wrap}
 #library .personal-note p+p{margin-top:1em}
 #library .personal-note .postscript{margin-top:20px;font-size:15px;color:var(--muted)}
@@ -28,6 +28,16 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library #grid h2 svg.section-icon{width:20px;height:20px;stroke:var(--muted);stroke-width:1.6}
 #grid .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 #grid #all{scroll-margin-top:24px;margin-top:40px}
+#all .topic-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 20px}
+#grid .topic-bar h2{margin:0}
+#all .topic-bar label{display:flex;align-items:center;gap:9px;min-height:32px;font-size:14px;color:var(--muted);cursor:pointer}
+#all .topic-bar label:hover{color:var(--text)}
+#all .topic-bar input{appearance:none;display:flex;align-items:center;box-sizing:border-box;width:32px;height:18px;margin:0;padding:2px;border:1px solid var(--muted);border-radius:12px;background:var(--panel);cursor:pointer}
+#all .topic-bar input::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--muted)}
+#all .topic-bar input:checked{background:var(--accent);border-color:var(--accent);justify-content:flex-end}
+#all .topic-bar input:checked::before{background:var(--bg)}
+#all .topic-bar input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(forced-colors:active){#all .topic-bar input::before{background:ButtonText!important}}
 #library #all .topic{margin:36px 0 3px;padding:0;border:0;font-size:14px;letter-spacing:.065em}
 #all .row{
   --highlight:var(--tone);
@@ -52,6 +62,7 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 [data-theme="light"] [data-status="draft"]{--status-color:#345f84}
 #all .topic+.row{margin-top:12px}
 #all .row span:first-child{font:600 19px/1.25 var(--font-heading)}
+#all .row svg.recommendation{display:inline-block;width:18px;height:18px;margin-left:7px;vertical-align:-3px;stroke:var(--muted);stroke-width:1.6;opacity:.75;pointer-events:all}
 :is(#all .row span+span, #library .tile .question){font:400 16px/1.45 Inter,sans-serif;color:color-mix(in srgb,var(--muted) 78%,var(--bg))}
 [data-theme="light"] :is(#all .row span+span, #library .tile .question){color:color-mix(in srgb,var(--muted) 89%,var(--bg))}
 #all .row:is(:hover,:focus-visible){
@@ -77,10 +88,11 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library h1{margin:56px 0 8px}
  #library .tile{gap:14px}
 }
-#picks{margin-top:32px}
-#picks .tile{gap:5px;padding:13px 17px}
-#picks .title{font:600 19px/1.25 var(--font-heading)}
-#picks .question{font-size:15px}
+#picks{margin-top:48px}
+#picks .tile{gap:8px;padding:18px 20px}
+#picks .title{display:flex;align-items:flex-start;gap:8px;font:600 19px/1.25 var(--font-heading)}
+#picks .title svg{width:1em;height:1em;margin-top:.125em}
+#picks .tile .question{font-size:15px}
 @media(max-width:840px){#picks .tiles{grid-template-columns:1fr;gap:10px}}
 @media(max-width:360px){
  #library .brand img{display:none}
@@ -111,6 +123,8 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 }
 :root[data-theme="light"]:not(.mono) :is(#library .category, .article-topic, nav .folder-title){
  color:color-mix(in srgb,var(--muted) 93%,var(--panel));
+}
+:root[data-theme="light"]:not(.mono) :is(#library .category, #picks .title, .article-topic, nav .folder-title){
  --category-tone:color-mix(in srgb,var(--light-tone) 91%,var(--panel));
 }
 :root[data-theme="light"]:not(.mono) #library .tile:is(:hover,:focus-visible){

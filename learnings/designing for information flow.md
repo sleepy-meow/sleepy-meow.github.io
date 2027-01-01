@@ -19,7 +19,7 @@ The less predictable our environment becomes, the more important our ability to 
 
 An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know and act on what it learns.
 
-**The more unpredictable our work becomes, the less we can rely on predefined communication channels alone.**
+**The more unpredictable our work (and the world around us) becomes, the less we can rely on predefined communication channels alone.**
 # efficiency vs adaptability
 When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
 
@@ -46,10 +46,10 @@ When an organization's ability to coordinate depends on the attention of a small
 
 One way of addressing this is to distribute the work of making sense of information, connecting ideas and making decisions throughout the organization.
 
-An organization can have highly adaptable teams and still struggle to adapt as a whole.
-
 ![[team-of-teams.svg|535]]
 
+
+**Yet an organization can have highly adaptable teams and still struggle to adapt as a whole.**
 # autonomy requires context
 
 > Free flow of information is a fundamental prerequisite for self-managing organizations. (Frédéric Laloux, Reinventing Organizations)
@@ -98,6 +98,10 @@ How we communicate these different kinds of information determines how much atte
 
 > For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole. (chris hayes, the sirens' call)
 
+
+If we knew exactly who needed to know what, we could save everyone else the trouble of reading it.
+
+Unfortunately, the person most likely to recognise the significance of something we've discovered may be someone we wouldn't have thought to tell.
 # barriers to information flow
 
 You can spend half your working day catching up on messages and still miss something that would have changed a decision you made that morning.
@@ -191,12 +195,19 @@ The article below explains how AI can amplify this effect, and practical ways to
 
 ## we don't always know what's relevant to someone else
 
-When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant. Summaries reduce attentional demands, but someone with a different perspective might find something useful in the very details we chose to leave out.
+
+
+Suppose someone asks me to summarise an hour-long conversation for a colleague.
+
+How much would I need to know about what they're working on to decide which five minutes they'd have found interesting?
+
+What if I were doing this for twenty colleagues?
 
 There's also a difference between what people consider relevant and what they consider safe to pass on. If you're worried about how your manager will react to bad news, you might soften the message. Your manager may do the same when passing it on.
 
 Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
 
+Related: [[how to come up with big ideas#What happens to the ideas we turn down?|What happens to the ideas we turn down?]]
 
 # The UX of information sharing
 
@@ -204,7 +215,7 @@ Providing concise summaries with access to the underlying context allows people 
 
 You spend two minutes writing an email to 200 people. If each recipient spends 30 seconds figuring out whether it concerns them, you've spent 100 minutes of their time.
 
-**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.****
+**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.**
 
 Consider how much of a message someone needs to read before they can determine:
 
@@ -221,6 +232,7 @@ _How much do you need to know about the structure of an organization to find inf
 
 Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures. Even when you know what you're looking for, you may have no idea which team owns it or what they call it.
 
+
 This relates to Conway's Law.
 
 > Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure. (Melvin Conway, How Do Committees Invent?)
@@ -230,6 +242,8 @@ This relates to Conway's Law.
 ## Accessibility vs discoverability
 
 Search is useful when we know what we're looking for. *But how do we discover information we wouldn't have thought to search for?*
+
+
 
 What appears on a homepage, which conversations are visible outside a team, how documents are linked together and what shows up in recommendations all influence what we're exposed to.
 
@@ -250,6 +264,8 @@ We can ask AI to summarize discussions and flag decisions that might affect our 
 (Of course if I'm using AI to turn a handful of bullet points into a lengthy email, and you're using AI to turn it back into a handful of bullet points, it might be worth asking *what we're doing?*)
 
 I can ask AI to find information relevant to my current responsibilities. I'm less confident it'll show me something that makes me reconsider **what those responsibilities should be**.
+
+_How much of what you've found useful in your work would you have known to ask an AI assistant to find for you?_
 
 There's also a risk that increasingly personalized information feeds recreate some of the very silos we're trying to break down.
 

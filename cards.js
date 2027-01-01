@@ -2,7 +2,7 @@ const {renderCards, formatArticleOpening, addCategoryIcon, articleMetadata} = ((
 const sectionIcons={
 'A few of my favorites':'M12 2.5l3 6.1 6.7 1-4.85 4.7L18 21l-6-3.15L6 21l1.15-6.7L2.3 9.6l6.7-1z',
 'Also worth exploring':'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M16 8l-3 6-5 2 3-6z',
-'All pages':'M3 5.5h1.5M3 12h1.5M3 18.5h1.5M9 5.5h12M9 12h12M9 18.5h12'
+'More pages by topic':'M3 5.5h1.5M3 12h1.5M3 18.5h1.5M9 5.5h12M9 12h12M9 18.5h12'
 };
 const topics={
  'learning & creativity':['Learning & creativity','#e7ba86','#845000','M9 18h6m-5 3h4M8 15c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7Z'],
@@ -118,7 +118,8 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
     groups.get(label).push(item);
   }
 
-  function pageLink({page,name,category,label},layout='row'){
+  function pageLink(item,layout='row'){
+    const {page,name,category,label}=item;
     const featured=layout!=='row';
     const link=d.createElement('a');
     link.href=page.hash;
@@ -137,7 +138,12 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
     const [,color,lightColor]=topics[category] || topics.resources;
     setTone(link,{color,lightColor});
     const title=name==='links & resource'?'Links & resources':name[0].toUpperCase()+name.slice(1);
-    line(title,featured?'title':'');
+    const titleLine=line(title,featured?'title':'');
+    if(layout==='compact')addCategoryIcon(titleLine,category);
+    const sectionLabel=featuredSections.get(item);
+    if(!featured && sectionLabel){
+      titleLine.insertAdjacentHTML('beforeend','&nbsp;<svg class="recommendation" role="img" aria-label="'+sectionLabel+'" viewBox="0 0 24 24"><title>'+sectionLabel+'</title><path d="'+sectionIcons[sectionLabel]+'"/></svg>');
+    }
     const subtitle=descriptions.get(name.toLowerCase());
     if(subtitle)line(subtitle,featured?'question':'');
     if(!featured && page.dataset.status){
@@ -154,12 +160,17 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
     return link;
   }
 
-  function section(label){
+  function section(label,control){
     const block=d.createElement('section');
     const heading=d.createElement('h2');
     heading.innerHTML='<svg class="section-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="'+sectionIcons[label]+'"/></svg>';
     heading.append(label);
-    block.append(heading);
+    if(control){
+      const bar=d.createElement('div');
+      bar.className='topic-bar';
+      bar.append(heading,control);
+      block.append(bar);
+    }else block.append(heading);
     grid.append(block);
     return block;
   }
@@ -167,17 +178,20 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
   const order=new Map([...descriptions.keys()].map((name,i)=>[name,i]));
   const rank=item=>order.get(item.name.toLowerCase()) ?? order.size;
   published.sort((a,b)=>rank(a)-rank(b));
+  const featuredSections=new Map();
   function cardSection(label,items,layout){
     if(!items.length)return;
     const block=section(label);
     if(layout==='compact')block.id='picks';
     const tiles=d.createElement('div');
     tiles.className='tiles';
-    for(const item of items)tiles.append(pageLink(item,layout));
+    for(const item of items){
+      featuredSections.set(item,label);
+      tiles.append(pageLink(item,layout));
+    }
     block.append(tiles);
   }
   cardSection('A few of my favorites',published.slice(0,6),'favorite');
-  // cardSection('Also worth exploring',published.slice(6,9),'compact');
   const note=d.createElement('blockquote');
   note.className='story personal-note';
   note.innerHTML=`
@@ -186,16 +200,35 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
     <p class="quote-credit">— Laura · <a href="#why-this-exists">More on why I made this website</a></p>
     <p class="postscript"><strong>A heads-up:</strong> Some of these ideas I've spent a lot of time exploring. Others are things I simply thought were worth sharing. I'll keep coming back to these pages as I learn more.</p>`;
   grid.append(note);
-  const index=section('All pages');
+  cardSection('Also worth exploring',published.slice(6,9),'compact');
+  const control=d.createElement('label');
+  const toggle=d.createElement('input');
+  toggle.type='checkbox';
+  toggle.setAttribute('role','switch');
+  toggle.checked=history.state?.includeFeatured ?? false;
+  control.append(toggle,'Show all pages');
+  const index=section('More pages by topic',control);
   index.id='all';
-  for(const [label,items] of groups){
-    const heading=d.createElement('h3');
-    heading.className='category topic';
-    heading.textContent=label;
-    addCategoryIcon(heading,items[0].category);
-    index.append(heading);
-    for(const item of items)index.append(pageLink(item));
+  const list=d.createElement('div');
+  index.append(list);
+  function renderTopics(){
+    list.replaceChildren();
+    for(const [label,items] of groups){
+      const visible=toggle.checked ? items : items.filter(item=>!featuredSections.has(item));
+      if(!visible.length)continue;
+      const heading=d.createElement('h3');
+      heading.className='category topic';
+      heading.textContent=label;
+      addCategoryIcon(heading,visible[0].category);
+      list.append(heading);
+      for(const item of visible)list.append(pageLink(item));
+    }
   }
+  toggle.onchange=()=>{
+    renderTopics();
+    history.replaceState({...history.state,includeFeatured:toggle.checked},'');
+  };
+  renderTopics();
   // An empty hash may already be active, so the home link won't always rerender.
   welcome.querySelector('.brand').onclick=e=>{
     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;

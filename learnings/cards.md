@@ -35,6 +35,10 @@ The invisible glue between teams.
 
 How can a well-meant attempt to soften feedback leave someone guessing?
 
+## a learning mindset
+
+Reframing “Did you do it right?” to “What did we learn?”
+
 ## people are doing the best they can with what they have
 
 We see what people do, but rarely what they're up against.
@@ -50,10 +54,6 @@ How do perfectly reasonable decisions add up to something nobody wanted?
 ## distributed decision-making
 
 Who has the knowledge and context to make this decision?
-
-## a learning mindset
-
-Reframing “Did you do it right?” to “What did we learn?”
 
 ## understanding the problem
 

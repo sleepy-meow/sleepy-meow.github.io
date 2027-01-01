@@ -6,6 +6,14 @@ So, being perhaps a bit too curious for my own good, I ended up down [this kind 
 
 Somewhere along the way I noticed that many of the books I was reading came with this “leadership” tag. But I'm willing to bet that quite a few of the people those books were written for would appreciate it if the rest of us had read them too.
 
+<div class="book-covers">
+  <img src="pasted%20images/summer-reading.svg" width="313" height="152" alt="Team of Teams, The Fearless Organization and Dare to Lead">
+  <a href="#designing-for-information-flow" title="Designing for information flow" aria-label="Team of Teams by Stanley McChrystal and coauthors — Designing for information flow"></a>
+  <a href="#feeling-safe-and-trusted" title="Feeling safe and trusted" aria-label="The Fearless Organization by Amy Edmondson — Feeling safe and trusted"></a>
+  <a href="#leadership-without-authority" title="Leadership without authority" aria-label="Dare to Lead by Brené Brown — Leadership without authority"></a>
+</div>
+
+€Judging by their covers, who would you say these books are for?
 # What I hope you'll find here
 
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people **actually know how** and **feel safe doing so**.

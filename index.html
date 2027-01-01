@@ -1199,6 +1199,21 @@
     box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.24);
     display: block; margin: 1.7em auto; height: auto;
   }
+  .md .book-covers {
+    position:relative; max-width:313px; margin:1.6em auto .75em;
+  }
+  .md .book-covers img {
+    width:100%; margin:0; border-radius:0; box-shadow:none;
+  }
+  /* Match the cover positions in summer-reading.svg's 272 × 132 viewBox. */
+  .md .book-covers a {
+    position:absolute; left:calc(var(--x) * 100% / 272); top:calc(var(--y) * 100% / 132);
+    width:calc(8000% / 272); height:calc(12000% / 132);
+  }
+  .md .book-covers a:nth-of-type(1) { --x:5; --y:5; transform:rotate(-4deg); }
+  .md .book-covers a:nth-of-type(2) { --x:97; --y:9; transform:rotate(2.5deg); }
+  .md .book-covers a:nth-of-type(3) { --x:189; --y:4; transform:rotate(-2.5deg); }
+  .md .book-covers a:is(:hover,:focus-visible) { outline:2px solid var(--accent); outline-offset:3px; }
   .md .graphite-image {
     display: block;
     width: fit-content;
@@ -2216,8 +2231,8 @@
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
-<link rel="stylesheet" href="cards.css?v=79">
-<script src="cards.js?v=65"></script>
+<link rel="stylesheet" href="cards.css?v=86">
+<script src="cards.js?v=71"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">

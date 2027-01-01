@@ -35,9 +35,11 @@ I suspect we have quite a few organizational equivalents of that little piece of
 
 One of the advantages of working across several different domains is that you often come across something fairly insignificant in one context that has considerable implications in another.
 
-You might even discover that several teams are dealing with different symptoms of the same problem. You might even have a fairly good idea of who would need to [work together](#rigid-teams-vs-teaming) to solve it.
+You might discover that several teams are dealing with different symptoms of the same problem. You might even have a fairly good idea of who would need to [come together to solve it](#rigid-teams-vs-teaming).
 
-_But whose list of priorities does it go on?_
+The trouble with oddly shaped problems is that they rarely fit neatly within any one person's or team's responsibilities.
+
+_So whose list of priorities does it go on?_
 
 
 # the difficulty of recognizing the value

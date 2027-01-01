@@ -31,7 +31,7 @@ Occasionally you find a small, oddly shaped piece of plastic on the floor and, h
 
 _How likely is that person to find it, now that you've put it somewhere safe?_
 
-I suspect we have quite a few organizational equivalents of that little piece of plastic. **The more finely we divide up the work, the more space there is for things to fall in between the cracks.**
+I suspect we have quite a few organizational equivalents of that little piece of plastic. **The more finely we divide up the work, the less likely it becomes that the person who finds it knows what it belongs to.**
 
 One of the advantages of working across several different domains is that you often come across something fairly insignificant in one context that has considerable implications in another.
 

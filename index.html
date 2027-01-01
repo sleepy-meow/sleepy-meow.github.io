@@ -1143,6 +1143,18 @@
     text-wrap: pretty;
   }
   .md .comparison:not(.grouped) tbody tr + tr td { border-top: 1px solid var(--rule); }
+  .md table.comparison.approaches { margin-block: 1.75rem; }
+  .md .comparison.approaches thead th { text-align: center; }
+  .md .comparison.grouped.approaches tbody th { padding: 8px 0 4px; font-size: .84em; }
+  .md .comparison.grouped.approaches td {
+    padding-bottom: 8px;
+    text-align: center;
+    text-wrap: balance;
+  }
+  .md .comparison.approaches td strong { font-weight: 650; color: var(--heading); }
+  @media (max-width: 500px) {
+    .md table.comparison.approaches { --cell-space: 9px; font-size: 14px; }
+  }
   .md table.comparison.observations {
     --rule: color-mix(in srgb, var(--border) 68%, transparent);
     margin-block: 1.75rem;
@@ -3208,8 +3220,7 @@ function formatDescriptionLists(root) {
   }
 }
 
-// Keep the Markdown comparison readable as three columns in the source.
-// Each topic heads its own pair of values in the rendered table.
+// Most three-column comparisons group each pair of values under its topic.
 function formatComparisons(root) {
   for (const table of root.querySelectorAll('table')) {
     const headers = table.tHead?.rows[0]?.cells;
@@ -3265,6 +3276,10 @@ function formatComparisons(root) {
     if (!/^(management approach|dimension|type of work|type of failure)?$/i.test(topic)) continue;
     const body = table.tBodies[0];
     if (!body.rows.length || Array.from(body.rows).some(row => row.cells.length !== 3)) continue;
+    if (topic === 'Management approach' && headers[1].textContent.trim() === 'Organizing to execute' &&
+        headers[2].textContent.trim() === 'Organizing to learn') {
+      table.classList.add('approaches');
+    }
     if (!topic && headers[1].textContent.trim().toLowerCase() === 'low standards' &&
         headers[2].textContent.trim().toLowerCase() === 'high standards' &&
         body.rows.length === 2 && ['high', 'low'].every((level, i) =>

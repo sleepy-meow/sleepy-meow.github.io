@@ -9,7 +9,6 @@ Which makes it somewhat unfortunate that we tend to ask people how long somethin
 *How do you plan work when part of the work involves figuring out how to do it?*
 
 # creating the conditions for learning
-> Organizational learning should be an ongoing activity, but best practices imply it has reached an endpoint. (Adam Grant, Think Again)
 
 When we already know how to achieve a particular outcome, it makes sense to organize work around consistency, efficiency and the reduction of errors. When we're still figuring out how to achieve it, the same practices can get in the way of discovering better approaches.
 
@@ -18,11 +17,13 @@ In _Teaming_, Amy Edmondson explores this distinction between _organizing to exe
 | Management approach   | Organizing to execute       | Organizing to learn                  |
 | --------------------- | --------------------------- | ------------------------------------ |
 | Hiring                | Conformers, rule followers. | Problem solvers, experimenters.      |
-| Training              | Learning before doing.      | Learning from doing.                 |
+| Training              | Learning **before** doing.      | Learning **from** doing.                 |
 | Measuring performance | Did *you* do it right?      | Did *we* learn?                      |
-| Structuring work      | Separate expertise.         | Integrate expertise.                 |
-| Process goal          | Drive out variance.         | Use variance to analyze and improve. |
-| Works when            | Path forward is clear.      | Path forward is not clear.           |
+| Structuring work      | **Separate** expertise.         | **Integrate** expertise.                 |
+| Process goal          | **Drive out** variance.         | **Use** variance to analyze and improve. |
+| Works when            | Path forward is **clear**.      | Path forward is **not clear**.           |
+
+> The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity. (amy edmondson, teaming)
 
 Most organizations need both approaches, often within the same team or project. We don't necessarily agree on [[when someone asks for your help#what kind of help are we asking for?|which kind of work we're doing]].
 
@@ -32,7 +33,6 @@ Depending on what we thought the purpose of that week was, we might be quite ple
 
 _Did we agree on whether we were trying to find something out in the first place?_
 
-> The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity. (amy edmondson, teaming)
 
 &&Related: [[how to fail]]
 
@@ -45,8 +45,8 @@ _Did we agree on whether we were trying to find something out in the first place
 > You might discover that the five people doing it have five slightly different ways of doing it, each for perfectly good reasons. Two of those reasons have since ceased to exist, although nobody's quite sure when.
 >
 > Writing the code is often the easy part. **Assuming you've figured out what it should do.**
->
-> And ideally, once you're done, nobody will ever have to think about any of this again.
+> 
+> It's entirely possible to spend several months developing a tool to save people the trouble of doing something they could simply stop doing.
 
 | What we're doing             | What we're trying to achieve                         |
 | ---------------------------- | ---------------------------------------------------- |
@@ -72,19 +72,23 @@ You might have all the freedom in the world to explore whatever interests you. B
 
 As a technical artist, I could probably spend the rest of my career deepening my understanding of computer graphics without ever running out of things to learn.
 
-But if the biggest difficulties I encounter in my work have to do with understanding people's needs, getting different disciplines to agree on a problem or helping people adopt a new way of working, I might learn more from picking up a book on user research or facilitation instead.
+But if the biggest difficulties I encounter in my work have to do with understanding people's needs, getting different disciplines to agree on a problem or helping people adopt a new way of working, I might get more out of picking up a book on user research or facilitation instead.
 
-One way of deciding what to learn is to look at the things we repeatedly find ourselves struggling with.
+What we learn shapes how we see problems and which solutions occur to us. Which might explain why we sometimes build a tool that could just as well have been a conversation.
 
-## the shelf life of knowledge
+## The shelf life of knowledge
 
-I've spent a fair amount of time learning to use software I no longer use.
+I've occasionally spent a week figuring out how to use a new feature. Had I waited another two weeks, I could have learned it in half an hour.
 
-I suspect I'd have a much harder time estimating how much of what I learned in the process I'm still using.
+By then, someone may have written a tutorial, fixed the bug I didn't know was a bug or, with any luck, made the whole thing considerably easier to use.
 
-Of course, something doesn't need to remain useful for the next twenty years to be worth learning. Sometimes knowing how to use a particular tool can save us weeks of work tomorrow.
+They may also have removed the feature.
 
-*How much of what I'm learning today will make it easier for me to learn whatever comes next?*
+It's a bit like reading the first draft of a book and wondering whether you're quite clever enough to understand it. A few editorial passes later, you are.
+
+Of course, if knowing how to use it today would save us three weeks of work tomorrow, it might be well worth spending that week figuring it out.
+
+_By the time I've figured out how this works, will it still work that way?_
 
 # Choosing what others have to learn
 We also make decisions about what other people have to learn, often without realizing it. Every time we introduce a new tool, process or way of working, we make a claim on other people's limited time and attention.
@@ -126,13 +130,15 @@ Have you ever discussed a book with someone and wondered whether the two of you 
 > Part of the value of doing this is that it encourages you to pause and consider *why* something caught your attention, how it relates to your own experiences and where else it might be useful.
 >
 > [Brené Brown – The Integration Index](https://brenebrown.com/integration-index/)
-> 
-> I'd be quite curious to see what someone else's index of a book I've read looks like.
+
+
+I sometimes wonder how much I'd learn from a book I've already read just by borrowing someone else's copy and seeing what they've underlined.
+
 # What happens when we learn something?
 
 > \[Organizations that embody a growth mindset\] reward employees for important lessons learned, even if a project doesn’t meet its original goals. (Carol Dweck, [What Having a “Growth Mindset” Actually Means](https://hbr.org/2016/01/what-having-a-growth-mindset-actually-means))
 
-Suppose we did agree that the purpose of that week was to find out whether the proposed solution was feasible. Unfortunately, in the meantime, we've promised a customer a delivery date and two other teams have started planning their work around ours.
+Suppose we did agree that the purpose of that week we spent investigating a proposed solution was to find out whether it was feasible. Unfortunately, in the meantime, we've promised a customer a delivery date and two other teams have started planning their work around ours.
 
 How pleased are we with the result of our investigation now?
 

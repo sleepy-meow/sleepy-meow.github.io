@@ -45,7 +45,7 @@ What do we learn from the work we’d happily hand over to AI?
 
 ## the hidden cost of complexity
 
-Why does a small change sometimes take so much coordination?
+How do perfectly reasonable decisions add up to something nobody wanted?
 
 ## distributed decision-making
 

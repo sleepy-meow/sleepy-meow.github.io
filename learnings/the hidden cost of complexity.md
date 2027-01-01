@@ -1,4 +1,4 @@
-#deep-dive
+
 
 Many organizational problems emerge through a series of perfectly reasonable decisions.
 

@@ -46,7 +46,6 @@ An artist might have complete freedom over how they approach their work, agree o
 
 Both expect a conversation before a decision is made. Both expect their input to be taken seriously. Both believe the final decision is theirs.
 
-==“I'll leave that up to you” might be a welcome expression of confidence in someone's judgement. It might also be a rather unhelpful response to someone who's just explained that they're struggling to make a decision.==
 
 # what exactly are we delegating?
 

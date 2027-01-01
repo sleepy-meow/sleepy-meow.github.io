@@ -295,6 +295,16 @@
           "readingMinutes": 9
         },
         {
+          "name": "when you don't feel safe yourself",
+          "path": "learnings/when you don't feel safe yourself.md",
+          "tags": [],
+          "headings": [],
+          "draft": true,
+          "earlyDraft": true,
+          "done": true,
+          "readingMinutes": 1
+        },
+        {
           "name": "lowering the bar for participation",
           "path": "learnings/lowering the bar for participation.md",
           "tags": [],
@@ -598,7 +608,7 @@
               "title": "The limits of centralized decision-making"
             },
             {
-              "title": "shared consciousness: autonomy requires context"
+              "title": "autonomy requires context"
             },
             {
               "title": "attention is a limited resource"
@@ -683,10 +693,13 @@
               "title": "what connectors make possible"
             },
             {
-              "title": "making room for different ways of thinking"
+              "title": "oddly shaped problems"
             },
             {
               "title": "the difficulty of recognizing the value"
+            },
+            {
+              "title": "making room for different ways of thinking"
             },
             {
               "title": "creating the conditions for connectors"
@@ -694,6 +707,9 @@
             {
               "title": "connecting without becoming a bottleneck"
             }
+          ],
+          "links": [
+            "learnings/rigid teams vs teaming.md"
           ],
           "heart": true,
           "done": true,

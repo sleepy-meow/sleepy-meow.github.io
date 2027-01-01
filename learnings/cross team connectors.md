@@ -1,45 +1,58 @@
-#food-for-thought
+> I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
 
-> ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
+One of the more interesting things about being a technical artist is that you sometimes get to sit through an entire conversation between an artist and a programmer who are using the same words to mean different things.
 
-In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
+Neither of them necessarily realises it. And as the only technical artist in the room, you might be the only person familiar enough with both interpretations to notice.
 
-People differ in how they explore problems and make connections. Some approach problems through associations rather than linear sequences, following threads across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
+**So part of the challenge is figuring out how to build a shared understanding between people who already think they have one.**
+
+(At some point I started collecting these misunderstandings and inadvertently ended up putting together an entire programmer ↔ artist dictionary.)
+
+I suspect quite a few people who work across disciplines end up doing some variation of this, regardless of what their job description says.
 # what connectors make possible
+One of the nice things about working with several teams is that you get to discover how many different ways there are of doing something you thought everyone did the same way.
 
-Connectors help turn distributed knowledge into collective intelligence by:
-- Recognizing when different teams are solving variations of the same problem.
-- Connecting people with complementary expertise.
-- Transferring discoveries between different contexts.
-- Translating between disciplines with different terminology and assumptions.
-- Identifying systemic problems and opportunities that aren't visible from within individual teams.
-- Building trust and relationships across teams, lowering the threshold for future collaboration.
-- *Picking up oddly shaped problems that would otherwise fall between the cracks because they don't fit neatly within a single team's responsibilities or area of expertise.*
+Working across teams gives us opportunities to:
 
-Organizational boundaries shape not only how we solve problems, but which problems we notice in the first place. Different teams may experience different symptoms of the same underlying problem, without anyone seeing the whole.
+- **Connect people** who could benefit from each other's expertise but have little reason to suspect they should be talking to each other.
+- **Translate between disciplines**, particularly when people use the same words to mean different things.
+- **Share discoveries** that one team takes for granted and another hasn't considered.
+- **Recognise patterns** in seemingly unrelated problems that may be difficult to spot from within any individual team.
 
-These boundaries also shape what we consider possible. People working together tend to develop shared assumptions about what's normal or worth doing. Something one team takes for granted may be something another team has never considered. Exposure to different contexts gives us a wider range of possibilities to draw from.
+If you've ever come across something and immediately thought _“Oh, I know someone who'd find this useful”_, how much did you have to know about that person and what they were working on to make that connection?
 
+**Being involved in the work itself gives us some idea of what other people might find useful, including things they wouldn't have thought to ask us about.**
 
 
-> story
-> One of the most interesting things about technical art is working at the intersection of different disciplines that don't necessarily share the same terminology or mental models, despite ultimately working towards the same goal.
-> 
-> Sometimes artists and programmers can have an entire conversation using the same words to mean different things, without either realizing it.. ..and as the only tech artist in the room, you might also be the only person who understands both interpretations well enough to notice the misunderstanding in the first place.
-> 
-> So part of the challenge is figuring out how to build a shared understanding between people who already think they have one.
-> 
-> (At some point I started collecting these misunderstandings and inadvertently ended up putting together an entire programmer ↔ artist dictionary.)
 
-Connecting doesn't necessarily need to be a separate job. Being involved in the actual work gives people the context to recognize which connections might be useful in the first place.
-# making room for different ways of thinking
 
-Some people naturally approach problems through associations rather than linear sequences, following connections across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
+# oddly shaped problems
 
-When we have a narrow definition of what productive work looks like, we may inadvertently discourage the very behaviors that make these discoveries possible.
+Occasionally you find a small, oddly shaped piece of plastic on the floor and, having no idea what it belongs to, put it somewhere safe in case it turns out to be important.
 
-Accommodating neurodiversity is not only about helping people meet existing expectations. It can also be about questioning whether those expectations allow us to benefit from the diversity of thinking we already have.
+Someone familiar with the inner workings of whatever it fell off might be considerably more concerned.
 
+_How likely is that person to find it, now that you've put it somewhere safe?_
+
+I suspect we have quite a few organizational equivalents of that little piece of plastic.
+
+**The more finely we divide up the work, the more space there is for things to fall in between the cracks.**
+
+One of the advantages of working across several different domains is that you often come across something fairly insignificant in one context that has considerable implications in another.
+
+You might even discover that several teams are dealing with different symptoms of the same problem.
+
+You might even have a fairly good idea of who would need to [work together](#rigid-teams-vs-teaming) to solve it.
+
+_But whose list of priorities does it go on?_
+
+
+
+How often do you sit down next to someone and check whether you're actually seeing the same thing?
+
+
+
+How large does an organization have to get before it's quicker to solve a problem yourself than to find out who already has?
 # the difficulty of recognizing the value
 
 The benefits of being the "glue between teams" are often distributed, delayed, and difficult to attribute to any single person.
@@ -58,6 +71,23 @@ Recognizing these contributions requires looking at their impact beyond the imme
 >_"You two might want to compare notes."_
 >
 > You may never find out what came of that conversation, let alone what would have happened without it.
+
+# making room for different ways of thinking
+
+It's easy to attribute a useful connection to a fortunate coincidence.
+
+Less obvious are the dozens of conversations someone had to have before they knew enough about other people's work to recognise that connection.
+
+Presumably quite a few of those conversations didn't lead to anything particularly useful.
+
+_How would you have known which ones to skip?_
+
+Some people naturally approach problems through associations rather than linear sequences, following connections across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
+
+When we have a narrow definition of what productive work looks like, we may inadvertently discourage the very behaviors that make these discoveries possible.
+
+Accommodating neurodiversity is not only about helping people meet existing expectations. It can also be about questioning whether those expectations allow us to benefit from the diversity of thinking we already have.
+
 
 # creating the conditions for connectors
 

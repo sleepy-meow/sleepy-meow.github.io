@@ -3,7 +3,7 @@
 [[why this exists|Why I made this website]] !!
 # learning & creativity
 [[how to come up with big ideas]] !!
-[[group flow]] !! ??
+[[group flow]] !! ???
 [[a learning mindset]] !!
 [[how to fail]] !!
 [[challenging our thinking]] !! ?
@@ -11,6 +11,7 @@
 [[feeling safe and trusted]] !!
 
 [[building psychological safety]] !!
+[[when you don't feel safe yourself]] !! ???
 [[lowering the bar for participation]] !! ?
 [[courage is contagious]] !! ?
 

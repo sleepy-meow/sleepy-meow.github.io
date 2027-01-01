@@ -50,7 +50,7 @@ An organization can have highly adaptable teams and still struggle to adapt as a
 
 ![[team-of-teams.svg|535]]
 
-# shared consciousness: autonomy requires context
+# autonomy requires context
 
 > Free flow of information is a fundamental prerequisite for self-managing organizations. (Frédéric Laloux, Reinventing Organizations)
 

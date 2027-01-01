@@ -6,8 +6,6 @@ Neither of them necessarily realises it. And as the only technical artist in the
 
 **So part of the challenge is figuring out how to build a shared understanding between people who already think they have one.**
 
-(At some point I started collecting these misunderstandings and inadvertently ended up putting together an entire programmer ↔ artist dictionary.)
-
 I suspect quite a few people who work across disciplines end up doing some variation of this, regardless of what their job description says.
 # what connectors make possible
 One of the nice things about working with several teams is that you get to discover how many different ways there are of doing something you thought everyone did the same way.
@@ -15,9 +13,10 @@ One of the nice things about working with several teams is that you get to disco
 Working across teams gives us opportunities to:
 
 - **Connect people** who could benefit from each other's expertise but have little reason to suspect they should be talking to each other.
-- **Translate between disciplines**, particularly when people use the same words to mean different things.
+- **Translate between disciplines**, especially when we approach the same problem with different mental models.
 - **Share discoveries** that one team takes for granted and another hasn't considered.
 - **Recognise patterns** in seemingly unrelated problems that may be difficult to spot from within any individual team.
+- **Reinvent fewer wheels** by finding out which ones other teams have already invented.
 
 If you've ever come across something and immediately thought _“Oh, I know someone who'd find this useful”_, how much did you have to know about that person and what they were working on to make that connection?
 
@@ -28,31 +27,19 @@ If you've ever come across something and immediately thought _“Oh, I know some
 
 # oddly shaped problems
 
-Occasionally you find a small, oddly shaped piece of plastic on the floor and, having no idea what it belongs to, put it somewhere safe in case it turns out to be important.
-
-Someone familiar with the inner workings of whatever it fell off might be considerably more concerned.
+Occasionally you find a small, oddly shaped piece of plastic on the floor and, having no idea what it belongs to, put it somewhere safe in case it turns out to be important. Someone familiar with the inner workings of whatever it fell off might be considerably more concerned.
 
 _How likely is that person to find it, now that you've put it somewhere safe?_
 
-I suspect we have quite a few organizational equivalents of that little piece of plastic.
-
-**The more finely we divide up the work, the more space there is for things to fall in between the cracks.**
+I suspect we have quite a few organizational equivalents of that little piece of plastic. **The more finely we divide up the work, the more space there is for things to fall in between the cracks.**
 
 One of the advantages of working across several different domains is that you often come across something fairly insignificant in one context that has considerable implications in another.
 
-You might even discover that several teams are dealing with different symptoms of the same problem.
-
-You might even have a fairly good idea of who would need to [work together](#rigid-teams-vs-teaming) to solve it.
+You might even discover that several teams are dealing with different symptoms of the same problem. You might even have a fairly good idea of who would need to [work together](#rigid-teams-vs-teaming) to solve it.
 
 _But whose list of priorities does it go on?_
 
 
-
-How often do you sit down next to someone and check whether you're actually seeing the same thing?
-
-
-
-How large does an organization have to get before it's quicker to solve a problem yourself than to find out who already has?
 # the difficulty of recognizing the value
 
 The benefits of being the "glue between teams" are often distributed, delayed, and difficult to attribute to any single person.
@@ -74,9 +61,7 @@ Recognizing these contributions requires looking at their impact beyond the imme
 
 # making room for different ways of thinking
 
-It's easy to attribute a useful connection to a fortunate coincidence.
-
-Less obvious are the dozens of conversations someone had to have before they knew enough about other people's work to recognise that connection.
+It's easy to attribute a useful connection to a fortunate coincidence. Less obvious are the dozens of conversations someone had to have before they knew enough about other people's work to recognise that connection.
 
 Presumably quite a few of those conversations didn't lead to anything particularly useful.
 
@@ -117,6 +102,10 @@ Part of the skill of connecting is recognizing which connections are worth pursu
 Sometimes the most valuable thing a connector can do is create a connection that no longer needs them.
 
 > story
-> In my experience, becoming a bottleneck can happen surprisingly easily, to the point that it's shaped my approach to this kind of work: actively trying to make myself redundant wherever it makes sense, by leaving behind connections, knowledge and capabilities that no longer depend on me.
-> 
-> The same philosophy applies to creating tools: maximizing what others are able to do independently while minimizing the need for maintenance and tech support.
+> In my experience, becoming a bottleneck is surprisingly easy. So much so that I've made a habit of trying to make myself redundant wherever it makes sense.
+>
+> I take much the same approach to building tools. How much can I enable someone else to do without having to keep coming back to me for help?
+>
+> As an example, at some point I ended up noting down misunderstandings I mentioned at the beginning of this page and inadvertently ended up with an entire programmer ↔ artist dictionary.
+>
+> Ideally, the two of them could then have that conversation without me.

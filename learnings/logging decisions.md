@@ -1,6 +1,4 @@
-#practical-advice
-
-> ?Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
+> Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
 # why to keep a log
 
 Have you ever suggested changing something, only to be told that there's probably a very good reason why it works the way it does?
@@ -22,10 +20,9 @@ Asked by whom? Does that include the change I'm about to make? Who could I talk 
 
 
 The person passing on a decision may have had very little say in it. It helps if they can point us to whoever made it. If a group made the decision together, they can explain their reasoning and let us know who can answer questions on their behalf.
-
 # what to document
 
-> Transparency doesn't mean sharing every detail. Transparency means providing the context for the decisions we make.
+> Transparency doesn't mean sharing every detail. Transparency means providing the context for the decisions we make. (simon sinek)
 
 A short record is particularly useful when the reasoning won't be obvious from the outcome alone. Consider these questions before adding an entry.
 

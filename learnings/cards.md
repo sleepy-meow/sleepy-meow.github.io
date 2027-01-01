@@ -101,7 +101,7 @@ What does growth look like when a promotion isn’t the next step?
 
 ## logging decisions
 
-Will we remember why this choice made sense six months from now?
+“Does anyone remember why we made this decision six months ago? … Anyone?”
 
 ## motivation
 

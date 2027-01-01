@@ -586,6 +586,7 @@
           ],
           "draft": true,
           "earlyDraft": true,
+          "done": true,
           "readingMinutes": 7
         }
       ]

@@ -25,7 +25,7 @@
 [[what are we accidentally automating away|what are we accidentally automating away?]] ???
 [[understanding the problem]] !! ?
 [[emergent facilitation]] !! ?
-[[start with the users]] ???
+[[start with the users]] !! ???
 # breaking down silos
 [[designing for information flow]] !!
 [[rigid teams vs teaming]] !!

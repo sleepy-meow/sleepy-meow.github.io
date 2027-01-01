@@ -70,7 +70,7 @@ You might also recognize the feeling of getting so absorbed in solving a problem
 # the cost of interrupted work
 When allocating people's time across projects, it's easy to account for the hours without accounting for the cognitive cost of switching between them.
 
-Switching between two illustrations is one thing. Switching from drawing to figuring out why your software keeps crashing is quite another.
+==Switching between two illustrations is one thing. Switching from drawing to figuring out why your software keeps crashing is quite another. (Todo - make a chapter of this and some illustration, i.e. the distance between contexts matters)==
 
 
 ![[context-switching.svg|528]]

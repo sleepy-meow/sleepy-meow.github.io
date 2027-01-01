@@ -1,4 +1,4 @@
-> ?You’ve got to start with the customer experience and work back toward the technology - not the other way around. (Steve Jobs, some keynote)
+> You’ve got to start with the customer experience and work back toward the technology - not the other way around. (Steve Jobs)
 
 _Bite-sized learnings from designing tools and workflows for game developers._
 

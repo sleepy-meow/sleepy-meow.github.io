@@ -4047,12 +4047,20 @@ function selectTag(t) {
 
 search.addEventListener('input', applyFilter);
 wipCheck.addEventListener('change', () => setShowWip(wipCheck.checked));
-function setShowWip(enabled) {
+window.addEventListener('storage', event => {
+  if (event.key === WIP_KEY && event.storageArea === localStorage) {
+    setShowWip(event.newValue === '1', false);
+  }
+});
+function setShowWip(enabled, persist = true) {
   showWip = enabled;
   wipCheck.checked = enabled;
-  try { localStorage.setItem(WIP_KEY, showWip ? '1' : '0'); } catch {}
+  if (persist) {
+    try { localStorage.setItem(WIP_KEY, showWip ? '1' : '0'); } catch {}
+  }
   applyFilter();
   refreshReview();
+  refreshWelcomeCards();
   if (body.classList.contains('is-network')) showNetwork();
 }
 
@@ -4229,6 +4237,13 @@ content.addEventListener('click', e => {
   addEventListener('keydown', e => { if (e.key === 'Escape') hide(); });
 })();
 
+// The topic list captures draft visibility when the landing cards are built.
+function refreshWelcomeCards() {
+  if (!body.classList.contains('is-welcome')) return;
+  history.replaceState({...history.state, homeScroll: window.scrollY}, '');
+  showWelcome();
+}
+
 // Re-read the manifest when the tab regains focus, so changes made by the
 // sync (renames, new/removed notes, reordering) show up without a reload.
 async function refreshManifest() {
@@ -4245,7 +4260,7 @@ async function refreshManifest() {
     applyFilter();
     const slug = decodeURIComponent(location.hash.slice(1)).split(':')[0];
     setActive(slug ? pathForSlug(slug) : null);
-    if (body.classList.contains('is-welcome')) renderAnnotated();
+    refreshWelcomeCards();
     if (body.classList.contains('is-network')) showNetwork();
   } catch {}
 }

@@ -20,7 +20,7 @@ Part of [[feeling safe and trusted|feeling safe]] is trusting that others will t
 > [!INFO] BS Disclaimers, Invisible Armies, and the Importance of the Words We Choose (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/11pvNbFqM2T5woIbFtFn7h?si=P3z90f1xQ8m272KRr5Kbpg&utm_source=copy-link)
 # communicating confidence in someone's ability to grow
 
-> I'm giving you these comments because I have very high expectations and I know that you can reach them.
+> I'm giving you these comments because I have very high expectations and I know that you can reach them. (daniel coyle, the culture code)
 
 In _The Culture Code_, Daniel Coyle describes an experiment where students receiving critical feedback accompanied by this message were more willing to revise their work.
 

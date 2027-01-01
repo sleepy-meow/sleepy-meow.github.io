@@ -33,11 +33,11 @@ The invisible glue between teams.
 
 ## clear is kind
 
-How can a well-meant attempt to soften feedback leave someone guessing?
+“You need to improve your communication.” Where would you start?
 
 ## a learning mindset
 
-Reframing “Did you do it right?” to “What did we learn?”
+Reframing “did you do it right?” to “what did we learn?”
 
 ## people are doing the best they can with what they have
 
@@ -93,7 +93,7 @@ What can you learn from watching someone work that you’d miss by asking?
 
 ## rigid teams vs teaming
 
-What happens when the problem needs a different mix of people?
+What if we don't know whose expertise we'll need until we've started?
 
 ## helping others grow
 
@@ -105,7 +105,7 @@ What does growth look like when a promotion isn’t the next step?
 
 ## motivation
 
-What makes it easier to get absorbed in the work?
+What gets in the way of doing work we care about?
 
 ## hope is not an emotion
 
@@ -121,7 +121,7 @@ Can you stay with someone’s discomfort without trying to fix it?
 
 ## feedback checklists
 
-Practical things to consider before, during and after a feedback conversation.
+A few questions to ask yourself before, during and after giving feedback.
 
 ## links & resource
 

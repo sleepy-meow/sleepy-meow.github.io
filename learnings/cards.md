@@ -33,7 +33,7 @@ The invisible glue between teams.
 
 ## clear is kind
 
-“You need to improve your communication.” Where would you start?
+Sometimes the kindest thing we can do is be more specific.
 
 ## a learning mindset
 
@@ -97,7 +97,7 @@ What if we don't know whose expertise we'll need until we've started?
 
 ## helping others grow
 
-What does growth look like when a promotion isn’t the next step?
+How do we help people discover their own potential?
 
 ## logging decisions
 

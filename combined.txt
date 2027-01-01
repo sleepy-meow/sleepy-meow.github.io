@@ -6,6 +6,8 @@
 
 A collection of ideas and practical tools about culture, collaboration, and learning. For anyone interested in making it easier for people to do their best work.
 
+*work in progress*
+
 > *“If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.”*\
 > — Antoine de Saint-Exupéry, *Citadelle*
 
@@ -22,7 +24,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 **Learning & creativity**
 
-- [a learning mindset](#a-learning-mindset) - Reframing “Did you do it right?” to “What did we learn?”
+- [a learning mindset](#a-learning-mindset) - Reframing “did you do it right?” to “what did we learn?”
 - [how to fail](#how-to-fail) - Which mistakes should we prevent, and which are worth making?
 
 **Psychological safety**
@@ -31,18 +33,18 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 **Feedback**
 
-- [clear is kind](#clear-is-kind) - How can a well-meant attempt to soften feedback leave someone guessing?
-- [feedback checklists](#feedback-checklists) - Practical things to consider before, during and after a feedback conversation.
+- [clear is kind](#clear-is-kind) - Sometimes the kindest thing we can do is be more specific.
+- [feedback checklists](#feedback-checklists) - A few questions to ask yourself before, during and after giving feedback.
 
 **Breaking down silos**
 
 - [cross team connectors](#cross-team-connectors) - The invisible glue between teams.
-- [rigid teams vs teaming](#rigid-teams-vs-teaming) - What happens when the problem needs a different mix of people?
+- [rigid teams vs teaming](#rigid-teams-vs-teaming) - What if we don't know whose expertise we'll need until we've started?
 
 **Leadership & decision-making**
 
 - [distributed decision-making](#distributed-decision-making) - Who has the knowledge and context to make this decision?
-- [helping others grow](#helping-others-grow) - What does growth look like when a promotion isn’t the next step?
+- [helping others grow](#helping-others-grow) - How do we help people discover their own potential?
 - [logging decisions](#logging-decisions) - “Does anyone remember why we made this decision six months ago? … Anyone?”
 
 **Understanding behaviour**
@@ -108,7 +110,9 @@ Somewhere along the way I noticed that many of the books I was reading came with
   <a href="#courage-is-contagious" title="Courage is contagious" aria-label="Dare to Lead by Brené Brown — Courage is contagious"></a>
 </div>
 
-€Judging by their covers, who would you say these books are for?
+€A few of the culprits.
+
+**A heads-up:** Some of these ideas I've spent a lot of time exploring. Others are things I simply thought were worth sharing. I'll keep coming back to these pages as I learn more.
 ### What I hope you'll find here
 
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people **actually know how** and **feel safe doing so**.
@@ -129,8 +133,6 @@ We spend quite a bit of time thinking about what people need to learn to do thei
 I keep coming across ideas I wish I'd come across earlier. It seems a shame to have to read 29 books to find out that the 30th was the one you were looking for.
 
 I hope this helps you skip a few.
-
-**A heads-up:** Some of these ideas I've spent a lot of time exploring. Others are things I simply thought were worth sharing. I'll keep coming back to these pages as I learn more.
 
 
 > story
@@ -497,11 +499,11 @@ What constitutes a failure, how preventable it was and what we can reasonably ex
 
 In _Teaming_, Amy Edmondson describes a spectrum of work based on how much is already known about how to achieve a desired outcome.
 
-| Type of work   | Characteristics                                                                                            | Examples                                                                                      |
-| -------------- | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| **Routine**    | Established procedures produce predictable results.                                                        | Working on an assembly line, preparing fast food, processing invoices.                        |
-| **Complex**    | Established practices provide a foundation for responding to unpredictable circumstances and interactions. | Coordinating emergency care, managing a global supply chain, operating a nuclear power plant. |
-| **Innovative** | Much of the knowledge needed to achieve the desired outcome has yet to be discovered.                      | Developing a new vehicle technology, discovering a new medical treatment, creating a movie.   |
+| Type of work   | Characteristics                                                                                                                                                               | Examples                                                                                      |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| **Routine**    | Established procedures produce predictable results.                                                                                                                           | Working on an assembly line, preparing fast food, processing invoices.                        |
+| **Complex**    | Established practices provide a foundation for responding to [unpredictable circumstances and interactions](#designing-for-information-flow). | Coordinating emergency care, managing a global supply chain, operating a nuclear power plant. |
+| **Innovative** | Much of the knowledge needed to achieve the desired outcome has yet to be discovered.                                                                                         | Developing a new vehicle technology, discovering a new medical treatment, creating a movie.   |
 
 A single organization, team or individual may engage in all three kinds of work.
 
@@ -618,8 +620,6 @@ A retrospective that produces a list of action items isn't necessarily a success
 <!-- learnings/feeling safe and trusted.md -->
 
 ### feeling safe and trusted
-
-
 
 > We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results of feeling safe and trusted. (simon sinek, leaders eat last)
 
@@ -1070,7 +1070,7 @@ Part of [feeling safe](#feeling-safe-and-trusted) is trusting that others will t
 > [!INFO] BS Disclaimers, Invisible Armies, and the Importance of the Words We Choose (The Curiosity Shop with Brené Brown and Adam Grant) [Podcast Episode](https://open.spotify.com/episode/11pvNbFqM2T5woIbFtFn7h?si=P3z90f1xQ8m272KRr5Kbpg&utm_source=copy-link)
 #### communicating confidence in someone's ability to grow
 
-> I'm giving you these comments because I have very high expectations and I know that you can reach them.
+> I'm giving you these comments because I have very high expectations and I know that you can reach them. (daniel coyle, the culture code)
 
 In _The Culture Code_, Daniel Coyle describes an experiment where students receiving critical feedback accompanied by this message were more willing to revise their work.
 
@@ -1904,8 +1904,6 @@ Neither of them necessarily realises it. And as the only technical artist in the
 
 **So part of the challenge is figuring out how to build a shared understanding between people who already think they have one.**
 
-(At some point I started collecting these misunderstandings and inadvertently ended up putting together an entire programmer ↔ artist dictionary.)
-
 I suspect quite a few people who work across disciplines end up doing some variation of this, regardless of what their job description says.
 #### what connectors make possible
 One of the nice things about working with several teams is that you get to discover how many different ways there are of doing something you thought everyone did the same way.
@@ -1913,9 +1911,10 @@ One of the nice things about working with several teams is that you get to disco
 Working across teams gives us opportunities to:
 
 - **Connect people** who could benefit from each other's expertise but have little reason to suspect they should be talking to each other.
-- **Translate between disciplines**, particularly when people use the same words to mean different things.
+- **Translate between disciplines**, especially when we approach the same problem with different mental models.
 - **Share discoveries** that one team takes for granted and another hasn't considered.
 - **Recognise patterns** in seemingly unrelated problems that may be difficult to spot from within any individual team.
+- **Reinvent fewer wheels** by finding out which ones other teams have already invented.
 
 If you've ever come across something and immediately thought _“Oh, I know someone who'd find this useful”_, how much did you have to know about that person and what they were working on to make that connection?
 
@@ -1926,31 +1925,21 @@ If you've ever come across something and immediately thought _“Oh, I know some
 
 #### oddly shaped problems
 
-Occasionally you find a small, oddly shaped piece of plastic on the floor and, having no idea what it belongs to, put it somewhere safe in case it turns out to be important.
-
-Someone familiar with the inner workings of whatever it fell off might be considerably more concerned.
+Occasionally you find a small, oddly shaped piece of plastic on the floor and, having no idea what it belongs to, put it somewhere safe in case it turns out to be important. Someone familiar with the inner workings of whatever it fell off might be considerably more concerned.
 
 _How likely is that person to find it, now that you've put it somewhere safe?_
 
-I suspect we have quite a few organizational equivalents of that little piece of plastic.
-
-**The more finely we divide up the work, the more space there is for things to fall in between the cracks.**
+I suspect we have quite a few organizational equivalents of that little piece of plastic. **The more finely we divide up the work, the less likely it becomes that the person who finds it knows what it belongs to.**
 
 One of the advantages of working across several different domains is that you often come across something fairly insignificant in one context that has considerable implications in another.
 
-You might even discover that several teams are dealing with different symptoms of the same problem.
+You might discover that several teams are dealing with different symptoms of the same problem. You might even have a fairly good idea of who would need to [come together to solve it](#rigid-teams-vs-teaming).
 
-You might even have a fairly good idea of who would need to [work together](#rigid-teams-vs-teaming) to solve it.
+The trouble with oddly shaped problems is that they rarely fit neatly within any one person's or team's responsibilities.
 
-_But whose list of priorities does it go on?_
-
-
-
-How often do you sit down next to someone and check whether you're actually seeing the same thing?
+_So whose list of priorities does it go on?_
 
 
-
-How large does an organization have to get before it's quicker to solve a problem yourself than to find out who already has?
 #### the difficulty of recognizing the value
 
 The benefits of being the "glue between teams" are often distributed, delayed, and difficult to attribute to any single person.
@@ -1972,9 +1961,7 @@ Recognizing these contributions requires looking at their impact beyond the imme
 
 #### making room for different ways of thinking
 
-It's easy to attribute a useful connection to a fortunate coincidence.
-
-Less obvious are the dozens of conversations someone had to have before they knew enough about other people's work to recognise that connection.
+It's easy to attribute a useful connection to a fortunate coincidence. Less obvious are the dozens of conversations someone had to have before they knew enough about other people's work to recognise that connection.
 
 Presumably quite a few of those conversations didn't lead to anything particularly useful.
 
@@ -2015,9 +2002,13 @@ Part of the skill of connecting is recognizing which connections are worth pursu
 Sometimes the most valuable thing a connector can do is create a connection that no longer needs them.
 
 > story
-> In my experience, becoming a bottleneck can happen surprisingly easily, to the point that it's shaped my approach to this kind of work: actively trying to make myself redundant wherever it makes sense, by leaving behind connections, knowledge and capabilities that no longer depend on me.
-> 
-> The same philosophy applies to creating tools: maximizing what others are able to do independently while minimizing the need for maintenance and tech support.
+> In my experience, becoming a bottleneck is surprisingly easy. So much so that I've made a habit of trying to make myself redundant wherever it makes sense.
+>
+> I take much the same approach to building tools. How much can I enable someone else to do without having to keep coming back to me for help?
+>
+> As an example, at some point I ended up noting down misunderstandings I mentioned at the beginning of this page and inadvertently ended up with an entire programmer ↔ artist dictionary.
+>
+> Ideally, the two of them could then have that conversation without me.
 
 ---
 
@@ -2166,7 +2157,7 @@ There's a fairly common belief that some degree of enshittification is inevitabl
 
 ### helping others grow
 
-> ?I start with the premise that the function of leadership is to produce more leaders, not more followers. (Ralph Nader, 1976)
+> I start with the premise that the function of leadership is to produce more leaders, not more followers. (Ralph Nader, 1976)
 
 When someone asks us for help, it's surprisingly easy to take over the very part of the work they'd like to get better at. Particularly when we know how to do it and everyone's in a hurry.
 

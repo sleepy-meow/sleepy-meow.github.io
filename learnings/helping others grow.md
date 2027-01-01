@@ -1,4 +1,4 @@
-> ?I start with the premise that the function of leadership is to produce more leaders, not more followers. (Ralph Nader, 1976)
+> I start with the premise that the function of leadership is to produce more leaders, not more followers. (Ralph Nader, 1976)
 
 When someone asks us for help, it's surprisingly easy to take over the very part of the work they'd like to get better at. Particularly when we know how to do it and everyone's in a hurry.
 

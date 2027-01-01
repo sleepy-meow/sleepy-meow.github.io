@@ -723,7 +723,7 @@
           ],
           "heart": true,
           "done": true,
-          "readingMinutes": 5
+          "readingMinutes": 6
         },
         {
           "name": "the hidden cost of complexity",
@@ -902,6 +902,9 @@
           "tags": [],
           "headings": [
             {
+              "title": "When does it make sense for one person to decide?"
+            },
+            {
               "title": "How much authority are we delegating?"
             },
             {
@@ -928,7 +931,7 @@
             "learnings/logging decisions.md"
           ],
           "done": true,
-          "readingMinutes": 5
+          "readingMinutes": 6
         },
         {
           "name": "logging decisions",

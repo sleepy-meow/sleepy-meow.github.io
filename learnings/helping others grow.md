@@ -129,4 +129,12 @@ Being responsible for something can be a particularly good reason to make sure o
 
 > What if we judge a leader not on what they do when they are holding the torch but on what happens after they pass it on? (Simon Sinek, Leaders Eat Last)
 
-_Perhaps one of the most useful measures of our leadership is how much better equipped others are to lead as a result of working with us._
+### What does a leader leave behind?
+
+> What if we judge a leader not on what they do when they are holding the torch but on what happens after they pass it on? (Simon Sinek, Leaders Eat Last)
+
+I'd like more people to get to the end of their working lives having discovered what they're capable of.
+
+I suspect how much we get to discover depends a great deal on the people we happen to work with, the opportunities they give us, the things they teach us and how willing they are to let us try something we haven't yet demonstrated we're any good at.
+
+_And we happen to be those people for each other._

@@ -111,3 +111,7 @@ Sometimes the most valuable thing a connector can do is create a connection that
 > As an example, at some point I ended up noting down misunderstandings I mentioned at the beginning of this page and inadvertently ended up with an entire programmer ↔ artist dictionary.
 >
 > Ideally, the two of them could then have that conversation without me.
+
+One of the more satisfying things about being a technical artist is watching someone do something they couldn't do yesterday. Sometimes it's something they've wanted to do for years. Sometimes it takes all of five minutes to make it possible, _once you've found each other._
+
+I suspect there are quite a few things we'd be capable of doing together if we got a little better at finding out what was getting in each other's way. 

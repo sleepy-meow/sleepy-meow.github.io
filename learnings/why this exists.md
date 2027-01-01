@@ -14,6 +14,8 @@ Somewhere along the way I noticed that many of the books I was reading came with
 </div>
 
 €A few of the culprits.
+
+**A heads-up:** Some of these ideas I've spent a lot of time exploring. Others are things I simply thought were worth sharing. I'll keep coming back to these pages as I learn more.
 # What I hope you'll find here
 
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people **actually know how** and **feel safe doing so**.
@@ -46,4 +48,3 @@ I hope this helps you skip a few.
 > You can unlearn habits, but it's harder to unread books.
 >
 > So I built a website.
-

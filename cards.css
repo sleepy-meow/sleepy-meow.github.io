@@ -15,11 +15,14 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 /* Cap fluid type at the 1120px viewport where the content stops widening. */
 #library h1{margin:88px 0 10px;font:650 clamp(32px,3.8vw,42.56px)/1.07 var(--font-heading);letter-spacing:-.025em;text-transform:none;text-wrap:balance}
 #library .lead{max-width:700px;font-size:16px;color:var(--muted);margin:0}
-#library .personal-note{margin:48px 0 0;padding:24px 28px}
+#library .personal-note{
+  margin:48px 0 0;padding:20px 24px;border-radius:10px;
+  background:color-mix(in srgb,var(--story) 4%,var(--bg));
+  color:color-mix(in srgb,var(--muted) 94%,var(--bg));
+  font:400 16px/1.5 Inter,sans-serif;
+}
 #library .personal-note p{margin:0;text-wrap:wrap}
-#library .personal-note p+p{margin-top:1em}
-#library .personal-note .postscript{margin-top:20px;font-size:15px;color:var(--muted)}
-#library .personal-note .postscript strong{color:inherit}
+#library .personal-note p+p{margin-top:10px}
 #library .personal-note a{color:var(--accent);text-decoration:none}
 #library .personal-note a:is(:hover,:focus-visible){text-decoration:underline}
 [data-theme="light"] /* Cap fluid type at the 1120px viewport where the content stops widening. */
@@ -53,11 +56,12 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #all .row[data-status] span{grid-column:1;overflow-wrap:anywhere}
 #all .page-status{
   grid-column:2;grid-row:1;place-self:center end;
-  font:500 13px/1.45 Inter,sans-serif;white-space:nowrap;
-  padding:1px 8px;border-radius:6px;
-  color:color-mix(in srgb,var(--status-color) 75%,var(--muted));
-  background:color-mix(in srgb,var(--status-color) 10%,transparent);
+  font:400 18px/1.2 Gaegu,cursive;white-space:nowrap;
+  padding:1px 8px;border-radius:6px;transform:rotate(-2deg);
+  color:color-mix(in srgb,var(--quote) 12%,var(--muted));
+  background:color-mix(in srgb,currentColor 5%,transparent);
 }
+[data-theme="dark"] #all .page-status{background:color-mix(in srgb,currentColor 8%,transparent)}
 #all span+span+.page-status{grid-row:1/3}
 [data-status="draft"]{--status-color:#a8c6df}
 [data-theme="light"] [data-status="draft"]{--status-color:#345f84}
@@ -112,7 +116,7 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library .sea-quote p{max-width:84ch;color:var(--italic-color)}
 #library :is(.sea-quote,.personal-note) .quote-credit{display:block;margin-top:8px;color:inherit;font:400 13px/1.45 Inter,sans-serif}
 #library .sea-quote .quote-credit{opacity:.7}
-#library .personal-note .quote-credit{font-size:15px;color:color-mix(in srgb,currentColor 85%,transparent)}
+#library .personal-note .quote-credit{font-size:15px}
 #library .sea-quote .quote-credit em{font-style:italic}
 #library .sea-quote svg{stroke:currentColor;opacity:.70;margin-inline:12px;order:1;width:clamp(160px,17vw,190.4px);height:auto;margin-block:-16px;stroke-width:1.2}
 [data-theme="dark"] #library .sea-quote svg{opacity:.80}

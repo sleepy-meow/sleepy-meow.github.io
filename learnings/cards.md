@@ -53,7 +53,7 @@ Who has the knowledge and context to make this decision?
 
 ## a learning mindset
 
-What if learning is part of the work?
+Reframing “Did you do it right?” to “What did we learn?”
 
 ## understanding the problem
 

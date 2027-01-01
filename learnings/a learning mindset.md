@@ -1,5 +1,3 @@
-A learning mindset changes the question from _“Did you do it right?”_ to _“What did we learn?”_
-
 Many of the things we ask people to accomplish require knowledge they don't yet have. Sometimes that knowledge doesn't exist anywhere in the organization. And sometimes it doesn't exist anywhere at all.
 
 > We are not easily able to conceive of future inventions. If we were, they would have already been invented. (Nassim Nicholas Taleb, _The Black Swan_)

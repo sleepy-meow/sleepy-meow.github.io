@@ -77,7 +77,7 @@ function formatArticleOpening(root, page, title, descriptions, labels=[]) {
   header.append(meta);
 }
 
-function renderCards(welcome, descriptions, showHiddenDrafts = false) {
+function renderCards(welcome, descriptions) {
   if(!welcome.isConnected)return;
   const d=document;
   const quote=welcome.querySelector('.accent-quote');
@@ -108,7 +108,8 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
   for(const page of d.querySelectorAll('#nav a[data-path]')){
     if(page.hash==='#why-this-exists')continue;
     const status=page.dataset.status;
-    if(page.classList.contains('hidden-draft') && !showHiddenDrafts)continue;
+    // Hidden drafts are available only through the sidebar, even with Show all pages on.
+    if(page.classList.contains('hidden-draft'))continue;
     const name=page.textContent.trim();
     const category=page.closest('.folder').querySelector('.folder-title')?.textContent.trim().toLowerCase();
     const label=topics[category]?.[0] || category || 'Other';

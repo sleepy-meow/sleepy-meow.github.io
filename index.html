@@ -373,9 +373,8 @@
     background: var(--nav-active-dim);
     color: var(--nav-active-tx-dim);
   }
-  /* Selected drafts keep the WIP colour even with the toggle off. */
-  body.show-wip nav a.draft,
-  nav a.draft.active { color: var(--wip-on); }
+  /* Only "???" gets the blue tint when hidden drafts are shown. */
+  body.show-wip nav a.very-early-draft { color: var(--wip-on); }
   /* Sidebar link to the network page, under the brand. */
   .side-link {
     display: block; text-decoration: none; color: var(--nav);
@@ -388,7 +387,8 @@
     color: var(--accent-hover);
   }
 
-  :root[data-theme] nav a.draft:hover {
+  :root[data-theme] nav a.draft:hover { background: var(--panel); }
+  :root[data-theme] body.show-wip nav a.very-early-draft:hover {
     color: var(--wip-on);
     background: color-mix(in srgb, var(--wip-on) 12%, var(--sidebar));
   }
@@ -2232,7 +2232,7 @@
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ee9728f62b6641968a4b3dc3ac272fd5"}'></script><!-- End Cloudflare Web Analytics -->
 <link rel="stylesheet" href="cards.css?v=96">
-<script src="cards.js?v=74"></script>
+<script src="cards.js?v=75"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -2843,6 +2843,7 @@ function buildNav(folders) {
         a.classList.add('draft');
         a.dataset.status = 'draft';
         if (file.earlyDraft) a.classList.add('hidden-draft');
+        if (file.veryEarlyDraft) a.classList.add('very-early-draft');
       }
       a.dataset.tags = (file.tags || []).join(' ');
       a.dataset.search = (folder.name + ' ' + file.name + ' ' + a.dataset.tags).toLowerCase();
@@ -3621,7 +3622,7 @@ async function showWelcome() {
         const wel = content.querySelector('.welcome');
         markStories(wel);
         formatQuoteCredits(wel);
-        renderCards(wel, descriptions, showWip);
+        renderCards(wel, descriptions);
         renderAnnotated();
         return;
       }
@@ -3736,7 +3737,7 @@ function parseNetworkNote(raw) {
   const byPath = new Map(nodes.filter(n => n.path).map(n => [n.path, n]));
   manifest.folders.forEach(f => f.files.forEach(file =>
     (file.links || []).forEach(p => connect(byPath.get(file.path), byPath.get(p)))));
-  nodes.forEach(n => { if (n.path && !showWip && draftFor(n.path)?.earlyDraft) delete n.path; });
+  nodes.forEach(n => { if (n.path && draftFor(n.path)?.earlyDraft) delete n.path; });
   return { nodes, edges: [...edges.values()], groups };
 }
 
@@ -3744,7 +3745,7 @@ function parseNetworkNote(raw) {
 function categoryNetwork() {
   const nodes = [], edges = [], byPath = new Map(), groups = [];
   manifest.folders.forEach(folder => {
-    const files = folder.files.filter(x => showWip || !x.earlyDraft);
+    const files = folder.files.filter(x => !x.earlyDraft);
     if (!files.length) return;
     const group = groups.push(folder.name) - 1;
     const cat = folder.name ? { label: folder.name, group } : null;
@@ -4060,8 +4061,6 @@ function setShowWip(enabled, persist = true) {
   }
   applyFilter();
   refreshReview();
-  refreshWelcomeCards();
-  if (body.classList.contains('is-network')) showNetwork();
 }
 
 function route() {

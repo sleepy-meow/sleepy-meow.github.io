@@ -1,5 +1,3 @@
-#practical-advice
-
 _Good feedback is specific, actionable, contextual, and open to dialogue._
 
 Giving someone difficult feedback can involve considerable uncertainty. We may be unsure whether we've interpreted a situation correctly, whether our expectations were reasonable, or how to communicate a concern without unnecessarily hurting someone we care about.

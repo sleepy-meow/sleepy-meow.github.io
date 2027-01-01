@@ -1,5 +1,3 @@
-#practical-advice
-
 _How do we give people the autonomy to make decisions while benefiting from the collective knowledge of the organization?_
 
 People closest to a problem are often particularly well positioned to recognize it, understand its implications and identify possible solutions.

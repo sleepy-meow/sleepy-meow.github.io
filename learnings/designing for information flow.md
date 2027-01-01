@@ -1,5 +1,3 @@
-#deep-dive
-
 > The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
 **How much more capable would an organization be if it could make better use of what its people already know?**

@@ -1,7 +1,7 @@
 const {renderCards, formatArticleOpening, addCategoryIcon, articleMetadata} = (() => {
 const sectionIcons={
 'A few of my favorites':'M12 2.5l3 6.1 6.7 1-4.85 4.7L18 21l-6-3.15L6 21l1.15-6.7L2.3 9.6l6.7-1z',
-'Also worth exploring':'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M16 8l-3 6-5 2 3-6z',
+'Also worth checking out':'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M16 8l-3 6-5 2 3-6z',
 'More pages by topic':'M3 5.5h1.5M3 12h1.5M3 18.5h1.5M9 5.5h12M9 12h12M9 18.5h12'
 };
 const topics={
@@ -82,7 +82,7 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
   const d=document;
   const quote=welcome.querySelector('.accent-quote');
   welcome.id='library';
-  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><a href="#why-this-exists">Why I made this website</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone interested in making it easier for people to do their best work.</p><div id="grid"></div>';
+  welcome.innerHTML='<header><a class="brand" href="#"><img class="brand-icon" src="'+d.querySelector("#sidebar .brand-icon").src+'" alt=""><span>learnings.team</span></a><span class="progress-note">work in progress</span><a href="#why-this-exists">Why I made this website</a></header><h1>What helps creative teams thrive?</h1><p class="lead">A collection of ideas and practical tools about culture, collaboration, and learning. For anyone interested in making it easier for people to do their best work.</p><div id="grid"></div>';
   const grid=welcome.querySelector('#grid');
   if(quote){
     quote.classList.add('sea-quote');
@@ -200,7 +200,7 @@ function renderCards(welcome, descriptions, showHiddenDrafts = false) {
     <p class="quote-credit">— Laura · <a href="#why-this-exists">More on why I made this website</a></p>
     <p class="postscript"><strong>A heads-up:</strong> Some of these ideas I've spent a lot of time exploring. Others are things I simply thought were worth sharing. I'll keep coming back to these pages as I learn more.</p>`;
   grid.append(note);
-  cardSection('Also worth exploring',published.slice(6,9),'compact');
+  cardSection('Also worth checking out',published.slice(6,9),'compact');
   const control=d.createElement('label');
   const toggle=d.createElement('input');
   toggle.type='checkbox';

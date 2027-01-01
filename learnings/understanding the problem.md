@@ -1,5 +1,3 @@
-#practical-advice
-
 > ?It is easy to make things hard. It is hard to make things easy. (Alphonse Chapanis, a pioneer of human factors and ergonomics)
 
 In complex work, different people may experience different parts of the same problem, and have quite different ideas about what needs solving.

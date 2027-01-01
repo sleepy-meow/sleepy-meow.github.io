@@ -1,5 +1,3 @@
-#index
-
 [[why this exists|Why I made this website]] !!
 # learning & creativity
 [[how to come up with big ideas]] !!
@@ -17,7 +15,7 @@
 
 # feedback
 [[clear is kind]] !!
-[[feedback without ownership]] !! ?
+[[feedback without ownership]] !! ???
 [[feedback checklists]] !!
 
 # designing ways of working
@@ -38,6 +36,7 @@
 [[when someone asks for your help|When someone asks for your help]] !!
 [[distributed decision-making]] !!
 [[logging decisions]] !!
+[[the difficult things]] !! ???
 
 
 

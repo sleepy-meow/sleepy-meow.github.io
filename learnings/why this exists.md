@@ -10,10 +10,10 @@ Somewhere along the way I noticed that many of the books I was reading came with
   <img src="pasted%20images/summer-reading.svg" width="313" height="152" alt="Team of Teams, The Fearless Organization and Dare to Lead">
   <a href="#designing-for-information-flow" title="Designing for information flow" aria-label="Team of Teams by Stanley McChrystal and coauthors — Designing for information flow"></a>
   <a href="#feeling-safe-and-trusted" title="Feeling safe and trusted" aria-label="The Fearless Organization by Amy Edmondson — Feeling safe and trusted"></a>
-  <a href="#leadership-without-authority" title="Leadership without authority" aria-label="Dare to Lead by Brené Brown — Leadership without authority"></a>
+  <a href="#courage-is-contagious" title="Courage is contagious" aria-label="Dare to Lead by Brené Brown — Courage is contagious"></a>
 </div>
 
-€Judging by their covers, who would you say these books are for?
+€A few of the culprits.
 # What I hope you'll find here
 
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people **actually know how** and **feel safe doing so**.

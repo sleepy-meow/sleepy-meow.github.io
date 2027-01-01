@@ -1,5 +1,3 @@
-#practical-advice
-
 I might leave a meeting thinking I've agreed to help you figure out how to solve a problem. You might leave the same meeting rather relieved that someone else is going to solve it.
 
 **When we offer to help, what does the other person think we've just offered to do?**

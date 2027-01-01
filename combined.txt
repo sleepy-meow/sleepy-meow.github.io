@@ -4,7 +4,7 @@
 
 ## What helps creative teams thrive?
 
-A collection of ideas and practical tools about culture, collaboration, and learning. For anyone who wants to make creative work better.
+A collection of ideas and practical tools about culture, collaboration, and learning. For anyone interested in making it easier for people to do their best work.
 
 > *“If you want to build a ship, don't drum up the people to gather wood, divide the work, and give orders. Instead, teach them to yearn for the vast and endless sea.”*\
 > — Antoine de Saint-Exupéry, *Citadelle*
@@ -13,16 +13,21 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 - [how to come up with big ideas](#how-to-come-up-with-big-ideas) - What conditions help great ideas emerge?
 - [feeling safe and trusted](#feeling-safe-and-trusted) - The hidden cost of a quiet room.
-- [leadership without authority](#leadership-without-authority) - When are we already exercising leadership without realising it?
-- [designing for information flow](#designing-for-information-flow) - How information flow enables adaptability.
-- [when someone asks for your help](#when-someone-asks-for-your-help) - What have you actually agreed to do for each other?
 - [developer user experience](#developer-user-experience) - Our ways of working have a user experience, too.
+- [when someone asks for your help](#when-someone-asks-for-your-help) - What have you actually agreed to do for each other?
+- [designing for information flow](#designing-for-information-flow) - How do we adapt to a future we can't predict?
+- [leadership without authority](#leadership-without-authority) - When are we already exercising leadership without realising it?
 
 ### other pages
 
 **Learning & creativity**
 
+- [a learning mindset](#a-learning-mindset) - Reframing “Did you do it right?” to “What did we learn?”
 - [how to fail](#how-to-fail) - Which mistakes should we prevent, and which are worth making?
+
+**Psychological safety**
+
+- [building psychological safety](#building-psychological-safety) - What are we learning from each other about what's safe to say?
 
 **Feedback**
 
@@ -38,7 +43,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 
 - [distributed decision-making](#distributed-decision-making) - Who has the knowledge and context to make this decision?
 - [helping others grow](#helping-others-grow) - What does growth look like when a promotion isn’t the next step?
-- [logging decisions](#logging-decisions) - Will we remember why this choice made sense six months from now?
+- [logging decisions](#logging-decisions) - “Does anyone remember why we made this decision six months ago? … Anyone?”
 
 **Understanding behaviour**
 
@@ -57,9 +62,11 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 - [why this exists](#why-this-exists)
 - **learning & creativity**
   - [how to come up with big ideas](#how-to-come-up-with-big-ideas)
+  - [a learning mindset](#a-learning-mindset)
   - [how to fail](#how-to-fail)
 - **psychological safety**
   - [feeling safe and trusted](#feeling-safe-and-trusted)
+  - [building psychological safety](#building-psychological-safety)
 - **feedback**
   - [clear is kind](#clear-is-kind)
   - [feedback checklists](#feedback-checklists)
@@ -90,13 +97,18 @@ A lot of my work as a technical artist (it's a very vague job title) has been ab
 
 But what looks like a problem with a tool is rarely just about technology. It might have as much to do with how information flows, how decisions are made or how different disciplines work together.
 
-So I got curious about what I could learn about those things. Turns out there's quite a lot.
+So, being perhaps a bit too curious for my own good, I ended up down [this kind of rabbit hole](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd).
 
-A surprising amount of what I've found useful comes from books that, judging by their covers, seem to be aimed at people running organizations. But I'm willing to bet that quite a few of those people would appreciate it if the rest of us had read them too.
+Somewhere along the way I noticed that many of the books I was reading came with this “leadership” tag. But I'm willing to bet that quite a few of the people those books were written for would appreciate it if the rest of us had read them too.
 
-So, having read [too many books](https://app.notion.com/p/2a491e943dcb80a1a775d55b8a96b259?v=314d1f512d894da2916a46ebef5310cd), I figured I'd try and make some of the useful bits easier to find.
+<div class="book-covers">
+  <img src="pasted%20images/summer-reading.svg" width="313" height="152" alt="Team of Teams, The Fearless Organization and Dare to Lead">
+  <a href="#designing-for-information-flow" title="Designing for information flow" aria-label="Team of Teams by Stanley McChrystal and coauthors — Designing for information flow"></a>
+  <a href="#feeling-safe-and-trusted" title="Feeling safe and trusted" aria-label="The Fearless Organization by Amy Edmondson — Feeling safe and trusted"></a>
+  <a href="#courage-is-contagious" title="Courage is contagious" aria-label="Dare to Lead by Brené Brown — Courage is contagious"></a>
+</div>
 
-— Laura
+€Judging by their covers, who would you say these books are for?
 ### What I hope you'll find here
 
 _“We give each other honest feedback”_ and _“we disagree openly and stay a team”_ only work if people **actually know how** and **feel safe doing so**.
@@ -138,8 +150,6 @@ I hope this helps you skip a few.
 
 ### how to come up with big ideas
 
-#food-for-thought
-
 > It is easier to enhance creativity by changing conditions in the environment than by trying to make people think more creatively. (Mihaly Csikszentmihalyi, Creativity: Flow and the Psychology of Discovery and Invention)
 
 It’s easy to look at a team that isn’t producing new ideas and assume it needs more creative people.
@@ -147,55 +157,73 @@ It’s easy to look at a team that isn’t producing new ideas and assume it nee
 _But how would we know?_
 
 Maybe all the ingredients are already there, just distributed between different people. Or perhaps someone suggested exactly the kind of idea we're looking for six months ago, and we had perfectly good reasons for turning it down at the time.
-
-
-> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
-
 #### Creativity needs input
 
-> From an empty world, nothing can be built (Germán Reina Carmona, Art Discipline: [If You Are Boring, Your Art is Boring](https://artdiscipline.substack.com/p/art-discipline-30))
+> **From an empty world, nothing can be built.**
+> (Germán Reina Carmona, [If You Are Boring, Your Art is Boring](https://artdiscipline.substack.com/p/art-discipline-30))
 
-Creativity involves making connections between seemingly unrelated things, so it helps to have a bigger variety of things to connect.
+One of the difficulties with deciding what's worth learning is that we don't necessarily know what we'll need to know yet.
 
-The books we read, places we visit, people we meet, hobbies we pick up and experiences we have outside our immediate field of expertise all contribute to the possibilities available to us.
+Something you learned while renovating your kitchen or teaching your dog to do tricks might turn out to be remarkably useful for solving a problem at work five years later. Good luck predicting which bit.
 
-It's quite difficult to justify spending time learning something on the grounds that it might turn out to be useful for solving a problem we haven't encountered yet. Particularly if we're expected to explain in advance how it relates to our current responsibilities.
+> We are not easily able to conceive of future inventions. If we were, they would have already been invented. (Nassim Nicholas Taleb, The Black Swan)
 
+If every conference we attend, book we expense or afternoon we spend experimenting has to have a demonstrable benefit to the project we're working on, we're making some fairly optimistic assumptions about our ability to predict where our next good idea will come from.
 
+**We might even have hired someone for the very breadth of experience we're now making it difficult for them to develop further.**
 
+_How much room do we give the people we've already hired to develop interests outside their immediate field of expertise?_
 
-
+> [!LINK] Article · Medium: [Associative thinking and creative potential](https://medium.com/@aivaras.a.grauzinis/associative-thinking-and-creative-potential-1c0e51a2f749)
 #### Ideas emerge through connections
 
-> Great ideas come from networks, not individuals. (reid hoffman, masters of scale)
+> Creativity generally involves crossing the boundaries of domains. (Mihaly Csikszentmihalyi, Creativity)
+
+
 
 Something we've been struggling with for months may be a familiar problem to someone working in an entirely different field. The difficulty is that neither of us has much reason to suspect we should be talking to each other.
 
-Even the architecture of an office influences whose ideas we're exposed to. Where we sit, where we get our coffee and who we happen to bump into on our way there all affect which conversations are likely to take place.
+In _Masters of Scale_, Margaret Heffernan tells the story of how someone from marketing came up with a solution to a technical problem that was threatening the survival of her company. One of the advantages of having a problem that serious was that everyone knew about it.
+
+For most of our less catastrophic problems, we tend to be considerably more selective about who we think needs to know. **And in deciding who needs to know, we're making assumptions about who might have something useful to contribute.**
+
+Even the architecture of an office influences whose problems we hear about. Two teams sharing a coffee machine might have considerably more opportunities to learn about each other's work than two teams with separate kitchens.
 
 **We can’t predict which chance encounters will lead to something useful, but we can influence how likely they are to happen.**
 
-The same applies to how we organize ourselves. Team boundaries, shared spaces and communication channels all influence who regularly encounters whose work.
+Related: [designing for information flow](#designing-for-information-flow), [cross team connectors](#cross-team-connectors)
 
-*How often do you come across work in progress from another team without having gone looking for it?*
+#### Ideas born out of annoyance
 
-&&Related: [designing for information flow](#designing-for-information-flow), [cross team connectors](#cross-team-connectors)
+> But the most scalable ideas don’t have to tackle dramatic problems—they have to tackle neglected problems. (Reid Hoffman, Masters of Scale)
+
+Some fairly ambitious ideas have come from someone getting fed up with a minor inconvenience. Unfortunately, we're also quite good at getting used to things that annoy us.
+
+I suspect part of the reason I became a technical artist was that I couldn't stand watching another artist repeatedly click the same buttons.
+
+I'm not entirely sure which of us found it more annoying.
+
+One of the nice things about working on tools is that once you start to realize how these minor inconveniences scale, it's easy to get even more annoyed. Which generally leads to more ideas.
+
+Related: [developer user experience](#developer-user-experience)
+
+
 
 #### Constraints can fuel creativity
 
 > Limits force us to rethink how we are working and push us to new heights of creativity. (Ed Catmull, Creativity, Inc.)
 
-It's tempting to assume that the more freedom we have, the more creative we'll be. But as long as our familiar ways of solving a problem remain available to us, we may have little reason to look for alternatives. Sometimes introducing a constraint is enough to get us thinking in an entirely different direction.
+As long as our familiar ways of solving a problem remain available to us, we may have little reason to look for alternatives.
 
-_How would we solve this if we couldn't hire more people?
-What if we couldn't add another meeting?
-What if we had to make it work without instructions?_
+_How would we solve this if we couldn't hire more people?_  
+_What if we couldn't add another meeting?_  
+_What if we had to make it work without instructions?_
 
-How we impose constraints matters. There's a difference between limiting the resources available to solve a problem and limiting the ways in which people are allowed to solve it. 
+**Some constraints encourage us to explore alternatives. Others quietly make the decision for us.**
 
-_“How could we make it possible for someone to get started in under ten minutes?”_
-_“How could we fit the onboarding instructions onto a single page?”_
-In the second case, we've already decided that the solution involves a document.
+Consider the difference between asking _“How could we get this done in half the time?”_ and _“How could we automate half of this process?”_
+
+We might discover that half of it doesn't need doing in the first place.
 
 > [!LINK] Article · 52 Weeks of UX: [Constraints fuel creativity](https://52weeksofux.com/post/358515571/constraints-fuel-creativity?utm_source=chatgpt.com)
 
@@ -207,10 +235,9 @@ We might go to considerable lengths to recruit people who think differently and 
 
 Someone who'd have a particularly useful contribution to make might come up with it on their way home. By then, we may have already decided what to do.
 
-There's little benefit in bringing together people who think differently if we then expect them all to think, communicate, and work in the same way. This is also why creating a [neurodiversity-friendly environment](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development) matters.
+Sharing the question a day before the meeting would give them a chance to think about it on their way home the previous day.
 
-_How much of the diversity we've hired for do we actually get to benefit from?_
-
+> [!LINK] Article · Ubisoft: [Unlocking the power of neurodiversity in game development](https://news.ubisoft.com/en-us/article/4MdbqYqnJ4Mk2PGD5hjdYf/gdc-2023-unlocking-the-power-of-neurodiversity-in-game-development)
 
 Related: [developer user experience](#developer-user-experience)
 
@@ -222,37 +249,50 @@ In _Originals_, Adam Grant points out that some of the most original people also
 
 It's one thing to have a dozen bad ideas in the privacy of your own head. It's quite another to share them with the people who'll be deciding whether you're any good at your job.
 
-Sharing an unfinished idea is an act of vulnerability. **The point at which someone else's perspective would be most useful may well be the point at which we're least comfortable asking for it.**
+**The point at which someone else's perspective would be most useful may well be the point at which we're least comfortable asking for it.**
 
-If every contribution has to arrive polished and defensible, we miss the ideas that needed someone else’s perspective before they could make sense.
-
-Related: lowering the bar for participation, building psychological safety
+Related: lowering the bar for participation, [building psychological safety](#building-psychological-safety)
 
 #### Recognizing good ideas is a different skill
 
-A team can be exceptionally good at coming up with original ideas and still struggle to recognize which ones are worth pursuing. There’s something useful about being close enough to the work to imagine what an unfinished idea could become, while having enough distance to see where it might fall apart.
+A team can be exceptionally good at coming up with original ideas and still struggle to recognize which ones are worth pursuing. A colleague who's working on a similar problem might have a much better idea of what you're onto than someone whose first introduction to the subject is your fifteen-minute presentation.
 
-_Who gets to weigh in on a colleague’s idea before someone decides its fate?_
+Who gets to weigh in on a colleague’s idea before someone decides its fate?
 
-Approve an idea that fails and we can usually account for the time, money and effort that went into it. Turn down a promising idea and we may never discover what it could have become.
+Approve an idea that fails and we can usually account for the time, money and effort that went into it. **Turn down a promising idea and we may never discover what it could have become.**
 
 If you’re expected to explain the first kind of mistake and nobody ever finds out about the second, you have a fairly good reason to be cautious, however much you’d like to see people try something new.
 
-_What would we need to learn to decide whether this is worth pursuing?_
+_How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
 
-We can say yes to an experiment while we’re still unsure about the idea.
+**We can say yes to an experiment while we’re still unsure about the idea.**
 
-Related: [making it safer to experiment](#how-to-fail), a learning mindset
+Related: [making it safer to experiment](#how-to-fail), [a learning mindset](#a-learning-mindset)
 
+#### What happens to the ideas we turn down?
+
+> We never throw an idea away because you never know when someone else will need it. (Art Fry, co-inventor of Post-it Notes)
+
+We might have perfectly good reasons for deciding against an idea. Some of those reasons may even still apply six months later.
+
+Perhaps we couldn't afford it at the time. Perhaps we were missing some fairly essential expertise that someone we've since hired happens to have.
+
+Or perhaps it would have solved a problem another team has been struggling with for years.
+
+**How much effort do we put into coming up with new ideas compared to making it possible to rediscover old ones?**
+
+If someone joined your team tomorrow, where would they find the ideas you've considered and decided against? Would they be able to tell why?
+
+Related: [logging decisions](#logging-decisions), [designing for information flow](#designing-for-information-flow)
 #### How ideas spread
 
-One of the difficulties with introducing a new idea is that we often try to convince the people who are least likely to be convinced by it.
+We can spend a considerable amount of time trying to convince the people who are least interested in our idea.
 
 In _Diffusion of Innovations_, Everett Rogers describes how people differ in their willingness to adopt something new. Some are excited by the possibility of what an idea could become. Others would quite reasonably like to see it working somewhere else first.
 
-*If everyone has to agree before anyone can experiment, how do we convince the people who'd like to see it working first?*
+If everyone has to agree before anyone can experiment, how do we convince the people who'd like to see it working first?
 
-Sometimes a more useful question than _“How do we get everyone on board?”_ is _“Who would be interested in trying this with us?”_
+Sometimes a more useful question than “How do we get everyone on board?” is _“Who would be interested in trying this with us?”_
 
 > [!LINK] Video · [Simon Sinek - How to Create Change](https://www.youtube.com/watch?v=fDILpuiLuAI)
 
@@ -261,23 +301,175 @@ Sometimes a more useful question than _“How do we get everyone on board?”_ i
 
 When a team struggles to produce original ideas, it's worth understanding where in the process those ideas are getting lost.
 
-Are we struggling to come up with them? Are people keeping them to themselves? Are we overlooking their potential when they're shared?
+
+We might give people considerable freedom to explore, bring together people with different perspectives and create an environment where everyone feels comfortable sharing unfinished ideas, **and still have a decision-making process that consistently favours the familiar.**
 
 
-We might give people considerable freedom to explore, bring together people with different perspectives and create an environment where everyone feels comfortable sharing unfinished ideas, and still have a decision-making process that consistently favours the familiar.
+One way to find out where we might be losing good ideas is to take a closer look at one that made it through.
+
+Who first suggested it? How much does it still resemble what they originally suggested? Who asked a question that changed how we understood the problem? Who knew about something someone else had already tried?
+
+At what point did it become difficult to say whose idea it was?
+
+_How much of what made that possible did we leave to chance?_
+
+---
+
+<!-- learnings/a learning mindset.md -->
+
+### a learning mindset
+
+Many of the things we ask people to accomplish require knowledge they don't yet have. Sometimes that knowledge doesn't exist anywhere in the organization. And sometimes it doesn't exist anywhere at all.
+
+> We are not easily able to conceive of future inventions. If we were, they would have already been invented. (Nassim Nicholas Taleb, _The Black Swan_)
+
+Which makes it somewhat unfortunate that we tend to ask people how long something will take at the point when they know the least about it.
+
+*How do you plan work when part of the work involves figuring out how to do it?*
+
+#### creating the conditions for learning
+
+When we already know how to achieve a particular outcome, it makes sense to organize work around consistency, efficiency and the reduction of errors. When we're still figuring out how to achieve it, the same practices can get in the way of discovering better approaches.
+
+In _Teaming_, Amy Edmondson explores this distinction between _organizing to execute_ and _organizing to learn_.
+
+| Management approach   | Organizing to execute       | Organizing to learn                  |
+| --------------------- | --------------------------- | ------------------------------------ |
+| Hiring                | Conformers, rule followers. | Problem solvers, experimenters.      |
+| Training              | Learning **before** doing.      | Learning **from** doing.                 |
+| Measuring performance | Did *you* do it right?      | Did *we* learn?                      |
+| Structuring work      | **Separate** expertise.         | **Integrate** expertise.                 |
+| Process goal          | **Drive out** variance.         | **Use** variance to analyze and improve. |
+| Works when            | Path forward is **clear**.      | Path forward is **not clear**.           |
+
+> The approach a leader takes toward helping her organization learn must match the state of process knowledge. Management techniques and messages that work brilliantly in the factory would cripple the discovery process in the laboratory just as managing a factory like a lab might have disastrous results for productivity. (amy edmondson, teaming)
+
+Most organizations need both approaches, often within the same team or project. We don't necessarily agree on [which kind of work we're doing](#when-someone-asks-for-your-help).
+
+Imagine spending a week investigating whether a proposed solution is feasible and discovering that it isn't.
+
+Depending on what we thought the purpose of that week was, we might be quite pleased with the result or wondering why we're already a week behind schedule.
+
+_Did we agree on whether we were trying to find something out in the first place?_
 
 
-One way to explore this is to work backwards from a recent decision. What possibilities did people consider along the way? Which ones made it into the discussion? Which were dismissed, by whom, and on what grounds?
+&&Related: [how to fail](#how-to-fail)
 
-_How much of what we asked people to demonstrate before pursuing an idea could they reasonably have known without trying it?_
+
+#### creating predictability can be highly unpredictable work
+> story
+> One of the things I've noticed working in technical art is how much exploratory work can go into making something appear remarkably simple and predictable to everyone else.
+> 
+> Take automating a repetitive task.
+> You might discover that the five people doing it have five slightly different ways of doing it, each for perfectly good reasons. Two of those reasons have since ceased to exist, although nobody's quite sure when.
+>
+> Writing the code is often the easy part. **Assuming you've figured out what it should do.**
+> 
+> It's entirely possible to spend several months developing a tool to save people the trouble of doing something they could simply stop doing.
+
+| What we're doing             | What we're trying to achieve                         |
+| ---------------------------- | ---------------------------------------------------- |
+| Understanding the problem    | Discover what we might be missing.                   |
+| Exploring possible solutions | Find out what works and under what circumstances.    |
+| Making the solution reliable | Identify and eliminate unwanted variation.           |
+| Maintaining it               | Notice when our original assumptions no longer hold. |
+#### The curiosity gap
+
+How would I ever become curious about why five people do the same thing differently if I'd only ever seen one of them do it?
+
+George Loewenstein describes curiosity as arising when we notice a gap between what we know and what we'd like to know. Which presents us with a small problem. **We can't be curious about something we're entirely unaware of.**
+
+You might have all the freedom in the world to explore whatever interests you. But if you spend most of your time working with the same people on the same kinds of problems, what opportunities do you have to discover new interests?
+
+*How much influence do we have over what other people become curious about, simply through the way we organize our work?*
+
+&&Related: [designing for information flow](#designing-for-information-flow), [cross team connectors](#cross-team-connectors)
+
+> [!LINK] Paper: [George Loewenstein – The Psychology of Curiosity](https://www.cmu.edu/dietrich/sds/docs/loewenstein/PsychofCuriosity.pdf)
+
+#### Choosing what to learn
+
+As a technical artist, I could probably spend the rest of my career deepening my understanding of computer graphics without ever running out of things to learn.
+
+But if the biggest difficulties I encounter in my work have to do with understanding people's needs, getting different disciplines to agree on a problem or helping people adopt a new way of working, I might get more out of picking up a book on user research or facilitation instead.
+
+What we learn shapes how we see problems and which solutions occur to us. Which might explain why we sometimes build a tool that could just as well have been a conversation.
+
+##### The shelf life of knowledge
+
+I've occasionally spent a week figuring out how to use a new feature. Had I waited another two weeks, I could have learned it in half an hour.
+
+By then, someone may have written a tutorial, fixed the bug I didn't know was a bug or, with any luck, made the whole thing considerably easier to use.
+
+They may also have removed the feature.
+
+It's a bit like reading the first draft of a book and wondering whether you're quite clever enough to understand it. A few editorial passes later, you are.
+
+Of course, if knowing how to use it today would save us three weeks of work tomorrow, it might be well worth spending that week figuring it out.
+
+_By the time I've figured out how this works, will it still work that way?_
+
+#### Choosing what others have to learn
+We also make decisions about what other people have to learn, often without realizing it. Every time we introduce a new tool, process or way of working, we make a claim on other people's limited time and attention.
+
+Asking everyone to spend half an hour familiarising themselves with a new process seems like a fairly modest request.
+
+I wonder how many other people have made equally modest requests of them this month.
+
+**How much of our collective capacity for learning are we consuming simply by making it unnecessarily difficult to work here?**
+
+&&Related: [developer user experience](#developer-user-experience), the hidden cost of complexity
+
+#### learning through sharing
+
+
+
+I suspect I'm learning at least as much from putting this website together as I did from reading some of the books I'm writing about.
+
+It's quite easy to read something, think _“Well, that makes sense”_ and move on. Trying to explain why it makes sense, under what circumstances it might be useful and whether I actually agree with it has turned out to be considerably more work.
+
+Have you ever discussed a book with someone and wondered whether the two of you had actually read the same book?
+
+> [!TIP]- A practical example: creating your own book index
+> In *The Gifts of Imperfection*, Brené Brown introduces a lovely practice of creating an alternative index for the books she reads, using categories that are personally meaningful to her.
+>
+> As you read, you add page numbers under categories of your own choosing, adding new ones as you go.
+>
+> Some examples of categories Brené uses herself include:
+> - Beautiful language
+> - I had no idea!
+> - Things I don't understand yet
+> - Things to discuss over family dinner
+> - Ideas for organizational change
+> - Quotes worth remembering
+> - More books to read
+> - Research rabbit holes to go down
+> - Things that hit a little too close to home and that I'll need to come back to later
+>
+> Part of the value of doing this is that it encourages you to pause and consider *why* something caught your attention, how it relates to your own experiences and where else it might be useful.
+>
+> [Brené Brown – The Integration Index](https://brenebrown.com/integration-index/)
+
+
+I sometimes wonder how much I'd learn from a book I've already read just by borrowing someone else's copy and seeing what they've underlined.
+
+#### What happens when we learn something?
+
+> \[Organizations that embody a growth mindset\] reward employees for important lessons learned, even if a project doesn’t meet its original goals. (Carol Dweck, [What Having a “Growth Mindset” Actually Means](https://hbr.org/2016/01/what-having-a-growth-mindset-actually-means))
+
+Suppose we did agree that the purpose of that week we spent investigating a proposed solution was to find out whether it was feasible. Unfortunately, in the meantime, we've promised a customer a delivery date and two other teams have started planning their work around ours.
+
+How pleased are we with the result of our investigation now?
+
+We might have been quite prepared to discover that our proposed solution wouldn't work. I'm less sure how prepared we were to [act on that discovery](#when-someone-asks-for-your-help).
+
+*How much room have we left in our plans for what we might learn?*
 
 ---
 
 <!-- learnings/how to fail.md -->
 
 ### how to fail
-
-#practical-advice
 
 > ?Failure isn't a necessary evil. In fact, it isn't evil at all. It is a necessary consequence of doing something new. (Ed Catmull, Creativity Inc)
 
@@ -402,7 +594,7 @@ An individual incident may seem like an isolated event, but looking at several i
 
 A retrospective that produces a list of action items isn't necessarily a successful retrospective. The value comes from what we learn, what changes as a result, and whether those changes actually help.
 
-&&Related: a learning mindset
+&&Related: [a learning mindset](#a-learning-mindset)
 
 ###### links & resources
 
@@ -425,8 +617,6 @@ A retrospective that produces a list of action items isn't necessarily a success
 
 ### feeling safe and trusted
 
-#deep-dive
-
 
 
 > We cannot tell people to trust us. We cannot instruct people to come up with big ideas. And we certainly can’t demand that people cooperate. These are always results of feeling safe and trusted. (simon sinek, leaders eat last)
@@ -442,7 +632,7 @@ Fear limits both what people are capable of contributing and what they're willin
 
 **Psychological safety describes how safe we feel taking interpersonal risks**, such as admitting a mistake, asking for help or disagreeing with someone.
 
-Even when we have something valuable to contribute, we may hesitate to share it. **Much of this lost potential remains invisible.** We can see an idea that failed. It's considerably harder to see an idea that someone never felt comfortable sharing.
+Even when we have something valuable to contribute, we may hesitate to share it. **Much of this lost potential remains invisible.** We can see an idea that failed. It's harder to see an idea that someone never felt comfortable sharing.
 
 ---
 
@@ -465,19 +655,28 @@ _How much of your attention goes into figuring out what to say, and how much goe
 
 We rarely notice the moment someone decides it's safer to keep something to themselves. It's easy to mistake their silence for agreement, a lack of ideas or a lack of interest.
 
-A team where people are afraid to disagree can appear remarkably harmonious. There's a curious absence of disagreement, particularly around the subjects you'd expect people to have strong opinions about.
+A team where people are afraid to disagree can appear remarkably harmonious. There's just a strange silence around the very subjects you'd expect people to have strong opinions about.
 
 **A psychologically safe team, meanwhile, can look surprisingly argumentative.**
 
 People question each other's assumptions, point out shortcomings in each other's work and disagree about how to proceed. Someone might interrupt a discussion to admit they haven't understood something everyone else seems to have taken for granted.
 
 *Where do disagreements happen? In the meeting, in the hallway afterwards, or nowhere at all?*
+#### What causes the fear?
 
-#### what causes the fear?
+Psychological safety is shaped by organizational structures, incentives, pressures, culture, individual experiences, and the behaviour people observe.
 
-==todo: put some emphasis on it being a comlpex topic and this page being more about why it matters and what happens, and the other page  building psychological safety being more about why it happens and what to do about it==
+**The more influence someone has over our work, reputation, or livelihood, the more consequential their reactions become.** This is why leaders have a disproportionate influence on psychological safety, and a greater responsibility for fostering it.
 
-==Emphasize the importance of getting curious about *why* people feel unsafe before deciding what needs to change.==
+Under pressure to deliver results, leaders can gravitate towards certainty and control, inadvertently creating the very conditions that make learning and collaboration more difficult.
+
+Two people might be equally reluctant to speak up for entirely different reasons. One might have been punished for doing so in a previous job. The other might have watched what happened to a colleague last Tuesday.
+
+*It's worth getting curious about what people are afraid of before deciding what to do about it.*
+
+→ [Building psychological safety](#building-psychological-safety)
+
+
 #### Why it's bad for business
 > When the people have to manage dangers from inside the organization, the organization itself becomes less able to face the dangers from outside. (simon sinek, leaders eat last)
 
@@ -487,7 +686,7 @@ Every organization faces two sets of dangers:
 
 **Outside:** competitors, the market, a technology that makes your product obsolete. Constant, indifferent, mostly outside your control.
 
-**Inside:** intimidation, humiliation, isolation, politics, the fear that someone's trying to keep you down to get ahead. Also constant, but _variable, and well within our control._
+**Inside:** intimidation, humiliation, isolation, politics, the fear of being thrown under the bus. Also constant, but _variable, and well within our control._
 
 **The time and energy people spend protecting themselves from each other is time and energy unavailable for solving problems together.**
 
@@ -541,8 +740,6 @@ We tend to err on the side of caution when deciding whether to speak up. A leade
 **The dangerous gap: feeling safer than you actually are**
 You believe it’s safe to raise a concern but get punished when you do. This is the more corrosive version, because it only takes one or two bad experiences to teach a whole group the real lesson.
 
-_How much reassurance would you need before trying again?_
-
 
 > Ambiguity is one of the biggest killers of psychological safety. Only consistent, demonstrated behaviour accumulates the evidence prediction needs. (tom geraghty, [Ambiguity, predictability, and psychological safety](https://psychsafety.com/ambiguity-predictability-and-psychological-safety/))
 
@@ -568,12 +765,9 @@ Edmondson talks about four different zones:
 | high psychological safety | Comfort Zone  | Learning & High Performance Zone |
 | low psychological safety  | Apathy Zone   | Anxiety Zone                     |
 
-No one wins from mixing these up. Increasing the pressure on someone who's already anxious about their performance is like trying to smooth rough waters with a flat iron.
+No one wins from mixing these up. Increasing the pressure on someone who's already anxious is like trying to smooth rough waters with a flat iron.
 
 > Early signs of gaps between results and plans must be viewed first as data - triggering analysis - before concluding that the gaps are obvious evidence of employee underperformance. (amy edmondson, the fearless organization)
-
-
-
 #### The stakes for speaking up are not equal
 
 You might be quite comfortable disagreeing with a colleague over lunch and considerably less comfortable making the same argument to the person evaluating your performance.
@@ -596,17 +790,17 @@ How well a manager can do this depends partly on how safe they feel themselves. 
 
 
 <img src="pasted%20images/courage-charcoal.png" alt="courage-charcoal.png" width="446">
-€Where each of us ends up on this graph depends on what we're raising, who we're raising it with and how much we have to lose. A CEO challenging their board might well find themselves dangling off that cliff too.
+€Where each of us ends up on this graph depends on what we're raising, who we're raising it with, how much we have to lose and how well equipped we are to survive the fall. A CEO challenging their board might well find themselves dangling off that cliff too.
 #### Making it easier to speak up
 
-While there's nothing inherently wrong with encouraging people to be braver, ***what could we change to make speaking up require less courage in the first place?***
+While I'm all for encouraging people to be braver, ***what could we change to make speaking up require less courage in the first place?***
 
-If someone on your team raises a concern about a decision made by your own manager, how comfortable would you feel bringing it up with them?
+If someone on your team raises a concern about a decision your boss made. How comfortable would you feel challenging that decision yourself?
 
-> We can't ask the people we're protecting to be braver than we're willing to be. (mike monteiro, ruined by design)
+> We can't ask the people we're protecting to be braver than we're willing to be. (Mike Monteiro, Ruined by Design)
 
 
-→ building psychological safety
+→ [building psychological safety](#building-psychological-safety)
 
 
 ###### links and resources
@@ -622,7 +816,227 @@ If someone on your team raises a concern about a decision made by your own manag
 > [!LINK] Article · Simon Sinek: [The circle of safety](https://simonsinek.com/stories/the-circle-of-safety)
 
 > [!BOOK] Amy Edmondson - The Fearless Organization
-> One of those books that makes you wish everyone had read it. based on how often it comes up in other books, i'm probably not alone
+> **Warning:** May leave you incredibly annoyed with how few people seem to have actually read it. Judging by how often it's cited elsewhere, some people may even have been annoyed enough to write a whole book about it.
+
+---
+
+<!-- learnings/building psychological safety.md -->
+
+### building psychological safety
+
+Imagine finally working up the courage to raise a concern in a meeting, and being met with complete silence.
+
+On your way out, three different people tell you privately that they've been worrying about the same thing. It's quite a relief to discover that there were at least four of you.
+
+_How many people left the meeting thinking there was only one?_
+
+#### what any of us can do
+
+You don't have to be anyone's manager to make it a little easier for them to speak up.
+
+<div class="description-list">
+
+- **Being the second voice**
+
+  Saying so when someone raises a concern you share. A simple "I noticed that too" can break the impression that they are alone.
+
+
+- **Simple things anyone can say**
+
+  > A few simple, uncommon, powerful phrases that anyone can utter to make the workplace feel just a tiny bit more psychologically safe:
+  >
+  *I don't know.*
+  *I need help.*
+  *I made a mistake.*
+  *I'm sorry.*
+  > Each of these is an expression of vulnerability. By being willing to acknowledge that you are a fallible human being, you give permission to others to do likewise.
+
+  > Similarly powerful in shaping the climate even if you are not the boss are words of interest and availability. For example, most of us face many opportunities to say things like these:
+  >
+  *What can I do to help?*
+  *What are you up against?*
+  *What are your concerns?*
+
+- **Sharing unfinished thinking**
+
+  If the most experienced person in the room occasionally admits they haven't figured something out yet, the rest of us might feel a little less obliged to pretend we have.
+
+- **Making disagreement ordinary**
+
+  If the first time you disagree with your manager is over something that could cost the company a considerable amount of money, you've both missed quite a few opportunities to practise. (see how to disagree well)
+
+</div>
+
+> [!LINK] Article · Psychological Safety: [A very long list of behaviors](https://psychsafety.com/psychological-safety-behaviours/)
+> If you're short on ideas, there are over 170 here.
+
+> [!BOOK] Daniel Coyle - The Culture Playbook
+> Another 60 practical ideas and exercises for anyone interested in improving the culture they work in.
+
+Everyone can contribute to psychological safety, but **not everyone has the same power to shape it or faces the same risks when speaking up.**
+#### the unwritten rules of speaking up
+
+If people aren't speaking up, it might be worth getting curious about what they expect would happen if they did. And where they got that idea from.
+
+| Unwritten rule                                                           | What might inadvertently reinforce it                                                                                                                             |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Don't criticize something the boss may feel ownership over.              | “So you're saying I've been wasting everyone's time for the past two years?”                                                                                      |
+| Don't raise concerns in front of your boss's boss.                       | “I'd rather we resolve these things within the team.”                                                                                                             |
+| Don't challenge the boss publicly without discussing it privately first. | “There was [broad agreement](#feedback-without-ownership:the-invisible-army) that the way you raised these concerns caused unnecessary friction.” |
+| Speaking up has career consequences.                                     | “Be careful what you’re saying in these groups. If you’re too honest, and say what you really think, it will ruin your career.” |
+| Don't speak up without solid data or a well-developed solution.          | “Don't bring me problems. Bring me solutions.”                                                                                                                    |
+
+&&source: Unwritten rules adapted from Detert & Edmondson (2011), [Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work](https://www.hbs.edu/faculty/publications/38244). “Be careful what you’re saying…” is a senior CIA colleague’s warning to Carmen Medina (Adam Grant, *Originals*, chapter 3).
+
+I can think of plenty of good reasons to encourage people to come up with solutions to the problems they encounter. I'm less convinced that having a solution should be a prerequisite for telling us there's a problem.
+
+We might be trying to protect a colleague when we warn them that speaking up could ruin their career.
+
+_I wonder how many unwritten rules we've passed on without ever agreeing with them._
+#### the importance of the words we choose
+
+_“I'm sure they didn't mean it that way.”_
+
+You might say this in an attempt to reassure someone who's been hurt by a colleague's behaviour. And you might be right. You might even know the colleague well enough to be pretty confident about their intentions.
+
+Unfortunately, the person who came to you might now find themselves in a position of **having to convince you that they have a good reason to be upset.**
+
+|What we say|What someone might hear|
+|---|---|
+|“I'm sure they didn't mean it that way.”|You're misinterpreting what happened.|
+|“I've never had that problem with them.”|Perhaps the problem is you.|
+|“But you're one of the most capable people I know!”|I find it difficult to believe you're struggling.|
+|“Why didn't you say something at the time?”|You could have prevented this.|
+|“That's unacceptable. I'll have a word with them.”|I've lost control over what happens next.|
+|“Have you tried talking to them about it?”|You're on your own with this one.|
+
+Some of these might be perfectly good questions to ask or perspectives to offer a little later in the conversation.
+
+**We can acknowledge someone's experience without necessarily agreeing with their interpretation of events.**
+
+And if the right thing to say only occurs to you on your way home, there's a reasonable chance the other person would still appreciate hearing it tomorrow.
+
+_“I've been thinking about our conversation yesterday. I think I spent more time defending them than listening to you. I'm sorry.”_
+
+> [!LINK] Article · Brené Brown: [Empathy misses](https://brenebrown.com/resources/empathy-misses/)
+
+> story
+> Sometimes, when you're having a particularly hard time, there's a world of difference between knowing someone means well and hearing the words you need to hear. Sometimes it's just a few sentences.
+>
+> And if you're reading this and know what I'm talking about, thank you (again).
+
+Of course, it's considerably harder to resist the urge to explain someone's intentions when they're your own.
+
+#### Why aren't people speaking up?
+
+Suppose you've noticed that very few people are raising concerns in your team meetings. Before introducing an anonymous feedback channel, it might be worth finding out whether people are worried about the consequences of speaking up or whether they've simply given up expecting anything to happen when they do.
+
+- Is it **safe** to speak up?
+- Is it **easy** to contribute?
+- Is it **worthwhile** to do so?
+- Can people **reliably predict** how their contributions will be received?
+
+##### what makes it safe to speak up
+
+Someone raises a concern about how a decision was made. You mention to your manager that the conversation was quite difficult. Your manager mentions to someone else that you've been having some difficulties with this person.
+
+By the time their name comes up in a discussion about a promotion, several people have heard that they're difficult to work with.
+
+_How much of someone's reputation for being difficult might they have acquired by being willing to have difficult conversations?_
+
+<div class="description-list" data-open-first>
+
+- **Protecting the messenger**
+
+  If you were in that discussion about the promotion, you might be the only person in the room who could say, “I think that came from me. I found the conversation difficult because they pointed out something I'd missed.”
+
+- **Treating mistakes and bad news as information first**
+
+  It's easy to spot the warning signs once you know how things turned out. What did the people making the decision know at the time? What made it seem like a good idea?
+
+  See also [Good decisions can have bad outcomes](#how-to-fail).
+
+- **Applying standards consistently**
+
+  What happens when the person who ridicules a colleague for asking a question is someone the organisation would really rather not lose?
+
+- **Owning your mistakes**
+
+  If you dismissed someone's concern in front of the entire team and later discovered they were right, who else might need to hear your apology?
+
+</div>
+
+##### what makes it easy to participate
+
+You might feel perfectly comfortable disagreeing with your colleagues and still struggle to get a word in during a meeting. Or have plenty of useful things to say about a proposal approximately twenty minutes after the meeting has ended.
+
+→ Lowering the bar for participation
+
+##### what makes participation worthwhile
+
+Someone raises a concern with you. You spend the next three weeks investigating it, talking to other teams and trying to convince your own manager to do something about it. Unfortunately, you get absolutely nowhere.
+
+Unless you remember to tell them about any of this, **their experience of raising a concern with you may be indistinguishable from having been ignored.**
+
+<div class="description-list">
+
+- **Following up**
+
+  Letting people know what happened to their input, and explaining the reasoning even when no action is taken.
+
+- **Being willing to change your mind**
+
+  Inviting input is more meaningful when people can see that it sometimes changes decisions.
+
+- **Explaining the purpose and nature of the work**
+
+  What's uncertain? What do we need to learn? Who benefits, and what's at stake? This helps people understand why their observations matter.
+
+</div>
+
+##### what makes safety predictable
+
+In _Think Again_, Adam Grant describes an experiment he conducted with Constantinos Coutifaris. They asked one group of managers to seek feedback from their teams. They asked another group to share examples of constructive criticism they'd received in the past, how they'd benefited from it and what they were working to improve.
+
+A year later, the latter approach had produced more lasting improvements in psychological safety.
+
+Sharing these experiences gives people some insight into how we respond to criticism **before they have to take the interpersonal risk of offering it themselves.**
+
+It might also be worth comparing notes on the unwritten rules in your team. Suppose a new colleague asked each of you the following questions. How similar would your answers be?
+
+- When would you expect me to raise a concern with someone privately before bringing it up in a meeting?
+- If I think we've made a mistake, at what point is it too late to question a decision?
+- If someone keeps interrupting me, can I count on anyone else to say something?
+
+You might discover you've been holding each other to rules you've never agreed on. You could start by agreeing on what to do about the interruptions. Even a simple “Sorry, I wanted to hear the rest of what you were saying” gives someone a chance to finish their thought.
+
+> [!LINK] Article · Psychological Safety: [Top 10 ways to foster psychological safety](https://psychsafety.com/top-10-ways-to-foster-psychological-safety-in-the-workplace/)
+> Including how to agree on shared expectations, reduce differences in power and address behaviour that makes it difficult for others to speak up.
+
+#### Psychological safety across the hierarchy
+
+Suppose you've been struggling with something for a few months. Your manager happens to be particularly good at it and could probably help you improve considerably. They're also about to decide whether you're ready for a promotion.
+
+_How much of what you're struggling with would you feel comfortable sharing?_
+
+Now suppose you're responsible for developing other leaders. _How comfortable would one of your team leads feel admitting to you that they're struggling with leading their team?_
+
+**A lead's ability to create psychological safety depends partly on how safe they feel themselves.** If a lead cannot safely challenge expectations, communicate bad news, or advocate for their team, they may end up passing pressure down the hierarchy rather than absorbing or challenging it.
+
+Low psychological safety can also distort information in both directions. While people may filter what they communicate upwards, leaders may feel unable to openly communicate feedback, uncertainties, or the reasoning behind decisions to their teams.
+
+> **An example from Nokia**
+> During Nokia's struggle to compete in the smartphone market, senior managers passed pressure downwards without fully communicating the severity of the competitive threat. Meanwhile, middle managers' fear of delivering bad news contributed to an overly optimistic understanding of Nokia's technical capabilities at the top.
+
+&&source: [case study on Nokia by Vuori and Huy](https://knowledge.insead.edu/strategy/who-killed-nokia-nokia-did)
+
+A lead who feels pressure to demonstrate competence may find it difficult to admit uncertainty, acknowledge mistakes, or ask for help, despite these being precisely the behaviours that help create psychological safety for others.
+
+You might have to admit to your own manager that you made a mistake in order to make it safe for someone on your team to admit theirs.
+
+We might spend quite a bit of time teaching new managers how to respond when someone admits they're struggling.
+
+**I suspect they'll also remember how we responded when they did.**
 
 ---
 
@@ -631,8 +1045,6 @@ If someone on your team raises a concern about a decision made by your own manag
 <!-- learnings/clear is kind.md -->
 
 ### clear is kind
-
-#practical-advice
 
 _Good feedback is specific, actionable, contextual, and open to dialogue._
 
@@ -769,21 +1181,6 @@ Once we've formed an impression of someone, we may find it easier to notice evid
 
 If we're asking someone to change their behaviour, it's worth considering how we'll recognise that change when it happens.
 
-#### what about anonymous feedback?
-Anonymous feedback can bring important concerns to our attention that we might otherwise never hear about.
-
-It also comes with structural limitations. It's difficult to clarify misunderstandings, resolve conflicts or make amends when we don't know who to have that conversation with.
-
-When feedback is left to someone else to deliver, we can't assume it reached the recipient or that it conveyed what we intended.
-
-**How do we distinguish between a concern worth investigating and a conclusion we're confident enough to act on?**
-
-The risks associated with giving and receiving feedback also aren't necessarily distributed equally. Protecting the identity of the person giving feedback doesn't remove our responsibility for how we use that information.
-
-
-> [!LINK] Article · Tom Geraghty: [Anonymous feedback can destroy psychological safety](https://tomgeraghty.co.uk/index.php/anonymous-feedback-can-destroy-your-team/)
-> A stronger argument against anonymous feedback, exploring how anonymity can obscure bias and discourage everyday conversations.
-
 ---
 
 <!-- learnings/feedback checklists.md -->
@@ -863,7 +1260,7 @@ _Would the way I handled this conversation make it easier or harder for this per
 
 ##### further reading
 
-See also [clear is kind](#clear-is-kind) and building psychological safety.
+See also [clear is kind](#clear-is-kind) and [building psychological safety](#building-psychological-safety).
 
 > [!LINK] Article · Psychological Safety: [Giving feedback with psychological safety](https://psychsafety.com/giving-feedback-with-psychological-safety/)
 
@@ -886,8 +1283,6 @@ See also [clear is kind](#clear-is-kind) and building psychological safety.
 <!-- learnings/developer user experience.md -->
 
 ### developer user experience
-
-#deep-dive
 
 > Your company should be your best product, since it’s the product that produces all the others. (Jason Fried, Signal v. Noise)
 
@@ -930,6 +1325,10 @@ Some of us work in organizations that employ people whose entire job is to find 
 
 We might spend weeks researching how our customers use a new feature, then introduce a new process that several hundred colleagues are expected to follow **without ever watching anyone try to use it**.
 
+**For a brief period, a new colleague knows enough about our work to find some of the things we do peculiar, but hasn't yet got used to them.**
+
+_What did you find unnecessarily difficult when you first started working here that you've since stopped thinking about?_
+
 [UX maturity](https://www.nngroup.com/articles/ux-maturity-model/) describes how willing and able an organization is to put user-centered design into practice. *I wonder how differently we'd score depending on whether we were looking at the products we build or the way we build them.*
 
 Related: understanding the problem, start with the users
@@ -955,7 +1354,7 @@ You might also recognize the feeling of getting so absorbed in solving a problem
 #### the cost of interrupted work
 When allocating people's time across projects, it's easy to account for the hours without accounting for the cognitive cost of switching between them.
 
-Switching between two illustrations is one thing. Switching from drawing to figuring out why your software keeps crashing is quite another.
+==Switching between two illustrations is one thing. Switching from drawing to figuring out why your software keeps crashing is quite another. (Todo - make a chapter of this and some illustration, i.e. the distance between contexts matters)==
 
 
 <img src="pasted%20images/context-switching.svg" alt="context-switching.svg" width="528">
@@ -1023,8 +1422,6 @@ One person might find it much easier to think through a problem by talking about
 
 ### designing for information flow
 
-#deep-dive
-
 > The ability to learn, adapt, and innovate is what sets successful teams apart from their competitors. (Stanley McChrystal, Team of Teams)
 
 **How much more capable would an organization be if it could make better use of what its people already know?**
@@ -1044,11 +1441,11 @@ The less predictable our environment becomes, the more important our ability to 
 
 An organization's ability to adapt depends on how quickly it can notice changes, combine what different people know and act on what it learns.
 
-**The more unpredictable our work becomes, the less we can rely on predefined communication channels alone.**
+**The more unpredictable our work (and the world around us) becomes, the less we can rely on predefined communication channels alone.**
 #### efficiency vs adaptability
 When the path forward is known, we can focus on executing tasks as efficiently as possible. But in complex environments, part of the work is figuring out what the tasks should be in the first place.
 
-Amy Edmondson makes a similar distinction between organizing to execute and organizing to learn
+Amy Edmondson makes a similar distinction between [organizing to execute and organizing to learn](#a-learning-mindset)
 
 How much more productive have you been today because you spent an hour understanding what another team is working on?
 
@@ -1071,11 +1468,11 @@ When an organization's ability to coordinate depends on the attention of a small
 
 One way of addressing this is to distribute the work of making sense of information, connecting ideas and making decisions throughout the organization.
 
-An organization can have highly adaptable teams and still struggle to adapt as a whole.
-
 <img src="pasted%20images/team-of-teams.svg" alt="team-of-teams.svg" width="535">
 
-#### shared consciousness: autonomy requires context
+
+**Yet an organization can have highly adaptable teams and still struggle to adapt as a whole.**
+#### autonomy requires context
 
 > Free flow of information is a fundamental prerequisite for self-managing organizations. (Frédéric Laloux, Reinventing Organizations)
 
@@ -1123,6 +1520,10 @@ How we communicate these different kinds of information determines how much atte
 
 > For any given organization the question of information processing isn't really one of how much information a given system can process, whether that's a computer or some group of humans. It is rather whether a given system for processing information actually reduces the attentional demands of the organization as a whole. (chris hayes, the sirens' call)
 
+
+If we knew exactly who needed to know what, we could save everyone else the trouble of reading it.
+
+Unfortunately, the person most likely to recognise the significance of something we've discovered may be someone we wouldn't have thought to tell.
 #### barriers to information flow
 
 You can spend half your working day catching up on messages and still miss something that would have changed a decision you made that morning.
@@ -1216,12 +1617,19 @@ The article below explains how AI can amplify this effect, and practical ways to
 
 ##### we don't always know what's relevant to someone else
 
-When information travels through several layers of an organization, each person passing it on makes judgments about what's relevant. Summaries reduce attentional demands, but someone with a different perspective might find something useful in the very details we chose to leave out.
+
+
+Suppose someone asks me to summarise an hour-long conversation for a colleague.
+
+How much would I need to know about what they're working on to decide which five minutes they'd have found interesting?
+
+What if I were doing this for twenty colleagues?
 
 There's also a difference between what people consider relevant and what they consider safe to pass on. If you're worried about how your manager will react to bad news, you might soften the message. Your manager may do the same when passing it on.
 
 Providing concise summaries with access to the underlying context allows people to make their own judgments about relevance.
 
+Related: [What happens to the ideas we turn down?](#how-to-come-up-with-big-ideas)
 
 #### The UX of information sharing
 
@@ -1229,7 +1637,7 @@ Providing concise summaries with access to the underlying context allows people 
 
 You spend two minutes writing an email to 200 people. If each recipient spends 30 seconds figuring out whether it concerns them, you've spent 100 minutes of their time.
 
-**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.****
+**A communication process can have excellent UX for the person initiating it and terrible UX for everyone else involved.**
 
 Consider how much of a message someone needs to read before they can determine:
 
@@ -1246,6 +1654,7 @@ _How much do you need to know about the structure of an organization to find inf
 
 Platforms like Confluence make it easy to organize information around teams, projects and hierarchical page structures. Even when you know what you're looking for, you may have no idea which team owns it or what they call it.
 
+
 This relates to Conway's Law.
 
 > Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure. (Melvin Conway, How Do Committees Invent?)
@@ -1255,6 +1664,8 @@ This relates to Conway's Law.
 ##### Accessibility vs discoverability
 
 Search is useful when we know what we're looking for. *But how do we discover information we wouldn't have thought to search for?*
+
+
 
 What appears on a homepage, which conversations are visible outside a team, how documents are linked together and what shows up in recommendations all influence what we're exposed to.
 
@@ -1275,6 +1686,8 @@ We can ask AI to summarize discussions and flag decisions that might affect our 
 (Of course if I'm using AI to turn a handful of bullet points into a lengthy email, and you're using AI to turn it back into a handful of bullet points, it might be worth asking *what we're doing?*)
 
 I can ask AI to find information relevant to my current responsibilities. I'm less confident it'll show me something that makes me reconsider **what those responsibilities should be**.
+
+_How much of what you've found useful in your work would you have known to ask an AI assistant to find for you?_
 
 There's also a risk that increasingly personalized information feeds recreate some of the very silos we're trying to break down.
 
@@ -1370,15 +1783,13 @@ Preferably before they've been around long enough to forget.
 > How Organizations Learn, Innovate, and Compete in the Knowledge Economy
 
 
-Related pages: [cross team connectors](#cross-team-connectors), [rigid teams vs teaming](#rigid-teams-vs-teaming), [developer user experience](#developer-user-experience), a learning mindset
+Related pages: [cross team connectors](#cross-team-connectors), [rigid teams vs teaming](#rigid-teams-vs-teaming), [developer user experience](#developer-user-experience), [a learning mindset](#a-learning-mindset)
 
 ---
 
 <!-- learnings/rigid teams vs teaming.md -->
 
 ### rigid teams vs teaming
-
-#food-for-thought
 
 An organization can give every team considerable autonomy while making it surprisingly difficult for people to work together across teams.
 
@@ -1483,48 +1894,61 @@ amy edmondson, teaming
 
 ### cross team connectors
 
-#food-for-thought
+> I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
 
-> ?I'm not good at time or things with hard edges. I see projects in constellations not lines. I see plans the way i see data relationally with rounded corners and a million connection points (brene brown, dare to lead)
+One of the more interesting things about being a technical artist is that you sometimes get to sit through an entire conversation between an artist and a programmer who are using the same words to mean different things.
 
-In complex organizations, knowledge is distributed across many people and teams. Making that knowledge accessible is one part of the challenge. Recognizing where it might be useful elsewhere is another.
+Neither of them necessarily realises it. And as the only technical artist in the room, you might be the only person familiar enough with both interpretations to notice.
 
-People differ in how they explore problems and make connections. Some approach problems through associations rather than linear sequences, following threads across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
+**So part of the challenge is figuring out how to build a shared understanding between people who already think they have one.**
+
+(At some point I started collecting these misunderstandings and inadvertently ended up putting together an entire programmer ↔ artist dictionary.)
+
+I suspect quite a few people who work across disciplines end up doing some variation of this, regardless of what their job description says.
 #### what connectors make possible
+One of the nice things about working with several teams is that you get to discover how many different ways there are of doing something you thought everyone did the same way.
 
-Connectors help turn distributed knowledge into collective intelligence by:
-- Recognizing when different teams are solving variations of the same problem.
-- Connecting people with complementary expertise.
-- Transferring discoveries between different contexts.
-- Translating between disciplines with different terminology and assumptions.
-- Identifying systemic problems and opportunities that aren't visible from within individual teams.
-- Building trust and relationships across teams, lowering the threshold for future collaboration.
-- *Picking up oddly shaped problems that would otherwise fall between the cracks because they don't fit neatly within a single team's responsibilities or area of expertise.*
+Working across teams gives us opportunities to:
 
-Organizational boundaries shape not only how we solve problems, but which problems we notice in the first place. Different teams may experience different symptoms of the same underlying problem, without anyone seeing the whole.
+- **Connect people** who could benefit from each other's expertise but have little reason to suspect they should be talking to each other.
+- **Translate between disciplines**, particularly when people use the same words to mean different things.
+- **Share discoveries** that one team takes for granted and another hasn't considered.
+- **Recognise patterns** in seemingly unrelated problems that may be difficult to spot from within any individual team.
 
-These boundaries also shape what we consider possible. People working together tend to develop shared assumptions about what's normal or worth doing. Something one team takes for granted may be something another team has never considered. Exposure to different contexts gives us a wider range of possibilities to draw from.
+If you've ever come across something and immediately thought _“Oh, I know someone who'd find this useful”_, how much did you have to know about that person and what they were working on to make that connection?
 
+**Being involved in the work itself gives us some idea of what other people might find useful, including things they wouldn't have thought to ask us about.**
 
 
-> story
-> One of the most interesting things about technical art is working at the intersection of different disciplines that don't necessarily share the same terminology or mental models, despite ultimately working towards the same goal.
-> 
-> Sometimes artists and programmers can have an entire conversation using the same words to mean different things, without either realizing it.. ..and as the only tech artist in the room, you might also be the only person who understands both interpretations well enough to notice the misunderstanding in the first place.
-> 
-> So part of the challenge is figuring out how to build a shared understanding between people who already think they have one.
-> 
-> (At some point I started collecting these misunderstandings and inadvertently ended up putting together an entire programmer ↔ artist dictionary.)
 
-Connecting doesn't necessarily need to be a separate job. Being involved in the actual work gives people the context to recognize which connections might be useful in the first place.
-#### making room for different ways of thinking
 
-Some people naturally approach problems through associations rather than linear sequences, following connections across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
+#### oddly shaped problems
 
-When we have a narrow definition of what productive work looks like, we may inadvertently discourage the very behaviors that make these discoveries possible.
+Occasionally you find a small, oddly shaped piece of plastic on the floor and, having no idea what it belongs to, put it somewhere safe in case it turns out to be important.
 
-Accommodating neurodiversity is not only about helping people meet existing expectations. It can also be about questioning whether those expectations allow us to benefit from the diversity of thinking we already have.
+Someone familiar with the inner workings of whatever it fell off might be considerably more concerned.
 
+_How likely is that person to find it, now that you've put it somewhere safe?_
+
+I suspect we have quite a few organizational equivalents of that little piece of plastic.
+
+**The more finely we divide up the work, the more space there is for things to fall in between the cracks.**
+
+One of the advantages of working across several different domains is that you often come across something fairly insignificant in one context that has considerable implications in another.
+
+You might even discover that several teams are dealing with different symptoms of the same problem.
+
+You might even have a fairly good idea of who would need to [work together](#rigid-teams-vs-teaming) to solve it.
+
+_But whose list of priorities does it go on?_
+
+
+
+How often do you sit down next to someone and check whether you're actually seeing the same thing?
+
+
+
+How large does an organization have to get before it's quicker to solve a problem yourself than to find out who already has?
 #### the difficulty of recognizing the value
 
 The benefits of being the "glue between teams" are often distributed, delayed, and difficult to attribute to any single person.
@@ -1543,6 +1967,23 @@ Recognizing these contributions requires looking at their impact beyond the imme
 >_"You two might want to compare notes."_
 >
 > You may never find out what came of that conversation, let alone what would have happened without it.
+
+#### making room for different ways of thinking
+
+It's easy to attribute a useful connection to a fortunate coincidence.
+
+Less obvious are the dozens of conversations someone had to have before they knew enough about other people's work to recognise that connection.
+
+Presumably quite a few of those conversations didn't lead to anything particularly useful.
+
+_How would you have known which ones to skip?_
+
+Some people naturally approach problems through associations rather than linear sequences, following connections across seemingly unrelated topics. What may look like a distraction from the perspective of a predefined task can sometimes be the process through which a valuable connection is discovered.
+
+When we have a narrow definition of what productive work looks like, we may inadvertently discourage the very behaviors that make these discoveries possible.
+
+Accommodating neurodiversity is not only about helping people meet existing expectations. It can also be about questioning whether those expectations allow us to benefit from the diversity of thinking we already have.
+
 
 #### creating the conditions for connectors
 
@@ -1583,8 +2024,6 @@ Sometimes the most valuable thing a connector can do is create a connection that
 <!-- learnings/leadership without authority.md -->
 
 ### leadership without authority
-
-#food-for-thought
 
 > I define a leader as anyone who takes responsibility for finding the potential in people and processes, and who has the courage to develop that potential. (Brené Brown, Dare to Lead)
 
@@ -1725,8 +2164,6 @@ There's a fairly common belief that some degree of enshittification is inevitabl
 
 ### helping others grow
 
-#practical-advice
-
 > ?I start with the premise that the function of leadership is to produce more leaders, not more followers. (Ralph Nader, 1976)
 
 When someone asks us for help, it's surprisingly easy to take over the very part of the work they'd like to get better at. Particularly when we know how to do it and everyone's in a hurry.
@@ -1866,8 +2303,6 @@ _Perhaps one of the most useful measures of our leadership is how much better eq
 
 ### when someone asks for your help
 
-#practical-advice
-
 I might leave a meeting thinking I've agreed to help you figure out how to solve a problem. You might leave the same meeting rather relieved that someone else is going to solve it.
 
 **When we offer to help, what does the other person think we've just offered to do?**
@@ -1889,7 +2324,7 @@ An artist might ask me to automate something. If I'm curious enough to ask some 
 
 I might know exactly how to automate something without either of us knowing whether it's worth automating.
 
-It's surprisingly easy to mistake one [kind of work](#how-to-fail) for another and organize our work around what we already know rather than what we still need to learn.
+It's surprisingly easy to mistake one [kind of work](#how-to-fail) for another and [organize our work around what we already know rather than what we still need to learn](#a-learning-mindset).
 
 _How often do we know what we'd like someone to do for us without knowing whether that's the kind of help we actually need?_
 #### who's doing the thinking?
@@ -1968,7 +2403,7 @@ The person who could do the most with that information **may also be the person 
 
 In The Fearless Organization, Amy Edmondson describes how a leader can set a direction while inviting people to question it. If we're the ones asking for help, we can make it a little easier by putting our own decisions up for discussion.
 
-What we do when we hear the answer will tell people a great deal about how safe it is to bring us the next one.
+What we do when we hear the answer will tell people a great deal about [how safe it is to bring us the next one](#building-psychological-safety).
 
 #### why good recommendations go nowhere
 
@@ -1999,8 +2434,6 @@ Before we leave, it's worth checking what each of us thinks we've agreed to do n
 <!-- learnings/distributed decision-making.md -->
 
 ### distributed decision-making
-
-#practical-advice
 
 _How do we give people the autonomy to make decisions while benefiting from the collective knowledge of the organization?_
 
@@ -2129,9 +2562,7 @@ We can disagree with someone's choice and still take responsibility for the prio
 
 ### logging decisions
 
-#practical-advice
-
-> ?Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
+> Ghosts: invisible specters often thought to be trapped between worlds, left to torment the living or act as a messenger from the beyond. They invoke fear because we can’t touch them, can’t see them, and we don’t fully understand their existence - much like the mysterious design decisions that often haunt your product. ([The Ghost of Decisions Past](https://52weeksofux.com/post/18016578806/the-ghost-of-decisions-past))
 #### why to keep a log
 
 Have you ever suggested changing something, only to be told that there's probably a very good reason why it works the way it does?
@@ -2153,10 +2584,9 @@ Asked by whom? Does that include the change I'm about to make? Who could I talk 
 
 
 The person passing on a decision may have had very little say in it. It helps if they can point us to whoever made it. If a group made the decision together, they can explain their reasoning and let us know who can answer questions on their behalf.
-
 #### what to document
 
-> Transparency doesn't mean sharing every detail. Transparency means providing the context for the decisions we make.
+> Transparency doesn't mean sharing every detail. Transparency means providing the context for the decisions we make. (simon sinek)
 
 A short record is particularly useful when the reasoning won't be obvious from the outcome alone. Consider these questions before adding an entry.
 
@@ -2273,8 +2703,6 @@ simon sinek
 <!-- learnings/people are doing the best they can with what they have.md -->
 
 ### people are doing the best they can with what they have
-
-#food-for-thought
 
 > Struggles don’t necessarily reflect the absence of ability - often they reveal the presence of adversity. To account for the obstacles candidates have faced, put their performance in context. (adam grant, hidden potential)
 

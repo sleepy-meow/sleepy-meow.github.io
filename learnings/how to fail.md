@@ -1,5 +1,3 @@
-#practical-advice
-
 > ?Failure isn't a necessary evil. In fact, it isn't evil at all. It is a necessary consequence of doing something new. (Ed Catmull, Creativity Inc)
 
 Finding a good idea often means trying things that don’t work. Sometimes those attempts help us refine an idea; sometimes they reveal something we weren’t looking for.

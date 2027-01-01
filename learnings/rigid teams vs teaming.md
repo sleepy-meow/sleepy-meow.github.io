@@ -1,5 +1,3 @@
-#food-for-thought
-
 An organization can give every team considerable autonomy while making it surprisingly difficult for people to work together across teams.
 
 We often organize work by assembling a team with the skills we expect to need, then assigning it a problem. But in complex work, understanding the problem is part of the work itself. What we learn may change whose knowledge we need.

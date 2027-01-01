@@ -422,6 +422,7 @@
             }
           ],
           "draft": true,
+          "earlyDraft": true,
           "done": true,
           "readingMinutes": 3
         },
@@ -952,6 +953,16 @@
           ],
           "done": true,
           "readingMinutes": 6
+        },
+        {
+          "name": "the difficult things",
+          "path": "learnings/the difficult things.md",
+          "tags": [],
+          "headings": [],
+          "draft": true,
+          "earlyDraft": true,
+          "done": true,
+          "readingMinutes": 1
         }
       ]
     },

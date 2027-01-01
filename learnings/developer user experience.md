@@ -1,5 +1,3 @@
-#deep-dive
-
 > Your company should be your best product, since it’s the product that produces all the others. (Jason Fried, Signal v. Noise)
 
 If someone using our product had to ask a colleague how to do something, we'd probably be interested in finding out what confused them.

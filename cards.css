@@ -3,13 +3,14 @@
 body.is-welcome main{margin:0;padding:0 clamp(20px,5vw,84px) 60px}
 body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library{color:var(--text);font:400 16px/1.5 Inter,sans-serif}
-#library header{display:flex;align-items:center;height:70px;gap:24px;border-bottom:1px solid var(--border);padding-right:44px}
+#library header{display:flex;align-items:center;height:70px;gap:14px;border-bottom:1px solid var(--border);padding-right:44px}
 @media(max-width:860px){
  #library header{height:auto;padding:12px 44px 12px 0}
 }
 #library header a{color:var(--text);text-decoration:none;font-size:14px}
 #library header a:hover{color:var(--accent)}
-#library .brand{margin:0 auto 0 0;padding:0}
+#library .brand{margin:0;padding:0}
+#library .progress-note{margin-right:auto;white-space:nowrap;font:400 20px/1.2 Gaegu,cursive;color:var(--quote);transform:rotate(-2deg)}
 #library .brand img{margin:0;width:30px}
 /* Cap fluid type at the 1120px viewport where the content stops widening. */
 #library h1{margin:88px 0 10px;font:650 clamp(32px,3.8vw,42.56px)/1.07 var(--font-heading);letter-spacing:-.025em;text-transform:none;text-wrap:balance}
@@ -24,7 +25,7 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 [data-theme="light"] /* Cap fluid type at the 1120px viewport where the content stops widening. */
 #library h1{color:color-mix(in srgb,var(--heading) 77%,var(--bg))}
 #grid{margin-top:42px}
-#grid h2{display:flex;gap:8px;align-items:center;font:600 20px/1.2 var(--font-heading);letter-spacing:0;margin:0 0 16px;color:var(--text)}
+#grid h2{display:flex;gap:8px;align-items:center;font:600 20px/1.2 Quicksand,var(--font-heading);letter-spacing:0;margin:0 0 16px;color:var(--text)}
 #library #grid h2 svg.section-icon{width:20px;height:20px;stroke:var(--muted);stroke-width:1.6}
 #grid .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 #grid #all{scroll-margin-top:24px;margin-top:40px}
@@ -82,7 +83,10 @@ body.is-welcome #content{width:100%;max-width:1008px;min-width:0}
 #library .title{font:600 22px/1.08 var(--font-heading);color:var(--heading);text-wrap:balance;letter-spacing:-.01em}
 @media(max-width:620px){
  #library .brand span{font-size:16px}
- #library header{gap:10px}
+ #library header{display:grid;grid-template-columns:1fr auto;gap:4px 8px}
+ #library .brand img{display:none}
+ #library header a:last-child{grid-area:1/2}
+ #library .progress-note{grid-column:1/-1;justify-self:start;font-size:18px}
  #library header a{font-size:12px;white-space:nowrap}
  /* Cap fluid type at the 1120px viewport where the content stops widening. */
 #library h1{margin:56px 0 8px}

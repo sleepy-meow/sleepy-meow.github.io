@@ -1,5 +1,3 @@
-#food-for-thought
-
 > I define a leader as anyone who takes responsibility for finding the potential in people and processes, and who has the courage to develop that potential. (Brené Brown, Dare to Lead)
 
 Most of us have probably worked with someone who made it easier for everyone else to do their jobs, despite having no formal authority over anyone.

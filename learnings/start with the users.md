@@ -1,10 +1,5 @@
 > You’ve got to start with the customer experience and work back toward the technology - not the other way around. (Steve Jobs)
 
-
-
-
-_Bite-sized learnings from designing tools and workflows for game developers._
-
 # understanding the users
 
 > [!SUCCESS] Defining user experience
@@ -28,21 +23,14 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > “That's the only place I can see which folder my files are going to end up in.”
 
 > [!SUCCESS] Dogfooding
-> There's value in getting personally annoyed by annoying workflows.
+> There's value in [[how to come up with big ideas#Ideas born out of annoyance|getting personally annoyed]] by annoying workflows.
 > 
 > Skipping this step leaves room for missing big fundamental problems in the design. There’s also often lots of stuff that people won’t mention / don’t realize could be easily fixed or automated entirely.
 > 
 > When replacing existing tools, using older tools provides a baseline for comparison.
 
-> [!SUCCESS] digging for the root cause
-> Initial feedback may represent symptoms rather than underlying causes.
-> - 5 whys
 
 # choosing what to invest in
-
-> [!SUCCESS] Finding the right balance
-> maintaining balance between user, developer, and stakeholder requirements.
-> ![[ux-balance.svg|624]]
 
 > [!SUCCESS]  estimating return on investment
 > A rough estimate of the value of an improvement can help decide what's worth investing in.
@@ -60,22 +48,35 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > 
 > Other benefits, such as reducing cognitive load, avoiding context switching, reducing errors and enabling faster creative iteration, are harder to quantify but can be equally or even more valuable.
 > 
-> These calculations often end up looking like this:
+> We're surprisingly bad at estimating how much time a small inconvenience adds up to over the course of a year. Sometimes a simple graph helps.
+>
+> Depending on how uncomfortable the resulting numbers are, it's worth putting some thought into how we communicate them.
 > 
 >  ![[Pasted image 20260827141326.png|296]]
+> €This may also come in handy if you're a technical artist needing to justify your existence
 > **Caveat:** the purpose of these estimates is to support better decisions, not to create an illusion of precision. **Creative work and human cognition can't be reduced to a single number**, and optimizing for what's easily measurable can come at the expense of things that are harder to measure but ultimately more valuable.
 
-> [!SUCCESS] prioritization
-> sometimes need to choose to let some fires burn - it’s easy to get caught up with lots of small things and miss the one thing that really matters.
+
+
 
 > [!SUCCESS] Features vs goals
 > More features do not always make a better tool, adding more features can introduce disproportionate complexity
 > 
 > ![[feature-complexity.svg|360]]
-> every additional feature needs to be developed & maintained, and istime away from other things
+> every additional feature needs to be developed & maintained, and is time away from other things
 
-> [!SUCCESS] do one thing really well
-> a simple tool is easier to maintain
+
+
+> [!SUCCESS] Finding the right balance
+> What makes something convenient for the people using it can make it considerably more complicated for the people maintaining it.
+>
+> And something we'd all love to build might be a particularly poor use of our time.
+>
+>  ![[ux-balance.svg|624]]
+>
+> _What constitutes a reasonable balance depends on what we're trying to achieve, under what circumstances and for how long._
+>
+
 
 # designing for human cognition
 
@@ -89,12 +90,6 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > 
 > More interactions are not inherently negative if they reduce the mental effort required to accomplish something.
 
-> [!SUCCESS] reducing distractions
-> context switching - a considerable time can be lost each time you switch your attention from one topic to another before regaining full focus.
-> 
-> it’s often possible to still “feel” like you’re doing something useful, but in the end get nothing done.
-> 
-> severity depends on the type of distraction (and [contexts you’re switching between](https://ics.uci.edu/~gmark/chi08-mark.pdf)), for example making art → figuring out why a tool doesn’t work is quite high.
 
 > [!SUCCESS] common reasons why users didn’t read the manual
 > - not knowing know it exists
@@ -123,12 +118,11 @@ _Bite-sized learnings from designing tools and workflows for game developers._
  >    4. Refine interface to account for/fix the problems
 >     1. Repeat steps 2-4 until user interface problems are resolved
 
-> [!SUCCESS] prototypes
-> validating early without writing complex code or setting a new workflow into stone.
-> 
-> vibe coding can be great for building scrappy prototypes simply to answer the question "would this idea be useful?"
 
-> [!SUCCESS] user testing
+> [!SUCCESS] prototyping & user testing
+> 
+> Validating ideas with prototoypes without spending too much time writing complex code or setting a new workflow into stone.
+> 
 > Testing early and frequently reduces the likelihood of developing unused or irrelevant features.
 >
 > Suppose we give artists a button to export everything in one go. A week later, they're still exporting files one at a time.
@@ -143,13 +137,8 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 > ^ important to say out loud before user testing  
 > users often blame themselves for not understanding how to use a tool.
 
-> [!SUCCESS] user testing & analogy to code reviews
-> Without review, user interfaces and documentation can become difficult to understand.
-> 
-> Reviewing ensures clarity for others.
 
-> [!SUCCESS]  learning from mistakes
-> postmortems, decision logs, etc. help identify repeating patterns over time.
+
 
 # enabling ownership and autonomy
 
@@ -162,11 +151,15 @@ _Bite-sized learnings from designing tools and workflows for game developers._
 
 > [!SUCCESS]  lowering the barrier to contribute
 > the lower the barrier is to extend a tool, the more people can help improve & customize it
+> 
+> For example, if changing a configuration file requires rebuilding the entire tool, you've effectively decided that only people who know how to build it can change those settings. (and potentially created a whole lot more work for yourself.)
+>
+> _How often do we inadvertently decide who gets to contribute through seemingly technical decisions like these?_
 
 > [!SUCCESS] Enabling people to make informed decisions
 > a guide that enables people to make informed decisions will often outlive any tool or complex process. a good guide can also complement and reduce the overall complexity needed.
 > 
-> a guide can also be about a generic topic that isn’t explained well enough elsewhere (like this page i guess)
+> Sometimes this guide can also be about a generic topic that isn’t explained well enough elsewhere (like this page i guess)
 
 # sometimes the best tool is no tool
 

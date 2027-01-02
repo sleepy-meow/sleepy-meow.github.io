@@ -588,6 +588,9 @@
               "title": "sometimes the best tool is no tool"
             }
           ],
+          "links": [
+            "learnings/how to come up with big ideas.md"
+          ],
           "draft": true,
           "done": true,
           "readingMinutes": 7

@@ -89,7 +89,7 @@ How do we help a group discover its own answers without steering it towards ours
 
 ## start with the users
 
-What can you learn from watching someone work that you’d miss by asking?
+Where do you start when you want to make someone's work easier?
 
 ## rigid teams vs teaming
 

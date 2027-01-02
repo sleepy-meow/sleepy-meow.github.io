@@ -53,13 +53,13 @@ Everyone can contribute to psychological safety, but **not everyone has the same
 
 If people aren't speaking up, it might be worth getting curious about what they expect would happen if they did. And where they got that idea from.
 
-| Unwritten rule                                                           | What might inadvertently reinforce it                                                                                                                             |
-| ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Don't criticize something the boss may feel ownership over.              | “So you're saying I've been wasting everyone's time for the past two years?”                                                                                      |
-| Don't raise concerns in front of your boss's boss.                       | “I'd rather we resolve these things within the team.”                                                                                                             |
-| Don't challenge the boss publicly without discussing it privately first. | “There was [broad agreement](#feedback-without-ownership:the-invisible-army) that the way you raised these concerns caused unnecessary friction.” |
+| Unwritten rule                                                           | What might inadvertently reinforce it                                                                                           |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| Don't criticize something the boss may feel ownership over.              | “So you're saying I've been wasting everyone's time for the past two years?”                                                    |
+| Don't raise concerns in front of your boss's boss.                       | “I'd rather we resolve these things within the team.”                                                                           |
+| Don't challenge the boss publicly without discussing it privately first. | “It's not so much what you raised as how you went about raising it.”                                                            |
 | Speaking up has career consequences.                                     | “Be careful what you’re saying in these groups. If you’re too honest, and say what you really think, it will ruin your career.” |
-| Don't speak up without solid data or a well-developed solution.          | “Don't bring me problems. Bring me solutions.”                                                                                                                    |
+| Don't speak up without solid data or a well-developed solution.          | “Don't bring me problems. Bring me solutions.”                                                                                  |
 
 &&source: Unwritten rules adapted from Detert & Edmondson (2011), [Implicit Voice Theories: Taken-for-Granted Rules of Self-Censorship at Work](https://www.hbs.edu/faculty/publications/38244). “Be careful what you’re saying…” is a senior CIA colleague’s warning to Carmen Medina (Adam Grant, *Originals*, chapter 3).
 

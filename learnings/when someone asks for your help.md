@@ -111,7 +111,7 @@ Who will be hearing our conclusions for the first time when we present them? Who
 We might discover that the person who can renegotiate an existing commitment is missing from the conversation.
 
 Before we leave, it's worth checking what each of us thinks we've agreed to do next.
-# How many different ways should we have to explain the same problem?
+# When explaining the problem isn't enough
 
 You've spoken to the people affected, gathered some data and found a few examples to illustrate what you've been trying to explain.
 

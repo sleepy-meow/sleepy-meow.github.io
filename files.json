@@ -287,8 +287,7 @@
           "links": [
             "learnings/how to disagree well.md",
             "learnings/how to fail.md",
-            "learnings/lowering the bar for participation.md",
-            "learnings/feedback without ownership.md"
+            "learnings/lowering the bar for participation.md"
           ],
           "done": true,
           "readingMinutes": 9
@@ -884,7 +883,7 @@
               "title": "why good recommendations go nowhere"
             },
             {
-              "title": "How many different ways should we have to explain the same problem?"
+              "title": "When explaining the problem isn't enough"
             }
           ],
           "links": [

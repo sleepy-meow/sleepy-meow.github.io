@@ -67,9 +67,9 @@ And what happens when we actively encourage people to imagine how much better th
 >
 > How much frustration might we inadvertently create by helping people discover what's possible?
 >
-> In my defence, someone recommended quite a few of these books to me. This website is my attempt at channelling the resulting frustration into something constructive.
-> 
-> So.. you're welcome. I think.
+> This website is partly an attempt at channelling that frustration into something constructive.
+>
+> So... thanks for all the book recommendations along the way. I think.
 
 > [!example]- The difficulty of remaining a pessimist
 > In _Endurance_, Alfred Lansing describes how, after months stranded on the Antarctic ice, many of the men on Shackleton's expedition had managed to convince themselves that spending another winter on the ice would be quite bearable.

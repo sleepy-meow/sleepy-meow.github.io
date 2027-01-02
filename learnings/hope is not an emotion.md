@@ -4,7 +4,7 @@ And how much of the pleasure of looking forward to something?
 
 There's something vulnerable about allowing ourselves to get excited about something that may never happen.
 
-(I'm writing this page as much for myself as for anyone else btw.)
+And sometimes the prospect of it actually happening can be scary too.
 # what do we want to protect?
 
 > _You can only really make sense of fear once you understand what's at stake._ ([NRC interview with Simon Polinder](https://unwall.app/www.nrc.nl/nieuws/2026/12/28/vertel-niet-alleen-waar-we-bang-voor-moeten-zijn-maar-ook-wat-we-willen-koesteren-a4942540))
@@ -106,5 +106,5 @@ I wonder how much of what makes [[courage is contagious|courage contagious]] is 
 > a bit heavy on the philosophical jargon, but explores hope from several different perspectives
 
 > [!TIP] Alfred Lansing - Endurance
-> about surviving seemingly impossible situations (there's also something nice about reading how people have coped in absolutely miserable conditions from the comfort of your warm and cosy sofa)
+> about surviving seemingly impossible situations (there's also something nice about reading how people have coped in absolutely miserable conditions from the comfort of your sofa)
 

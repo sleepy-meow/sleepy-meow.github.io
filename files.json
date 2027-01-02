@@ -589,8 +589,6 @@
             }
           ],
           "draft": true,
-          "earlyDraft": true,
-          "veryEarlyDraft": true,
           "done": true,
           "readingMinutes": 7
         }
@@ -1070,10 +1068,10 @@
               "title": "hope is a way of thinking"
             },
             {
-              "title": "when trying stops feeling worthwhile"
+              "title": "What happens when we know things could be better?"
             },
             {
-              "title": "what if we can't see a way forward?"
+              "title": "What if there's another way?"
             },
             {
               "title": "helping each other find a way forward"
@@ -1081,13 +1079,14 @@
           ],
           "links": [
             "learnings/how to come up with big ideas.md",
+            "learnings/a learning mindset.md",
             "learnings/helping others grow.md",
             "learnings/distributed decision-making.md",
             "learnings/building psychological safety.md",
             "learnings/courage is contagious.md"
           ],
           "done": true,
-          "readingMinutes": 5
+          "readingMinutes": 6
         },
         {
           "name": "how to disagree well",

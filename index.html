@@ -624,6 +624,17 @@
     border-bottom: 1px solid var(--border);
   }
   #link-preview .lp-body { padding: .75em 1em .9em; }
+  #link-preview.is-chapter {
+    width: min(370px, calc(100vw - 32px));
+    border-left: 3px solid var(--success);
+    border-radius: 3px 9px 9px 3px;
+  }
+  #link-preview.is-chapter .lp-body { padding: 15px 18px; }
+  #link-preview.is-chapter .lp-title { font-size: 19px; margin-bottom: 8px; }
+  #link-preview .lp-page {
+    margin-top: 10px; font-size: 13px; font-weight: 500; line-height: 1.4; color: var(--success);
+  }
+  #link-preview .lp-title::first-letter { text-transform: uppercase; }
   #link-preview .lp-title {
     margin: 0 0 .35em; font: 600 1.05rem/1.25 var(--font-heading);
     color: var(--heading);
@@ -4072,16 +4083,21 @@ function setShowWip(enabled, persist = true) {
   refreshReview();
 }
 
+function noteTarget(hash) {
+  const cut = hash.indexOf(':');
+  return {
+    path: pathForSlug(cut < 0 ? hash : hash.slice(0, cut)),
+    anchor: cut < 0 ? '' : slugify(hash.slice(cut + 1))
+  };
+}
+
 function route() {
   const savedY = beginVisit();
   if (compare.open) compare.close();
   const hash = decodeURIComponent(location.hash.slice(1));
   if (!hash) { showWelcome(); return; }
   if (hash === NETWORK_ROUTE) { showNetwork(); return; }
-  const cut = hash.indexOf(':');
-  const slug = cut < 0 ? hash : hash.slice(0, cut);
-  const anchor = cut < 0 ? '' : slugify(hash.slice(cut + 1));
-  const path = pathForSlug(slug);
+  const {path, anchor} = noteTarget(hash);
   // Rewrite old folder-qualified links to the short form, in place.
   const canon = encodeURIComponent(slugFor(path)) +
     (anchor ? ':' + encodeURIComponent(anchor) : '');
@@ -4109,20 +4125,34 @@ content.addEventListener('click', e => {
   card.setAttribute('role', 'tooltip');
   document.body.appendChild(card);
 
-  const cache = new Map();   // path → Promise<html>
+  const cache = new Map();   // Share one parsed note across its chapter previews.
   let anchor = null, showTimer = 0, hideTimer = 0;
   let pinned = false;   // opened by a click on the network page
 
-  // The note's opening: paragraphs before anything else, up to ~400 chars.
+  // Include subsections, stopping at the next heading of equal or higher rank.
+  function previewSection(root, section) {
+    if (!section) return { root };
+    const headings = [...root.querySelectorAll('h1,h2,h3,h4,h5,h6')];
+    const index = headings.findIndex(h => slugify(h.textContent) === section);
+    if (index < 0) return { root };
+    const heading = headings[index];
+    const next = headings.slice(index + 1).find(h => h.tagName <= heading.tagName);
+    const range = document.createRange();
+    range.selectNodeContents(root);
+    range.setStartAfter(heading);
+    if (next) range.setEndBefore(next);
+    return { root: range.cloneContents(), title: heading.textContent.trim() };
+  }
+
+  // The note or chapter opening, up to ~400 chars.
   // Links are flattened to text so the card holds no clickable targets.
-  function excerpt(raw) {
-    const tpl = document.createElement('template');
-    tpl.innerHTML = DOMPurify.sanitize(marked.parse(stripComments(raw)));
-    const img = tpl.content.querySelector('img');
+  function excerpt(root) {
+    const img = root.querySelector('img')?.cloneNode(false);
     const paras = [];
     let len = 0;
-    for (const p of tpl.content.querySelectorAll('p')) {
-      if (p.closest('.callout, blockquote')) continue;
+    for (const original of root.querySelectorAll('p')) {
+      if (original.closest('.callout, blockquote')) continue;
+      const p = original.cloneNode(true);
       const text = p.textContent.trim();
       if (!text) continue;
       p.querySelectorAll('img').forEach(i => i.remove());
@@ -4130,7 +4160,17 @@ content.addEventListener('click', e => {
       paras.push('<p>' + p.innerHTML + '</p>');
       if ((len += text.length) > 400) break;
     }
-    return (img ? '<img class="lp-thumb" alt="" src="' + img.getAttribute('src') + '">' : '') +
+    if (!paras.length) {
+      // Some chapters contain only a list, table or quotation.
+      const fallback = root.querySelector('ul, ol, table, blockquote p');
+      if (fallback) {
+        const p = document.createElement('p');
+        p.textContent = fallback.textContent.trim().slice(0, 400);
+        paras.push(p.outerHTML);
+      }
+    }
+    if (img) { img.className = 'lp-thumb'; img.alt = ''; }
+    return (img ? img.outerHTML : '') +
       '<div class="lp-body"><div class="lp-title"></div>' +
       '<div class="lp-text">' + (paras.join('') || '<p class="lp-empty">No preview available.</p>') +
       '</div></div>';
@@ -4140,7 +4180,12 @@ content.addEventListener('click', e => {
     if (!cache.has(path)) {
       cache.set(path, fetch(encodeURI(path))
         .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
-        .then(excerpt)
+        .then(raw => {
+          const tpl = document.createElement('template');
+          const {body} = articleMetadata(stripComments(raw));
+          tpl.innerHTML = DOMPurify.sanitize(marked.parse(body));
+          return tpl.content;
+        })
         .catch(err => { cache.delete(path); throw err; }));
     }
     return cache.get(path);
@@ -4150,8 +4195,8 @@ content.addEventListener('click', e => {
   function targetOf(a) {
     const href = a.getAttribute('href') || '';
     if (!href.startsWith('#') || href.length < 2 || a.classList.contains('tag')) return null;
-    const path = pathForSlug(decodeURIComponent(href.slice(1)).split(':')[0]);
-    return manifest.folders.some(f => f.files.some(x => x.path === path)) ? path : null;
+    const target = noteTarget(decodeURIComponent(href.slice(1)));
+    return manifest.folders.some(f => f.files.some(x => x.path === target.path)) ? target : null;
   }
 
   // Below the link if it fits, otherwise above; kept inside the viewport.
@@ -4176,11 +4221,21 @@ content.addEventListener('click', e => {
   }
 
   // `open` (a "#note" route) adds a link to the page under the text.
-  function show(a, path, open) {
-    load(path).then(html => {
+  function show(a, {path, anchor: section}, open) {
+    load(path).then(note => {
       if (anchor !== a) return;          // moved on while it was loading
-      card.innerHTML = html;
-      card.querySelector('.lp-title').textContent = titleFor(path);
+      const {root, title} = previewSection(note, section);
+      card.innerHTML = excerpt(root);
+      card.classList.toggle('is-chapter', Boolean(title));
+      const heading = card.querySelector('.lp-title');
+      heading.textContent = title || titleFor(path);
+      if (title) {
+        const page = document.createElement('div');
+        page.className = 'lp-page';
+        const name = titleFor(path);
+        page.textContent = 'From ' + name.charAt(0).toUpperCase() + name.slice(1);
+        card.querySelector('.lp-body').append(page);
+      }
       if (open) card.querySelector('.lp-body').insertAdjacentHTML('beforeend',
         '<a class="lp-open" href="' + open + '">view page →</a>');
       const img = card.querySelector('.lp-thumb');
@@ -4197,14 +4252,14 @@ content.addEventListener('click', e => {
   }
 
   function enter(a) {
-    const path = targetOf(a);
-    if (!path) return;
+    const target = targetOf(a);
+    if (!target) return;
     clearTimeout(hideTimer);
     if (anchor === a) return;
     clearTimeout(showTimer);
     card.classList.remove('open');
     anchor = a;
-    showTimer = setTimeout(() => show(a, path), 350);
+    showTimer = setTimeout(() => show(a, target), 350);
   }
 
   function leave() {
@@ -4237,7 +4292,7 @@ content.addEventListener('click', e => {
     const token = {};   // stands in for the link the card belongs to
     clearTimeout(hideTimer); clearTimeout(showTimer);
     anchor = token; pinned = true;
-    show(token, path, href);
+    show(token, {path}, href);
   };
   networkPreview.hide = hide;
   addEventListener('scroll', hide, { passive: true });

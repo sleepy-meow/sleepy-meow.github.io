@@ -28,7 +28,11 @@ How much time do we spend discussing the future we'd like to create compared to 
 
 # What does optimism look like?
 
-I wonder how much of [[how to come up with big ideas#Ideas born out of annoyance|our frustration with the way things are]] comes from being able to imagine how much better they could be.
+I wonder how much of [[how to come up with big ideas#Ideas born out of annoyance|our frustration with the way things are]] comes from **being able to imagine how much better they could be.**
+
+How frustrating would it be to spend an hour every day doing something unnecessarily complicated if [[a learning mindset#The curiosity gap|you had no idea there was a simpler way of doing it]]? And how much more frustrating would it become if you'd used that simpler way in your previous job?
+
+Knowing what's possible can make it considerably harder to put up with what we've grown accustomed to.
 
 Simon Sinek draws a [distinction between optimism and positivity](https://simonsinek.com/stories/the-secret-to-staying-optimistic-that-nobody-talks-about/). It's perfectly possible to be deeply dissatisfied with the way things are and optimistic about what they could become.
 
@@ -40,13 +44,13 @@ In _Atlas of the Heart_, Brené Brown describes psychologist C. R. Snyder's rese
 
 |              | What this sounds like                                                                                                     |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| **Goals**    | we can set realistic goals *"I know where I want to go"*                                                                  |
+| **Goals**    | We can set realistic goals. _“I know where I want to go.”_                                                                |
 | **Pathways** | We can find ways to reach those goals and adapt when things go wrong. _“If this doesn't work, I can try something else.”_ |
 | **Agency**   | We believe we can do something to bring about the outcome we want. _“I can do this.”_                                     |
 
 
 How do we learn that we're capable of finding another way forward? Presumably it helps to have had a few opportunities to find one. And to have had someone [[helping others grow|resist the temptation to step in and solve the problem for us]] the moment we got stuck.
-# when trying stops feeling worthwhile
+# What happens when we know things could be better?
 
 There's a rather important qualification in Brené Brown's explanation of how we develop hope through adversity.
 
@@ -56,6 +60,17 @@ There's quite a difference between spending six months trying to solve a difficu
 
 _What might we learn from each experience about the value of trying again?_
 
+And what happens when we actively encourage people to imagine how much better things could be, ask them to share their ideas for improving them, and repeatedly give them very little opportunity to do anything about it?
+
+> story
+> There's a slightly uncomfortable implication here for someone who's put together an entire website encouraging people to read books about how we could work better together.
+>
+> How much frustration might we inadvertently create by helping people discover what's possible?
+>
+> In my defence, someone recommended quite a few of these books to me. This website is my attempt at channelling the resulting frustration into something constructive.
+> 
+> So.. you're welcome. I think.
+
 > [!example]- The difficulty of remaining a pessimist
 > In _Endurance_, Alfred Lansing describes how, after months stranded on the Antarctic ice, many of the men on Shackleton's expedition had managed to convince themselves that spending another winter on the ice would be quite bearable.
 >
@@ -64,10 +79,14 @@ _What might we learn from each experience about the value of trying again?_
 > “Until the appearance of the swell, many of the men had struggled for months not to let hope creep into their minds.”
 >
 > The possibility of escaping had suddenly become considerably harder to ignore. And the prospect of spending another winter on the ice considerably harder to bear.
-# what if we can't see a way forward?
-The longer we've spent trying to solve a problem a particular way, the harder it can become to imagine approaching it differently.
 
-And sometimes we can imagine several perfectly good alternatives.
+# What if there's another way?
+
+How often do we give up on something we'd love to achieve because we've run out of ideas for how to get there?
+
+The longer we've spent trying to solve a problem a particular way, the harder it can become to imagine approaching it differently. We might even have gotten so attached to a particular solution that we've lost sight of what we originally hoped it would make possible.
+
+_If we had to abandon our current approach altogether, what would we still want to achieve?_
 
 How comfortable are we telling our colleagues that the approach we've spent the last three months advocating for doesn't seem to be working?
 

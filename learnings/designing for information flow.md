@@ -36,7 +36,7 @@ Wouldn't it make more sense to have one person do it on everyone's behalf?
 > Complex environments are, by definition, too complicated for any one person to grasp fully. (stanley mcchrystal, team of teams)
 
 
-As an organization grows, so does the amount of information available to the people responsible for coordinating its activities. Unfortunately, appointing someone to a more senior position doesn't appear to come with a corresponding increase in their brain capacity.
+As an organization grows, so does the amount of information available to the people responsible for coordinating its activities. Unfortunately, appointing someone to a more senior position doesn't come with a corresponding increase in brain capacity.
 
 We can give people better reporting tools and more detailed dashboards. There's still a limit to how much context one person can retain and how many decisions they can make.
 

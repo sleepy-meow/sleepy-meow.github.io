@@ -385,6 +385,9 @@
             },
             {
               "title": "giving people a chance to succeed"
+            },
+            {
+              "title": "what about anonymous feedback?"
             }
           ],
           "links": [
@@ -392,7 +395,7 @@
             "learnings/people are doing the best they can with what they have.md"
           ],
           "done": true,
-          "readingMinutes": 6
+          "readingMinutes": 7
         },
         {
           "name": "feedback without ownership",
@@ -843,8 +846,7 @@
           ],
           "links": [
             "learnings/logging decisions.md",
-            "learnings/emergent facilitation.md",
-            "learnings/challenging our thinking.md"
+            "learnings/emergent facilitation.md"
           ],
           "done": true,
           "readingMinutes": 7

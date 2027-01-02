@@ -126,7 +126,7 @@ Think about something you particularly appreciated about a place you've worked. 
 
 It's easy to remember these things as characteristics of a company and forget how many people had to keep doing them.
 
-There's a fairly common belief that some degree of enshittification is inevitable as companies grow. I'd argue it's a predictable consequence of taking the good parts of a culture for granted.
+As companies grow, some of the things we've appreciated most about working there can gradually become harder to sustain. Particularly if we've never quite figured out what made them possible in the first place.
 
 *If you appreciated how generous people were with their time when you joined, how much time do you have to spend with someone joining today?*
 

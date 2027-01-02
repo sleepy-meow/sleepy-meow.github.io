@@ -96,9 +96,9 @@ When someone struggles with a new responsibility, it's natural to wonder whether
 
 > Always try to hire people who are smarter than you. Always take a chance on better, even if it seems like a potential threat. (ed catmull, creativity inc)
 
-How comfortable are we with someone knowing more than we do about the very thing we've built our professional reputation on?
+It can be particularly difficult to reconsider our assumptions in an area we've spent years developing expertise in.
 
-One way to [[challenging our thinking|question our own thinking]] is to ask whether we'd expect quite so much evidence in favour of someone else's approach if we had less invested in our own.
+I wonder how much evidence we'd need in favour of a different approach if we were encountering both approaches for the first time.
 
 If we do a good job of helping people grow, they may eventually become considerably better at something than we are.
 

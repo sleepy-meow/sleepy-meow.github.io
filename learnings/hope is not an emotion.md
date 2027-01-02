@@ -60,7 +60,7 @@ There's quite a difference between spending six months trying to solve a difficu
 
 _What might we learn from each experience about the value of trying again?_
 
-And what happens when we actively encourage people to imagine how much better things could be, ask them to share their ideas for improving them, and repeatedly give them very little opportunity to do anything about it?
+If we encourage people to imagine how much better things could be, how much attention should we give to creating opportunities for them to do something about it?
 
 > story
 > There's a slightly uncomfortable implication here for someone who's put together an entire website encouraging people to read books about how we could work better together.

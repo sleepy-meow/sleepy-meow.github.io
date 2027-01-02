@@ -35,9 +35,9 @@ The invisible glue between teams.
 
 Sometimes the kindest thing we can do is be more specific.
 
-## a learning mindset
+## hope is not an emotion
 
-Reframing “did you do it right?” to “what did we learn?”
+..it's a thought process that can be learned.
 
 ## people are doing the best they can with what they have
 
@@ -107,9 +107,9 @@ How do we help people discover their own potential?
 
 What gets in the way of doing work we care about?
 
-## hope is not an emotion
+## a learning mindset
 
-..it's a thought process that can be learned.
+Reframing “did you do it right?” to “what did we learn?”
 
 ## how to disagree well
 

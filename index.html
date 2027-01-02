@@ -3248,7 +3248,9 @@ function formatComparisons(root) {
       table.classList.add('comparison');
       if (headers[0].textContent.trim() === '#') table.classList.add('numbered');
       const [first, second] = Array.from(headers, h => h.textContent.trim());
-      if (first === '' && second === 'Questions to ask ourselves') {
+      if (first === '' && table.tBodies[0]?.rows.length === 3 &&
+          ['Goals', 'Pathways', 'Agency'].every((label, i) =>
+            table.tBodies[0].rows[i].cells[0]?.textContent.trim() === label)) {
         table.classList.add('questions', 'hope');
       }
       if (first === 'Unwritten rule') table.classList.add('unwritten-rules');

@@ -1064,6 +1064,9 @@
               "title": "what do we want to make possible?"
             },
             {
+              "title": "What does optimism look like?"
+            },
+            {
               "title": "hope is a way of thinking"
             },
             {
@@ -1079,9 +1082,8 @@
           "links": [
             "learnings/courage is contagious.md"
           ],
-          "draft": true,
           "done": true,
-          "readingMinutes": 4
+          "readingMinutes": 5
         },
         {
           "name": "how to disagree well",

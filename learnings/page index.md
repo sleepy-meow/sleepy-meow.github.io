@@ -43,7 +43,7 @@
 # understanding behavior
 [[people are doing the best they can with what they have]] !!
 [[motivation]] !! ?
-[[hope is not an emotion]] !! ?
+[[hope is not an emotion]] !!
 [[how to disagree well]] !! ?
 [[how to listen]] !! ??
 # conversations & facilitation

@@ -1092,6 +1092,10 @@
   .md .comparison.numbered thead th:first-child { width: 3.75rem; }
   .md .comparison.numbered :is(th, td):first-child { text-align: center; }
   .md .comparison.questions:not(.checklist) thead th:first-child { width: 31%; }
+  @media (min-width: 601px) {
+    .md .comparison.questions.hope thead th:first-child { width: 24%; }
+    .md .comparison.hope td:first-child { text-align: center; vertical-align: middle; }
+  }
   .md .comparison.leadership-examples thead th:first-child { width: 42%; }
   .md .comparison.unwritten-rules thead th:first-child { width: 43%; }
   .md .comparison.ux-principles thead th:first-child { width: 34%; }
@@ -3244,6 +3248,9 @@ function formatComparisons(root) {
       table.classList.add('comparison');
       if (headers[0].textContent.trim() === '#') table.classList.add('numbered');
       const [first, second] = Array.from(headers, h => h.textContent.trim());
+      if (first === '' && second === 'Questions to ask ourselves') {
+        table.classList.add('questions', 'hope');
+      }
       if (first === 'Unwritten rule') table.classList.add('unwritten-rules');
       if ((first === 'What we recorded' && second === 'What a colleague might read') ||
           (first === 'Role' && second === 'What the team might have in mind') ||

@@ -1,7 +1,9 @@
-> ?There was, on the whole, an astounding absence of serious antagonisms, considering the conditions under which they were attempting to exist. Possibly it was because they were in a state of almost perpetual minor friction. (alfred lansing, endurance)
+> There was, on the whole, an astounding absence of serious antagonisms, considering the conditions under which they were attempting to exist. Possibly it was because they were in a state of almost perpetual minor friction. (alfred lansing, endurance)
 
 
-(todo: add practical conflict resolution things)
+
+
+# conflict avoidance
 
 
 

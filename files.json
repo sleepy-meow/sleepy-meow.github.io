@@ -173,19 +173,16 @@
           "tags": [],
           "headings": [
             {
-              "title": "find people who challenge your thinking"
-            },
-            {
               "title": "assumptions"
             },
             {
-              "title": "how silence reinforces itself"
+              "title": "find people who challenge your thinking"
             },
             {
               "title": "cognitive biases"
             },
             {
-              "title": "cognitive biases & AI"
+              "title": "how silence reinforces itself"
             },
             {
               "title": "practical techniques"
@@ -362,7 +359,7 @@
           ],
           "draft": true,
           "done": true,
-          "readingMinutes": 8
+          "readingMinutes": 9
         }
       ]
     },
@@ -965,7 +962,7 @@
             "learnings/challenging our thinking.md"
           ],
           "done": true,
-          "readingMinutes": 6
+          "readingMinutes": 7
         },
         {
           "name": "the difficult things",
@@ -1059,16 +1056,41 @@
           "name": "hope is not an emotion",
           "path": "learnings/hope is not an emotion.md",
           "tags": [],
-          "headings": [],
+          "headings": [
+            {
+              "title": "what do we want to protect?"
+            },
+            {
+              "title": "what do we want to make possible?"
+            },
+            {
+              "title": "hope is a way of thinking"
+            },
+            {
+              "title": "when trying stops feeling worthwhile"
+            },
+            {
+              "title": "what if we can't see a way forward?"
+            },
+            {
+              "title": "helping each other find a way forward"
+            }
+          ],
+          "links": [
+            "learnings/courage is contagious.md"
+          ],
           "draft": true,
           "done": true,
-          "readingMinutes": 1
+          "readingMinutes": 4
         },
         {
           "name": "how to disagree well",
           "path": "learnings/how to disagree well.md",
           "tags": [],
           "headings": [
+            {
+              "title": "conflict avoidance"
+            },
             {
               "title": "practising disagreement before the stakes are high"
             },

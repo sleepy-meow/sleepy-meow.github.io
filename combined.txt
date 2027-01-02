@@ -50,6 +50,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
 **Understanding behaviour**
 
 - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have) - We see what people do, but rarely what they're up against.
+- [hope is not an emotion](#hope-is-not-an-emotion) - ..it's a thought process that can be learned.
 
 **Resources**
 
@@ -86,6 +87,7 @@ A collection of ideas and practical tools about culture, collaboration, and lear
   - [logging decisions](#logging-decisions)
 - **understanding behavior**
   - [people are doing the best they can with what they have](#people-are-doing-the-best-they-can-with-what-they-have)
+  - [hope is not an emotion](#hope-is-not-an-emotion)
 - **resources**
   - [links & resource](#links-resource)
 
@@ -2010,6 +2012,10 @@ Sometimes the most valuable thing a connector can do is create a connection that
 >
 > Ideally, the two of them could then have that conversation without me.
 
+One of the more satisfying things about being a technical artist is watching someone do something they couldn't do yesterday. Sometimes it's something they've wanted to do for years. Sometimes it takes all of five minutes to make it possible, _once you've found each other._
+
+I suspect there are quite a few things we'd be capable of doing together if we got a little better at finding out what was getting in each other's way.
+
 ---
 
 ## leadership & decision-making
@@ -2107,6 +2113,10 @@ What happens when they go on holiday?
 
 **The people who make an organization more effective can also make it harder to see where it's struggling.**
 
+Suppose you're that colleague. You've been meaning to spend less time coordinating between the two teams, but you also have a fairly good idea of how much work they'll have to redo if you stop.
+
+_At what point did you become responsible for making sure these two teams talk to each other?_
+
 #### Providing cover from above
 
 One person might be waiting for approval while the other is wondering why they're showing so little initiative. Have we agreed on which decisions people can make on their own, where they need input from others and who can help resolve conflicting priorities?
@@ -2120,6 +2130,8 @@ You might have found two people from different teams who are willing to spend a 
 That might mean agreeing on which commitments can wait, challenging a decision further up in the organization or making it clear to others that the people taking initiative have our support.
 
 **We can use our authority to make it easier for others to exercise leadership without it.**
+
+
 #### designing our working environment
 
 > Anyone who influences what the design becomes is the designer. This includes developers, PMs, even corporate legal. All are the designers. (Jared Spool, -)
@@ -2288,7 +2300,15 @@ Being responsible for something can be a particularly good reason to make sure o
 
 > What if we judge a leader not on what they do when they are holding the torch but on what happens after they pass it on? (Simon Sinek, Leaders Eat Last)
 
-_Perhaps one of the most useful measures of our leadership is how much better equipped others are to lead as a result of working with us._
+###### What does a leader leave behind?
+
+> What if we judge a leader not on what they do when they are holding the torch but on what happens after they pass it on? (Simon Sinek, Leaders Eat Last)
+
+I'd like more people to get to the end of their working lives having discovered what they're capable of.
+
+I suspect how much we get to discover depends a great deal on the people we happen to work with, the opportunities they give us, the things they teach us and how willing they are to let us try something we haven't yet demonstrated we're any good at.
+
+_And we happen to be those people for each other._
 
 ---
 
@@ -2409,6 +2429,33 @@ Who will be hearing our conclusions for the first time when we present them? Who
 We might discover that the person who can renegotiate an existing commitment is missing from the conversation.
 
 Before we leave, it's worth checking what each of us thinks we've agreed to do next.
+#### How many different ways should we have to explain the same problem?
+
+You've spoken to the people affected, gathered some data and found a few examples to illustrate what you've been trying to explain.
+
+Perhaps a diagram would help.
+
+Before you start drawing, it might be worth asking the other person how they understand the problem.
+
+You might discover they've understood it for quite some time.
+
+**How much time do we spend trying to make a more convincing argument without finding out whether anyone still needs convincing?**
+
+| What might be getting in the way?           | What could we ask?                                                 |
+| ------------------------------------------- | ------------------------------------------------------------------ |
+| Different priorities                        | What would we have to put on hold to make time for this?           |
+| Different assessments of the consequences   | What do we each think it's costing us to leave things as they are? |
+| Limited authority                           | Whose agreement would we need to go ahead?                         |
+| Conflicting interests                       | Whose job might we be making more difficult by solving this?       |
+| Previous unsuccessful attempts              | What happened the last time someone tried?                         |
+| Different expectations about responsibility | Who are we each expecting to do something about it?                |
+| A decision we've yet to hear about          | Have we decided to leave things as they are?                       |
+
+Suppose someone asks you to gather a little more data before they can make a decision.
+
+_“How would different answers affect what we decide to do?”_
+
+It's perfectly reasonable to ask someone for more information before making a decision. It's also perfectly reasonable for the person about to spend two weeks gathering it to ask what difference it might make.
 
 
 ###### links and resources
@@ -2428,15 +2475,28 @@ Before we leave, it's worth checking what each of us thinks we've agreed to do n
 
 ### distributed decision-making
 
-_How do we give people the autonomy to make decisions while benefiting from the collective knowledge of the organization?_
+The person who knows the most about a problem, the person who gets to decide what to do about it and the person who has to live with the consequences might be three different people.
 
-People closest to a problem are often particularly well positioned to recognize it, understand its implications and identify possible solutions.
+By the time a decision has travelled far enough up the hierarchy to reach someone authorised to make it, how much of the information they need to make it has travelled with it?
 
-Yet the consequences of their decisions may extend well beyond their own area of expertise or responsibility.
+Getting everyone to agree comes with its own difficulties.
 
-Requiring every decision to travel up the hierarchy introduces delays and can separate decision-making authority from the knowledge needed to make good decisions. Requiring everyone to agree introduces its own difficulties.
+#### When does it make sense for one person to decide?
+
+If you're on a boat with me and we're about to hit a rock, I'd quite appreciate it if whoever's at the helm took evasive action without first consulting the rest of us.
+
+I'd also quite like whoever spotted the rock to tell them about it.
+
+We might have a considerably longer discussion afterwards about how we managed to get that close to a rock in the first place.
+
+Choosing where to go on holiday, deciding who gets to steer the boat and avoiding a collision with a rock might warrant three quite different approaches to decision-making.
+
+_All with exactly the same people on board._
 
 #### How much authority are we delegating?
+As the captain, I can ask someone else to take the helm and still be responsible for the safety of everyone on board.
+
+I'd be somewhat concerned, however, if we were both under the impression that the other person was steering.
 
 Two people can walk away from the same conversation with very different understandings of what _“I'll leave that up to you”_ means.
 
@@ -2455,7 +2515,6 @@ Jurgen Appelo's [seven levels of delegation](https://management30.com/practice/d
 > |**6. Inquire**|You decide and I ask about it afterwards.|
 > |**7. Delegate**|You decide without any expectation of reporting back to me.|
 
-Different decisions may warrant different levels of delegation, even between the same two people.
 
 An artist might have complete freedom over how they approach their work, agree on visual direction together with the art director and be consulted on changes to the production schedule.
 
@@ -2463,23 +2522,30 @@ An artist might have complete freedom over how they approach their work, agree o
 
 Both expect a conversation before a decision is made. Both expect their input to be taken seriously. Both believe the final decision is theirs.
 
+
 #### what exactly are we delegating?
 
 When we ask someone to take responsibility for solving a problem, how much of the problem have we already solved on their behalf?
 
 Have we decided what the problem is? What a good solution would look like? How they should go about finding one? Which trade-offs they're allowed to make?
 
-In [When someone asks for your help](#when-someone-asks-for-your-help), we look at how two people can agree on what needs doing and still have quite different ideas about who's responsible for each part of the work.
+Two people can agree on what needs doing and still have quite different ideas about [who's responsible for each part of the work](#when-someone-asks-for-your-help).
 
 Someone might have complete freedom to choose how to investigate a problem, share responsibility for interpreting the findings and have very little influence over what gets changed as a result.
 
 **How much of the outcome can we reasonably hold someone accountable for, given the decisions they were able to make?**
 
 #### the advice process
+Someone who spends several hours a day using a particular tool might be in an excellent position to decide how it could be improved. Suppose the improvement would save them several hours a week but create considerably more work for three other teams.
+
+_At what point does a decision stop being local?_
+
+And does discovering that a decision affects three other teams mean we need their permission to make it?
+
 
 In the _advice process_, whoever makes the decision seeks advice from two groups of people.
 
-- People who will be meaningfully affected by the decision.
+- People who'll have to live with the consequences.
 - People with relevant expertise.
 
 The decision-maker takes that advice seriously and can still choose a different course of action. Seniority alone doesn't give an adviser a veto.
@@ -2488,10 +2554,11 @@ The decision-maker takes that advice seriously and can still choose a different 
 
 1. **Define the decision.** Explain the problem, the constraints and what you have the authority to decide.
 2. **Seek advice while it can still change your thinking.** Ask the people affected and those with relevant expertise. Who might see something you've missed?
-3. **Weigh the advice and decide.** When recommendations conflict, try to understand which trade-offs matter to each person.
-4. **Explain your reasoning.** Tell people what will happen and how you considered their concerns, especially when you chose against their advice. Preserve useful context in a [decision log](#logging-decisions).
-5. **Follow through.** Check what happened and revisit the decision if you learn something that changes your understanding of the problem.
+3. **Weigh the advice and decide.** If people disagree, find out what each of them is concerned about losing.
+4. **Explain your reasoning.** Tell people what will happen and how you considered their concerns, especially when you chose against their advice. [Consider recording](#logging-decisions) why you made the decision.
+5. **Follow through.** Did the decision have the effect you expected? What have you learned since?
 
+Having the authority to change how our own team works doesn't necessarily give us the authority to commit three other teams to additional work.
 #### what if they don't take our advice?
 
 It's surprisingly easy to believe in distributed decision-making until someone makes a decision we strongly disagree with.
@@ -2505,7 +2572,9 @@ We might have considerable expertise, legitimate concerns and very good reasons 
 - Can we agree on what would warrant revisiting the decision?
 - Are we as interested in discovering that we were wrong as we are in discovering that we were right?
 
-One of the more valuable things we can offer someone whose decision we disagree with is our continued willingness to help them succeed.
+We might be perfectly willing to help someone succeed with an approach we wouldn't have chosen ourselves.
+
+_Would we feel the same way if we believed their decision put someone else at risk?_
 
 #### the invisible decision-maker
 
@@ -2516,8 +2585,6 @@ Imagine spending several weeks exploring alternatives with the people affected b
 The department head has considerable reservations. Everyone understands that work has to stop until those concerns are resolved.
 
 Had we known what “running it past someone” meant, we could have invited the department head into the conversation weeks ago.
-
-It's worth finding out early where the limits of our authority lie.
 
 - Who can make this decision?
 - Whose advice should we seek while it can still influence our thinking?
@@ -2530,13 +2597,15 @@ If our decisions are repeatedly overturned, asking for permission in advance bec
 
 #### what happens when someone gets it wrong?
 
-It's relatively easy to support someone's autonomy when we agree with their decisions and everything works out as expected.
+Suppose someone makes a decision you wouldn't have made yourself. It goes wrong, and your own manager would like to know why you let them do it.
 
-When things go wrong, it's worth asking what we knew at the time. Given the information available and the priorities we'd agreed on, was the decision reasonable?
+Given the information available at the time and the priorities we'd agreed on, was the decision reasonable?
 
-We can disagree with someone's choice and still take responsibility for the priorities we set and the discretion we gave them to act on those priorities.
+We can disagree with someone's choice and still take responsibility for the priorities we set and the freedom we gave them to decide how to meet them.
 
-*How much autonomy do people actually have if they need to be certain we'd agree with their decision before making it?*
+_How much autonomy do people actually have if they need to be certain we'd agree with their decision before making it?_
+
+
 
 ###### further reading
 
@@ -2647,6 +2716,20 @@ We might happily keep meeting for the sake of getting to know each other. We mig
 Writing down what we expect to happen before we know the outcome makes it easier to notice when we've changed our minds about what counts as success.
 
 **A decision log can also be a record of how our understanding has changed.**
+
+###### Would we make the same decision again?
+
+Suppose nobody had to redo any work in the three months after we introduced the meeting. We might be rather pleased with ourselves.
+
+How many projects involved more than one team during those three months?
+
+If the answer is none, we've learnt very little about how useful the meeting is. Suppose we find this in the log.
+
+*“We have four projects involving several teams starting next month. Let's try meeting once a week for three months.”*
+
+If all four projects were postponed a week later, I'd have a different question. *Did anyone think to cancel the meetings?*
+
+In *Think Again*, Adam Grant suggests looking at how we reached a decision as well as how it turned out. One advantage of keeping a log is that we can try this even with decisions that worked out beautifully.
 
 #### how to do it
 
@@ -2802,6 +2885,117 @@ adam grant, hidden potential
 brene brown, rising strong
 amy edmondson, teaming
 kim nordström, up down up
+
+---
+
+<!-- learnings/hope is not an emotion.md -->
+
+### hope is not an emotion
+
+One of the things I find fascinating about the human imagination is how much of it we're willing to devote to worrying.
+
+I suspect most of us have had considerably more practice imagining what might go wrong than imagining what might go wonderfully right.
+
+Although, come to think of it, there's something rather vulnerable about allowing ourselves to get excited about something that may never happen.
+
+
+#### what do we want to protect?
+
+> _You can only really make sense of fear once you understand what's at stake._ ([NRC interview with Simon Polinder](https://unwall.app/www.nrc.nl/nieuws/2026/12/28/vertel-niet-alleen-waar-we-bang-voor-moeten-zijn-maar-ook-wat-we-willen-koesteren-a4942540))
+
+We spend a great deal of time discussing how realistic our fears are. Considerably less, perhaps, discussing **what we care about enough to be afraid of losing.**
+
+Understanding what we value can also help us recognise other ways of preserving it. Particularly when the way we've become accustomed to doing things is no longer an option.
+#### what do we want to make possible?
+
+We can spend a considerable amount of time discussing what's going wrong, what might go wrong and how to prevent it.
+
+_If we managed to solve every single one of those problems, would we have created the place we'd like to work in?_
+
+In _Community_, Peter Block suggests occasionally setting aside the conversation about problems to have a conversation about possibilities.
+
+> What do we want to create together that would make the difference? (Peter Block)
+
+**How much time do we spend discussing the future we'd like to create compared to the future we're trying to avoid?**
+
+#### hope is a way of thinking
+Being able to imagine a future we'd love to live in doesn't necessarily mean we have much hope of ever getting there.
+
+In _Atlas of the Heart_, Brené Brown describes psychologist C. R. Snyder's research on hope as a way of thinking involving three things.
+
+| | Questions to ask ourselves |
+|---|---|
+| **Goals** | What would we like to make possible? |
+| **Pathways** | How might we get there? If that doesn't work, what else could we try? |
+| **Agency** | Do we believe we can do something to bring it about? |
+
+
+Hope happens when..
+..we can set realistic goals *"I know where I want to go"*
+..we're able to achieve those goals, stay flexible and develop alternative routes *"I know how to get there, persistent, can tolerate disappointment and try again"*
+..we believe in ourselves *"I can do this"*
+&&source: Brene Brown - Dare to Lead ("Modeling Clarity, Kindness, and Hope")
+
+
+
+Hope is a function of struggle - we develop hope not during the easy or comfortable times, but through adversity and discomfort.
+
+#### when trying stops feeling worthwhile
+
+There's a rather important qualification in Brené Brown's explanation of how we develop hope through adversity.
+
+> Hope is forged when our goals, pathways, and agency are tested _and_ when change is actually possible. (Brené Brown, _Atlas of the Heart_)
+
+There's quite a difference between spending six months trying to solve a difficult problem and spending six months trying to get permission to solve a problem you already know how to solve.
+
+_What might we learn from each experience about the value of trying again?_
+#### what if we can't see a way forward?
+
+> The eyes of fear wants you to put bigger locks on your door, buy guns, close yourself off. (Bill Hicks, [It's Just a Ride](https://www.youtube.com/watch?v=ER6uv2xtuCg&utm_source=chatgpt.com))
+
+We can get so caught up in designing better locks that we forget to ask how we might build a world in which we need fewer of them.
+
+What we spend our time worrying about can influence which problems we direct our creativity towards in the first place.
+
+And sometimes, when we've spent long enough trying to solve a problem a particular way, it becomes rather difficult to imagine approaching it any differently.
+
+**Sometimes what looks like a lack of hope might be a lack of imaginable alternatives.**
+
+And sometimes we can imagine several perfectly good alternatives.
+
+_How comfortable are we telling our colleagues that the approach we've spent the last three months advocating for doesn't seem to be working?_
+
+Our willingness to explore alternative paths probably depends partly on what happens to us when we abandon the first one.
+
+
+#### helping each other find a way forward
+
+It's worth remembering that the future we're particularly excited about creating might look considerably less appealing from someone else's perspective.
+
+_How much easier is it to imagine a different future when we can imagine a place for ourselves in it?_
+
+Most of us have probably had some version of _“I didn't want to tell anyone until I knew whether it was going to work out.”_
+
+There's something considerably more vulnerable about sharing an ambition while there's still a reasonable chance we'll fall flat on our face.
+
+How we respond when someone's hopes don't materialise might influence whether they're willing to share the next one with us.
+
+Sometimes all it takes to reconsider what's possible is seeing someone do something we'd quietly assumed couldn't be done.
+
+I wonder how much of what makes courage contagious is that **hope is contagious too.**
+
+
+
+###### some nice reading on the topic
+
+> [!TIP] Rutger Bregman - Humankind: A Hopeful History
+> a "radical idea" that most people deep down are pretty decent
+
+> [!TIP] Lars Svendsen - A Philosophy of Hope
+> on the topic of hope from different perspectives
+
+> [!TIP] Alfred Lansig - Endurance
+> about surviving seemingly impossible situations
 
 ---
 

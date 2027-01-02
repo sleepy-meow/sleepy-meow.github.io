@@ -91,6 +91,20 @@ Writing down [[challenging our thinking|what we expect to happen]] before we kno
 
 **A decision log can also be a record of how our understanding has changed.**
 
+### Would we make the same decision again?
+
+Suppose nobody had to redo any work in the three months after we introduced the meeting. We might be rather pleased with ourselves.
+
+How many projects involved more than one team during those three months?
+
+If the answer is none, we've learnt very little about how useful the meeting is. Suppose we find this in the log.
+
+*“We have four projects involving several teams starting next month. Let's try meeting once a week for three months.”*
+
+If all four projects were postponed a week later, I'd have a different question. *Did anyone think to cancel the meetings?*
+
+In *Think Again*, Adam Grant suggests looking at how we reached a decision as well as how it turned out. One advantage of keeping a log is that we can try this even with decisions that worked out beautifully.
+
 # how to do it
 
 Keep the log somewhere the people affected can easily find it. Whoever owns the decision should make sure it's recorded while the reasoning is still fresh.

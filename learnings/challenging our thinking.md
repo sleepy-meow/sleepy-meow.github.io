@@ -4,6 +4,25 @@ Some of our assumptions we can question ourselves. Others are difficult to recog
 
 **How well we question our own thinking depends partly on how easy we make it for others to question it.**
 
+# assumptions
+
+> Assumptions is the mother of all fuckups. (a principle from Paradox Interactive)
+
+We make assumptions all the time. We'd struggle to get anything done if we didn't. Where we get into trouble is when we forget which parts of our understanding are based on them.
+
+Some useful questions:
+- What do we know, and what are we assuming?
+- What would have to be true for this to work?
+- How could we test that assumption?
+
+Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered.
+
+An assumption made by one person can become the starting point for someone else's work. By the time several teams have made decisions based on it, it may be difficult to trace where it came from, let alone recognise that it was ever an assumption.
+
+> [!LINK] Article · Think Jar Collective: [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
+
+
+
 # find people who challenge your thinking
 > We learn more from people who challenge our thought process than those who affirm our conclusions. (Adam Grant, Think Again)
 
@@ -23,54 +42,6 @@ Even when we genuinely value having our thinking challenged, we may gradually su
 Every time we choose who to consult, collaborate with or invite into a discussion, we're also shaping the range of perspectives we're likely to encounter in the future.
 
 **Who have we stopped asking for input, and why?**
-
-
-# assumptions
-
-> Assumptions is the mother of all fuckups.
-> (a principle, from Paradox Interactive)
-
-We make assumptions all the time. We'd struggle to get anything done if we didn't. Where we get into trouble is when we forget which parts of our understanding are based on them.
-
-Some useful questions:
-- What do we know, and what are we assuming?
-- What would have to be true for this to work?
-- How could we test that assumption?
-
-Questioning assumptions isn't just a way to avoid mistakes. It can also be a creative tool for discovering possibilities we hadn't considered.
-
-An assumption made by one person can become the starting point for someone else's work. By the time several teams have made decisions based on it, it may be difficult to trace where it came from, let alone recognise that it was ever an assumption.
-
-> [!LINK] Article · Think Jar Collective: [Reversing assumptions](https://thinkjarcollective.com/tools/reversing-assumptions-technique)
-
-
-# how silence reinforces itself
-
-> If you want people to go out on a limb, you need to show them that they’re not alone. (Adam Grant, Originals)
-
-We generally know why we're keeping quiet. What's much harder to know is why everyone else is.
-
-We might hesitate to question a decision because we're unsure of our judgement, don't want to derail the discussion or are worried about how our concerns will be received. Yet we can easily interpret everyone else's silence as agreement.
-
-**We may all be waiting for someone else to say something.**
-
-The longer nobody does, the more convinced we may become that we're the only ones having doubts. This is a form of [pluralistic ignorance](https://en.wikipedia.org/wiki/Pluralistic_ignorance).
-
-Interestingly, it can take just one person expressing a different opinion to interrupt this dynamic. In [Solomon Asch's experiments](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf), a single dissenting voice considerably reduced conformity, even when the dissenter was also wrong.
-
-When maintaining agreement becomes more important than critically examining our decisions, we risk falling into groupthink.
-
-A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
-
-> story
-> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
-
-> [!LINK] Article · Atlassian: [How to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
-
-
-Every time someone challenges a decision, the rest of the group gets to observe what happens to people who challenge decisions.
-
-**Before taking silence as a sign of agreement, it's worth asking how easy we've made it for people to disagree.**
 
 # cognitive biases
 Even when everyone feels comfortable challenging each other's thinking, there's always the possibility that we're all making the same mistake.
@@ -118,15 +89,36 @@ _Here are a few I've personally found useful enough to write down and revisit ev
 > **diffusion of responsibility**
 > When several people could step in, each of us may feel less responsible for doing so. Everyone spots the same problem and assumes someone else will raise it.
 
-# cognitive biases & AI
+# how silence reinforces itself
 
-LLMs tend to tell us what we want to hear, and can construct convincing explanations around our assumptions, creating a feedback loop that reinforces our existing biases.
+> If you want people to go out on a limb, you need to show them that they’re not alone. (Adam Grant, Originals)
 
-This is partly a consequence of how they're trained. Many LLMs are fine-tuned using human feedback, rewarding responses that people prefer. And humans tend to prefer responses that align with their existing beliefs, sometimes even over more accurate ones.
+We generally know why we're keeping quiet. What's much harder to know is why everyone else is.
 
-In other words, **our own cognitive biases become part of the feedback mechanism through which we train AI.**
+We might hesitate to question a decision because we're unsure of our judgement, don't want to derail the discussion or are worried about how our concerns will be received. Yet we can easily interpret everyone else's silence as agreement.
 
-Asking AI to challenge our thinking can help us spot holes in an argument. What's harder to spot is what we left out of the question because it never occurred to us that it mattered.
+**We may all be waiting for someone else to say something.**
+
+The longer nobody does, the more convinced we may become that we're the only ones having doubts. This is a form of [pluralistic ignorance](https://en.wikipedia.org/wiki/Pluralistic_ignorance).
+
+Interestingly, it can take just one person expressing a different opinion to interrupt this dynamic. In [Solomon Asch's experiments](https://web.mit.edu/curhan/www/docs/Articles/15341_Readings/Influence_Compliance/Asch_1955_Opinions_and_social_pressure.pdf), a single dissenting voice considerably reduced conformity, even when the dissenter was also wrong.
+
+When maintaining agreement becomes more important than critically examining our decisions, we risk falling into groupthink.
+
+A lack of dissent doesn't necessarily indicate groupthink, but it's worth noticing whether different perspectives have actually been explored.
+
+> story
+> The tv series Pluribus, especially the first episode, is a great depiction of groupthink.
+
+> [!LINK] Article · Atlassian: [How to avoid groupthink on your team](https://www.atlassian.com/blog/teamwork/groupthink)
+
+
+Every time someone challenges a decision, the rest of the group gets to observe what happens to people who challenge decisions.
+
+**Before taking silence as a sign of agreement, it's worth asking how easy we've made it for people to disagree.**
+
+
+
 
 # practical techniques
 
@@ -182,7 +174,6 @@ It's also worth considering what we recognise and reward. Someone who prevents u
 
 ### links & resources
 > [!BOOK] Adam Grant - Think Again
-> For a list of actionable stuff, check chapter 13: actions for impact
 
 > [!BOOK] Celia Hodent - The Gamer’s Brain
 
@@ -197,7 +188,3 @@ It's also worth considering what we recognise and reward. Someone who prevents u
 > - [cognitive bias codex](https://upload.wikimedia.org/wikipedia/commons/6/65/Cognitive_bias_codex_en.svg)
 
 
-# footer
-quote sources:
-kim nordström - up down up
-Ray Dalio, Masters of Scale

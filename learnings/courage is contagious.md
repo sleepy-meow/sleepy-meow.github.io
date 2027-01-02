@@ -179,11 +179,14 @@ Where appropriate, and respecting people's privacy, making constructive response
 
 
 # courage doesn't mean enduring everything
+
+> “The cave you fear to enter holds the treasure you seek.” Own the fear, find the cave, and write a new ending for yourself, for the people you’re meant to serve and support, and for your culture. Choose courage over comfort. Choose whole hearts over armor. And choose the great adventure of being brave and afraid. At the exact same time. (Brené Brown, _Dare to Lead_, quoting Joseph Campbell)
+
+Choosing courage over comfort doesn't mean disregarding our own wellbeing.
+
 Courage isn't always about persevering.
 
 Sometimes it means reconsidering our approach, acknowledging our limitations, asking for support or recognizing where our efforts would be better invested elsewhere.
-
-Choosing courage over comfort doesn't mean disregarding our own wellbeing.
 
 # making courage easier for others
 

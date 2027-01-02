@@ -89,7 +89,7 @@ How do we help a group discover its own answers without steering it towards ours
 
 ## start with the users
 
-Where do you start when you want to make someone's work easier?
+Bite-sized learnings from designing tools and workflows.
 
 ## rigid teams vs teaming
 

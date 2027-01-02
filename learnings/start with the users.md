@@ -14,7 +14,7 @@
 > it’s totally normal that during development of a tool we become blind to our own design in some way.
 > 
 > ![[watching-users-lettered.png|464]]
-> this is also totally normal, the reason to sit next to the user when they are testing the tool is to have the chance to ask them to explain why.
+> €this is also totally normal, the reason to sit next to the user when they are testing the tool is to have the chance to ask them to explain why.
 >
 > Suppose we notice that almost every artist opens the export settings, spends a few seconds looking through them and closes the window without changing anything.
 >
